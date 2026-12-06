@@ -79,6 +79,19 @@ certainty: tong-hop-y-van
 - Nguồn ảnh: Phan T et al., Cureus 2022 (PMC9868889), Fig. 3, CC BY 3.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam giới sưng cổ cấp + sốt sau viêm họng; trên sơ đồ đường lan, ổ nhiễm đi từ hạch sau hầu xuống trung thất theo đường nào, và vì sao chậm trễ lại nguy hiểm? (Ảnh: `images/700_duong-lan-apxe_PMC9868889.jpg`)
+   - **Đáp án:** **Hạch sau hầu (RPLN) → khoảng sau hầu (1a/1b) → khoảng nguy hiểm (2) → trung thất (3)**. Khoảng nguy hiểm chạy **liên tục từ nền sọ xuống trung thất sau** nên chậm trễ → **viêm trung thất, sốc nhiễm khuẩn, tử vong**; xử trí là kháng sinh + **dẫn lưu/mổ sớm** + đánh giá đường thở.
+2. **[Hình ảnh]** Trên lát cắt ngang C6, khoảng nguy hiểm nằm ở đâu so với mạc alar và lớp mạc cổ sâu — và vì sao vị trí đó quyết định đường lan xuống ngực? (Ảnh: `images/700_mac-co-sau-3-lop_CT_PMC9868889.jpg`)
+   - **Đáp án:** Khoảng nguy hiểm nằm **ngay sau mạc alar, trước lớp mạc cổ sâu (SLDCF)**. Vì mạc alar là mốc chia khoảng **sau hầu "thật"** với khoảng nguy hiểm, và khoảng này không có rào cản phía dưới nên thành "đường cao tốc" đưa mủ từ cổ xuống trung thất.
+3. **[Cơ chế]** Trẻ liệt mặt ngoại vi + nghe kém, màng nhĩ liền, có khối ở đỉnh xương đá: vì sao phải dùng cặp **T1 không tiêm + DWI** thay vì chỉ nhìn khối?
+   - **Đáp án:** Vì các nguyên nhân cùng nằm ở đỉnh xương đá và cùng gây liệt mặt/nghe kém, nên cần cặp tín hiệu **đối lập**: **cholesteatoma = DWI sáng + ADC tối (759–1.370 ×10⁻⁶ mm²/s) + T1 tối**, còn **u hạt cholesterol = T1 sáng không tiêm**. Thêm **dịch kẹt: không tiêu xương + T2 sáng + DWI tối** — đủ để chọn mổ hay theo dõi.
+4. **[Thực hành]** Trẻ điếc tiếp nhận nặng–sâu sau nhiễm trùng bào thai: cần làm gì trước khi quyết định cấy ốc tai hay cấy thân não (ABI)?
+   - **Đáp án:** **MRI 3T CISS bắt buộc để đếm bó dây thần kinh ốc tai**: **không thấy dây → ABI, không cấy ốc tai**; **IAC < 3 mm + VCN/FN thấp = thiếu sản dây thần kinh**. Về thời điểm, **cấy trước 18 tháng** (ABI: **< 3 tuổi**) cho kết quả tốt hơn.
+5. **[Thực hành]** Hạch cổ to ở bệnh nhân ung thư đầu cổ: ngưỡng kích thước nào là bất thường, và dấu hiệu nào tự nó đẩy bệnh nhân sang ngoại khoa?
+   - **Đáp án:** **Nhóm II > 15 mm**, các nhóm khác **> 10 mm**, hạch **Rouvière > 5–8 mm**; theo dõi sau điều trị bằng **NI-RADS 1–4**. **Xâm nhập ngoài vỏ (ENE) = chỉ định ngoại khoa**, không chờ theo dõi.
+
 ## Bài liên quan chéo
 - [1972 – Hẹp lỗ hình lê bẩm sinh: **1/25.000**, lỗ hình lê bình thường **11,8 ± 0,8 mm** → **< 11 mm là ngưỡng chẩn đoán**; gộp **320 ca mổ 74,2%** nhưng đường kính nhóm nội khoa **5,3 vs 5,1 mm** (chênh 0,2 mm, không ý nghĩa) — tiên lượng nằm ở **ngưng thở aOR 9,1**, **stridor aOR 3,9**; **CSA 75% 68,6 vs 33,5 mm²** phân biệt vừa/nặng; **SMMCI 25–33%**, bất thường tuyến yên **40%**](../1972-hep-lo-hinh-le-bam-sinh/lesson.md) *(mới — nối 710/1951/612/603)*
 - [1971 – Bất sản/giảm sản dây thần kinh ốc tai: **20%** SNHL bẩm sinh có dị tật tai trong; **CND 35,9% (14/39)** ở điếc một bên; **lỗ ốc tai ≤ 1,2 mm** (Se 84%/Sp 98%) và **IAC < 3,9 mm** là dấu **gián tiếp trên CT**; **CT bình thường KHÔNG loại trừ** — phải **đếm bó** trên **CISS lát ≤ 0,8 mm**; phân độ IAM 0–V **không dự báo** kết quả CI (**42 vs 24 trẻ**, p > 0,05); ABI **~50%** trẻ không dùng được thiết bị](../1971-bat-san-giam-san-day-than-kinh-oc-tai/lesson.md) *(mới — nối 1951/702/692/497)*

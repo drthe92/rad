@@ -130,6 +130,19 @@ flowchart TD
 - Nguồn ảnh: đáy mắt NEI/NIH public domain; OCT Shi et al., BMC Ophthalmology 2026 Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép là cùng một mắt trước và sau 6 tháng anti-VEGF. Bên nào còn cần tiêm nhắc, và vì sao **không** được đọc vạch đỏ 391 → 294 µm là CMT? (Ảnh: `images/composite_DME-truoc-sau-antiVEGF.jpg`)
+   - **Đáp án:** Bên trái còn hoạt động (nang trong + dịch dưới võng mạc) → cần tải liều/tiêm nhắc; bên phải nang xẹp, hết dịch → chuyển PRN theo OCT. Vạch đỏ là **SFCT (dày hắc mạc dưới hõm)**, không phải CMT; CMT trung bình của nhóm là **466 → 279 µm**, nên đọc nhầm SFCT sẽ overcall/undercall phù.
+2. **[Cơ chế]** Vì sao trên OCT, **nang trong** tối mà **xuất tiết cứng** lại sáng chói kèm bóng lưng?
+   - **Đáp án:** Nước trong nang hấp thu/tán xạ ít nên **tối (hyporeflective)**; lipid trong xuất tiết cứng tán xạ mạnh nên **sáng chói + bóng lưng**. Vì vậy nang = rò rỉ mao mạch, còn xuất tiết cứng = lipid thoát mạch, không phải cùng một tổn thương.
+3. **[Thực hành]** Bệnh nhân ĐTĐ 15 năm, đáy mắt có **tân mạch đĩa (NVD)** lan tỏa nhưng chưa xuất huyết dịch kính: hẹn 3 tháng tái khám hay làm gì?
+   - **Đáp án:** Đã là **PDR** — thấy tân mạch là đổi mức, bất kể số lượng xuất huyết → **PRP 1200–1600 spots trong ngày–tuần**, không chờ. Kèm OCT tìm DME và cảnh báo nguy cơ xuất huyết dịch kính đột ngột.
+4. **[Thực hành]** Mắt ĐTĐ đã tiêm nhiều mũi, **CST đã về bình thường** nhưng thị lực vẫn kém: nghĩ gì và làm gì thay vì tiêm tiếp?
+   - **Đáp án:** Nghĩ **thiếu máu hoàng điểm** — FAZ giãn + mao mạch rụng > 1 diện đĩa thị; nếu CST còn dày thì chưa được kết luận thiếu máu. Làm **OCTA/FFA một lần** và tư vấn tiên lượng, thay vì tiêm mãi vô ích.
+5. **[Cơ chế]** Vì sao DME có thể có ở **NPDR nhẹ**, và vì sao không được dùng mức ETDRS để quyết định có phù hay không?
+   - **Đáp án:** DME do rò rỉ mao mạch ngay tại hoàng điểm nên gặp ở **mọi mức ETDRS**, kể cả NPDR nhẹ. Mức ETDRS chỉ phản ánh tổn thương thiếu máu/tân mạch, nên mỗi lần nghi DME phải **OCT đo CST** (ngưỡng **≥ 300 µm** với máy spectral-domain).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md) (nang trong vs dịch dưới võng mạc/PED)

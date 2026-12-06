@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 3d2c599f2a01c2b2b4c538643b87831ef5b2d86f5e231853e1f2f98ef26fef15 -->
+<!-- lesson-sha256: 5f7da142ddbf44424c0b8b1e7bf28f89b414088ae10f4d186d3aa232d303236a -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -348,6 +361,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Bé trai 7 tuổi, mất thị lực mắt trái tiến triển 3 tháng, nhà nuôi chó; vùng thái dương-dưới có u hạt vàng–trắng kèm dây xơ và bao mạch. Chẩn đoán, thể bệnh và bệnh nào phải loại trừ trước tiên?</p><img src="https://img.matcauvong.com/466-toxocariasis-noi-nhan/images/466_toxocariasis_u-hat-ngoai-vi_Fundus_PMC12795621-Fig1-CCBY.jpg" alt="Bé trai 7 tuổi, mất thị lực mắt trái tiến triển 3 tháng, nhà nuôi chó; vùng thái dương-dưới có u hạt vàng–trắng kèm dây " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Toxocariasis nội nhãn thể u hạt ngoại vi (kèm viêm mạch võng mạc ngoại vi); xác nhận bằng ELISA *Toxocara* dương + soi đáy mắt/UBM vùng pars plana. Phải loại trừ retinoblastoma trước tiên (tìm canxi hóa thô), rồi Coats và PFV.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao tổn thương là u hạt và vì sao lại có dây co kéo chạy từ u hạt tới đĩa thị?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Tổn thương do phản ứng miễn dịch viêm u hạt quanh ấu trùng (nhất là khi ấu trùng chết, giải phóng kháng nguyên), không do ấu trùng &quot;ăn&quot; võng mạc. Khi u hạt xơ hóa, mô xơ co kéo dính võng mạc với dịch kính tạo dải từ u hạt tới đĩa thị — dấu chữ ký của thể ngoại vi, gây nếp gấp võng mạc, màng trước võng mạc và bong co kéo.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">ELISA *Toxocara* huyết thanh âm ở trẻ có u hạt ngoại vi điển hình: có loại trừ được bệnh? Làm gì tiếp, và eosinophil máu có giúp gì?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Không — ELISA nhạy ~91%, đặc hiệu ~90% nên âm không loại trừ; phải tìm kháng thể kháng *Toxocara* trong dịch tiền phòng/dịch kính và tính hệ số Goldmann–Witmer. Eosinophil máu thường nhẹ hoặc bình thường ở thể chỉ có mắt nên không dùng để chẩn đoán/loại trừ; huyết thanh dương đơn thuần cũng không xác nhận vì 19% dân số toàn cầu dương.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Hai đáy mắt: một bên có dây xơ dày từ u hạt ngoại vi tới đĩa thị, bên kia có màng trắng hình phễu sau thủy tinh thể. Dấu nào chốt bên nào?</p><img src="https://img.matcauvong.com/466-toxocariasis-noi-nhan/images/composite_466_toxocariasis-vs-mang-PFV.jpg" alt="Hai đáy mắt: một bên có dây xơ dày từ u hạt ngoại vi tới đĩa thị, bên kia có màng trắng hình phễu sau thủy tinh thể. Dấu" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Bên có u hạt + dây co kéo tới đĩa thị + viêm là OLM; bên màng phễu dính từ đĩa thị tới bao sau thủy tinh thể, không viêm, không u hạt là PFV/PHPV. Vẫn phải loại trừ retinoblastoma trước mọi can thiệp.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nguyên tắc điều trị theo bậc và biến chứng cần cảnh báo sau mổ?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Corticoid (uống/tiêm quanh nhãn) là nền tảng kiểm soát viêm và giảm tạo màng co kéo; thuốc diệt giun còn tranh luận nên phải dùng kèm &quot;ô dù steroid&quot;; anti-VEGF khi có tân mạch, PPV khi co kéo nặng/bong võng mạc. Sau mổ, bong võng mạc tái phát tới 24–42% do viêm tồn dư nên cần theo dõi lâu dài.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

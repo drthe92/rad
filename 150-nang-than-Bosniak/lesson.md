@@ -75,6 +75,19 @@ certainty: tong-hop-y-van
 - **Bosniak IV (~90% ác):** nốt đặc ngấm — phẫu thuật (đối chiếu ảnh IV trong CREDITS).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nang thận 3 cm, có vôi hóa thành/vách, đo không ngấm thuốc. Bosniak mấy, vôi hóa có làm nâng độ không, và xử trí? (Ảnh: `images/150_Bosniak-2F_CT_Wikimedia-Haggstrom-CC0.jpg`)
+   - **Đáp án:** Bosniak IIF — vôi hóa và vách nhưng không ngấm; vôi hóa đơn độc không đẩy lên III. Theo dõi CT/MRI 6–12 tháng (nguy cơ ác 5–10%).
+2. **[Hình ảnh]** Nang đơn thuần trên ảnh này trông không đổi đậm độ giữa các thì: làm thế nào chứng minh là không ngấm thật? (Ảnh: `images/150_Bosniak-I_CT_Wikimedia-SCiardullo-CCBYSA40.jpg`)
+   - **Đáp án:** Đo ROI cùng vị trí trước tiêm và thì ống thận 90–100 giây: tăng ≥ 20 HU là ngấm thật, < 10 HU là giả ngấm; trên MRI ngưỡng là ≥ 15%. Bosniak I (~0% ác) thì bỏ qua, không theo dõi.
+3. **[Cơ chế]** Vì sao phải đo ngấm ở thì ống thận 90–100 giây, và vì sao nang nhỏ < 1 cm dễ bị đọc là "có ngấm" giả?
+   - **Đáp án:** Ở thì này nhu mô ngấm đều nhất nên vách/nốt ngấm lộ rõ; thì động mạch sớm dễ bỏ sót, thì muộn thuốc đã loãng. Nang < 1 cm bị giả ngấm do trung bình thể tích (volume averaging) — cần lát mỏng hoặc MRI xác nhận.
+4. **[Thực hành]** Nang có nốt đặc ngấm, lồi 5 mm, góc nhọn: Bosniak mấy và xử trí? Phân biệt với mức nào còn được theo dõi?
+   - **Đáp án:** Bosniak IV (~90% ác) — phẫu thuật. Ngưỡng dưới: vách/thành dày 3 mm ngấm là IIF (theo dõi 6–12 tháng), dày ≥ 4 mm ngấm hoặc gồ ghề ≤ 3 mm góc tù là III (~50%, cắt bán phần/theo dõi sát).
+5. **[Thực hành]** Khối thận nghèo mỡ khó phân biệt AML với RCC: làm gì để tránh mổ oan hoặc bỏ sót?
+   - **Đáp án:** MRI chemical-shift tìm mỡ vi thể và sinh thiết khi còn nghi ngờ. AML điển hình có mỡ đại thể; nhưng AML nghèo mỡ vẫn có thể giả RCC.
+
 ## Bài liên quan chéo
 - [100 – Tổng quan hệ Bụng](../100-tong-quan-he-bung/lesson.md)
 - [110 – Giải phẫu bụng](../110-giai-phau-bung/lesson.md) (khoang quanh thận)

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 1ab2f185b9f7fb84c4d49c37e21434b720d5feb0743170c4453b0982439b5835 -->
+<!-- lesson-sha256: 65b5ca9b4ddf459d44862915da1f56038afe7a60c7d5322f900b54201b3f5296 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -172,6 +185,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ca sinh thiết gan/thận: INR 1,7, tiểu cầu 45k; trên siêu âm kim hiện thành đường tăng hồi âm trong nhu mô thận. Chọc được chưa, và vì sao?</p><img src="https://img.matcauvong.com/900-ir-fundamentals-biopsy/images/900_IR_US_PMC13548393-F3-kim-sinh-thiet-CCBY.webp" alt="Ca sinh thiết gan/thận: INR 1,7, tiểu cầu 45k; trên siêu âm kim hiện thành đường tăng hồi âm trong nhu mô thận. Chọc đượ" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Chưa — sinh thiết tạng là nguy cơ cao, cần INR &lt; 1,5 + tiểu cầu &gt; 50k, nên phải sửa đông máu trước (vitamin K/huyết tương/tiểu cầu). Ngưỡng lỏng hơn (INR &lt; 1,8–2,0 + TC &gt; 20–50k) chỉ dành cho chọc nông, ép được.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Sau khi chọc dẫn lưu dịch màng phổi &quot;mù&quot; ở đường nách sau, bệnh nhân ra máu tươi. Trên DSA, động mạch liên sườn đi ở đâu và lỗi kỹ thuật là gì?</p><img src="https://img.matcauvong.com/900-ir-fundamentals-biopsy/images/900_IR_DSA_PMC13264221-F1-dong-mach-lien-suon-CCBY.jpg" alt="Sau khi chọc dẫn lưu dịch màng phổi &quot;mù&quot; ở đường nách sau, bệnh nhân ra máu tươi. Trên DSA, động mạch liên sườn đi ở đâu" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Động mạch liên sườn bám sát bờ dưới xương sườn (đầu mũi tên), nên chọc liên sườn mù rất dễ trúng. Lỗi là đâm mạch ở bờ dưới sườn khi không siêu âm dò mạch; sửa bằng đi bờ trên sườn + siêu âm, rồi ép/nút mạch khi đã chảy máu.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao nguyên tắc &quot;kim nhỏ nhất làm được việc&quot; lại quan trọng, và 1 Fr bằng bao nhiêu mm?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>1 Fr = 0,33 mm (Gauge thì ngược: G càng lớn kim càng nhỏ), nên dụng cụ nhỏ hơn = ít chảy máu và ít giả phình đường vào hơn. Vì vậy đường vào khó phải dùng micropuncture + siêu âm thay vì kim lớn chọc mù.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Sau can thiệp qua đường đùi, vùng bẹn sưng, sờ có tiếng thổi, Hb tụt. Nghĩ gì và xử trí thế nào?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nghĩ biến chứng đường vào: máu tụ / giả phình / thông động–tĩnh mạch. Xử trí theo mức: ép + theo dõi, hoặc tiêm thrombin dưới hướng siêu âm để tắc túi giả phình, nút mạch hay mổ khi thất bại/không ổn định.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

@@ -212,6 +212,19 @@ flowchart TD
 - Nguồn ảnh: Jang JH et al., Sci Rep 2020, PMC7582165 Fig. 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ sinh non 27 tuần, khám sàng lọc đúng lịch; đáy mắt có một đường trắng ngăn vùng võng mạc có mạch với vùng vô mạch ngoại vi. Đây là giai đoạn nào, có cần điều trị không và tái khám ra sao? (Ảnh: `images/456_rop-stage1_Fundus_PMC5806220-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** **ROP giai đoạn 1** (đường phân cách), chưa có tăng sinh, thường tự thoái triển → **không điều trị**, tái khám theo lịch (zone I mỗi 1 tuần; zone II ≥ 2 tuần). Giai đoạn 2 chỉ nhô thành gờ, giai đoạn 3 mới là mốc có mạch mọc khỏi mặt võng mạc.
+2. **[Hình ảnh]** Trẻ rất non, mạch cực sau giãn và vằn xoắn mạnh nhưng **không** thấy gờ rõ. Vì sao không được coi là "ROP thường" và xử trí ra sao? (Ảnh: `images/456_rop-aprop_Fundus_PMC5806220-Fig8-CCBYNC.jpg`)
+   - **Đáp án:** Đây là **AP-ROP** — tân mạch phẳng vùng zone I/II sau + plus mạnh, có thể nhảy thẳng sang stage 4–5 mà không qua tuần tự 1→3. Điều trị **cấp cứu ngay**, không chờ phân giai đoạn; nếu chỉ đi tìm gờ sẽ bỏ sót tổn thương.
+3. **[Cơ chế]** Vì sao ROP tiến triển theo hai thì, và vì sao zone I nặng nhất còn zone III hiếm khi nặng?
+   - **Đáp án:** Thì 1 (đến ~32 tuần PMA) tăng oxy → giảm VEGF qua con đường HIF → mạch ngừng mọc, để lại vùng vô mạch ngoại vi; thì 2 (từ ~32 tuần) vùng vô mạch thiếu oxy → VEGF tăng → tân mạch mọc ở ranh giới (gờ), xuyên dịch kính → xơ co kéo → bong võng mạc. Zone I sát đĩa thị nên vùng vô mạch rộng và mật độ yếu tố tăng sinh cao; zone III chỉ là liềm thái dương.
+4. **[Thực hành]** Tiêu chuẩn "Type 1" cần điều trị gồm những gì và khung thời gian?
+   - **Đáp án:** Zone I bất kỳ giai đoạn **có plus**; zone I **stage 3**; zone II **stage 2 hoặc 3 có plus**; và **AP-ROP**. Điều trị trong **48–72 giờ** kể từ khi phát hiện bằng laser vùng vô mạch hoặc anti-VEGF.
+5. **[Thực hành]** Sau tiêm anti-VEGF cho ROP zone I, vì sao phải theo dõi lâu hơn laser và tới mốc nào?
+   - **Đáp án:** Anti-VEGF có bất lợi lớn là **tái hoạt muộn** (mạch có thể chưa mọc hết) nên phải theo dõi đến **≥ 65 tuần PMA**, cảnh giác cao ở **45–55 tuần PMA** (BEAT-ROP: tái phát 7,2% sau 5 năm). Bỏ theo dõi sớm có thể dẫn tới bong võng mạc muộn.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [450 – Mắt nhi: ROP, Coats, PHPV](../450-mat-nhi/lesson.md) (leukocoria + bệnh giả ROP)

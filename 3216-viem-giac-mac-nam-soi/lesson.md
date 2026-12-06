@@ -225,6 +225,19 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy** đa trung tâm, mù người đọc, so AS-OCT/IVCM với **mô bệnh học giác mạc cắt bỏ**.
    - **Nguồn:** PMC9555760; PMC9502267; PMC9288216.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai ổ loét cùng kích thước: (a) bờ tua, thâm nhiễm lan quá bờ loét; (b) bờ tương đối rõ, mủ tiền phòng nổi bật hơn thâm nhiễm. Ảnh nào là nấm, và vì sao hình thái **không đủ** để chốt? (Ảnh: `images/3216_viem-giac-mac-nam-soi_So-sanh_PMC10788054.jpg`)
+   - **Đáp án:** (a) là nấm — bờ lông vũ, thâm nhiễm lan quá bờ; (b) là vi khuẩn. Hình thái chỉ là gợi ý vì 9,29% ca nấm có vi khuẩn phối hợp; phải chốt bằng KOH + Gram + cấy + IVCM, và làm PCR khi cấy âm mà vẫn nghi.
+2. **[Cơ chế]** Vì sao viêm giác mạc nấm sợi được mô tả là "ổ loét nhỏ hơn thâm nhiễm", và vì sao điều trị phải tính bằng tuần–tháng?
+   - **Đáp án:** Sợi nấm chạy dọc theo các lá collagen nên vượt xa bờ khuyết biểu mô, tạo bờ lông vũ và thâm nhiễm rộng hơn ổ loét. Giác mạc vô mạch nên thuốc thấm kém, và polyene/azole tác động lên ergosterol của màng nên chủ yếu kìm nấm (fungistatic) — cần nhiều tuần, có khi vẫn tiến triển dù điều trị đúng.
+3. **[Hình ảnh]** IVCM ở bệnh nhân nghi nấm với KOH lần đầu âm: ảnh cho thấy cấu trúc gì, có phân biệt được *Fusarium* với *Aspergillus* bằng góc phân nhánh không, và bước tiếp theo? (Ảnh: `images/3216_viem-giac-mac-nam-soi_IVCM_PMC5537506.jpg`)
+   - **Đáp án:** Sợi nấm tăng phản xạ, có phân nhánh; cả hai loài đều phân nhánh góc < 78° nên **không** phân loài bằng góc, và góc 90° thấy được là giả do hai sợi chồng nhau. IVCM dương đủ để khởi trị theo hướng nấm (độ nhạy 89,8–94,7%) dù KOH âm, đồng thời cạo lại + cấy Sabouraud/PCR ITS.
+4. **[Thực hành]** Bệnh nhân nghi nấm sợi nhưng đang dùng corticoid tại chỗ từ tuyến trước — xử trí corticoid thế nào?
+   - **Đáp án:** Không khởi trị corticoid khi nhiễm chưa kiểm soát, nhưng cũng **không ngừng đột ngột** vì sẽ gây bùng phát. Giảm liều từ từ song song với kháng nấm, và chỉ cân nhắc corticoid trở lại sau khi hết nhiễm 10–14 ngày.
+5. **[Thực hành]** Khi nào chuyển sang ghép điều trị (TPK), và vì sao không nên "chờ thâm nhiễm to rồi mới ghép"?
+   - **Đáp án:** Ghép khi thủng, dọa thủng < 1 mm, lan rìa, mủ tăng dù điều trị hoặc nghi viêm nội nhãn; miếng ghép lớn hơn vùng thâm nhiễm 0,5–1 mm. Ghép ≥ 8 mm có nguy cơ thất bại cao hơn (p = 0,026) và thâm nhiễm lớn trước mổ là yếu tố dự báo tái phát mạnh nhất (TPK tái phát 10,1%, sống ghép trung vị 5,9 tháng).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

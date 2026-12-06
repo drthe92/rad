@@ -263,6 +263,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT đa trung tâm so **SLT sớm** với **thuốc tăng cường** ở tăng nhãn áp do corticoid sau EK, kết cục **nhãn áp, số thuốc, thải ghép, ECD, tỉ lệ mổ**.
    - **Nguồn:** DOI 10.1080/02713683.2022.2088800 (2022); PMC9836965 (2022); PMC12917340 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 68 tuổi, DMEK + phaco 2 tuần trước, mắt không đau, nhìn mờ nhẹ, nhãn áp 18 mmHg, giác mạc còn trong; AS-OCT cho thấy khoảng tách của mảnh ghép cho, đèn khe thấy mép mảnh ghép cuộn. Vì sao giác mạc trong và nhãn áp bình thường **không** loại trừ bong, và xử trí? (Ảnh: `images/3310_PMC12304695-gr2.jpg`)
+   - **Đáp án:** Nội mô còn lại của mảnh ghép **vẫn bơm một phần** nên giác mạc có thể trong nhiều tuần dù bong, và nhãn áp bình thường không nói gì về độ dính. Đây là **bong mảnh ghép**, không phải thải ghép → nếu bong **trung tâm > 1/3** hoặc đe dọa trục thị giác thì **rebubble**, **không tăng corticoid**.
+2. **[Cơ chế]** Vì sao "nhãn áp tăng ngay ngày đầu sau ghép" hầu như không phải đáp ứng corticoid, và trong 72 giờ đầu phải nghĩ đến gì trước?
+   - **Đáp án:** Hiệu ứng phiên mã của glucocorticoid qua **thụ thể GRα** trên lưới bè (tăng chất nền ngoại bào, giảm MMP) cần **2–6 tuần** với thuốc nhỏ. Trong **72 giờ đầu** phải loại trừ **khí/gas đầy tiền phòng gây bít đồng tử**, **keo tồn lưu**, **bong mảnh ghép sớm** — điều trị là tháo khí/giải áp, không phải giảm corticoid.
+3. **[Hình ảnh]** Nữ 74 tuổi, DMEK 3 tháng trước, đang prednisolone 1%, nhãn áp 34 mmHg, giác mạc phù nhẹ, ECD giảm so với tháng 1. Vì sao tăng áp ở tháng 3 nguy hiểm hơn cơn tăng vọt trong 3 ngày đầu, và xử trí? (Ảnh: `images/3310_PMC11492462-Fig2-IOP-graft-failure.jpg`)
+   - **Đáp án:** Đây là **tăng nhãn áp trung hạn** — đúng cửa sổ đáp ứng corticoid; phơi nhiễm kéo dài làm **giảm ECD** và hỏng mảnh ghép, trong khi tăng vọt trong 3 ngày thường do khí/keo, tự hết và **không ảnh hưởng kết cục** (ngưỡng đáng lo là tăng áp **sau 14 ngày**). Xử trí: **hạ bậc corticoid** (FML 0,1% hoặc loteprednol 0,5%) + thuốc hạ nhãn áp, theo dõi ECD và AS-OCT.
+4. **[Thực hành]** Nhãn áp 22–29 mmHg sau DMEK, mảnh ghép trong, không tổn thương thị: làm gì trước, và vì sao không được ngừng corticoid đột ngột?
+   - **Đáp án:** **Hạ bậc corticoid** (đổi sang FML 0,1% hoặc loteprednol 0,5%) + theo dõi **1–2 tuần**, thêm 1 thuốc hạ nhãn áp nếu kéo dài; giảm **thế** trước, giảm tần suất sau. Không ngừng đột ngột vì ngừng sau 1 năm làm **thải ghép 6%** so với **0%** khi tiếp tục 1 lần/ngày; **bong mảnh ghép không phải lý do giữ prednisolone 1% kéo dài**, thải ghép mới là lý do để không cắt corticoid.
+
 ## Bài liên quan chéo
 
 - [3309 – Tăng nhãn áp do corticoid trên mắt viêm màng bồ đào: viêm hay thuốc?](../3309-tang-nhan-ap-corticoid-vien-mang-bao-dau/lesson.md) (cơ chế, ngưỡng, dechallenge–rechallenge)

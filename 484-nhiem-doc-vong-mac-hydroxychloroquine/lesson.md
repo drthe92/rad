@@ -167,6 +167,19 @@ flowchart TD
 - **Nguồn ảnh:** Cheong KX et al., *Diagnostics* 2023 (PMC10217485), CC BY 4.0 — Fig. 1.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 50 tuổi, lupus, dùng HCQ 200 mg × 2/ngày hơn 20 năm (4,6 mg/kg), than nhìn "vòng tròn có ánh sáng", thị lực 20/20 hai mắt; đáy mắt màu và FAF có vòng đồng tâm quanh hố trung tâm. Vì sao thị lực vẫn 20/20 và bước tiếp theo bắt buộc? (Ảnh: `images/484_hcq-bulls-eye_Fundus_PMC12450495.jpg`)
+   - **Đáp án:** Tổn thương **né hố trung tâm** nên thị lực trung tâm còn nguyên, bệnh nhân chỉ mất **thị trường vòng quanh trung tâm** — thứ không phát hiện được nếu không làm thị trường 10-2. Đây là giai đoạn muộn ("mắt bò") → **ngừng HCQ ngay**, phối hợp thấp khớp/lupus, đánh giá bằng OCT + thị trường 10-2 và theo dõi dài hạn vì có thể tiến triển sau khi ngừng.
+2. **[Hình ảnh]** SD-OCT hai mắt: mất ellipsoid zone vùng cạnh hoàng điểm, hố trung tâm còn nguyên. Vì sao gọi là "flying saucer", và sai gì nếu chỉ đọc bản đồ độ dày võng mạc? (Ảnh: `images/484_hcq-EZ-loss_OCT_PMC12450495.jpg`)
+   - **Đáp án:** Vùng mỏng đi nằm **quanh** một hố trung tâm còn dày nên mặt cắt giống đĩa bay/mũ sombrero — dấu hiệu trung bình–nặng, không phải sớm. Độ dày trung bình có thể **bình thường** do tổn thương khu trú và bù trừ, nên phải đọc từng B-scan qua hố trung tâm và so hai mắt.
+3. **[Cơ chế]** Vì sao HCQ ăn vào vùng cạnh hoàng điểm/quanh trung tâm mà né hố trung tâm, và FAF phản ánh điều gì?
+   - **Đáp án:** Vùng cạnh hoàng điểm (2–6°) và quanh trung tâm (≥ 8°) có **mật độ tế bào cảm quang và nhu cầu chuyển hóa cao nhất**, còn hố trung tâm chỉ có tế bào nón, không mạch, nuôi từ màng mạch nên được bảo tồn lâu. FAF đo **lipofuscin** trong RPE: RPE quá tải → tăng tự huỳnh quang, RPE chết → giảm, nên sớm là vòng tăng còn muộn là vòng giảm tạo hình "mắt bò".
+4. **[Thực hành]** Lịch sàng lọc và bộ ba bắt buộc mỗi lần khám; khi nào gọi là "chắc chắn" để ngừng thuốc?
+   - **Đáp án:** Chụp đường cơ sở trong vòng **1 năm** đầu; sàng lọc hằng năm từ **năm thứ 5** nếu không có yếu tố nguy cơ, hằng năm ngay từ đầu nếu có (liều > 5 mg/kg, eGFR < 60, tamoxifen đồng thời, bệnh võng mạc nền, đã dùng > 5 năm). Mỗi lần gồm **SD-OCT macula + FAF + thị trường 10-2**; mức "chắc chắn" là mất EZ cạnh hoàng điểm **đối xứng hai bên** + FAF bất thường tương ứng ± scotoma 10-2 → ngừng HCQ.
+5. **[Thực hành]** Bệnh nhân lupus đang hoạt động có xuất tiết bông và xuất huyết võng mạc: có phải độc tính HCQ để ngừng thuốc? Và vì sao bệnh nhân châu Á cần chụp rộng?
+   - **Đáp án:** Không — đó là **bệnh võng mạc lupus** với tổn thương theo mạch, không phải mất lớp ngoài đối xứng; ngừng HCQ vì lý do này có thể làm lupus bùng phát. Kiểu **quanh trung tâm (≥ 8°)** chiếm **50% ở người châu Á** so với 2% ở người da trắng và có thể nằm ngoài khung macula 30°, nên phải chụp **FAF/OCT góc rộng**.
+
 ## Bài liên quan chéo
 - [455 – Behçet & lupus tại mắt](../455-behcet-lupus-mat/lesson.md)
 - [453 – Bệnh võng mạc tăng huyết áp & thiếu máu](../453-benh-vong-mac-tang-huyet-ap-va-thieu-mau/lesson.md)

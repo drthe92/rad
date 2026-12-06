@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 73e2bdf198645ec57357ecf7f804763d0300f290e1552dd63bfe4b2a8030affb -->
+<!-- lesson-sha256: a58cb0d32799c1bf7f02149a3dbece3b860b44be85bf475aea4b8b89fe54dfb0 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -248,6 +261,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Nam trung niên liệt nửa người trái + lơ là không gian phải, khởi phát 3 giờ; MRI có vùng vỏ-dưới vỏ bán cầu phải sáng DWI và tối ADC theo phân bố MCA. Chẩn đoán là gì, và vì sao không phải T2 shine-through?</p><img src="https://img.matcauvong.com/211-dot-quy-nao/images/211_nhoi-mau_DWI_Wikimedia-Mirza-CCBY40.png" alt="Nam trung niên liệt nửa người trái + lơ là không gian phải, khởi phát 3 giờ; MRI có vùng vỏ-dưới vỏ bán cầu phải sáng DW" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nhồi máu cấp MCA phải — DWI+/ADC− đúng vùng mạch, &lt; 10 ngày, lâm sàng đối bên. T2 shine-through thì ADC sáng/bình thường chứ không tối như ca này.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Bệnh nhân yếu nửa người trái &lt; 4,5 giờ, NIHSS 6: NECT có MCA phải tăng đậm độ, CTA mất dòng chảy MCA phải. Hai dấu hiệu này là gì và bước tiếp theo?</p><img src="https://img.matcauvong.com/211-dot-quy-nao/images/composite_hyperdense-MCA-vs-CTA.jpg" alt="Bệnh nhân yếu nửa người trái &lt; 4,5 giờ, NIHSS 6: NECT có MCA phải tăng đậm độ, CTA mất dòng chảy MCA phải. Hai dấu hiệu " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Dấu tăng tỷ trọng MCA (&gt; 45–50 HU, huyết khối tươi) + tắc MCA trên CTA = tắc nhánh lớn (LVO). Phải đọc NECT ở cửa sổ đột quỵ (W: 40/L: 40), tính ASPECTS rồi tiêu sợi huyết IV và chuyển lấy huyết khối cơ học.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao ở ngày 10–14 DWI vẫn sáng trong khi ADC đã &quot;giả bình thường hóa&quot;, và cạm bẫy ở đây là gì?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>ADC về gần bình thường nhưng DWI vẫn sáng do hiệu ứng T2 shine-through, không còn phản ánh hạn chế khuếch tán. Nếu chỉ đọc ADC sẽ kết luận sai là &quot;không còn nhồi máu&quot; — phải đối chiếu cặp DWI/ADC + FLAIR.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bệnh nhân thức dậy thấy yếu nửa người, không rõ giờ khởi phát; MRI: DWI sáng, FLAIR chưa tăng tín hiệu. Kết luận và xử trí?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Bất tương hợp DWI–FLAIR ước tính khởi phát &lt; 4,5 giờ → đủ điều kiện tiêu sợi huyết dù không rõ giờ (cơ sở thử nghiệm WAKE-UP). Vẫn phải loại trừ xuất huyết trên CT trước khi tiêm.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Tắc M1 giờ thứ 5, ASPECTS 4: có lấy huyết khối thường quy không? Vì sao?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Không thường quy — ASPECTS &lt; 6 nghĩa là lõi rộng (&gt; 1/3 lãnh thổ MCA đã chết), nguy cơ chảy máu sau tái thông cao. Đa số chuyển hồi sức/chống phù, hội chẩn cá thể (các thử nghiệm lõi rộng chọn theo thể tích lõi chứ không chỉ ASPECTS).</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

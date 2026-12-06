@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 2b78ec278bb891fa1691a5a745a24f7b2415892ba4f24080fc73a45a98d4b3d1 -->
+<!-- lesson-sha256: 2b434bfc78fbe5d2b341378a39d2a7aae010fcf6ebeefaaf2a2239f1b7087621 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -197,6 +210,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Gan xơ + nốt 25 mm: thì động mạch nốt ngấm mạnh hơn nhu mô, thì cửa và muộn nốt tối đi. Đọc kết quả và quyết định xử trí.</p><img src="https://img.matcauvong.com/121-khoi-gan-LIRADS/images/121_HCC-3-thi_CT_Wikimedia-Pan-CCBY40.jpg" alt="Gan xơ + nốt 25 mm: thì động mạch nốt ngấm mạnh hơn nhu mô, thì cửa và muộn nốt tối đi. Đọc kết quả và quyết định xử trí" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Non-rim APHE + washout, kích thước ≥ 20 mm → LR-5 = HCC chắc chắn, không cần sinh thiết vì đã đủ điều kiện áp LI-RADS (gan xơ).</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Trong ảnh ghép đối chiếu, khối bên nào là HCC (LR-5), bên nào là LR-M, và dấu hiệu nào chốt phân biệt?</p><img src="https://img.matcauvong.com/121-khoi-gan-LIRADS/images/composite_HCC-vs-CCA.jpg" alt="Trong ảnh ghép đối chiếu, khối bên nào là HCC (LR-5), bên nào là LR-M, và dấu hiệu nào chốt phân biệt?" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Trái là HCC với non-rim APHE rồi washout; phải là ung thư đường mật trong gan (LR-M) với rim APHE + thải ngoại vi + ngấm trung tâm muộn + co kéo bao. Chốt: non-rim APHE → HCC; rim APHE → LR-M, phải sinh thiết, không áp LR-5.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao HCC sáng ở thì động mạch muộn (35–40 giây) rồi tối dần ở thì cửa (60–70 giây) và thì muộn (3–5 phút)?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>HCC nhận gần như 100% máu từ động mạch tân sinh nên ngấm mạnh khi nhu mô chưa kịp ngấm; sau đó nhu mô sáng lên nhờ 75% dòng tĩnh mạch cửa còn HCC không có nhánh cửa nên tương đối tối đi (washout).</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nốt 15 mm ở gan xơ: có APHE nhưng chỉ có vỏ đơn độc, không washout, không tăng trưởng. Xếp LR mấy và xử trí ra sao?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>LR-4, không phải LR-5 — theo dõi sát hoặc sinh thiết, không mổ như HCC chắc chắn. Ở nhóm 10–19 mm, chỉ vỏ đơn độc không đủ chuẩn LR-5.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bệnh nhân xơ gan do Budd-Chiari (hoặc suy tim phải), hoặc bệnh nhân 17 tuổi, có nốt ngấm thuốc giống HCC: có áp LI-RADS không, vì sao?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Không. LI-RADS v2018 chỉ dành cho xơ gan, viêm gan B mạn hoặc tiền sử HCC, và tuyệt đối không cho &lt; 18 tuổi hay xơ gan do bệnh mạch máu — vì nốt tăng sản lành tính ở các nền này bắt thuốc giống hệt HCC.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

@@ -151,6 +151,17 @@ flowchart TD
 - Nguồn: Kaplan E & Aydemir AB, Diagnostics 2026 Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 42 tuổi sờ thấy u cứng ít di động; RMLO có nốt 13 mm sát cơ ngực, bờ không đều. Xếp BI-RADS mấy, bước tiếp theo và mô bệnh trong bài là gì? (Ảnh: `images/510_mammo-BIRADS4_CCR-Fiore-CCBY40.jpg`)
+   - **Đáp án:** BI-RADS 4 (4A: nguy cơ > 2–10%) → sinh thiết lõi + kẹp đánh dấu; mô bệnh là desmoid/fibromatosis (β-catenin +, CK −) — lành nhưng xâm lấn cơ và hay tái phát, không phải ung thư.
+2. **[Cơ chế]** Vì sao Type III washout được coi là nghi ác mạnh mà vẫn không được chốt lành/ác chỉ bằng động học?
+   - **Đáp án:** Tân mạch ung thư rò rỉ + shunt động–tĩnh mạch làm ngấm nhanh (đỉnh 1–2 phút) rồi thoát sớm, giảm > 10% sau đỉnh. Nhưng trong 75 ca DCIS, Type II gặp ở độ thấp và Type III ở độ cao, và Type III cũng có ở tổn thương lành → phải đọc kèm hình thái + DWI/ADC.
+3. **[Thực hành]** Khối 12 mm bờ lượn sóng, không có phim cũ: theo v2025 gọi thế nào và vì sao cách xếp hạng khác 2013?
+   - **Đáp án:** Gọi là hình dạng "lobulated" (v2025 bỏ "microlobulated"); độ nghi ngờ tổng hợp từ hình dạng + đặc trưng kèm theo (vôi hóa, biến dạng cấu trúc, đặc trưng sau khối) chứ không chỉ từ bờ. Ghi theo từ vựng 2013 ("microlobulated") thì ca này bị xếp 4A.
+4. **[Thực hành]** Nữ 30 tuổi, khối bầu dục ngang, bờ đều, đồng nhất, không có phim cũ: xử trí?
+   - **Đáp án:** BI-RADS 3 (nguy cơ > 0–≤ 2%) → theo dõi 6–12–24 tháng, không sinh thiết; ổn định 2 năm thì hạ xuống BI-RADS 2.
+
 ## Bài liên quan chéo
 - [500 – Tổng quan Vú & SPK](../500-tong-quan-vu-san-phu-khoa/lesson.md)
 - [512 – Vi vôi hóa, biến dạng cấu trúc & túi ngực](../512-vi-voi-hoa-tui-nguc-bien-dang/lesson.md) *(đã có)*

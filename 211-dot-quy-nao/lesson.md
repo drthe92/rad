@@ -145,6 +145,19 @@ flowchart TD
 - Chẩn đoán (diagnosis): **lõi rộng, nguy cơ chảy máu sau tái thông cao** — đa số chuyển hồi sức/chống phù, hội chẩn cá thể thay vì thrombectomy thường quy (lưu ý các thử nghiệm lõi rộng gần đây chọn bệnh nhân theo **thể tích lõi** chứ không chỉ ASPECTS).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam trung niên liệt nửa người trái + lơ là không gian phải, khởi phát 3 giờ; MRI có vùng vỏ-dưới vỏ bán cầu phải sáng DWI và tối ADC theo phân bố MCA. Chẩn đoán là gì, và vì sao không phải T2 shine-through? (Ảnh: `images/211_nhoi-mau_DWI_Wikimedia-Mirza-CCBY40.png`)
+   - **Đáp án:** Nhồi máu cấp MCA phải — DWI+/ADC− đúng vùng mạch, < 10 ngày, lâm sàng đối bên. T2 shine-through thì ADC sáng/bình thường chứ không tối như ca này.
+2. **[Hình ảnh]** Bệnh nhân yếu nửa người trái < 4,5 giờ, NIHSS 6: NECT có MCA phải tăng đậm độ, CTA mất dòng chảy MCA phải. Hai dấu hiệu này là gì và bước tiếp theo? (Ảnh: `images/composite_hyperdense-MCA-vs-CTA.jpg`)
+   - **Đáp án:** Dấu tăng tỷ trọng MCA (> 45–50 HU, huyết khối tươi) + tắc MCA trên CTA = tắc nhánh lớn (LVO). Phải đọc NECT ở cửa sổ đột quỵ (W: 40/L: 40), tính ASPECTS rồi tiêu sợi huyết IV và chuyển lấy huyết khối cơ học.
+3. **[Cơ chế]** Vì sao ở ngày 10–14 DWI vẫn sáng trong khi ADC đã "giả bình thường hóa", và cạm bẫy ở đây là gì?
+   - **Đáp án:** ADC về gần bình thường nhưng DWI vẫn sáng do hiệu ứng T2 shine-through, không còn phản ánh hạn chế khuếch tán. Nếu chỉ đọc ADC sẽ kết luận sai là "không còn nhồi máu" — phải đối chiếu cặp DWI/ADC + FLAIR.
+4. **[Thực hành]** Bệnh nhân thức dậy thấy yếu nửa người, không rõ giờ khởi phát; MRI: DWI sáng, FLAIR chưa tăng tín hiệu. Kết luận và xử trí?
+   - **Đáp án:** Bất tương hợp DWI–FLAIR ước tính khởi phát < 4,5 giờ → đủ điều kiện tiêu sợi huyết dù không rõ giờ (cơ sở thử nghiệm WAKE-UP). Vẫn phải loại trừ xuất huyết trên CT trước khi tiêm.
+5. **[Thực hành]** Tắc M1 giờ thứ 5, ASPECTS 4: có lấy huyết khối thường quy không? Vì sao?
+   - **Đáp án:** Không thường quy — ASPECTS < 6 nghĩa là lõi rộng (> 1/3 lãnh thổ MCA đã chết), nguy cơ chảy máu sau tái thông cao. Đa số chuyển hồi sức/chống phù, hội chẩn cá thể (các thử nghiệm lõi rộng chọn theo thể tích lõi chứ không chỉ ASPECTS).
+
 ## Bài liên quan chéo
 - [200 – Tổng quan Thần kinh](../200-tong-quan-he-than-kinh/lesson.md)
 - [212 – Xuất huyết sọ](../212-xuat-huyet-so-nao/lesson.md) (loại trừ máu trước tiêu sợi huyết)

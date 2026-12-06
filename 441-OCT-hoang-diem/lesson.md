@@ -101,6 +101,17 @@ certainty: tong-hop-y-van
 - Nguồn ảnh: J Clin Med 2026 Fig. 5 (PMC13513911), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cụ 78 tuổi mờ mắt phải, OCT (kèm bản AI tô màu) cho thấy dịch dưới võng mạc và bong biểu mô sắc tố. Ba màu đỏ/vàng/xanh ứng với ba khoang nào, và vì sao chốt là AMD ướt chứ không phải DME? (Ảnh: `images/441_nAMD-IRF-SRF-PED_OCT_PMC13487276-Fig1-CCBY.jpg`)
+   - **Đáp án:** Đỏ = dịch trong võng mạc (IRF), vàng = dịch dưới võng mạc (SRF), xanh = bong biểu mô sắc tố (PED). PED lớn + SRF ở người già là chốt AMD ướt; DME thuần chủ đạo là nang trong và hiếm khi có PED lớn.
+2. **[Cơ chế]** Vì sao bệnh nhân DME đã hết phù, CST về bình thường mà thị lực vẫn không hồi?
+   - **Đáp án:** Vì DRIL (mất lớp trong) và đứt EZ (ellipsoid zone) là tổn thương cấu trúc không hồi — phải tiên lượng thật với bệnh nhân, đừng hứa hồi thị lực chỉ vì CST đẹp.
+3. **[Thực hành]** Bệnh nhân nAMD có PED cao đã tiêm aflibercept nhiều mũi, PED vẫn tồn tại và dày lên. Bước tiếp theo?
+   - **Đáp án:** Cảnh báo nguy cơ rách biểu mô sắc tố (RPE tear), theo dõi OCT sát, cân nhắc đổi thuốc/liều — không tiêm mù. Rách RPE gây mất thị lực đột ngột và không có thuốc đảo ngược.
+4. **[Thực hành]** Hai ngày sau tiêm nội nhãn, bệnh nhân đau mắt và mờ cấp. Xử trí thế nào?
+   - **Đáp án:** Nghi viêm nội nhãn sau tiêm — cấp cứu ngay, không chờ tái khám; tiêm nội nhãn phải vô khuẩn và phải dặn trước dấu hiệu đau + mờ cấp.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [401 – Phương thức CĐHA mắt](../401-phuong-thuc-mat/lesson.md) (OCT)

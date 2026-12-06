@@ -43,6 +43,9 @@ GATES = {
     # mục 7: câu hỏi nghiên cứu/điểm chưa đồng thuận (chỉ kiểm bài đã có mục;
     # worker chạy --strict cho bài mới)
     "research": ["tools/check_research_questions.py"],
+    # mục Câu hỏi ôn tập (spaced repetition): bài đã có mục phải đúng format;
+    # bài chưa backfill chỉ đếm, không fail
+    "review": ["tools/check_review_questions.py"],
 }
 ALL_CHECKS = list(GATES) + ["index"]
 

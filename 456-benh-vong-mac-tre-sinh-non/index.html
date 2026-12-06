@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 46c3586f5c4296a7e4f1541d0ee656e063006da5dbef7a583af92e19de281340 -->
+<!-- lesson-sha256: 1474fd6204726f0170aabe9895f7d8e1a7701e3030ed8eba8054cc7630147a73 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -327,6 +340,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Trẻ sinh non 27 tuần, khám sàng lọc đúng lịch; đáy mắt có một đường trắng ngăn vùng võng mạc có mạch với vùng vô mạch ngoại vi. Đây là giai đoạn nào, có cần điều trị không và tái khám ra sao?</p><img src="https://img.matcauvong.com/456-benh-vong-mac-tre-sinh-non/images/456_rop-stage1_Fundus_PMC5806220-Fig1-CCBYNC.jpg" alt="Trẻ sinh non 27 tuần, khám sàng lọc đúng lịch; đáy mắt có một đường trắng ngăn vùng võng mạc có mạch với vùng vô mạch ng" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>ROP giai đoạn 1 (đường phân cách), chưa có tăng sinh, thường tự thoái triển → không điều trị, tái khám theo lịch (zone I mỗi 1 tuần; zone II ≥ 2 tuần). Giai đoạn 2 chỉ nhô thành gờ, giai đoạn 3 mới là mốc có mạch mọc khỏi mặt võng mạc.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Trẻ rất non, mạch cực sau giãn và vằn xoắn mạnh nhưng không thấy gờ rõ. Vì sao không được coi là &quot;ROP thường&quot; và xử trí ra sao?</p><img src="https://img.matcauvong.com/456-benh-vong-mac-tre-sinh-non/images/456_rop-aprop_Fundus_PMC5806220-Fig8-CCBYNC.jpg" alt="Trẻ rất non, mạch cực sau giãn và vằn xoắn mạnh nhưng không thấy gờ rõ. Vì sao không được coi là &quot;ROP thường&quot; và xử trí " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Đây là AP-ROP — tân mạch phẳng vùng zone I/II sau + plus mạnh, có thể nhảy thẳng sang stage 4–5 mà không qua tuần tự 1→3. Điều trị cấp cứu ngay, không chờ phân giai đoạn; nếu chỉ đi tìm gờ sẽ bỏ sót tổn thương.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao ROP tiến triển theo hai thì, và vì sao zone I nặng nhất còn zone III hiếm khi nặng?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Thì 1 (đến ~32 tuần PMA) tăng oxy → giảm VEGF qua con đường HIF → mạch ngừng mọc, để lại vùng vô mạch ngoại vi; thì 2 (từ ~32 tuần) vùng vô mạch thiếu oxy → VEGF tăng → tân mạch mọc ở ranh giới (gờ), xuyên dịch kính → xơ co kéo → bong võng mạc. Zone I sát đĩa thị nên vùng vô mạch rộng và mật độ yếu tố tăng sinh cao; zone III chỉ là liềm thái dương.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Tiêu chuẩn &quot;Type 1&quot; cần điều trị gồm những gì và khung thời gian?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Zone I bất kỳ giai đoạn có plus; zone I stage 3; zone II stage 2 hoặc 3 có plus; và AP-ROP. Điều trị trong 48–72 giờ kể từ khi phát hiện bằng laser vùng vô mạch hoặc anti-VEGF.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Sau tiêm anti-VEGF cho ROP zone I, vì sao phải theo dõi lâu hơn laser và tới mốc nào?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Anti-VEGF có bất lợi lớn là tái hoạt muộn (mạch có thể chưa mọc hết) nên phải theo dõi đến ≥ 65 tuần PMA, cảnh giác cao ở 45–55 tuần PMA (BEAT-ROP: tái phát 7,2% sau 5 năm). Bỏ theo dõi sớm có thể dẫn tới bong võng mạc muộn.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

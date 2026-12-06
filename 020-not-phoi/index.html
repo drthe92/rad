@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: ce14d396e4a2970eb3618e880df0aecae0b9a6c44c0d1cbc15eaa28ef7c07a08 -->
+<!-- lesson-sha256: 7ca1c97a513de9f73c9565b85bc4e98feb4dbff5e916b21bfeae8d51c52df147 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -179,6 +192,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Nam 61 tuổi, hút thuốc nặng, nốt 15 mm thùy trên phải tình cờ, bờ gai + notch, hạch cạnh khí quản to. Chẩn đoán hướng nào, và vì sao không được kết luận mô bệnh từ hình thái?</p><img src="https://img.matcauvong.com/020-not-phoi/images/020_not-gai_CT_Wikimedia-Snoeckx-CCBY40.png" alt="Nam 61 tuổi, hút thuốc nặng, nốt 15 mm thùy trên phải tình cờ, bờ gai + notch, hạch cạnh khí quản to. Chẩn đoán hướng nà" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nghi ác cao: gai có giá trị dự báo dương tới 90%, thêm hạch cạnh khí quản. Nhưng hình thái không cho mô bệnh — ca gốc là SCLC ngoại vi 15 mm, không điển hình vì SCLC ~90% ở trung tâm, khối lớn + hạch sớm; xác suất trước vẫn nghiêng NSCLC (adeno/SCC).</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ba nốt trong ảnh ghép (gai + notch / đặc bờ đều / bán đặc): xếp theo nguy cơ ác tăng dần và giải thích vì sao không được xếp nốt bờ đều vào nhóm &quot;chắc chắn lành&quot;.</p><img src="https://img.matcauvong.com/020-not-phoi/images/composite_not-ba-dang.jpg" alt="Ba nốt trong ảnh ghép (gai + notch / đặc bờ đều / bán đặc): xếp theo nguy cơ ác tăng dần và giải thích vì sao không được" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nốt đặc bờ đều &lt; nốt bán đặc &lt; nốt gai + notch. Tuy vậy 21–33% nốt ác vẫn bờ nhẵn, nên bờ đều không loại trừ ung thư — phải so phim cũ và theo dõi.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao PET-CT ít giá trị với nốt &lt; 8 mm và nốt kính mờ, trong khi quầng kính mờ lại là dấu hiệu đáng lo?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>PET hạn chế khi nốt &lt; 8 mm, adenocarcinoma lepidic và carcinoid (bắt thuốc thấp/âm tính giả). Quầng kính mờ phản ánh u lan theo vách phế nang (lepidic) — kiểu lan của adenocarcinoma, tiến triển chậm nên phải theo dõi dài.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Nốt có mỡ đo được −40 đến −120 HU (cửa sổ trung thất) hoặc vôi hóa bỏng ngô: nghĩ bệnh gì, và vì sao hai dấu này có giá trị &quot;chốt loại&quot; hơn kích thước?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nghĩ hamartoma lành. Mỡ và vôi hóa bỏng ngô là dấu hiệu mô học đặc hiệu, còn kích thước chỉ định hướng nguy cơ; thiếu cả hai dấu thì không được chốt hamartoma.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nốt đặc 7 mm tình cờ ở người 60 tuổi hút thuốc, không tiền sử ung thư: theo Fleischner 2017 làm gì, và bước nào có giá trị nhất trước khi quyết định?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nhóm 6–8 mm → CT 6–12 tháng rồi 18–24 tháng. So phim cũ là bước giá trị nhất; đo trên cùng lát cắt để tránh kết luận &quot;lớn lên&quot; sai.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

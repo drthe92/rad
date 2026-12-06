@@ -112,6 +112,17 @@ flowchart TD
 - Chẩn đoán (diagnosis): **EDH cấp chèn ép** — mổ mở sọ cấp cứu (khác SDH liềm qua khớp có thể theo dõi khi mỏng).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Tai nạn xe máy, GCS 13, đau đầu + lơ mơ, không khoảng tỉnh; CT có dải tăng tỷ trọng hình liềm ôm bờ não, qua khớp sọ, không vượt liềm đại não. Chẩn đoán và vì sao không phải EDH? (Ảnh: `images/212_mau-duoi-mang-cung_CT_Wikimedia-PD.jpg`)
+   - **Đáp án:** SDH cấp — hình liềm, vượt khớp sọ nhưng không vượt liềm/lều, cơ chế đứt tĩnh mạch bắc cầu. EDH thì hình thấu kính, KHÔNG vượt khớp sọ nhưng vượt được liềm, kèm vỡ xương thái dương và khoảng tỉnh.
+2. **[Hình ảnh]** Người già ngã nhẹ 3 tuần trước, nay lú lẫn 2 bên; CT có hai dải đẳng/giảm tỷ trọng hình liềm 2 bên, xóa rãnh, não bó chặt, ít lệch đường giữa. Chẩn đoán, và vì sao dễ bỏ sót? (Ảnh: `images/212_mau-2-ben_CT_Wikimedia-DocJames-CCBYSA40.png`)
+   - **Đáp án:** SDH mạn 2 bên — máu đã thành hemosiderin/màng nên đẳng hoặc giảm tỷ trọng, trên nền teo não người già + chấn thương nhẹ. Dễ bỏ sót vì không tăng HU; phải nhìn rãnh vỏ không chạm bản sọ trong, lệch vách trong suốt và so phim cũ (SDH bán cấp 30–40 HU còn khó hơn).
+3. **[Cơ chế]** Vì sao EDH không vượt đường khớp sọ nhưng vượt được liềm đại não, còn SDH thì ngược lại?
+   - **Đáp án:** EDH do đứt động mạch màng não giữa; màng cứng dính chặt vào sọ ở đường khớp nên máu bóc màng cứng thành thấu kính, dừng ở khớp nhưng lan qua liềm. SDH từ tĩnh mạch bắc cầu lan tự do trong khoang dưới màng cứng nên ôm bờ, qua khớp, nhưng bị liềm/lều chặn.
+4. **[Thực hành]** ICH hạch nền 35 mL, GCS 13, lệch đường giữa 3 mm: có mổ ngay không, và cần làm thêm gì?
+   - **Đáp án:** Đã chạm ngưỡng thể tích (≥ 30 mL trên lều) nhưng lệch 3 mm chưa vượt 5 mm và GCS chưa tụt ≥ 2 điểm → hội chẩn, theo dõi sát thay vì mổ tự động. Cần CTA tìm spot sign (máu tụ lan rộng → mổ sớm) và kiểm soát huyết áp.
+
 ## Bài liên quan chéo
 - [200 – Tổng quan Thần kinh](../200-tong-quan-he-than-kinh/lesson.md)
 - [211 – Đột quỵ não](../211-dot-quy-nao/lesson.md) (loại trừ máu trước tiêu sợi huyết)

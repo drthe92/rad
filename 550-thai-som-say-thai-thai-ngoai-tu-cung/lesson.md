@@ -79,6 +79,17 @@ flowchart TD
 - **Hẹn 7–10 ngày:** dưới ngưỡng 7 mm chỉ "nghi ngờ" (hút vội có thể giết thai sống!).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Thai 6 tuần đau + ra máu, hCG 225 → 1657 sau 3 ngày; siêu âm phần phụ có nhẫn dày âm vang, dịch ở giữa, tách khỏi buồng trứng. Đây là dấu gì, chẩn đoán và xử trí? (Ảnh: `images/550_bagel-sign_US_RCR-Lima-CCBYNCND40.jpg`)
+   - **Đáp án:** Bagel sign (tiến từ blob 3 ngày trước) tách buồng trứng → thai ngoài tử cung vòi, PPV > 95% → methotrexate hoặc mổ + theo dõi hCG. Hoàng thể sai vì khối/vòng lửa nằm TRONG buồng trứng và có thai trong tử cung sống.
+2. **[Cơ chế]** Vì sao CRL ≥ 7 mm không có tim là thai lưu chắc chắn, còn CRL 5–6,9 mm thì chỉ "nghi ngờ"?
+   - **Đáp án:** Qua ngưỡng SRU, độ phân giải TVUS hiện đại không cho phép phôi sống mà chưa có tim → đặc hiệu 100%. Dưới ngưỡng vẫn có thể là thai sống chậm, nên phải hẹn lại 7–10 ngày thay vì kết luận.
+3. **[Thực hành]** Thai phụ có CRL 6 mm không tim, khóc xin hút ngay: làm gì?
+   - **Đáp án:** Hẹn TVUS lại sau 7–10 ngày, KHÔNG hút — hút dưới ngưỡng SRU có thể giết thai sống.
+4. **[Cơ chế]** Tử cung trống, hCG dưới vùng phân biệt, chưa thấy khối phần phụ: vì sao chưa được kết luận thai ngoài?
+   - **Đáp án:** Vùng phân biệt β-hCG là 1.500–3.000 (bảo tồn 3.500); dưới ngưỡng + tử cung trống là "thai chưa rõ vị trí" → hẹn định lượng hCG sau 48 giờ (tăng < 53% là bất thường) rồi siêu âm lại, đừng kết luận vội.
+
 ## Bài liên quan chéo
 - [500 – Tổng quan Vú & SPK](../500-tong-quan-vu-san-phu-khoa/lesson.md)
 - [530 – Phần phụ](../530-buong-trung-ORADS-sieu-am-MRI/lesson.md) (blob vs hoàng thể)

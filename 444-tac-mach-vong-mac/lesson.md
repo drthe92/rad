@@ -126,6 +126,19 @@ flowchart TD
 - Nguồn ảnh: Wikimedia Commons, CC BY-SA 4.0 (dùng nguyên bản, không cắt ghép).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trong ảnh ghép, bên nào phải **soi góc + khám mống mắt mỗi lần tái khám**, và vì sao bên kia không cần theo cách đó? (Ảnh: `images/composite_BRVO-vs-CRVO.jpg`)
+   - **Đáp án:** Bên phải = **CRVO** (xuất huyết 4 góc, tĩnh mạch giãn, phù đĩa) — toàn võng mạc thiếu máu tiềm ẩn nên tân mạch góc/mống mắt mọc âm thầm ở **~90–100 ngày**. Bên trái = **BRVO**, chỉ 1 góc bệnh nên tân mạch khu trú ở góc đó; xử trí là laser khu trú/anti-VEGF, không phải soi góc toàn bộ như CRVO.
+2. **[Hình ảnh]** Võng mạc trắng đục nhưng **hõm trung tâm vẫn đỏ**: vì sao còn đỏ, và đây là chẩn đoán gì? (Ảnh: `images/444_CRAO-cherry-red_Fundus_Wikimedia-18mlk7-CCBYSA40.png`)
+   - **Đáp án:** Hõm trung tâm còn đỏ vì được **hắc mạc bên dưới nuôi**, trong khi võng mạc trong trắng đục do thiếu máu → **cherry-red spot = CRAO**. Nếu chỉ có hõm đỏ mà **không có quầng trắng nhợt** xung quanh thì là cherry-red giả (hắc mạc đậm bẩm sinh), không phải CRAO.
+3. **[Cơ chế]** Vì sao mọi can thiệp trong CRAO (mát-xa nhãn cầu, chọc tiền phòng, carbogen, tiêu sợi huyết) chỉ có nghĩa trong **< 4–6 giờ**?
+   - **Đáp án:** Võng mạc trong hoại tử **không hồi phục sau ~90–240 phút** thiếu máu hoàn toàn. Sau cửa sổ đó, can thiệp không cứu được tế bào đã chết — nên việc cần làm là chuyển cấp cứu đột quỵ và tầm soát nguồn thuyên tắc.
+4. **[Thực hành]** Bệnh nhân 68 tuổi mù đột ngột 1 mắt, **đau hàm khi nhai, ấn thái dương đau, ESR/CRP cao**: làm gì trước khi có sinh thiết?
+   - **Đáp án:** Nghi **GCA** → **methylprednisolone ngay, không chờ sinh thiết**, vì mắt còn lại và não cũng bị đe dọa; chỉ nhỏ mắt hạ áp là sai lầm chết người. Đồng thời tầm soát nguồn thuyên tắc (Doppler cảnh, siêu âm tim).
+5. **[Thực hành]** CRVO có **RAPD + FFA vùng không tưới máu > 10 diện đĩa thị**: có nên PRP dự phòng ngay không?
+   - **Đáp án:** Không PRP dự phòng mù quáng — **PRP khi đã có tân mạch** mống mắt/góc. Nhưng phải soi góc + khám mống mắt **mỗi lần tái khám** vì đáy mắt có thể "đẹp dần" trong khi tân mạch góc vẫn mọc; anti-VEGF dùng để trị phù hoàng điểm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md) (phù hoàng điểm do tắc tĩnh mạch)

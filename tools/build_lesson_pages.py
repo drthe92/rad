@@ -1485,6 +1485,19 @@ PAGE = """<!doctype html>
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="__SITE__">
 <meta property="og:type" content="article">
@@ -1655,6 +1668,124 @@ try { await mermaid.run({querySelector:".mermaid"}); } catch (e) { console.warn(
 </script>"""
 
 
+# ── câu hỏi ôn tập (mục `## Câu hỏi ôn tập` cuối bài) ───────────────────────
+REVIEW_HEADING_RE = re.compile(r"^##\s+Câu hỏi ôn tập[^\n]*$", re.M)
+REVIEW_TYPE = {"Hình ảnh": "image", "Thực hành": "practice", "Cơ chế": "mechanism"}
+REVIEW_IMG_RE = re.compile(r"images/[^)\s`\"']+\.(?:jpg|jpeg|png|webp|gif)", re.I)
+REVIEW_DATA = os.path.join(ROOT, "review-data.json")
+
+
+def _md_plain(s):
+    """Bỏ markdown nhẹ để câu/đáp án hiển thị sạch trong JSON + HTML."""
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)
+    s = s.replace("**", "").replace("__", "")
+    s = re.sub(r"`([^`]*)`", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def split_review_section(body):
+    """Tách mục `## Câu hỏi ôn tập` khỏi body.
+
+    Trả (body_không_mục, [câu hỏi]). Câu hỏi:
+    {"n", "type": image|practice|mechanism|"", "q", "a", "img"}.
+    """
+    m = REVIEW_HEADING_RE.search(body)
+    if not m:
+        return body, []
+    after = m.end()
+    nxt = re.search(r"^##\s+", body[after:], re.M)
+    end = after + nxt.start() if nxt else len(body)
+    section = body[after:end]
+    cleaned = (body[:m.start()].rstrip() + "\n\n" + body[end:].lstrip()).strip() + "\n"
+
+    raw_items, cur = [], None
+    for line in section.splitlines():
+        if not line.strip():
+            continue
+        mq = re.match(r"^\s*(\d{1,2})[.)]\s+(.*)$", line)
+        if mq:
+            if cur:
+                raw_items.append(cur)
+            cur = {"n": int(mq.group(1)), "q": mq.group(2).strip(), "a": ""}
+            continue
+        if cur is None:
+            continue
+        ma = (re.match(r"^\s*(?:[-*]\s*)?\*\*Đáp án\s*:\*\*\s*(.*)$", line)
+              or re.match(r"^\s*(?:[-*]\s*)?Đáp án\s*:\s*(.*)$", line))
+        if ma and not cur["a"]:
+            cur["a"] = ma.group(1).strip()
+        elif cur["a"]:
+            cur["a"] += " " + line.strip()
+    if cur:
+        raw_items.append(cur)
+
+    out = []
+    for it in raw_items:
+        q_raw, a_raw = it["q"], it["a"]
+        tm = re.search(r"\[(Hình ảnh|Thực hành|Cơ chế)\]", q_raw)
+        typ = REVIEW_TYPE.get(tm.group(1)) if tm else ""
+        im = REVIEW_IMG_RE.search(q_raw)
+        img = im.group(0) if im else ""
+        q = re.sub(r"\[(?:Hình ảnh|Thực hành|Cơ chế)\]", "", q_raw)
+        q = re.sub(r"\(\s*Ảnh\s*:[^)]*\)", "", q)
+        out.append({"n": it["n"], "type": typ, "q": _md_plain(q),
+                    "a": _md_plain(a_raw), "img": img})
+    return cleaned, out
+
+
+def review_block(qs):
+    """HTML khối `<details> Tự kiểm tra (N câu)` — câu hiện sẵn, đáp án giấu."""
+    if not qs:
+        return ""
+    labels = {"image": "Hình ảnh", "practice": "Thực hành", "mechanism": "Cơ chế"}
+    parts = [
+        '<section class="on-tap" id="on-tap">',
+        f'<details class="on-tap-box"><summary>Tự kiểm tra ({len(qs)} câu)</summary>',
+        '<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. '
+        'Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? '
+        '<a href="/review.html">Mở trang ôn tập</a>.</p>',
+        '<ol class="on-tap-list">',
+    ]
+    for q in qs:
+        badge = (f'<span class="on-tap-tag">{labels[q["type"]]}</span>'
+                 if q["type"] in labels else "")
+        img = ""
+        if q["img"]:
+            img = (f'<img src="{html.escape(q["img"], quote=True)}" '
+                   f'alt="{html.escape(q["q"][:120], quote=True)}" '
+                   'loading="lazy" decoding="async">')
+        parts.append(
+            f'<li>{badge}<p class="on-tap-q">{html.escape(q["q"])}</p>{img}'
+            f'<details class="on-tap-a"><summary>Hiện đáp án</summary>'
+            f'<p>{html.escape(q["a"])}</p></details></li>')
+    parts.append("</ol></details></section>")
+    return "\n".join(parts)
+
+
+def collect_review_questions():
+    """Gom câu hỏi của MỌI bài (không phụ thuộc --only) → review-data.json."""
+    questions = []
+    for uid, slug, lp in collect():
+        try:
+            body = split_frontmatter(read(lp))[1]
+        except OSError:
+            continue
+        _, qs = split_review_section(body)
+        for i, q in enumerate(qs, 1):
+            item = {"id": f"{uid}-q{i}", "lesson": uid, "type": q["type"] or "unknown",
+                    "q": q["q"], "a": q["a"]}
+            if q["img"]:
+                item["img"] = f"{slug}/{q['img']}"
+            questions.append(item)
+    return {"version": 1, "generated": date.today().isoformat(), "questions": questions}
+
+
+def write_review_data():
+    data = collect_review_questions()
+    write_if_changed(REVIEW_DATA, json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n")
+    return len(data["questions"])
+
+
 # ── build ───────────────────────────────────────────────────────────────────
 def collect(only=None):
     ids = None
@@ -1680,7 +1811,8 @@ def render(items):
     for uid, slug, lp in collect():
         text = read(lp)
         fm, body = split_frontmatter(text)
-        bodies[slug] = (uid, fm, body, text)
+        body, qs = split_review_section(body)   # mục ôn tập render riêng, không qua marked
+        bodies[slug] = (uid, fm, body, text, qs)
         payload.append({"id": slug, "md": body})
     p = subprocess.run(
         ["node", os.path.join(ROOT, "tools", "render_markdown.js")],
@@ -1718,6 +1850,7 @@ def main(argv=None):
     for uid, slug, lp in items:
         it = rendered[slug]
         fm, body, raw = bodies[slug][1], bodies[slug][2], bodies[slug][3]
+        qs = bodies[slug][4]
         h1m = re.search(r"^#\s+(.+)$", body, re.M)
         title = h1m.group(1).strip() if h1m else slug
         if len(title) > 95:
@@ -1764,6 +1897,7 @@ def main(argv=None):
             next_html = f'<a href="/{nd}/">{html.escape((nt.group(1) if nt else nd)[:70])} →</a>'
 
         body_html = it["html"].strip()
+        body_html += "\n" + review_block(qs)
         # vài bài cũ ghi ảnh dạng "<slug>/images/..." → trên trang /<slug>/ sẽ thành /<slug>/<slug>/images
         body_html = body_html.replace(f'src="{slug}/images/', 'src="images/')
         if cdn is not None:
@@ -1797,9 +1931,13 @@ def main(argv=None):
         if not a.check:
             build_sitemap(lastmods, today)
             build_llms(items)
+    nq = 0
+    if not a.check:
+        nq = write_review_data()
     if not a.quiet:
         print(f"build_lesson_pages: {len(items)} bài, ghi {changed} trang"
-              + (", sitemap+llms" if (a.sitemap or a.all) else ""))
+              + (", sitemap+llms" if (a.sitemap or a.all) else "")
+              + (f", review-data.json {nq} câu" if not a.check else ""))
     return 0
 
 

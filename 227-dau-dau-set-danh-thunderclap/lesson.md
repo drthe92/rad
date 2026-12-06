@@ -162,6 +162,19 @@ flowchart TD
 - **Nguồn ảnh:** de Sousa ÍA et al., Headache 2026 (PMC13142216), Fig. 3 & 4, CC BY 4.0; ảnh ghép bằng `tools/make_composite.py`.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 62 tuổi, đau đầu đạt đỉnh < 1 phút, cứng gáy, không sốt/không chấn thương; CT có máu tăng đậm độ lan tỏa ở bể nền, khe Sylvius, rãnh cuộn não và trong não thất. Chẩn đoán đầu tay và bước tiếp theo? (Ảnh: `images/227_thunderclap_CT_PMC11112413-Fig2.jpg`)
+   - **Đáp án:** SAH tự phát lan tỏa, nghĩ vỡ túi phình → CTA ngay rồi DSA. Cần xử lý túi phình < 24–72 giờ (coil/clip) + nimodipine; máu thấy được vì huyết khối cấp 60–80 HU tương phản với DNT 0–15 HU.
+2. **[Hình ảnh]** Nữ 40 tuổi, nhiều cơn đau đầu sét đánh trong 2 tuần sau sinh; ảnh cho thấy SAH lồi trán trái, xuất huyết nhân bèo, FLAIR tăng tín hiệu vùng chẩm và nhiều ổ hạn chế khuếch tán. Vì sao cùng một bệnh lại vừa xuất huyết vừa nhồi máu? (Ảnh: `images/227_thunderclap_CT-MRI_PMC13142216-Fig3.jpg`)
+   - **Đáp án:** RCVS — co mạch từng đoạn gây thiếu máu (DWI sáng/ADC tối) đồng thời rối loạn tự điều hòa + tăng tính thấm hàng rào máu-não gây phù mạch máu và xuất huyết. SAH lồi (convexity) là dấu hiệu kinh điển, khác SAH vỡ phình ở bể nền.
+3. **[Cơ chế]** Vì sao MRA/CTA tuần đầu có thể bình thường trong RCVS, và làm gì để không bỏ sót?
+   - **Đáp án:** Co mạch tiến triển từ trung tâm ra ngoại vi nên tuần đầu có thể chưa thấy; DSA là tiêu chuẩn vàng và có thể thấy co mạch động học. Nếu TCH tái diễn + có yếu tố khởi phát thì lặp MRA/CTA sau 2–4 tuần (hồi phục < 3 tháng).
+4. **[Thực hành]** CT sọ âm nhưng lâm sàng vẫn nghi SAH — làm gì tiếp, vào lúc nào và đọc kết quả ra sao?
+   - **Đáp án:** Chọc DNT sau 12 giờ (không sớm hơn vì máu chưa ly giải đủ), đếm hồng cầu 3 ống + đo xanthochromia bằng quang phổ kế. DNT âm mới cho phép chuyển sang MRI/MRA/MRV; chọc ra máu đỏ đều 3 ống không tự cải thiện là chọc trúng mạch, không loại trừ SAH.
+5. **[Thực hành]** Đã chốt RCVS (RCVS2 ≥ 5): thuốc nào phải tránh và vì sao; xử trí gồm gì?
+   - **Đáp án:** Tránh corticosteroid vì có thể làm bệnh nặng hơn (không điều trị RCVS như viêm mạch/viêm màng não). Xử trí: ngừng ngay thuốc/yếu tố khởi phát, nimodipine giảm đau, theo dõi nhồi máu/xuất huyết.
+
 ## Bài liên quan chéo
 - [219 – PRES & RCVS](../219-pres-rcvs/lesson.md) — cơ chế phù mạch máu, RCVS2, biến chứng
 - [216 – Dị dạng mạch & CVST](../216-di-dang-mach-CVST/lesson.md) — khuyết thuốc xoang, nhồi máu tĩnh mạch

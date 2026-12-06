@@ -87,6 +87,17 @@ flowchart TD
 - Nguồn số liệu/ảnh: Semba R et al., Radiol Case Rep 2026 (PMC13264221), CC BY.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ca sinh thiết gan/thận: INR 1,7, tiểu cầu 45k; trên siêu âm kim hiện thành đường tăng hồi âm trong nhu mô thận. Chọc được chưa, và vì sao? (Ảnh: `images/900_IR_US_PMC13548393-F3-kim-sinh-thiet-CCBY.webp`)
+   - **Đáp án:** **Chưa** — sinh thiết tạng là **nguy cơ cao**, cần **INR < 1,5 + tiểu cầu > 50k**, nên phải sửa đông máu trước (vitamin K/huyết tương/tiểu cầu). Ngưỡng lỏng hơn (**INR < 1,8–2,0 + TC > 20–50k**) chỉ dành cho **chọc nông, ép được**.
+2. **[Hình ảnh]** Sau khi chọc dẫn lưu dịch màng phổi "mù" ở đường nách sau, bệnh nhân ra máu tươi. Trên DSA, động mạch liên sườn đi ở đâu và lỗi kỹ thuật là gì? (Ảnh: `images/900_IR_DSA_PMC13264221-F1-dong-mach-lien-suon-CCBY.jpg`)
+   - **Đáp án:** Động mạch liên sườn **bám sát bờ dưới xương sườn** (đầu mũi tên), nên chọc liên sườn mù rất dễ trúng. Lỗi là **đâm mạch ở bờ dưới sườn khi không siêu âm dò mạch**; sửa bằng **đi bờ trên sườn + siêu âm**, rồi **ép/nút mạch** khi đã chảy máu.
+3. **[Cơ chế]** Vì sao nguyên tắc "kim nhỏ nhất làm được việc" lại quan trọng, và 1 Fr bằng bao nhiêu mm?
+   - **Đáp án:** **1 Fr = 0,33 mm** (Gauge thì ngược: G càng lớn kim càng nhỏ), nên dụng cụ nhỏ hơn = **ít chảy máu và ít giả phình đường vào** hơn. Vì vậy đường vào khó phải dùng **micropuncture + siêu âm** thay vì kim lớn chọc mù.
+4. **[Thực hành]** Sau can thiệp qua đường đùi, vùng bẹn sưng, sờ có tiếng thổi, Hb tụt. Nghĩ gì và xử trí thế nào?
+   - **Đáp án:** Nghĩ **biến chứng đường vào**: máu tụ / **giả phình** / thông động–tĩnh mạch. Xử trí theo mức: **ép + theo dõi**, hoặc **tiêm thrombin dưới hướng siêu âm** để tắc túi giả phình, **nút mạch** hay mổ khi thất bại/không ổn định.
+
 ## Bài liên quan chéo
 - [3123 – Tắc mạch khí y sinh: **0,02–0,06%** sau can thiệp phổi qua da, **tắc mạch khí não 0,02–0,4% — tử vong 20–30%**; **khí trong tim trái/động mạch chủ (−1.000 HU)**; CT sọ sớm chỉ nhạy **~40%** → chụp lại **< 6 giờ**; **100% O₂ + HBO trong 48 giờ**, tràn khí màng phổi chưa dẫn lưu = **chống chỉ định HBO**](../3123-tac-mach-khi-y-sinh/lesson.md) *(mới — nối 098/1800/1698)*
 - [900 – Tổng quan IR](../901-ir-overview/lesson.md)

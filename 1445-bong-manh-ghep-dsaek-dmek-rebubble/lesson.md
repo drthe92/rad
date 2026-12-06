@@ -184,6 +184,19 @@ flowchart TD
 - Nguồn ảnh: Front Med 2024, PMC10881667, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ngày 4 sau DSAEK vì FED, giác mạc đục hơn ngày 1, không đau; AS-OCT thấy mảnh ghép dày tách hoàn toàn khỏi nhu mô nền với khoang dịch lớn. Chẩn đoán, ba phân biệt cần loại trừ và xử trí? (Ảnh: `images/1445_dsaek-detached_AS-OCT_PMC10970823-F3.jpg`)
+   - **Đáp án:** **Bong mảnh ghép DSAEK toàn bộ** — mất bơm nội mô trên toàn diện tích. Phân biệt **interface fluid** (mặt phân cách cũ, IOP cao), **nếp gấp mảnh ghép** (không có khoảng tối), **mảnh Descemet còn sót** (hai lớp, không dịch). Xử trí **rebubble khí/20% SF₆**, thất bại thì ghép lại; kiểm tra IOP 2 giờ vì hạ áp làm tăng nguy cơ bong.
+2. **[Cơ chế]** Vì sao chỉ bong một phần mảnh ghép mà giác mạc vẫn đục, và vì sao khoang bong hiện thành "đường đen" trên AS-OCT?
+   - **Đáp án:** Vùng bong **mất bơm Na⁺/K⁺-ATPase** → nhu mô ngấm nước → **CCT tăng**, nếp nhu mô sau; CCT là dấu hiệu gián tiếp nhưng chậm hơn AS-OCT khoảng 1 tuần. Dịch trong suốt **không tán xạ ánh sáng** nên thành khoảng tối, nằm giữa hai dải tăng phản xạ là mảnh ghép và nhu mô.
+3. **[Hình ảnh]** Bốn mắt cùng chụp AS-OCT sau DMEK: (A) bong lớn, (B) bong trung tâm trong trục thị giác, (C→D) khoang dịch lan rộng từ ngày 1 đến ngày 8, (E→F) bong nhỏ ngày 4 rồi tự dính. Mắt nào cần rebubble, và vì sao C→D nguy hiểm hơn E→F? (Ảnh: `images/1445_detachment-types_AS-OCT_PMC10881667-F1.jpg`)
+   - **Đáp án:** **A, B, C→D cần rebubble** (A vì diện tích, B vì che trục thị giác, C→D vì **tiến triển**); **E→F chỉ theo dõi**. Bong **"động" (tiến triển) nguy hiểm hơn bong "tĩnh" cùng kích thước**, nên phải chụp lại 48–72 giờ chứ không quyết định bằng một lần đo.
+4. **[Thực hành]** Bong nhỏ ngoại vi (< 1/3 diện tích, < 500 µm, ngoài trục thị giác) ở ngày 3: có nên rebubble "cho chắc"?
+   - **Đáp án:** **Không** — bong nhỏ ngoại vi thường **tự dính**, rebubble **không cải thiện CCT/ECD** và thị lực chỉ hơn 0,22 logMAR (nhóm tự dính còn tăng BCVA tốt hơn). Ngược lại rebubble làm **tăng mất tế bào nội mô** và **tăng nguy cơ thất bại mảnh ghép 4,28 lần**; chỉ cần theo dõi AS-OCT 2–3 ngày.
+5. **[Thực hành]** Sau DMEK ở mắt đã cắt dịch kính, đã rebubble một lần mà bóng khí biến mất sau vài giờ và AS-OCT vẫn còn khoang dịch: hai nguyên nhân cơ học phải loại trừ và bước tiếp theo?
+   - **Đáp án:** (1) **Khí thoát ra dịch kính** → không còn tamponade (khí ra dịch kính 22% tổng thể; **SFIOL 63,7%** so với PCIOL 6,7%); (2) **mảnh ghép lật ngược** → mặt nội mô hướng sai, không bao giờ dính. Kiểm tra hướng mảnh ghép bằng đèn khe (mặt nội mô xù xì), đổi chiến lược tamponade/tư thế; nếu vẫn thất bại → **ghép lại**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1428 – Phù giác mạc mất bù sau implant corticoid lạc vào tiền phòng](../1428-phu-giac-mac-sau-implant-tien-phong/lesson.md) (bối cảnh mắt đã PPV/SFIOL, DSAEK ưu tiên)

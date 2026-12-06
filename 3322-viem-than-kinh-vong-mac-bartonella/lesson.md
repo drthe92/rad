@@ -196,6 +196,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **độ chính xác chẩn đoán** so sánh IFA/ELISA/PCR với **chuẩn tham chiếu lâm sàng + đáp ứng điều trị**, báo cáo **Se/Sp theo thời điểm lấy mẫu**.
    - **Nguồn:** PMC12748332 (2025); PMC12642306 (2025); DOI 10.1016/j.joco.2019.03.005 (2019).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ trẻ, mờ mắt trái 1 tuần, không sốt, không hạch, thị lực 0,1, RAPD dương. Ảnh cho thấy phù đĩa + sao hoàng điểm, OCT có SRF, FFA rỉ đĩa nhưng không rỉ hoàng điểm — vì sao FFA không rỉ ở hoàng điểm? (Ảnh: `images/composite_bartonella_disc-oct-ffa.jpg`)
+   - **Đáp án:** Sao hoàng điểm là lipid đã lắng theo lớp sợi Henle, không còn dòng rỉ hoạt động ở hoàng điểm; fluorescein chỉ rỉ ở mao mạch đĩa bị viêm. Nếu FFA rỉ ở hoàng điểm thì phải nghĩ CNV hoặc phù hoàng điểm, không quy cho "sao".
+2. **[Cơ chế]** Vì sao sao hoàng điểm xuất hiện muộn 1–3 tuần và 24,2% mắt không có sao ở lần khám đầu?
+   - **Đáp án:** Lipid rỉ từ đĩa đi theo lớp sợi Henle xếp hướng tâm và cần 1–3 tuần kết tụ đủ để thành hình nan hoa. Vì vậy lần khám đầu chỉ 75,8% có sao (toàn bộ/không hoàn chỉnh), 24,2% chưa có — trong đó 7/8 mắt vẫn có SRF quanh đĩa.
+3. **[Thực hành]** Nam 39 tuổi, mờ mắt phải 2 ngày, đĩa đỏ phù, chưa thấy sao rõ. OCT giúp gì và theo dõi thế nào?
+   - **Đáp án:** OCT tìm SRF quanh đĩa/dưới hoàng điểm, dịch trong võng mạc và đốm sáng dịch kính — SRF quanh đĩa có ở 81,3% mắt và giúp phát hiện ở 7/8 mắt chưa có sao. Chụp đáy mắt lại sau 2–4 tuần để thấy sao, lặp OCT đo CST; không chờ sao mới điều trị nếu lâm sàng + huyết thanh phù hợp.
+4. **[Thực hành]** Vì sao không dùng corticoid đơn thuần trong viêm thần kinh võng mạc do Bartonella, và phác đồ hay dùng là gì?
+   - **Đáp án:** Corticoid đơn thuần có kết cục xấu nhất (0,79 → 0,44 logMAR) vì chưa loại trừ nhiễm; nếu cần giảm phù đĩa nặng thì phải phối hợp kháng sinh. Phác đồ hay dùng nhất là doxycycline 100 mg × 2/ngày ≥ 6 tuần (64,3%), thêm corticoid uống ở 39,3%.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

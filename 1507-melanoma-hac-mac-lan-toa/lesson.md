@@ -225,6 +225,17 @@ flowchart TD
 - Nguồn: *Retin Cases Brief Rep* 2016, **PMC5051521**, CC BY-NC-ND 4.0 (nguyên bản, không crop/ghép).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 82 tuổi, mờ mắt phải tăng dần 2 năm, tiền sử melanoma da và ung thư trực tràng; B-scan cho thấy màng Bruch còn nguyên giữa khối và hắc mạc. Vì sao "Bruch còn nguyên" không cho phép kết luận u còn khu trú? (Ảnh: `images/1507_melanoma-hac-mac-lan-toa_Bscan_PMC13399952.jpg`)
+   - **Đáp án:** U có thể xuyên qua ống củng mạc–thần kinh thị mà không phá Bruch tạo hình nấm; ca này có lan ngoài củng mạc 15 mm và xâm lấn thần kinh thị. Phải tăng gain B-scan + MRI T1 fat-sat sau tiêm để tìm lan ngoài củng mạc — "không có nấm" không đồng nghĩa u nhỏ.
+2. **[Cơ chế]** Vì sao u dày 1,5–2 mm làm A-scan mất tin cậy, và vì sao hồi âm cao không loại trừ melanoma?
+   - **Đáp án:** Suy giảm âm tỷ lệ với quãng đường đi trong mô, nên u mỏng gần như không tạo "acoustic hollowing" và có quá ít đỉnh để đo biên độ; A-scan mất tin cậy khi u < 1,5–2 mm. Ca névus → melanoma dày 1,9 mm có hồi âm cao, và nhóm u "dày tối thiểu" có hồi âm cao 13% so với 2,3% ở các hình thái khác.
+3. **[Thực hành]** Trước khi đặt bản xạ cho một melanoma lan tỏa, phải đo và vẽ gì, và vì sao?
+   - **Đáp án:** Đo chiều dày và đường kính đáy trên B-scan qua 4 kinh tuyến cùng gain, dùng ICG xác định bờ thật khi bờ mờ trên ảnh màu, rồi chọn bản xạ phủ quá bờ 2 mm. Bản xạ giới hạn đường kính ~22 mm nên u đáy > 18–20 mm thường phải chuyển proton hoặc múc nhãn cầu.
+4. **[Thực hành]** Khi nào được sinh thiết một u hắc mạc nghi melanoma, và phải làm gì sau sinh thiết?
+   - **Đáp án:** Không sinh thiết melanoma điển hình; chỉ sinh thiết khi kết quả thay đổi điều trị (nghi lymphoma/di căn không rõ nguồn) — ca 1 phải FNAB cả khối quanh đĩa và mảng phẳng. Nguy cơ gieo tế bào có thật nhưng giảm nếu xạ ngay sau sinh thiết.
+
 ## Bài liên quan chéo
 - [1486 – Khối hắc mạc trên siêu âm: hồi âm thấp = melanoma, hồi âm cao = hemangioma, MOLES](../1486-khoi-hac-mac-sieu-am/lesson.md)
 - [448 – U hắc mạc: melanoma vs névus vs di căn — gamut + MRI + điều trị theo kích thước](../448-u-hac-mac/lesson.md)

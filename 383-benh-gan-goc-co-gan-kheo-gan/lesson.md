@@ -162,6 +162,17 @@ flowchart TD
 - **Nguồn ảnh:** Int J Sports Phys Ther 2026, PMCID **PMC13046448**, **CC BY-NC 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 38 tuổi chạy 40 km/tuần, đau mông dưới phải 8 tháng, ấn đau ngay ụ ngồi, Puranen–Orava (+); MRI khung chậu thường chỉ phù nhẹ quanh gân. Trên ảnh T2 Dixon, tư thế nào lộ tổn thương và lộ ra gì? (Ảnh: `images/383_pht_MRI-tu-the_PMC11425786-F3.jpg`)
+   - **Đáp án:** Ảnh A/B (tư thế chuẩn) chỉ phù nhẹ quanh gân, gân "gần như bình thường"; ảnh C (gấp hông phải 90°) lộ rách một phần gân cơ bán màng. Bệnh cảnh điển hình thì phải chụp thêm tư thế gấp hông, không dừng ở "MRI bình thường".
+2. **[Cơ chế]** Vì sao gấp hông 90° lại thấy rách, còn tư thế nằm ngửa chuẩn thì không?
+   - **Đáp án:** Gấp hông làm gân căng và bị kéo ra khỏi ụ ngồi, mô mềm quanh gân giãn ra, nên phần rách mặt dưới/nội gân không còn bị xương che lấp — nguyên tắc "đọc lại bằng tư thế gây triệu chứng".
+3. **[Thực hành]** Ngưỡng độ dày gân trên siêu âm là bao nhiêu, và bậc điều trị nào phải làm trước khi nghĩ tới mổ?
+   - **Đáp án:** Gân chung 4–6 mm, gân bán màng 5–7 mm, bắt buộc so bên đối diện; không có ngưỡng mm tuyệt đối cho PHT. Nền là giáo dục + điều chỉnh tải + tập tải tiến triển 12 tuần (hông gấp 110°, gối gấp 45–90°); tiêm corticoid quanh gân chỉ bổ trợ, mổ khi thất bại bảo tồn ≥ 6 tháng.
+4. **[Thực hành]** Siêu âm thấy ổ dịch khu trú giữa gân và ụ ngồi, gân không dày: chẩn đoán gì và hướng xử trí khác PHT ở đâu?
+   - **Đáp án:** Viêm túi hoạt dịch ụ ngồi — hút dịch + corticoid vào túi, không tập nặng ngay; PHT thì tập tải tiến triển mới là điều trị nền.
+
 ## Bài liên quan chéo
 - [382 – Ischiofemoral impingement](../382-ischiofemoral-impingement/lesson.md)
 - [558 – Hội chứng cơ hình lê](../558-hoi-chung-co-hinh-le/lesson.md)

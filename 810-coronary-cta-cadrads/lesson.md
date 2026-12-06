@@ -77,6 +77,17 @@ flowchart TD
 - **CAD-RADS 3 + HRP:** FFR-CT/tưới máu + statin mạnh (không thông tim ngay).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân đau ngực ổn định, CTA vành có mảng vôi đa nhánh được mã màu theo LAD/RCA. Từ ảnh này cần tính và báo cáo gì, và điểm số đó dùng để làm gì? (Ảnh: `images/810_Agatston-plaques_CT_PMC-Khanduri-CCBY40.webp`)
+   - **Đáp án:** Tính **điểm Agatston theo từng nhánh (LM/LAD/CX/RCA)** rồi phân tầng **0 / 1–99 / 100–299 / ≥ 300**, kèm **CAD-RADS 2.0 (0–5) + P1–P4**. Điểm canxi phản ánh **gánh nặng xơ vữa tích lũy**, còn mức hẹp và HRP mới quyết định phòng ngừa hay can thiệp.
+2. **[Cơ chế]** Vì sao Agatston 0 vẫn có thể có nhồi máu cơ tim, nhất là ở người trẻ?
+   - **Đáp án:** Vì **mảng mềm không vôi** mới là thủ phạm vỡ — lõi hoại tử lớn + vỏ mỏng + viêm, tức **4 dấu HRP** (tỷ trọng thấp < 30 HU, tái cấu trúc > 1,1, vôi lấm tấm, napkin-ring). Nên **Agatston 0 không phải "miễn dịch"**, đặc biệt ở người trẻ/hút thuốc.
+3. **[Cơ chế]** Vì sao CAD-RADS 2.0 tách riêng độ hẹp (0–5) và gánh mảng (P1–P4)?
+   - **Đáp án:** Vì hai thứ trả lời hai câu hỏi khác nhau: **hẹp quyết định tưới máu** (có cần thông tim/bắc cầu), **mảng quyết định phòng ngừa** (statin, theo dõi). Một ca **hẹp 50–69% + HRP** vì thế là **CAD-RADS 3 + HRP**: chưa can thiệp ngay nhưng phải đi tiếp bằng đánh giá chức năng.
+4. **[Thực hành]** Hẹp 60% LAD, có napkin-ring, tỷ số tái cấu trúc 1,3 trên CTA. Xếp CAD-RADS mấy và bước tiếp theo là gì?
+   - **Đáp án:** **CAD-RADS 3 + HRP** (hẹp 50–69%, napkin-ring, tái cấu trúc > 1,1). Bước tiếp: **FFR-CT/đánh giá tưới máu + statin mạnh**, **không thông tim ngay** — thông tim/bắc cầu dành cho **CAD-RADS 4–5 (≥ 70% / tắc / thân chung trái)**.
+
 ## Bài liên quan chéo
 - [800 – Tổng quan Tim mạch](../800-cardiovascular-overview/lesson.md)
 - [070 – PE & ĐMC](../070-thuyen-tac-phoi-dmc-cap/lesson.md) (CTA ngực)

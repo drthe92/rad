@@ -86,6 +86,19 @@ flowchart TD
 - Nguy cơ tăng dần: nốt đặc bờ đều < nốt bán đặc < nốt gai + notch. Lưu ý: nốt bờ đều vẫn ác được (ca SCC 15mm) — bờ đều không loại trừ ung thư.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 61 tuổi, hút thuốc nặng, nốt 15 mm thùy trên phải tình cờ, bờ gai + notch, hạch cạnh khí quản to. Chẩn đoán hướng nào, và vì sao không được kết luận mô bệnh từ hình thái? (Ảnh: `images/020_not-gai_CT_Wikimedia-Snoeckx-CCBY40.png`)
+   - **Đáp án:** Nghi ác cao: gai có giá trị dự báo dương tới 90%, thêm hạch cạnh khí quản. Nhưng hình thái không cho mô bệnh — ca gốc là SCLC ngoại vi 15 mm, không điển hình vì SCLC ~90% ở trung tâm, khối lớn + hạch sớm; xác suất trước vẫn nghiêng NSCLC (adeno/SCC).
+2. **[Hình ảnh]** Ba nốt trong ảnh ghép (gai + notch / đặc bờ đều / bán đặc): xếp theo nguy cơ ác tăng dần và giải thích vì sao không được xếp nốt bờ đều vào nhóm "chắc chắn lành". (Ảnh: `images/composite_not-ba-dang.jpg`)
+   - **Đáp án:** Nốt đặc bờ đều < nốt bán đặc < nốt gai + notch. Tuy vậy 21–33% nốt ác vẫn bờ nhẵn, nên bờ đều không loại trừ ung thư — phải so phim cũ và theo dõi.
+3. **[Cơ chế]** Vì sao PET-CT ít giá trị với nốt < 8 mm và nốt kính mờ, trong khi quầng kính mờ lại là dấu hiệu đáng lo?
+   - **Đáp án:** PET hạn chế khi nốt < 8 mm, adenocarcinoma lepidic và carcinoid (bắt thuốc thấp/âm tính giả). Quầng kính mờ phản ánh u lan theo vách phế nang (lepidic) — kiểu lan của adenocarcinoma, tiến triển chậm nên phải theo dõi dài.
+4. **[Cơ chế]** Nốt có mỡ đo được −40 đến −120 HU (cửa sổ trung thất) hoặc vôi hóa bỏng ngô: nghĩ bệnh gì, và vì sao hai dấu này có giá trị "chốt loại" hơn kích thước?
+   - **Đáp án:** Nghĩ hamartoma lành. Mỡ và vôi hóa bỏng ngô là dấu hiệu mô học đặc hiệu, còn kích thước chỉ định hướng nguy cơ; thiếu cả hai dấu thì không được chốt hamartoma.
+5. **[Thực hành]** Nốt đặc 7 mm tình cờ ở người 60 tuổi hút thuốc, không tiền sử ung thư: theo Fleischner 2017 làm gì, và bước nào có giá trị nhất trước khi quyết định?
+   - **Đáp án:** Nhóm 6–8 mm → CT 6–12 tháng rồi 18–24 tháng. So phim cũ là bước giá trị nhất; đo trên cùng lát cắt để tránh kết luận "lớn lên" sai.
+
 ## Bài liên quan chéo
 - [001 – Tổng quan hệ Ngực](../001-tong-quan-he-nguc/lesson.md)
 - [010 – Giải phẫu ngực cắt lớp](../010-giai-phau-nguc-cat-lop/lesson.md)

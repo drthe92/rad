@@ -182,6 +182,19 @@ flowchart TD
 - Nguồn: **Journal of Ophthalmic Inflammation and Infection 2026 (PMC13550268)**, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 24 tuổi, đeo kính mềm, đau mắt phải 5 ngày, đèn khe chỉ thấy "hơi mờ", có rửa kính bằng nước máy. Dấu hiệu nào **không phải** "mờ đều", nó đi theo cấu trúc giải phẫu nào, và xét nghiệm nào chốt chẩn đoán? (Ảnh: `images/1472_acanthamoeba_AnhSang_PMC10601850.jpg`)
+   - **Đáp án:** Đó là các đường tỏa tia men theo dây thần kinh từ rìa vào trung tâm = **viêm thần kinh tỏa tia (radial keratoneuritis)**, tức viêm quanh dây thần kinh chứ không phải ấu trùng nằm trong dây. Chốt bằng IVCM tìm nang vách đôi 10–25 µm (Se 94%) + PCR 18S + cạo giác mạc; tuyệt đối không dùng corticoid đơn thuần.
+2. **[Cơ chế]** Vì sao bệnh nhân "đau nhiều hơn tổn thương", và vì sao vòng Wessely mờ đi sau corticoid **không** có nghĩa là đã đỡ?
+   - **Đáp án:** Đau do viêm quanh thần kinh (perineural inflammation) chứ không do diện tích ổ loét, nên mức đau không tương xứng với thâm nhiễm. Vòng Wessely là phức hợp kháng nguyên–kháng thể–bổ thể + bạch cầu đa nhân; corticoid chỉ ức chế phản ứng miễn dịch nên vòng mờ, và vòng có thể bùng lại trong 2 ngày sau ngừng — ký sinh trùng vẫn còn.
+3. **[Hình ảnh]** IVCM cho thấy các cấu trúc tròn/bầu dục phản xạ mạnh, vách đôi, đường kính 10–25 µm. Đó là gì, và vì sao phải quét **biểu mô đáy** trước khi kết luận âm? (Ảnh: `images/1472_acanthamoeba_IVCM_PMC10059758.jpg`)
+   - **Đáp án:** Đó là **nang Acanthamoeba** (vách đôi = ectocyst + endocyst). Ở giai đoạn sớm nang nằm ở lớp tế bào biểu mô đáy (10–20 µm), còn nhu mô chỉ có keratocyte hoạt hoá xếp hình tổ ong quanh dây thần kinh — quét nhu mô sâu rồi kết luận âm là âm giả, vì IVCM có Se 94% tức vẫn 6% âm giả.
+4. **[Thực hành]** Phác đồ nền và tiêu chí ngừng thuốc trong viêm giác mạc do Acanthamoeba là gì?
+   - **Đáp án:** Nền tảng là biguanide ± diamidine: PHMB 0,08% cho lành không cần mổ 84,8% so với 55,0% ở PHMB 0,02% + diamidine; nhỏ mỗi giờ cả ngày và đêm trong 48–72 giờ đầu rồi giãn theo đáp ứng, tổng thời gian thường 3–12 tháng. Chỉ ngừng khi hết thâm nhiễm + IVCM âm + hết viêm tiền phòng rồi duy trì liều thấp 4–8 tuần; giảm nhanh sẽ tái phát.
+5. **[Thực hành]** Vì sao mốc chẩn đoán ≤ 14 ngày lại quan trọng đến vậy, và thủ thuật nào giúp cải thiện kết cục?
+   - **Đáp án:** Chẩn đoán ≤ 14 ngày cho OR 19,78 về kết cục thị lực tốt; chẩn đoán muộn có 39,2% thị lực xấu (≥ 1 logMAR) và 23,5% phải khoét bỏ/múc nội nhãn. Cạo biểu mô điều trị (giảm tải nang, tăng thấm thuốc) gắn với kết cục tốt OR 19,02.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1460 – Viêm giác mạc do nấm](../1460-viem-giac-mac-do-nam/lesson.md) (bờ lông vũ, vệ tinh, mảng nội mô — hàng phân biệt sát nhất)

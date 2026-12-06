@@ -36450,7 +36450,32 @@
    "sha256": "0af8961b63413033765feb87a73f5407fa42250a0c19d687ba548a23704d8d0a",
    "size": 58259,
    "etag": "e1fd0b3e287678931f81d0555d980bf9"
+  },
+  "3324-benh-vong-mac-sot-ret/images/3324_malarial-retinopathy_Fundus-adult_PAMJ2017-F1.jpg": {
+   "sha256": "7acc06c87be1e11b4599d403aaba71969980fae6705578123f59440643948796",
+   "size": 88851,
+   "etag": "8ea00e16cc1a62e29e5e752f5760cea4"
+  },
+  "3324-benh-vong-mac-sot-ret/images/3324_malarial-retinopathy_Fundus_Beare2023-F1.jpg": {
+   "sha256": "c8ebd17222166b0152e0f27da5d51baa718dcec8d3296d7abf484abbd198a40c",
+   "size": 106616,
+   "etag": "c17a4270a842007083bdbd892a63f4f6"
+  },
+  "3324-benh-vong-mac-sot-ret/images/3324_malarial-retinopathy_Fundus-redfree-FFA_Beare2023-F2.jpg": {
+   "sha256": "ef70a78ae255e03cfe836bbf7a206bfdf84359a2383a77d588834305720a2442",
+   "size": 59385,
+   "etag": "612d46e6bbecd524761866fdfad67345"
+  },
+  "3324-benh-vong-mac-sot-ret/images/3324_malarial-retinopathy_OCT_Tu2021-F2.jpg": {
+   "sha256": "269276bc0f2bb6b7ee8bc083333aa8ac465c9b78e2c5fffc5b9ea9e89c69317a",
+   "size": 396540,
+   "etag": "0f977e23457539c7681aa20a7515697e"
+  },
+  "3324-benh-vong-mac-sot-ret/images/composite_malarial-retinopathy_tre-vs-nguoi-lon.jpg": {
+   "sha256": "e4c64fe42a904dbe4128b01264ae3b907bc61b82e3067801ba4ce60692112af2",
+   "size": 83075,
+   "etag": "43fa7edac2aa8a3a6ca1c476fd26f5fa"
   }
  },
- "generated_at": "2026-12-06T11:25:49Z"
+ "generated_at": "2026-12-06T12:53:35Z"
 }

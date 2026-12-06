@@ -129,6 +129,19 @@ flowchart TD
 - Nguồn ảnh: Jmarchn CC0 (trái) + Yu et al., Front Oncol 2026 Fig. 1 CC BY 4.0 (phải).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trong ảnh ghép đa phương thức của melanoma hắc mạc, **dấu MRI nào khẳng định bản chất melanoma** và vì sao? (Ảnh: `images/composite_melanoma-US-vs-damode.jpg`)
+   - **Đáp án:** **T1W tăng tín hiệu + T2W giảm + ngấm mạnh**, do **melanin là chất thuận từ** rút ngắn T1. Di căn thường không sáng T1 rõ, hemangioma thấu quang, osteoma vôi hóa — nên bộ ba này là chốt phân biệt.
+2. **[Hình ảnh]** Siêu âm B cho **khối vòm, hồi âm thấp–trung bình đều**: cần đo thêm gì và ngưỡng nào đổi hướng chẩn đoán? (Ảnh: `images/448_melanoma_US_B_mode_1_Wikimedia-Jmarchn-CC0.png`)
+   - **Đáp án:** Đo **chiều cao (mm)**: **dày ≥ 2 mm + sắc tố cam + dịch dưới võng mạc + lõm hắc mạc** → nghi melanoma; nevus lành thường **< 2 mm**, dẹt, có drusen. Phải đo lại theo thời gian vì **tăng dày = nghi ác**.
+3. **[Cơ chế]** Vì sao hình **nấm/cổ áo (collar-stud)** gợi melanoma hắc mạc mà ít gặp ở di căn?
+   - **Đáp án:** U **phá màng Bruch** rồi loe rộng trong khoang dưới võng mạc, tạo thắt eo đúng màng Bruch. Di căn thường dẹt/nhiều ổ nên ít khi tạo hình này.
+4. **[Thực hành]** Khối hắc mạc **dẹt 1,5 mm, có drusen, ổn định 2 năm**: xạ hay theo dõi?
+   - **Đáp án:** **Theo dõi** — nevus hắc mạc lành, chụp ảnh màu + siêu âm đo dày định kỳ, đừng xạ oan. Chỉ chuyển xử trí khi **tăng dày, xuất hiện sắc tố cam hoặc dịch mới**.
+5. **[Thực hành]** Sau khi điều trị melanoma hắc mạc thành công, theo dõi gì và vì sao vẫn phải theo dõi lâu dài?
+   - **Đáp án:** Theo dõi **di căn gan định kỳ suốt đời** (gan là nơi di căn chính) và xét **BAP1** khi phù hợp. Di căn melanoma hắc mạc có thể xuất hiện **muộn nhiều năm**, không phụ thuộc u mắt còn hay đã hết.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [412 – U trong nhãn cầu](../412-u-trong-nhan-cau/lesson.md) (retinoblastoma/Coats nhi — DDx u vôi hóa)

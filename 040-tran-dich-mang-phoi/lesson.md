@@ -79,6 +79,19 @@ Cùng là dịch, vị trí tương đối với cơ hoành mới quyết địn
 - Phim nghiêng nhạy hơn (góc sườn hoành sau sâu, thấy từ ~50 mL). Dịch lớn làm mờ toàn bộ nửa ngực + đẩy trung thất.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Phim ngực đứng: mờ đáy phổi phải, mặt khum lõm lên trên, có dấu dịch xếp lớp. Chẩn đoán là gì, và bước tiếp theo trước khi kết luận nguyên nhân? (Ảnh: `images/040_trandich_XR_Wikimedia-PD.jpg`)
+   - **Đáp án:** Tràn dịch màng phổi phải tự do (meniscus + layering). Bước tiếp: siêu âm màng phổi rồi chọc dịch làm Light — hình ảnh không phân biệt được dịch thấm/tiết.
+2. **[Hình ảnh]** Cùng một bệnh nhân có phim nghiêng và phim đứng: phim nào phát hiện dịch sớm hơn, và vì sao? (Ảnh: `images/040_trandich-nghieng_XR_Wikimedia-DocJames-CCBYSA40.png`)
+   - **Đáp án:** Phim nghiêng nhạy hơn vì góc sườn hoành sau sâu, thấy được từ ~50 mL; phim nằm ngửa phải có 200–300 mL mới mờ một bên.
+3. **[Cơ chế]** Dịch màng phổi đo 55 HU trên CT: gọi tên gì, và vì sao không thể dùng hình ảnh để phân biệt dịch thấm với dịch tiết?
+   - **Đáp án:** 35–70 HU là máu màng phổi (hemothorax); dịch thấm ~0–15 HU, dịch tiết cao hơn nhưng chồng lấn. Phân biệt thấm/tiết phải bằng Light (protein/LDH dịch so với máu) trên dịch chọc.
+4. **[Cơ chế]** Trên CT cắt ngang, dịch nằm sau-trong, đẩy trụ cơ hoành ra trước và lấp cả vùng bare area của gan: dịch màng phổi hay cổ trướng, vì sao?
+   - **Đáp án:** Dịch màng phổi — dấu crus lệch (displaced crus sign); bare area nằm ngoài phúc mạc nên cổ trướng không vào được. Cổ trướng ôm gan/lách, vào rãnh Morrison, còn crus vẫn áp cột sống.
+5. **[Thực hành]** Bệnh nhân suy tim, CT thấy khối thấu kính nằm gọn trong rãnh liên thùy, không có dịch tự do: xử trí thế nào và vì sao không sinh thiết ngay?
+   - **Đáp án:** Đó là giả u trong rãnh (pseudotumor) do dịch khu trú; điều trị suy tim/lợi tiểu rồi chụp lại — khối sẽ tan. Sinh thiết vội là cạm bẫy.
+
 ## Bài liên quan chéo
 - [001 – Tổng quan hệ Ngực](../001-tong-quan-he-nguc/lesson.md)
 - [010 – Giải phẫu ngực cắt lớp](../010-giai-phau-nguc-cat-lop/lesson.md)

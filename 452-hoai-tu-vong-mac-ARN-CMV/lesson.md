@@ -125,6 +125,17 @@ flowchart TD
 - Nguồn ảnh: JCM 2026 (PMC13665908) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 35 tuổi HIV mới chẩn đoán, CD4 60/µL, nhìn mờ nhẹ một bên, không đau, viêm dịch kính rất ít; đáy mắt có vùng hoại tử trắng kèm xuất huyết dọc mạch, võng mạc giữa các tổn thương còn lành. Chẩn đoán là gì, và vì sao "ít viêm" là manh mối chứ không phải lý do loại trừ CMV? (Ảnh: `images/452_cmv-hiv_Fundus_PMC13397873-Fig1-CCBY.jpg`)
+   - **Đáp án:** **CMV retinitis** — CD4 < 50 làm thiếu tế bào T nên phản ứng viêm nghèo dù virus lan mạnh, tổn thương theo mạch kiểu "bánh pizza" với võng mạc lành xen kẽ. ARN là phương án nhiễu vì ARN có viêm dịch kính nổi bật, viêm tắc mạch và hoại tử ngoại vi lan ở người miễn dịch tương đối tốt.
+2. **[Cơ chế]** Vì sao cùng họ virus herpes mà ARN và CMV cho "chân dung" gần như ngược nhau?
+   - **Đáp án:** Đề kháng virus chủ yếu do tế bào T CD4/CD8: còn miễn dịch → phản ứng mạnh (viêm tiền phòng, viêm dịch kính, viêm tắc mạch, hoại tử ngoại vi lan); suy giảm T nặng → gần như không viêm nhưng virus lan không cản trở → hạt/xuất huyết. Mức viêm tỷ lệ nghịch với mức suy giảm miễn dịch.
+3. **[Thực hành]** Bệnh nhân đau mắt, viêm dịch kính nổi, hoại tử võng mạc ngoại vi lan: việc gì làm trước để chốt tác nhân, và phác đồ nền tảng ra sao?
+   - **Đáp án:** Chụp góc rộng + OCT rồi **PCR dịch tiền phòng/dịch kính** (an toàn, dương ~96% trong loạt ARN; âm không loại trừ). Điều trị **acyclovir IV 10 mg/kg mỗi 8 giờ**, sau đó valacyclovir uống ≥ 3 tháng, kèm tiêm nội nhãn và laser chắn; corticoid chỉ dùng **sau khi đã khống chế virus**.
+4. **[Thực hành]** Sau khi tổn thương ARN đã "lặng", cần theo dõi thế nào và vì sao không được dừng?
+   - **Đáp án:** Soi đáy mắt + chụp góc rộng mỗi 1–2 tuần đến khi tổn thương ngừng lan và bờ bắt đầu co. Bong võng mạc do co kéo (RRD) xảy ra 44–56%, trung bình 105 ngày và có thể muộn tới ~180 ngày nên phải hẹn dài hạn; ARN hai bên khoảng 1/3 nên mắt còn lại cũng phải theo dõi.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [446 – Phù hoàng điểm viêm vs DME](../446-phu-hoang-diem-viem/lesson.md) (viêm nội nhãn — CME do viêm)

@@ -155,6 +155,17 @@ flowchart TD
 - Nguồn ảnh: Ophthalmol Ther 2025 (PMC12534684), CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 68 tuổi, nhìn mờ nhẹ mắt phải 2 tuần, không đau, không đau đầu; đĩa thị trông "đầy", OCT có nang dịch **trong võng mạc** phía mũi hoàng điểm nối liền bờ đĩa, hắc mạc quanh đĩa dày. Đây là phù đĩa thị thật hay PPS, và có cần chọc dò tủy sống ngay không? (Ảnh: `images/405_pps-icga-fa-oct_OCT-FA-ICGA_PMC11584888-F1.jpg`)
+   - **Đáp án:** Dịch nằm TRONG võng mạc, bắt đầu từ bờ đĩa, kèm hắc mạc quanh đĩa dày, PPA và FA chỉ rỉ nhẹ trong vùng PPA → PPS, không phải phù đĩa thị. Không cần chọc dò ngay vì không đau đầu, không mất xung tĩnh mạch tự phát và RNFL không dày lan tỏa; chỉ đo áp lực mở khi RNFL dày kèm đau đầu.
+2. **[Cơ chế]** Vì sao ở PPS dịch đọng thành nang TRONG võng mạc mà không bóc RPE thành PED như CSCR?
+   - **Đáp án:** Áp lực thủy tĩnh trong hắc mạc của PPS thấp hơn CSCR — đủ để dịch thấm qua vùng RPE đã teo (PPA) nhưng không đủ bóc RPE. Vì vậy đa số PPS không có PED và không rỉ huỳnh quang trên FA; chỉ khi áp lực đủ cao hoặc có CSCR chồng lấp mới xuất hiện PED + dịch dưới võng mạc.
+3. **[Thực hành]** Dịch còn ngoài hoàng điểm, bệnh nhân không triệu chứng, thị lực 0,05 logMAR — xử trí và theo dõi thế nào?
+   - **Đáp án:** Theo dõi OCT mỗi 3–6 tháng: 10/14 bệnh nhân không triệu chứng, thị lực ổn định và dịch tự giảm (mũi ngoài −36,9 µm ở 2 năm; mũi trong −40,75 µm ở 2 năm). Chỉ điều trị khi dịch chạm hoàng điểm kéo dài hoặc có PED/SRF, CSCR chồng lấp (PDT; eplerenone 50 mg/ngày; anti-VEGF nếu có CNV) — không điều trị chỉ vì "hắc mạc dày".
+4. **[Hình ảnh]** Bốn mắt PPS trên FAF: dấu hiệu chung là gì, và vì sao nó quan trọng hơn con số "hắc mạc dày"? (Ảnh: `images/405_ppa-faf_FAF_PMC12534684-F1.jpg`)
+   - **Đáp án:** Teo biểu mô sắc tố quanh đĩa (PPA) — vùng giảm sáng quanh đĩa, viền tăng sáng — có ở 14/14 bệnh nhân, rộng trung bình 560 µm (157–1.135 µm). PPA là "cửa vào" cho dịch từ hắc mạc rỉ vào võng mạc; hắc mạc dày đơn thuần không gây dịch nếu RPE quanh đĩa còn nguyên.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [482 – Tân mạch hắc mạc sau CSCR mạn (PNV)](../482-tan-mach-hac-mac-sau-cscr-man/lesson.md)

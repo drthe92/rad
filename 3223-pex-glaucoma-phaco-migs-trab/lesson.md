@@ -261,6 +261,17 @@ flowchart TD
 
 > 2–3 mục; mỗi mục bắt buộc có **Nguồn** (PMCID/DOI). Không đặt ngân sách thời gian cứng; không bịa tranh cãi.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cụ bà 74 tuổi, đục thể thủy tinh hai bên, IOP 24 mmHg mắt phải đang dùng 1 thuốc; sau nhỏ tropicamide/phenylephrine đồng tử không giãn đều. Hình đèn khe gợi ý gì và phải làm gì trước khi quyết định chỉ phaco? (Ảnh: `images/composite_3223_PEX-lam-sang.jpg`)
+   - **Đáp án:** Vảy trắng dạng sợi ở bờ đồng tử và bao trước + đồng tử giãn kém = hội chứng bong vảy (PEX), kèm nguy cơ yếu dây chằng Zinn. Phải soi góc 360° (PAS, sắc tố bè), thị trường 24-2 + OCT RNFL/GCC và ghi đích IOP: đích 15–18 mmHg chưa tiến triển → phaco đơn thuần; đích ≤ 12 mmHg → phacotrabeculectomy/Preserflo.
+2. **[Hình ảnh]** Trong hai nhóm PEXG được phaco + KDB hoặc phaco + hút bè, nhóm nào hạ IOP nhiều hơn, khác biệt có ý nghĩa không, và vì sao vẫn có thể chọn hút bè? (Ảnh: `images/3223_pex-glaucoma_Do-thi_PMC12775301-Fig1.jpg`)
+   - **Đáp án:** KDB hạ 20,4 → 13,5 mmHg (−6,9; 33,8%), hút bè hạ 20,0 → 14,2 mmHg (−5,8; 28%), khác biệt IOP không có ý nghĩa (p = 0,12). KDB có thành công hoàn toàn 30,8% so với 12,2% nhưng mổ lại 13,3% so với 6,7%; hút bè hợp khi ưu tiên ít xâm lấn/xuất huyết, chấp nhận IOP cao hơn hoặc nhiều thuốc hơn.
+3. **[Cơ chế]** Vì sao phaco đơn thuần chỉ hạ được vài mmHg, và vì sao MIGS bè thường dừng ở 13–15 mmHg trong PEXG?
+   - **Đáp án:** Phaco làm sâu tiền phòng, mở rộng góc, cuốn trôi vật liệu PEX/sắc tố và tăng thoát thủy dịch, nhưng mức hạ chỉ 3–4,5 mmHg. Ở PEXG, bè thoái hóa và thành Schlemm bị xơ nên sau khi mở bè áp lực vẫn bị chặn ở đường ra tĩnh mạch — vì vậy MIGS hiếm khi đạt ≤ 12 mmHg.
+4. **[Thực hành]** IOP không đạt đích sau phaco + MIGS: phải loại trừ những gì trước khi kết luận thất bại?
+   - **Đáp án:** Loại trừ đáp ứng steroid (tăng IOP 2–8 tuần sau mổ, giảm khi ngừng corticoid), viscoelastic còn lại, máu tiền phòng gây tắc bè, dính góc/PAS mới, co bao trước/trật IOL. Chỉ sau đó mới coi là bít bè/tái lắng PEX và nâng bậc lên lọc hoặc ống dẫn lưu.
+
 ## Bài liên quan chéo
 - [1512 – PEX trước phaco: vảy bao trước, phacodonesis, đứt dây chằng, CTR và trật IOL muộn](../1512-pseudoexfoliation-truoc-phaco/lesson.md)
 - [1508 – IFIS: đồng tử nhỏ do α1-antagonist, phân biệt với PEX](../1508-hoi-chung-mong-mat-dan-hoi-ifis/lesson.md)

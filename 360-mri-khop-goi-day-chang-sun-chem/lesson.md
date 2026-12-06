@@ -85,6 +85,17 @@ flowchart TD
 - **Thoái hóa nhầy độ I/II:** không chạm mặt — bảo tồn, tuyệt đối không nội soi oan.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 34 tuổi, kẹt khóa gối 3 tháng sau chấn thương xoay người; PD-FS sagittal có dải thấp song song ngay trước PCL, coronal mất cấu trúc thân sụn chêm trong. Chẩn đoán và vì sao không được gọi là "PCL thứ hai"? (Ảnh: `images/360_double-PCL_MRI_MDPI-Koutserimpas-CCBY40.jpg`)
+   - **Đáp án:** Rách quai xô sụn chêm trong lật vào liên lồi cầu (dấu 2 PCL), chốt nhờ coronal mất nơ/thân sụn + kẹt khóa khớp. "2 PCL" thật chỉ là dây chằng Humphrey/Wrisberg hoặc PCL nhầy tram-track — phải có mất nơ trên coronal mới chốt quai xô.
+2. **[Cơ chế]** Vì sao tín hiệu sáng nội sụn độ I/II không đủ chẩn đoán rách, còn đường sáng chạm mặt khớp trên ≥ 2 lát liên tiếp lại có PPV > 90–95%?
+   - **Đáp án:** Thoái hóa nhầy độ I/II rất thường gặp sau 40 tuổi và không thông với mặt khớp; chỉ khi đường sáng chạm mặt khớp trên ≥ 2 lát liên tiếp mới chắc chắn là rách thông (độ III).
+3. **[Thực hành]** Gối tràn máu, hôn nhau (kissing contusions) lồi cầu ngoài–mâm chày sau ngoài, trượt chày 8 mm, PCL chùng: xử trí thế nào và khác gì trẻ bong điểm bám chày?
+   - **Đáp án:** Đứt ACL → tái tạo (hamstring/patellar) + tập phục hồi. Trẻ bong điểm bám chày thì X-quang/CT gai chày + vít cố định, không tái tạo như người lớn.
+4. **[Thực hành]** Người 55 tuổi đau gối, không kẹt khóa, đường sáng nội sụn không chạm mặt khớp: có chỉ định nội soi không?
+   - **Đáp án:** Không — đây là thoái hóa nhầy, điều trị bảo tồn; nội soi lúc này là "nội soi oan", dù lâm sàng đau.
+
 ## Bài liên quan chéo
 - [300 – Tổng quan MSK](../300-tong-quan-he-co-xuong-khop/lesson.md)
 - [320 – Gãy & trật khớp](../320-gay-xuong-trat-khop-cap-cuu/lesson.md) (mâm chày + mỡ-máu)

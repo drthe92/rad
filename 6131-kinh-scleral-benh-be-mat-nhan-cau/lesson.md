@@ -158,6 +158,17 @@ flowchart TD
 - **Nguồn ảnh:** Ophthalmic Physiol Opt 2026 (PMC13395885), CC BY 4.0, nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mắt nón giác mạc vừa đặt kính scleral 30 phút; AS-OCT cho thấy kính vượt qua đỉnh nón với một khoảng đen ở giữa. Khoảng đen đó là gì, đo bao nhiêu mới là "vừa", và nếu chỉ còn < 100 µm thì hậu quả ra sao? (Ảnh: `images/6131_kinh-scleral_AS-OCT_PMC12372548-F2.jpg`)
+   - **Đáp án:** Khoảng đen là **bể dịch (fluid reservoir)** giữa mặt sau kính và biểu mô, dày nhất trên đỉnh nón và không có điểm tì. Vault mục tiêu 200–350 µm (300–350 µm cho nón trung bình và mắt sau mổ); dưới 100 µm là kính tì lên đỉnh nón → xước biểu mô, đau, phù do thiếu oxy cục bộ và nguy cơ thủng ở mắt đã mỏng — xử trí bằng cách đổi kính đường kính/độ cong lớn hơn, không phải "đeo ít giờ hơn".
+2. **[Cơ chế]** Vì sao mắt sau ghép xuyên phù nhiều hơn sau DALK khi đeo cùng một kính, và yếu tố nào dự báo mức phù?
+   - **Đáp án:** Vì nội mô là "trần" của đeo kính scleral: sau 8 giờ, CCT tăng 7,2 ± 3,1% nhưng PK phù 11,38% so với DALK 5,23% (p = 0,003). Mức phù tương quan với **tuổi mảnh ghép** (r = 0,80) chứ không với mật độ tế bào nội mô trước đeo — mảnh ghép già/nội mô yếu không bù được thiếu oxy.
+3. **[Thực hành]** Nữ 19 tuổi, SJS sau sulfamethoxazole/trimethoprim 1 năm, vẫn đau, nhìn dao động và loét giác mạc tái phát dù đã dùng nước mắt nhân tạo, kính mềm băng và màng ối. Có nên đặt kính scleral, và điều gì quyết định thành công?
+   - **Đáp án:** Có — kính scleral là thiết bị vừa che chở vừa không tì lên rìa, nhưng phải loại trừ nhiễm trùng hoạt động, thủng chưa vá và người không tự chăm sóc được. Chọn đường kính 15–18 mm (lớn hơn cho SJS), vault 200–350 µm đo bằng AS-OCT; thành công nhờ bể dịch liên tục + vệ sinh + không ngủ với kính, còn kính mềm không tạo mặt quang học mới và không bảo vệ được vùng rìa.
+4. **[Thực hành]** Hai biến chứng chính khi đeo kính scleral là gì, và ngưỡng nào buộc phải giảm giờ đeo?
+   - **Đáp án:** Phù giác mạc do thiếu oxy và viêm giác mạc nhiễm khuẩn (khoảng 6% trong nhóm đeo kính). Giảm giờ đeo/đổi Dk/t khi CCT tăng > 2% so với nền hoặc phù không hết sau 2–4 giờ tháo kính; tháo kính ngay và soi/cấy khi đau tăng đột ngột kèm thâm nhiễm mới, vì "đeo ít đi một chút" không thay được Dk/t và vệ sinh.
+
 ## Bài liên quan chéo
 - [6106 – Bệnh giác mạc do aniridia (AAK): phân độ Lagali, khi nào mổ](../6106-benh-giac-mac-do-aniridia-dieu-tri-va-phuc-hoi-be-mat/lesson.md)
 - [6104 – Aniridia bẩm sinh và hội chứng WAGR](../6104-aniridia-bam-sinh-va-hoi-chung-wagr/lesson.md)

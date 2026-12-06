@@ -66,6 +66,9 @@ select{padding:8px;font-size:14px;border:1px solid var(--line);border-radius:8px
 .card.learned{border-left:4px solid #1b5e20}
 .tview .learn{margin:0}
 #progress{font-size:13px;color:var(--muted);white-space:nowrap}
+.review-link{font-size:13px;padding:3px 10px;border-radius:20px;border:1px solid var(--accent);background:var(--accent);color:#fff;text-decoration:none;white-space:nowrap;font-weight:600}
+.review-link.off{border-color:var(--line);background:var(--card);color:var(--muted);font-weight:400}
+#reviewStat{font-size:12px;color:var(--muted)}
 #empty{display:none;text-align:center;padding:32px 12px;color:var(--muted)}
 table.tview{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
 .tview th,.tview td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
@@ -113,6 +116,7 @@ __OVSELECT__
 <span id="syncMsg" class="syncmsg"></span>
 </div>
 <span id="count"></span> <span id="progress"></span>
+<a id="reviewLink" class="review-link off" href="/review.html" hidden>📚 Ôn tập</a> <span id="reviewStat"></span>
 </div>
 <div class="searchrow">
 <input id="q" placeholder="Tìm tức thì: số ID, tên Việt/Anh, tag… (vd: 230, TI-RADS, Bosniak, nốt phổi)" autocomplete="off">
@@ -446,6 +450,47 @@ document.getElementById("theme").addEventListener("click", function(){
   root.setAttribute("data-theme", nxt);
   try { localStorage.setItem("rad-theme", nxt); } catch(e){}
 });
+// ── Ôn hôm nay: đếm câu ĐẾN HẠN (cùng thuật toán với review.html) ──
+// pool = câu của các bài đã đánh dấu "Đã học"; câu chưa có state chỉ đến hạn từ ngày mai.
+var reviewLink = document.getElementById("reviewLink"), reviewStat = document.getElementById("reviewStat");
+function ymd(d){ return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
+function todayInt(){ return ymd(new Date()); }
+(function loadReview(){
+  var st = {};
+  try { st = JSON.parse(localStorage.getItem("rad-review") || "{}") || {}; } catch(e){ st = {}; }
+  function paint(n, mastered){
+    if (!reviewLink) return;
+    reviewLink.hidden = false;
+    if (n > 0) {
+      reviewLink.classList.remove("off");
+      reviewLink.textContent = "📚 Ôn hôm nay (" + n + ")";
+      reviewLink.title = n + " câu đến hạn hôm nay";
+    } else {
+      reviewLink.classList.add("off");
+      reviewLink.textContent = "📚 Ôn tập";
+      reviewLink.title = "Hôm nay không có câu ôn";
+    }
+    if (reviewStat) {
+      reviewStat.textContent = n > 0
+        ? (mastered > 0 ? "Đã thuộc: " + mastered + " câu" : "")
+        : "Hôm nay không có câu ôn";
+    }
+  }
+  fetch("review-data.json", {cache: "force-cache"}).then(function(r){
+    return r.ok ? r.json() : null;
+  }).then(function(data){
+    if (!data || !data.questions) return;
+    var t = todayInt(), n = 0, mastered = 0;
+    data.questions.forEach(function(q){
+      if (!learned[q.lesson]) return;
+      var s = st[q.id];
+      if (!s) return;                       // chưa ôn lần nào → đến hạn từ ngày mai
+      if (s.r >= 5) { mastered++; return; } // đã thuộc
+      if (+s.d <= t) n++;
+    });
+    paint(n, mastered);
+  }).catch(function(){ /* offline / chưa có dữ liệu: giữ link ẩn */ });
+})();
 buildChips();
 decorateCards();
 decorateThumbs();

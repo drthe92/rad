@@ -78,6 +78,17 @@ flowchart TD
 - **Phù giả:** kháng đông, không mổ (viền dày + khí mới là mủ).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân nuốt đau + sốt + sưng cổ; CT cổ tiêm thấy ổ dịch sau hầu lan trước sống, lan theo khoảng nguy hiểm và tắc tĩnh mạch cảnh trong trái (mũi tên xanh). Chẩn đoán và các bước xử trí? (Ảnh: `images/730_RPA-danger-space_CT_PMC-Sideris-CCBY40.jpg`)
+   - **Đáp án:** **Áp-xe sau hầu lan rộng + huyết khối IJV**: ổ dịch + viền ngấm dày + lan khoang là chốt mủ. Xử trí **dẫn lưu (đường miệng hoặc cổ) + kháng sinh + kháng đông + giữ đường thở**, và đánh giá đường thở trước mọi can thiệp.
+2. **[Cơ chế]** Vì sao nhiễm ở khoảng nguy hiểm lại xuống tới trung thất sau và hoành, trong khi khoảng sau hầu "thật" thì không?
+   - **Đáp án:** Khoảng nguy hiểm nằm **sau mạc alar, trước mạc trước sống** và **không có rào cản phía dưới**, nên mủ chảy theo trọng lực thẳng xuống trung thất sau tới hoành. Vì thế khi thấy lan dọc, CT phải **chụp tới hoành** mới không bỏ sót viêm trung thất.
+3. **[Thực hành]** Bệnh nhân sưng cổ + sốt đang khò khè, khí quản lệch. Làm gì trước: chụp CT đầy đủ hay xử lý đường thở?
+   - **Đáp án:** **Đường thở là ưu tiên số 1 → mở khí quản trước (khi còn tỉnh)**, rồi mới dẫn lưu; gây mê trên đường thở đã hẹp có thể làm mất đường thở. Trong nhóm ca của bài, **2/11 phải mở khí quản**.
+4. **[Thực hành]** Sau hầu dẹt, không/viền mỏng, tĩnh mạch cảnh trong tắc, đo tại C6 chỉ 10 mm: mủ hay phù, và có mổ không?
+   - **Đáp án:** Đây là **phù giả (edema)**, không phải áp-xe: ngưỡng sau hầu là **< 7 mm (C2)** và **< 14–22 mm (C6)** nên 10 mm vẫn trong giới hạn, cộng thêm **hình dẹt + viền không/mỏng + IJV tắc/viêm gân dài cổ**. Xử trí **kháng đông/kháng viêm, không mổ** — mổ là cạm bẫy "phù sau hầu mổ oan".
+
 ## Bài liên quan chéo
 - [700 – Tổng quan Đầu Cổ](../700-head-neck-overview/lesson.md)
 - [1939 – Viêm cân mạc hoại tử vùng cổ: khi nào dày cân/khí là cấp cứu mổ](../1939-viem-can-mac-hoai-tu-vung-co/lesson.md)

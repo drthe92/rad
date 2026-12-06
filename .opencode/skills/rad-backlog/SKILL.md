@@ -127,6 +127,10 @@ Thứ tự nguồn và luật license: theo bảng nguồn trong `AGENTS.md` và
 - `index.html`: **BẮT BUỘC** chạy `python3 tools/build_index.py` sau khi thêm bài — file này sinh từ `tools/hub_template.html`, **không sửa tay** (sửa tay bị lượt sau ghi đè + cổng `hub` FAIL). Đổi UI (tabs/chips/filter/responsive) → sửa `tools/hub_template.html`.
 - **Ảnh → R2:** chạy `python3 tools/r2_upload.py --upload` (tự tìm r2.env theo 4 đường dẫn, xem docs/R2-SETUP.md; chỉ SKIP khi không có file nào). Manifest `tools/r2_manifest.json` commit chung; builder tự đổi `src` sang CDN.
 - **Mục 7 (bắt buộc cho bài mới):** thêm “Câu hỏi nghiên cứu & điểm chưa đồng thuận” — 2–3 mục, mỗi mục 4 dòng + **Nguồn** PMCID/DOI. Chạy `python3 tools/check_research_questions.py --strict <ID>` trước verify.
+- **Câu hỏi ôn tập (bắt buộc cho bài mới):** thêm mục `## Câu hỏi ôn tập` **2–5 câu** ngay trước `## Bài liên quan chéo` (hoặc cuối bài nếu không có mục đó). Mỗi câu: `N. **[Loại]** câu hỏi` + dòng kế `   - **Đáp án:** …` (1–3 câu). Loại bắt buộc: `[Hình ảnh]`, `[Thực hành]`, `[Cơ chế]`.
+  - Ưu tiên: **hình ảnh → thực hành → cơ chế**; mỗi bài có ít nhất 1 câu `[Thực hành]` hoặc `[Cơ chế]`; nếu bài có ảnh phù hợp thì có ít nhất 1 câu `[Hình ảnh]` trỏ đúng file `images/…` (dạng `` (Ảnh: `images/<file>`) ``).
+  - Câu phải bắt **suy luận** (chẩn đoán/phân biệt/vì sao/làm gì trước), **không hỏi vẹt định nghĩa**; đáp án bám đúng nội dung bài + số liệu trong bài, không thêm dữ kiện ngoài nguồn.
+  - Kiểm: `python3 tools/check_review_questions.py --strict <ID>`; build trang tự sinh `review-data.json` + khối “Tự kiểm tra (N câu)” (không sửa tay).
 - **Trang bài tĩnh + sitemap (SEO/GEO):** chạy `python3 tools/build_lesson_pages.py --only <ID> --sitemap` sau khi thêm/sửa bài (hoặc `--all` khi sửa template/CSS). Sinh `/{slug}/index.html`, `sitemap.xml`, `llms.txt`; **không sửa tay**. Cổng `static` sẽ FAIL nếu trang cũ hơn `lesson.md`.
 - `BACKLOG.md`: flip mục vừa viết sang `xong` (kèm số liệu chính, ngắn).
 
@@ -138,7 +142,7 @@ Chạy theo skill `rad-verify`:
 python3 tools/verify_all.py
 ```
 
-- Exit 0 + **8/8** (selfcheck, lint, mermaid, authors, hub, static, research, index) → được commit. Dòng phải là
+- Exit 0 + **PASS 9/9** (selfcheck, lint, mermaid, authors, hub, static, research, review, index) → được commit. Dòng phải là
   `VERIFY PASS`, không phải `VERIFY PARTIAL PASS`.
 - FAIL → sửa và chạy lại; nếu không sửa được trong lượt → **không commit**,
   release khóa, báo lỗi cụ thể.
@@ -179,6 +183,7 @@ Thất bại cả 3 lần → **dừng**, không commit chồng thêm; đọc ch
 | Author-check FAIL | Sửa tên theo PMCID hoặc bỏ tên; không xóa PMCID để né |
 | Verify FAIL không sửa kịp | Không commit, release, báo rõ cổng nào |
 | Research FAIL (thiếu mục 7/nguồn) | Bổ sung 2–3 mục có PMCID/DOI; chạy `check_research_questions.py --strict <ID>`; không bịa tranh cãi |
+| Review FAIL (thiếu mục/câu/nhãn/ảnh) | Bổ sung `## Câu hỏi ôn tập` 2–5 câu đúng chuẩn mục 7.1; chạy `check_review_questions.py --strict <ID>` |
 | Static page FAIL (sha/canonical/sitemap) | Chạy `build_lesson_pages.py --all --sitemap` rồi verify lại; không sửa tay trang |
 | Push FAIL sau 3 lần | Dừng, không commit chồng; đọc `tools/push_log.jsonl` + chẩn đoán; kiểm tra mạng/githubstatus rồi chạy lại `tools/push.sh`; nghiêm cấm `--force` |
 | Hết mục `chờ viết` | Báo hoàn tất, không bịa chủ đề mới |

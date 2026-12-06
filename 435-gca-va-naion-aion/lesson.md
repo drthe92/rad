@@ -178,6 +178,19 @@ flowchart TD
 - Nguồn ảnh: Hansen MS et al., Acta Ophthalmol 2026 (PMC13460362) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cụ bà 74 tuổi đau đầu thái dương mới + đau hàm khi nhai 2 tuần, nay đột ngột mờ mắt trái không đau; đáy mắt đĩa nhợt "trắng phấn" + đốm bông ở cả hai mắt. Chốt chẩn đoán, và vì sao không phải NAION? (Ảnh: `images/435_aaion-cotton-wool_Fundus_PMC13668189-Fig3-CCBYNCSA.jpg`)
+   - **Đáp án:** AAION do GCA: > 50 tuổi + đau hàm/đau đầu + hai bên + đốm bông. NAION không điển hình với đốm bông, đau hàm hay tổn thương hai bên, và đĩa NAION sung huyết đỏ chứ không nhợt trắng phấn.
+2. **[Cơ chế]** Vì sao AAION cho đĩa "trắng phấn" còn NAION lại sung huyết đỏ?
+   - **Đáp án:** AAION nhồi máu toàn bộ đầu thần kinh thị nên phù nề đục, mất sắc hồng; NAION chỉ nhồi máu một phần (phân đoạn) nên đĩa sung huyết + xuất huyết quanh đĩa rõ hơn. Khác biệt mô học này nhìn ra được ngay trên soi đáy mắt.
+3. **[Thực hành]** Nghi GCA, đã lấy máu ESR/CRP. Có nên chờ siêu âm/sinh thiết rồi mới dùng corticoid?
+   - **Đáp án:** Không — bắt đầu corticoid liều cao ngay (prednisolone uống 1 mg/kg/ngày, không vượt 60–80 mg; nếu đã mất thị lực thì methylprednisolone TM 0,25–1 g/ngày × 3–5 ngày). Mắt còn lại có thể mất trong 1 tuần, còn sinh thiết trì hoãn tới 2 tuần không giảm độ nhạy.
+4. **[Hình ảnh]** Siêu âm động mạch thái dương cho dấu quầng. Gọi tên dấu hiệu, nghiệm pháp xác nhận và lý do phải chụp sớm? (Ảnh: `images/435_halo-sign_US_PMC13668189-Fig7-CCBYNCSA.jpg`)
+   - **Đáp án:** Halo sign = dày thành giảm hồi âm quanh lòng mạch; xác nhận bằng compression sign (mạch không xẹp khi ép đầu dò). Quét cả thái dương + nách cho Se 88%/Sp 96%, nhưng độ nhạy giảm rõ sau khoảng 4 ngày corticoid nên phải chụp trước khi điều trị.
+5. **[Thực hành]** Bệnh nhân > 50 tuổi nghi GCA có ESR bình thường, hoặc mất thị lực nặng mà đĩa bình thường. Kết luận thế nào?
+   - **Đáp án:** ESR bình thường ở tới 30% ca GCA có sinh thiết dương nên KHÔNG loại trừ; đĩa bình thường có thể là PION (tới 7% ca mất thị lực cấp trong GCA) — vẫn điều trị GCA, không được trấn an.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác: viêm vs thiếu máu](../430-duong-thi-giac/lesson.md) (NAION, viêm thị, AQP4/MOG)

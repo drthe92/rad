@@ -133,6 +133,19 @@ flowchart TD
 - Nguồn ảnh: nghiên cứu vitrectomy TRD/TRRD 2026 Fig. 3 (PMC13326397), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt cho thấy **rách móng ngựa có nắp + quầng dịch dưới võng mạc**. Cơ chế bong là gì, và bước quyết định tiếp theo? (Ảnh: `images/445_RRD_Fundus_Wikimedia-Amaris5-CCBYSA40.jpg`)
+   - **Đáp án:** Rách do **PVD giật**, dịch kính hóa lỏng chui qua rách → **RRD**. Phân **macula-on/off ngay**: còn dính thì mổ trong **24 giờ**, đã bong thì trong **1 tuần**; bong còn khu trú có thể laser bao quanh rách.
+2. **[Hình ảnh]** Môi trường đục không soi được, siêu âm có **màng tăng âm hình chữ V/Y dính đĩa thị**: đây là bong võng mạc hay xuất huyết dịch kính? (Ảnh: `images/445_RD_Fundus_Wikimedia-CheckDO-CCBYSA40.jpg`)
+   - **Đáp án:** **Bong võng mạc** — V/Y dính đĩa thị (ora–đĩa) là chốt. Xuất huyết dịch kính thì có **aftermovement** và **không dính đĩa**; tên file gốc ghi "fundus" nhưng nội dung là B-scan, phải đọc theo hình.
+3. **[Cơ chế]** Vì sao **bong tiết dịch** không được mổ võng mạc vội?
+   - **Đáp án:** Không có rách, không có kéo — dịch đến từ RPE/mạch (u hắc mạc, Coats, VKH, tăng HA ác tính), mặt bong **nhẵn bóng** và dịch **đổi chỗ theo tư thế**. Mổ võng mạc không xử lý được nguồn dịch; phải siêu âm/MRI tìm u hoặc viêm rồi chữa nguyên nhân.
+4. **[Thực hành]** Bong ở **dưới** nhưng rách ở **trên**: có phải mổ toàn bộ võng mạc?
+   - **Đáp án:** Không — dịch từ rách trên chảy xuống, **bịt rách trên là khỏi**; chọn buckle/vitrektomy/pneumatic theo vị trí rách và macula. Nhưng nếu bong cũ, võng mạc cứng có **nếp sao (PVR)** thì phải bóc màng + dầu silicon, không được chỉ bơm khí.
+5. **[Thực hành]** Sau bơm **C3F8**, bệnh nhân hỏi khi nào được đi máy bay/leo núi?
+   - **Đáp án:** **Không bay/leo núi cho đến khi khí tan hết** — C3F8 tồn tại **6–8 tuần** (SF6 ~2 tuần), khí giãn theo độ cao gây tắc động mạch trung tâm/mù. Dặn đeo vòng tay "khí trong mắt".
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md) (V/Y dính đĩa vs máu dịch kính)

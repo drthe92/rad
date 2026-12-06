@@ -110,6 +110,19 @@ flowchart TD
 - **Giả u tưới máu (THAD/THID)** — hình chêm ngoại vi, mạch xuyên bình thường, **biến mất hoàn toàn thì cửa/muộn**; không phải HCC.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Gan xơ + nốt 25 mm: thì động mạch nốt ngấm mạnh hơn nhu mô, thì cửa và muộn nốt tối đi. Đọc kết quả và quyết định xử trí. (Ảnh: `images/121_HCC-3-thi_CT_Wikimedia-Pan-CCBY40.jpg`)
+   - **Đáp án:** Non-rim APHE + washout, kích thước ≥ 20 mm → LR-5 = HCC chắc chắn, không cần sinh thiết vì đã đủ điều kiện áp LI-RADS (gan xơ).
+2. **[Hình ảnh]** Trong ảnh ghép đối chiếu, khối bên nào là HCC (LR-5), bên nào là LR-M, và dấu hiệu nào chốt phân biệt? (Ảnh: `images/composite_HCC-vs-CCA.jpg`)
+   - **Đáp án:** Trái là HCC với non-rim APHE rồi washout; phải là ung thư đường mật trong gan (LR-M) với rim APHE + thải ngoại vi + ngấm trung tâm muộn + co kéo bao. Chốt: non-rim APHE → HCC; rim APHE → LR-M, phải sinh thiết, không áp LR-5.
+3. **[Cơ chế]** Vì sao HCC sáng ở thì động mạch muộn (35–40 giây) rồi tối dần ở thì cửa (60–70 giây) và thì muộn (3–5 phút)?
+   - **Đáp án:** HCC nhận gần như 100% máu từ động mạch tân sinh nên ngấm mạnh khi nhu mô chưa kịp ngấm; sau đó nhu mô sáng lên nhờ 75% dòng tĩnh mạch cửa còn HCC không có nhánh cửa nên tương đối tối đi (washout).
+4. **[Thực hành]** Nốt 15 mm ở gan xơ: có APHE nhưng chỉ có vỏ đơn độc, không washout, không tăng trưởng. Xếp LR mấy và xử trí ra sao?
+   - **Đáp án:** LR-4, không phải LR-5 — theo dõi sát hoặc sinh thiết, không mổ như HCC chắc chắn. Ở nhóm 10–19 mm, chỉ vỏ đơn độc không đủ chuẩn LR-5.
+5. **[Thực hành]** Bệnh nhân xơ gan do Budd-Chiari (hoặc suy tim phải), hoặc bệnh nhân 17 tuổi, có nốt ngấm thuốc giống HCC: có áp LI-RADS không, vì sao?
+   - **Đáp án:** Không. LI-RADS v2018 chỉ dành cho xơ gan, viêm gan B mạn hoặc tiền sử HCC, và tuyệt đối không cho < 18 tuổi hay xơ gan do bệnh mạch máu — vì nốt tăng sản lành tính ở các nền này bắt thuốc giống hệt HCC.
+
 ## Bài liên quan chéo
 - [100 – Tổng quan hệ Bụng](../100-tong-quan-he-bung/lesson.md)
 - [110 – Giải phẫu bụng](../110-giai-phau-bung/lesson.md) (Couinaud, 4 thì)

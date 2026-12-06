@@ -204,6 +204,19 @@ flowchart TD
 - **Nguồn ảnh:** *Clin Ophthalmol* 2026, Fig. 2, **PMC12951867** — CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 63 tuổi, chấn thương khi chẻ củi, đau nhiều, đã nhỏ kháng sinh 2 tuần; AS-OCT giác mạc cho thấy mất cấu trúc nhu mô trên diện rộng, bề mặt lõm sâu, bề dày đo được 0,635 mm và 0,782 mm. Vì sao gọi là "đe dọa thủng" chứ không phải "loét thường", và cần bao nhiêu thời gian để quyết định? (Ảnh: `images/3203_de-doa-thung-giac-mac_AS-OCT_PMC13114990.jpg`)
+   - **Đáp án:** Nhu mô đã mất gần hết chiều dày, chỉ còn một lớp mỏng giữ tiền phòng — trạng thái "chỉ còn một lớp", không phải loét nông. Đây là cấp cứu trong ngày: trong 24 mắt descemetocele, 20,1% thủng thật trong 24–48 giờ; ca này phải ghép xuyên cấp cứu.
+2. **[Cơ chế]** Vì sao nhu mô biến mất mà màng Descemet vẫn còn và phồng ra như bong bóng (descemetocele)?
+   - **Đáp án:** Viêm làm neutrophil và biểu mô tiết MMP-9/collagenase cắt collagen type I của nhu mô, trong khi Descemet (collagen IV + laminin) kháng enzyme hơn nhiều nên tồn tại. Áp lực nội nhãn đẩy lớp còn lại phồng ra trước; khi áp lực vượt sức căng thì Descemet rách → thủng toàn bề dày.
+3. **[Thực hành]** Thủng ≤ 3 mm bờ sạch đã dán keo cyanoacrylate và hết rò (Seidel âm sau 2 tuần) — đã được tháo keo chưa? Vì sao?
+   - **Đáp án:** Chưa. Kiểu 1 trên AS-OCT là khối keo hyperreflective kèm bóng che, che mất nhu mô bên dưới nên "hết rò" không đồng nghĩa "đã kín". Chỉ tháo khi đạt kiểu 3 (nhu mô tái tạo liên tục); tháo sớm khi còn kiểu 2 ở 31,8 ± 2,5 ngày khiến 40% rò lại phải dán lại.
+4. **[Hình ảnh]** Bốn mắt descemetocele được xử trí bằng keo, patch giác mạc, ghép lá và ghép xuyên. Vì sao "cùng một lỗ" mà chọn vật liệu khác nhau, và khác biệt để lại trên mắt là gì? (Ảnh: `images/3203_de-doa-thung-giac-mac_SlitLamp-4PhuongThuc_PMC9332962.jpg`)
+   - **Đáp án:** Kích thước quyết định vật liệu, tình trạng nhiễm quyết định có được che phủ hay phải cắt bỏ, bề mặt nhãn cầu quyết định mảnh ghép có sống được. Ghép xuyên để lại vòng chỉ và mảnh ghép toàn bề dày; keo/patch để lại mô sẹo dày, đục — nên thủng trung tâm thường vẫn cần ghép quang học sau.
+5. **[Thực hành]** Nữ 58 tuổi, descemetocele trung tâm sau viêm giác mạc, mắt khô nặng và mất cảm giác giác mạc. Vì sao không ghép xuyên ngay, và vì sao chọn màng ối **hai lớp** không chỉ?
+   - **Đáp án:** Bề mặt khô/neurotrophic không nuôi được mảnh ghép nên ghép xuyên dễ tan/thải; màng ối là bước ổn định bề mặt trước. Hai lớp vì lớp 1 lấp lỗ như vật liệu còn lớp 2 phủ như băng sinh học — 50 mắt thủng ≤ 3 mm kín 100%, lành 14,2 ± 3,6 ngày, kèm kính áp tròng và đóng mi tạm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3201 – Sẹo giác mạc sau loét đã lành: chọn ghép theo độ sâu](../3201-seo-giac-mac-ghep/lesson.md) (bước tiếp theo sau khi đã cứu được nhãn cầu)

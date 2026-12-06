@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: fbf0b8320957677d86bbbb8e4425dff7a6e8d4e54ab6dd0e99a47b92c93e4d86 -->
+<!-- lesson-sha256: 5ced33a5220afd82b869cc8c2f1022d55af63d9d048f31ef95a135e06960d259 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -412,6 +425,16 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (5 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bé trai 13 tuổi, BMI 34 kg/m² (&gt; bách phân vị 99), ngáy to, đau đầu buổi sáng, ngủ gà, SpO₂ 93% khi thức, không rale; X-quang tim to, cuống phổi hai bên đậm, phổi không đám mờ. Nghĩ &quot;hen/viêm phổi&quot; hay giảm thông khí do béo phì — và xét nghiệm nào phải làm trước khi chụp thêm?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nghĩ OHS: béo phì + đau đầu sáng + SpO₂ thấp khi thức + phổi sạch. Làm khí máu (PaCO₂ ≥ 45 mmHg khi thức) trước, rồi PSG có đo CO₂; bicarbonate ≥ 27 mmol/L chỉ có Se 54,1% nên trị số bình thường không loại trừ.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ba bất thường chính trên CT của ca này là gì, vì sao nhu mô phổi lại &quot;sạch&quot;, và siêu âm tim có loại trừ được tăng áp phổi không?</p><img src="https://img.matcauvong.com/3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-CXR-CT-sieu-am_Fig1_PMC13581347.webp" alt="Ba bất thường chính trên CT của ca này là gì, vì sao nhu mô phổi lại &quot;sạch&quot;, và siêu âm tim có loại trừ được tăng áp phổ" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>ĐMP trung tâm giãn (33 mm), RV &gt; LV kèm IVC giãn, mosaic lan tỏa; nhu mô sạch vì bệnh nằm ở cơ học lồng ngực và mạch phổi, không ở nhu mô. Siêu âm không loại trừ được — cửa sổ kém do thành ngực dày, phải chuyển CMR/CTA/thông tim nếu nghi tăng áp phổi.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao mạch phổi trung tâm giãn trong khi mạch ngoại vi thưa (&quot;pruning&quot;), và vì sao mosaic ở OHS không được gọi là xơ hóa?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Theo định luật Laplace (sức căng thành ∝ áp lực × bán kính), áp lực mạch phổi tăng mạn làm giãn nhánh trung tâm, còn nhánh ngoại vi tái cấu trúc/teo. Mosaic do tưới máu không đều, không có kén/xơ/giãn phế quản; cần CT thì thở ra để loại mosaic do ứ khí.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">CMR cho RV EF 40%, LV EF 55%, không LGE: vì sao thất phải giãn và giảm chức năng mà không có nhồi máu cơ tim, và CMR thay đổi quyết định gì?</p><img src="https://img.matcauvong.com/3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-CMR_Fig5_PMC13581347.webp" alt="CMR cho RV EF 40%, LV EF 55%, không LGE: vì sao thất phải giãn và giảm chức năng mà không có nhồi máu cơ tim, và CMR tha" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Quá tải áp lực do tăng áp phổi (thiếu oxy mạn + tái cấu trúc mạch), không phải hoại tử cơ tim nên không LGE. CMR xác nhận suy thất phải do tăng áp phổi, loại bệnh cơ tim nguyên phát và giúp theo dõi đáp ứng điều trị.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Trẻ OHS có tăng CO₂ ban ngày nặng: chọn CPAP hay BiPAP, và theo dõi bằng gì thay vì chỉ nhìn giờ sử dụng máy?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>BiPAP khi tăng CO₂ ban ngày nặng, nhiễm toan hô hấp, hoặc còn giảm thông khí khi ngủ dù CPAP đủ; CPAP khi OSA chiếm ưu thế. Đánh giá lại khí máu vì tới 25% thanh thiếu niên vẫn tăng CO₂ dù đeo PAP hằng đêm; giảm cân vẫn là điều trị gốc.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

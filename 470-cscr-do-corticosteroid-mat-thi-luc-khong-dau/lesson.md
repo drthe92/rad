@@ -219,6 +219,17 @@ flowchart TD
 - Nguồn ảnh: Zoric L et al., Medicina 2024 (PMC11766876), Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 48 tuổi, viêm hắc mạc mao mạch (ampiginous) đang dùng prednisone 1 mg/kg/ngày; sau 10 ngày nhìn mờ hai bên. SD-OCT hai mắt cho bong vòm thanh dịch, võng mạc ngoài còn nguyên, không có tổn thương placoid mới. Đây là viêm tiến triển hay biến chứng thuốc, và nên tăng hay giảm corticosteroid? (Ảnh: `images/470_cscr-oct-hai-mat_PMC13512710-Fig3-CCBY.jpg`)
+   - **Đáp án:** Dịch nằm dưới võng mạc thần kinh cảm giác → **CSCR do corticosteroid thể hai bên**, không phải viêm tiến triển (không có placoid mới, không giảm tưới máu mới trên ICGA). Phải **giảm/ngừng prednisone**, không tăng — tăng corticosteroid sẽ làm CSCR nặng thêm.
+2. **[Cơ chế]** Vì sao corticosteroid tạo ra một "bong võng mạc" mà không có rách?
+   - **Đáp án:** Glucocorticoid hoạt hóa **thụ thể mineralocorticoid** ở mạch hắc mạc → giãn mạch, tăng thấm; đồng thời rối loạn vận chuyển ion và điện thế của RPE → **giảm tái hấp thu dịch dưới võng mạc**. Vì vậy đây là **bong thanh dịch**, không phải bong do rách.
+3. **[Hình ảnh]** FA của một bệnh nhân nam trẻ nhìn mờ một bên vài ngày, đang dùng corticoid nhỏ mắt: thì muộn huỳnh quang bốc thành cột rồi tỏa hình nấm. Kiểu rò này tên gì, chiếm bao nhiêu ca, và nếu ICGA cho giảm tưới máu hắc mạc thì chẩn đoán đổi thế nào? (Ảnh: `images/470_cscr-fa-smokestack_PMC7443246-Fig2-CCBY.jpg`)
+   - **Đáp án:** Đây là **smokestack (đuôi khói)**, chỉ gặp **10–20%** ca CSCR cấp; dạng thường gặp nhất là **inkblot**. Nếu ICGA giảm tưới máu kéo dài thay vì tăng thấm → nghĩ **PICCP/viêm hắc mạc mao mạch**, không phải CSCR.
+4. **[Thực hành]** CSCR do corticosteroid kéo dài > 3 tháng hoặc tái phát gây suy giảm thị lực: chọn can thiệp nào trước, và vì sao không dùng chất đối kháng thụ thể mineralocorticoid thay thế?
+   - **Đáp án:** **Half-dose/half-fluence PDT** là lựa chọn hàng đầu cho CSCR mạn — trong SPECTRA, **90% (36/40)** nhóm eplerenone phải chuyển sang PDT sau 3 tháng vì dịch dai dẳng, so với **20% (8/40)** nhóm PDT. Eplerenone/spironolactone chỉ là bằng chứng yếu hơn, cần theo dõi **K⁺ và chức năng thận**, không dùng thay PDT khi đã có chỉ định.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [444 – Tắc mạch võng mạc: CRVO/BRVO vs CRAO (cherry-red & giờ vàng)](../444-tac-mach-vong-mac/lesson.md)

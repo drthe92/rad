@@ -164,6 +164,17 @@ flowchart TD
 - Nguồn ảnh: Furrer S et al., *BMC Ophthalmol* 2012 (PMC3439283), CC BY 2.0 — nguyên bản, không crop/ghép.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 72 tuổi, trabeculectomy + MMC 3 năm trước (IOP 12 mmHg không thuốc), phaco thái dương 8 tháng trước; nay IOP 19 mmHg, bọng dẹt, không đau, AS-OCT thành bọng dày, khoang dịch hẹp, không vi nang. Đây có phải thất bại bọng do phaco, và vì sao không phải bao xơ Tenon? (Ảnh: `images/1983_duc-sau-trab_bleb-hong_PMC4127298-Figure3.jpg`)
+   - **Đáp án:** **Suy bọng do xơ hóa sau phaco** — IOP tăng tiến triển sau can thiệp thứ hai + bọng mất khoang dịch/vi nang. **Bao xơ Tenon** thường xuất hiện **sớm sau trab** và có **vòm căng khu trú**, còn ca này là xơ lan tỏa, không có vòm căng.
+2. **[Cơ chế]** Phaco trên mắt có bọng phá bọng qua những cơ chế nào, và cơ chế nào có bằng chứng định lượng mạnh nhất?
+   - **Đáp án:** (1) **Viêm – xơ hóa**: phaco giải phóng TGF-β, IL-6, FGF → nguyên bào sợi co rút, thành bọng dày; (2) **mất gradient xuyên bọng** khi tiền phòng sâu/IOP hạ → bọng xẹp cơ học; (3) **thao tác trên kết mạc** đưa nguyên bào sợi vào bọng. Bằng chứng mạnh nhất là **hình thái**: trong 50 mắt phaco sau trab, diện tích bọng giảm (p < 0,001) và độ cao bọng giảm (p < 0,001), còn 72 mắt chứng không đổi.
+3. **[Thực hành]** Khi buộc phải phaco trên mắt có bọng lọc đang gánh IOP, làm gì để không tự tay phá bọng và theo dõi ra sao?
+   - **Đáp án:** Đường rạch **giác mạc trong thái dương 2,4–2,6 mm**, **tránh tuyệt đối vùng rìa phía trên có bọng**; giữ tiền phòng ổn định, **không massage/đè bọng trong 4–6 tuần đầu**. Theo dõi **IOP không thuốc + AS-OCT bọng ở 1, 3, 6, 12 tháng**, vì nguy cơ mất chức năng bọng ~**25–40% trong 5 năm**.
+4. **[Thực hành]** IOP vọt lên ngay 48 giờ sau phaco trên mắt có bọng: xử trí thế nào, và mốc thời gian nào mới thực sự đáng lo?
+   - **Đáp án:** Trong **24–72 giờ** thường do **OVD còn sót/viêm**, xử trí **rửa tiền phòng nếu cần** và theo dõi 1 tuần trước khi kết luận thất bại bọng. Nhưng IOP tăng từ **14 ngày đến 1 tháng** đã mang tiên lượng xấu — xác suất thành công chỉ **54% ở 14 ngày** và **42% ở 1 tháng**.
+
 ## Bài liên quan chéo
 - [1935 – Đục thể thủy tinh sau MIGS: đục thật hay tổn thương thoáng qua](../1935-duc-the-thuy-tinh-sau-migs/lesson.md) (cùng câu hỏi "phaco khi nào", khác loại can thiệp glôcôm)
 - [1447 – Rách thể mi sau MIGS/Yamane](../1447-rach-the-mi-sau-migs-va-yamane/lesson.md) (biến chứng tiền phòng sau thủ thuật glôcôm)

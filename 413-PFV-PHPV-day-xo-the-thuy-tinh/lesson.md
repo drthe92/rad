@@ -141,6 +141,19 @@ flowchart TD
 - Nguồn ảnh: Alsarhani W et al., *Am J Ophthalmol Case Rep* 2020, PMC7256462 Fig. 2, **CC BY-NC-ND 4.0** (giữ nguyên bản, không cắt/ghép).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 6 tháng, ánh đồng tử trắng mắt phải, lác ngoài, đủ tháng, một bên. Dây xơ neo ở đâu và dấu hiệu nào loại retinoblastoma? (Ảnh: `images/413_PFV-stalk-fundus_PMC11103449-Fig2-CCBY.jpg`)
+   - **Đáp án:** Dây xơ xuất phát từ đĩa thị chạy ra trước vào dịch kính = PFV thể sau. Loại RB vì không có khối đặc vôi hóa thô, có dây xơ neo đĩa thị và nhãn cầu nhỏ; tuyệt đối không sinh thiết xuyên nhãn cầu khi chưa loại RB.
+2. **[Cơ chế]** Vì sao dây xơ PFV tăng hồi âm mạnh trên B-scan nhưng không có bóng lưng kiểu vôi hóa?
+   - **Đáp án:** Dây là collagen đặc + myofibroblast (SMA dương) + tế bào glia (GFAP dương) — mô đặc, nhiều giao diện phản xạ nên tăng hồi âm. Đây là mô xơ–cơ chứ không phải canxi, nên không có bóng lưng như retinoblastoma.
+3. **[Hình ảnh]** Cùng bệnh nhi, siêu âm Doppler màu cho dây tăng hồi âm trong dịch kính. Dấu hiệu nào chứng minh mô mạch tồn dư, và đo gì thêm để tiên lượng mổ? (Ảnh: `images/413_PFV-stalk-doppler_US_PMC11103449-Fig3-CCBY.jpg`)
+   - **Đáp án:** Tín hiệu màu trong dây (và ở phần sau) = có dòng chảy, khác dải xơ vô mạch (toxocariasis, sẹo) và màng co kéo vô mạch của FEVR. Đo AL hai mắt: AL ngắn làm nguy cơ bong võng mạc hậu phẫu cao (17 vs 20 mm), kèm nhãn áp và UBM tìm mỏm thể mi dài.
+4. **[Cơ chế]** Vì sao PFV gây nhãn cầu nhỏ và glaucoma?
+   - **Đáp án:** Mô xơ–mạch chiếm chỗ trong dịch kính + thể thủy tinh bị kéo/đục sớm → giảm phát triển thể tích nhãn cầu. Mỏm thể mi dài bị kéo về trung tâm → góc đóng → glaucoma (25% bệnh nhân; 65% mắt trong một cohort 76 mắt).
+5. **[Thực hành]** PFV thể trước có đục thể thủy tinh che trục thị giác: chọn đường vào nào và vì sao?
+   - **Đáp án:** Ưu tiên đường vào giác mạc (corneal) vì giảm bong võng mạc hậu phẫu so với pars plicata (OR 0,08); tránh pars plicata ở mắt AL rất ngắn, mổ sớm (trung vị 6 tháng tuổi) và đo AL trước mổ.
+
 ## Bài liên quan chéo
 - [412 – U trong nhãn cầu: RB vs melanoma vs Coats vs PHPV](../412-u-trong-nhan-cau/lesson.md)
 - [450 – Mắt nhi: ROP, Coats, PHPV](../450-mat-nhi/lesson.md)

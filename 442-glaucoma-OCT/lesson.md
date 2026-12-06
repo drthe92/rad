@@ -96,6 +96,19 @@ Hai hình đối chiếu chuỗi xung/định lượng (dùng trong quiz mục 6
 - Nguồn: BMC Ophthalmol 2026 PMC13617717, CC BY-NC-ND (giữ nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân tầm soát glaucoma, nhãn áp cao, chưa có khiếm khuyết thị trường; RNFL mắt phải mỏng hơn rõ. Bản đồ nào "ngoài giới hạn bình thường" và dấu hiệu định lượng nào chốt bệnh lý? (Ảnh: `images/442_glaucoma_RNFL-OCT_PMC12691375-Fig1-CCBY.jpg`)
+   - **Đáp án:** Panel (a) trong giới hạn (bản đồ xanh, phần lớn chỉ số ≥ bách phân vị 5%); (b, c) ngoài giới hạn với vùng vàng/đỏ ở cực trên–dưới. Chốt là bản đồ dẫn lệch + độ dày RNFL theo 12 múi: bất đối xứng hai mắt > 9 µm hoặc dưới bách phân vị 1% = bệnh lý.
+2. **[Cơ chế]** Vì sao OCT được dùng theo dõi glaucoma sớm hơn thị trường?
+   - **Đáp án:** RNFL/GCC mỏng trước khi thị trường hỏng — phải mất khoảng 30–50% sợi mới có ám điểm. OCT khách quan, định lượng µm và đo được tốc độ mỏng; vượt mức sinh lý (~2 µm/năm) = tiến triển.
+3. **[Hình ảnh]** Bệnh nhân đau mắt + nôn + mờ cấp + đồng tử giãn cố định; AS-OCT mặt cắt góc tiền phòng. Mô tả tổn thương và việc phải làm trước tiên? (Ảnh: `images/442_glaucoma_AS-OCT-goc_PMC13617717-Fig2-CCBYNCND.jpg`)
+   - **Đáp án:** Góc hẹp/đóng — mống mắt tiến sát vùng lưới–giác mạc (iridotrabecular contact), có thể chạm ≥ 180–270°. Đây là glaucoma góc đóng cấp (PACG) → hạ nhãn áp cấp cứu (mannitol + nhỏ giọt + laser mống mắt) trong "giờ vàng" thị lực.
+4. **[Thực hành]** Bệnh nhân tăng nhãn áp MỘT bên kèm đỏ mắt mạn, lồi mắt, nghe tiếng thổi. Trước khi chỉ điều trị nhãn áp phải loại trừ gì?
+   - **Đáp án:** Loại trừ rò động mạch cảnh–xoang hang (CCF): tăng áp tĩnh mạch ổ mắt gây góc đóng, giãn mạch kết mạc, lồi mắt; tìm tĩnh mạch mắt trên giãn/đổ đầy sớm xoang hang và làm CTA/DSA. Bỏ sót = mù do tăng áp tĩnh mạch kéo dài.
+5. **[Thực hành]** Cận thị nặng có RNFL mỏng và đĩa nghiêng — đọc thế nào để không gọi glaucoma oan?
+   - **Đáp án:** RNFL mỏng giả + đĩa nghiêng là bẫy của cận thị nặng; dùng normative cận thị và đối chiếu GCC hoàng điểm thay vì chỉ tin bản đồ RNFL.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [401 – Phương thức CĐHA mắt](../401-phuong-thuc-mat/lesson.md) (OCT)

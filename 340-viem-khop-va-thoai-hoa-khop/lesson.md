@@ -85,6 +85,19 @@ flowchart TD
 - **PsA:** vừa mòn vừa tạo xương + DIP — sinh học IL-17 (OA DIP chỉ gai Heberden).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 63 tuổi đa khớp biến dạng, chảy bột trắng ở khuỷu; X-quang có mòn đục lỗ + bờ xương treo + đặc phần mềm, khe khớp tương đối giữ. Gout hay RA, và dấu hiệu nào chốt? (Ảnh: `images/340_gout-da-khop_XR_PMC-Ambrosio-CCBY40.jpg`)
+   - **Đáp án:** Gout tophi mạn — bờ treo (overhanging edge) + tophi đặc phần mềm + khe khớp còn giữ. RA thì hẹp đều + loãng cạnh khớp + mòn bờ, đối xứng MCP/PIP và không có tạo xương kiểu này.
+2. **[Cơ chế]** Vì sao gout gây mòn cạnh khớp với "bờ treo" mà khe khớp vẫn tương đối bảo tồn?
+   - **Đáp án:** Tinh thể urat lắng thành tophi ăn xương từ ngoài vào nên tạo hố mòn bờ treo, trong khi sụn lâu mới hỏng nên khe khớp còn giữ muộn. Tophi đậm 160–170 HU và xanh lá trên DECT, khác mô mềm thường.
+3. **[Thực hành]** Bệnh nhân đang cơn gout cấp, urat máu 4,6 mg/dL (bình thường): có loại trừ được gout không, và chẩn đoán bằng gì?
+   - **Đáp án:** Không loại trừ — cơn cấp đào thải urat nên urat máu có thể bình thường. Chẩn đoán dựa vào tinh thể/DECT/hình ảnh bờ treo, và tuyệt đối không DMARDs mù vì tưởng RA.
+4. **[Thực hành]** Hẹp khớp đều ở MCP/PIP + loãng cạnh khớp + mòn bờ, chừa DIP: OA hay RA, và thuốc gì nên bắt đầu sớm?
+   - **Đáp án:** RA — viêm màng hoạt dịch ăn sụn đều, không tạo xương, nên khác OA (gai + đặc dưới sụn + hẹp không đều). Xác nhận bằng anti-CCP/RF, MRI sớm nếu chưa mòn, và DMARDs sớm (methotrexate ± sinh học).
+5. **[Thực hành]** Ngón dồi + pencil-cup ở DIP + vảy nến da: PsA hay OA, và vì sao OA không cho hình ảnh này?
+   - **Đáp án:** PsA — vừa mòn vừa tạo xương (pencil-cup, gull-wing), hay ở DIP, kèm bệnh da; điều trị sinh học IL-17. OA ở DIP chỉ có gai Heberden + hẹp không đều, không có mòn kiểu pencil-cup.
+
 ## Bài liên quan chéo
 - [300 – Tổng quan MSK](../300-tong-quan-he-co-xuong-khop/lesson.md)
 - [341 – Trục cột sống (dự kiến viết sau)]

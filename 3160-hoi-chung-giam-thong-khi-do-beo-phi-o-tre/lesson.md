@@ -193,6 +193,19 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu có **echo/CMR + PSG lặp** trước và 12–24 tháng sau can thiệp.
    - **Nguồn:** PMC12807914 (2025); PMC13697805 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Thực hành]** Bé trai 13 tuổi, BMI 34 kg/m² (> bách phân vị 99), ngáy to, đau đầu buổi sáng, ngủ gà, SpO₂ 93% khi thức, không rale; X-quang tim to, cuống phổi hai bên đậm, phổi không đám mờ. Nghĩ "hen/viêm phổi" hay giảm thông khí do béo phì — và xét nghiệm nào phải làm trước khi chụp thêm?
+   - **Đáp án:** Nghĩ OHS: béo phì + đau đầu sáng + SpO₂ thấp khi thức + phổi sạch. Làm khí máu (PaCO₂ ≥ 45 mmHg khi thức) trước, rồi PSG có đo CO₂; bicarbonate ≥ 27 mmol/L chỉ có Se 54,1% nên trị số bình thường không loại trừ.
+2. **[Hình ảnh]** Ba bất thường chính trên CT của ca này là gì, vì sao nhu mô phổi lại "sạch", và siêu âm tim có loại trừ được tăng áp phổi không? (Ảnh: `images/3160_OHS-CXR-CT-sieu-am_Fig1_PMC13581347.webp`)
+   - **Đáp án:** ĐMP trung tâm giãn (33 mm), RV > LV kèm IVC giãn, mosaic lan tỏa; nhu mô sạch vì bệnh nằm ở cơ học lồng ngực và mạch phổi, không ở nhu mô. Siêu âm không loại trừ được — cửa sổ kém do thành ngực dày, phải chuyển CMR/CTA/thông tim nếu nghi tăng áp phổi.
+3. **[Cơ chế]** Vì sao mạch phổi trung tâm giãn trong khi mạch ngoại vi thưa ("pruning"), và vì sao mosaic ở OHS không được gọi là xơ hóa?
+   - **Đáp án:** Theo định luật Laplace (sức căng thành ∝ áp lực × bán kính), áp lực mạch phổi tăng mạn làm giãn nhánh trung tâm, còn nhánh ngoại vi tái cấu trúc/teo. Mosaic do tưới máu không đều, không có kén/xơ/giãn phế quản; cần CT thì thở ra để loại mosaic do ứ khí.
+4. **[Hình ảnh]** CMR cho RV EF 40%, LV EF 55%, không LGE: vì sao thất phải giãn và giảm chức năng mà không có nhồi máu cơ tim, và CMR thay đổi quyết định gì? (Ảnh: `images/3160_OHS-CMR_Fig5_PMC13581347.webp`)
+   - **Đáp án:** Quá tải áp lực do tăng áp phổi (thiếu oxy mạn + tái cấu trúc mạch), không phải hoại tử cơ tim nên không LGE. CMR xác nhận suy thất phải do tăng áp phổi, loại bệnh cơ tim nguyên phát và giúp theo dõi đáp ứng điều trị.
+5. **[Thực hành]** Trẻ OHS có tăng CO₂ ban ngày nặng: chọn CPAP hay BiPAP, và theo dõi bằng gì thay vì chỉ nhìn giờ sử dụng máy?
+   - **Đáp án:** BiPAP khi tăng CO₂ ban ngày nặng, nhiễm toan hô hấp, hoặc còn giảm thông khí khi ngủ dù CPAP đủ; CPAP khi OSA chiếm ưu thế. Đánh giá lại khí máu vì tới 25% thanh thiếu niên vẫn tăng CO₂ dù đeo PAP hằng đêm; giảm cân vẫn là điều trị gốc.
+
 ## Bài liên quan chéo
 
 - [600 – Tổng quan Nhi khoa](../600-tong-quan-nhi-khoa/lesson.md)

@@ -124,6 +124,17 @@ flowchart TD
 - Nguồn ảnh: Kritsaneepaiboon S et al., *Cureus* 2024, PMC11645173, Fig. 4 — **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé gái 5 tuổi, khối thận phải; trên CT vành thấy khối trong thận (mũi tên trắng) và dấu (*) trong tĩnh mạch chủ dưới. Chốt chẩn đoán, và vì sao phải phân độ lan nội mạch trước mổ? (Ảnh: `images/630_Wilms_CT_PMC11645173-Fig4-CCBY.jpg`)
+   - **Đáp án:** Khối **trong thận** + thận lành ôm u + **huyết khối TM chủ dưới** = **Wilms lan nội mạch**; neuroblastoma là khối **ngoài thận**, **ôm mạch mà không xâm nhập lòng mạch**, vôi hóa 85–90%, vượt đường giữa và không có huyết khối tĩnh mạch. Phân độ Abdullah (1) dưới gan → (4) nhĩ phải; huyết khối **trên tĩnh mạch gan** phải **hóa trị tân bổ trợ** trước, vì mổ ngay khi chưa kiểm soát thrombus trên gan là chống chỉ định.
+2. **[Hình ảnh]** Trẻ 18 tháng, khối sau phúc mạc có vôi hóa ôm ĐM chủ và vượt đường giữa. Nếu gọi đây là Wilms rồi mổ trước thì sai ở đâu? (Ảnh: `images/630_neuroblastoma_CT_PMC10436549-Fig1-CCBY.jpg`)
+   - **Đáp án:** Tổ hợp **< 2 tuổi + ngoài thận + vôi hóa thô + ôm mạch + vượt giữa** chốt **neuroblastoma**, và không có claw hay huyết khối tĩnh mạch để đổi sang Wilms. Xử trí đúng là **hóa trị trước + MIBG + catecholamine niệu (VMA/HVA) + NSE/LDH** rồi mới mổ — mổ ngay là cạm bẫy vì u bao bọc mạch lớn.
+3. **[Cơ chế]** Vì sao neuroblastoma hay vượt đường giữa và vôi hóa thô, còn Wilms lại chui vào tĩnh mạch thận/IVC?
+   - **Đáp án:** Neuroblastoma sinh từ **chuỗi giao cảm hai bên cột sống** nên lan theo trục đó → vượt giữa; u phát triển nhanh gây **hoại tử trung tâm lắng đọng canxi** → vôi hóa thô 85–90%. Wilms sinh từ **nhu mô thận** nên đường lan là **tĩnh mạch dẫn lưu** (TM thận → IVC → nhĩ phải, 5–10% ca) và u **đẩy mạch dẹt ra** thay vì ôm mạch.
+4. **[Thực hành]** Khối trong thận điển hình ở trẻ 3 tuổi: sinh thiết qua da để chắc chắn hay mổ nguyên khối? Vì sao?
+   - **Đáp án:** **Mổ nguyên khối**, không sinh thiết qua da: **vỡ Wilms làm tăng lên giai đoạn III và buộc phải xạ bụng**. Trước mổ vẫn phải **Doppler/MRI tĩnh mạch** tìm huyết khối IVC/nhĩ để chọn đường mổ.
+
 ## Bài liên quan chéo
 - [600 – Tổng quan Nhi](../600-tong-quan-nhi-khoa/lesson.md)
 - [665 – Khối u gan ở trẻ (hepatoblastoma, hemangioma, hamartoma, HCC)](../665-khoi-u-gan-nhi/lesson.md)

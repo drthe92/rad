@@ -268,6 +268,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm **pha II** phân tầng theo **thời điểm can thiệp (< 72 giờ vs muộn)**, outcome **BCVA logMAR + MD/PSD + RNFL**, và **registry** ghi **phương thức phát hiện (triệu chứng vs sàng lọc)** để đánh giá giá trị của theo dõi chủ động.
    - **Nguồn:** PMC10577828 (2023); PMC10050069 (2023); PMC13742046 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 52 tuổi, 20 tháng sau xạ u tuyến yên, mờ mắt trái không đau, đĩa thị hồng bình thường, MRI không có khối. Bốn ô MRI cho thấy gì, và dấu hiệu nào loại u tiến triển? (Ảnh: `images/3236_benh-than-kinh-thi-do-xa-rion_MRI-RION-doan_PMC10577828.jpg`)
+   - **Đáp án:** Dây thị ngấm thuốc sau gadolinium ở đoạn trong hốc mắt, trong ống thị giác và nội sọ, T2 tăng tín hiệu, có chỗ dày kèm ngấm — ngấm dài theo trục dây, không khối, không đẩy lệch giao thoa. Ổ u không lớn và không xâm lấn cơ/xương là điểm loại u tiến triển; nếu ổ u lớn dần thì u là chẩn đoán đầu.
+2. **[Cơ chế]** Vì sao RION xuất hiện muộn hàng tháng–năm và MRI ngay sau xạ thường "sạch"?
+   - **Đáp án:** Xạ chủ yếu tác động lên nội mô vi mạch và mô đệm (huyết khối vi mạch, thiếu máu mạn), tổn thương mạch tiến triển nhiều tháng trước khi đủ mất sợi trục để mất thị lực. Myelin/sợi trục rồi tế bào hạch thoái hóa thứ phát, nên dấu hiệu hình ảnh và RNFL mỏng chỉ hiện sau đó.
+3. **[Thực hành]** Bệnh nhân vừa xạ 66 Gy vùng mũi vừa dùng anti-PD1, mờ mắt hai bên tăng dần. Làm gì để phân biệt RION với viêm thần kinh thị do ICI?
+   - **Đáp án:** MRI không phân biệt được vì cả hai đều ngấm thị thần kinh; dựa vào diễn tiến — ICI-ON có thể cải thiện khi ngừng thuốc + corticoid, còn RION không hồi phục dù điều trị. Ca này tiến tới mù hai bên dù điều trị tích cực nên RION trội; cần hội chẩn ung thư–mắt và cân nhắc ngừng ICI.
+4. **[Thực hành]** Bộ chuỗi xung MRI tối thiểu để không bỏ sót RION là gì, và vì sao không dùng T1 thường hay lát cắt 5 mm?
+   - **Đáp án:** T1 axial không tiêm, T2FS axial + coronal, DWI/ADC và T1FS sau gadolinium axial + coronal + sagittal phủ từ nhãn cầu tới giao thoa, lát 2–3 mm cho hốc mắt và 1 mm cho ống thị/giao thoa. Mỡ hốc mắt sáng trên T1 thường che dây thị, còn dây thị chỉ 3–4 mm nên lát 5 mm có thể nằm giữa hai lát.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

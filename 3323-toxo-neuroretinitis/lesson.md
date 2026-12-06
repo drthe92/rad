@@ -218,6 +218,19 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT mở nhãn **TMP-SMX dự phòng 12–24 tháng** ở người có ≥ 2 đợt hoặc tổn thương đe dọa hoàng điểm/đĩa thị, outcome **thời gian đến tái phát + thị lực + tác dụng phụ**.
    - **Nguồn:** PMC13118419 (2026); PMC13369066 (2026); DOI 10.1371/journal.pntd.0004892 (2016).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 35 tuổi, nhìn mờ nhẹ mắt phải 1 tuần. Trên ảnh đáy mắt, tổn thương nào là ổ hoạt động và tổn thương nào là sẹo? (Ảnh: `images/3323_toxo-neuroretinitis_Fundus-ton-thuong-hoat-dong_IntOphthalmol-PMC13676675-F1.webp`)
+   - **Đáp án:** Ổ hoạt động là đám trắng–kem, bờ mờ, phù nề, thường kề sẹo tăng sắc tố và có viêm dịch kính che mờ; sẹo là tăng sắc tố trung tâm + quầng teo, bờ rõ, không phù, không viêm dịch kính hoạt động. Chỉ ổ hoạt động đe dọa hoàng điểm/đĩa thị hoặc gây giảm thị lực mới cần kháng sinh đặc hiệu.
+2. **[Hình ảnh]** Nữ 27 tuổi, mờ mắt trái 3 ngày, thị lực 20/80, có đợt sốt 2 tuần trước; ảnh cho thấy phù đĩa 2+, viêm dịch kính dày, sao hoàng điểm và ổ retinitis toàn bề dày. Vì sao không được chỉ nghĩ Bartonella? (Ảnh: `images/3323_toxo-neuroretinitis_Fundus-OCT_CaseRepOphthalmolMed-PMC13416399-F1.jpg`)
+   - **Đáp án:** Trong loạt viêm thần kinh võng mạc 2026, Toxoplasma và Bartonella ngang nhau (mỗi bên 9/58 đợt); có ổ hoại tử hắc võng mạc toàn bề dày + viêm dịch kính là điểm nghiêng Toxoplasma, còn Bartonella thường chỉ phù đĩa + sao, không có ổ hoại tử kề sẹo. Ca này IgM và IgG đều dương (> 250 IU/mL) và không có sẹo cũ.
+3. **[Cơ chế]** Vì sao corticoid đơn thuần bị coi là chống chỉ định tương đối trong toxoplasma neuroretinitis?
+   - **Đáp án:** Corticoid ức chế miễn dịch có thể làm tăng sinh ký sinh trùng và hoại tử lan rộng. Vì vậy chỉ dùng corticoid sau khi đã có kháng sinh đặc hiệu 1–3 ngày, với prednisone 20–40 mg/ngày rồi giảm liều trong 2–6 tuần.
+4. **[Thực hành]** Lần khám đầu chỉ thấy phù đĩa + ổ retinitis, chưa có sao hoàng điểm — theo dõi thế nào để không bỏ sót?
+   - **Đáp án:** Chụp đáy mắt lại sau 2 tuần vì sao xuất hiện muộn 1–2 tuần (ca 29 tuổi chỉ thấy sao sau 2 tuần); OCT qua đĩa/ổ tìm tăng hồi âm toàn bề dày, SRF, dày hắc mạc. Nếu không điển hình/hai bên/suy giảm miễn dịch thì làm PCR thủy dịch + Goldmann–Witmer (ngưỡng > 1, thực hành thường lấy > 2).
+5. **[Thực hành]** Ai cần dự phòng tái phát, bằng gì, và bằng chứng định lượng ra sao?
+   - **Đáp án:** Ca tái phát nhiều hoặc ổ đe dọa thị lực — khoảng 3/4 chuyên gia dùng kháng sinh dự phòng, TMP-SMX phổ biến nhất. RCT được dẫn ghi tái phát 6% so với 23,8% sau 20 tháng; 4 nghiên cứu ≥ 50 người cho tái phát ≤ 9,1% sau 5 năm, tác dụng phụ phải ngừng ≤ 7,9%.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

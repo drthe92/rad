@@ -158,6 +158,17 @@ flowchart TD
 - **Nguồn ảnh:** Cheung CMG et al., Eye 2025 (PMC11933466), Fig. 3a–e, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 70 tuổi, nhìn mờ mắt phải vài tuần, không đau, không tiền sử bệnh mắt. OCT có SRF trên vùng RPE nâng nông không đều (SIRE), SCT 317 µm, không thấy drusen; OCTA có mạng mạch tăng tín hiệu dưới RPE tại hoàng điểm. Chẩn đoán là CSCR hoạt động hay PNV, và vì sao câu trả lời đổi cách điều trị? (Ảnh: `images/482_pnv-octa_OCT-OCTA_PMC10164122-Fig3-CCBY.jpg`)
+   - **Đáp án:** **PNV (tân mạch type 1 dưới RPE)** — có **SIRE/dấu hai lớp**, hắc mạc dày, **không drusen** và **mạng mạch dưới RPE trên OCTA**; CSCR hoạt động **không có mạng tân mạch**. Vì vậy điều trị là **anti-VEGF** (không phải half-dose PDT như CSCR), và cũng không tiêm dài như nAMD.
+2. **[Cơ chế]** Vì sao hắc mạc dày lại sinh ra tân mạch type 1, và vì sao tổn thương đó hiện thành "dấu hai lớp" trên OCT?
+   - **Đáp án:** **Ứ trệ dòng ra tĩnh mạch hắc mạc** → mạch Haller giãn (pachyvessels), choriocapillaris mỏng/giảm tưới máu phía trên → thiếu oxy → **VEGF** → mọc tân mạch trong khoang dưới RPE. Tổ chức tân mạch phản xạ trung bình–cao nằm **giữa RPE và màng Bruch**, đẩy RPE lên nông và gồ ghề = **SIRE**, khác drusen bờ nhẵn đối xứng.
+3. **[Hình ảnh]** Nam 81 tuổi, SCT 385 µm, OCT có PED, ICGA thấy mạng mạch kèm polyp ở đỉnh. Chẩn đoán khác ca PNV không polyp ở điểm nào và điều trị khác ra sao? (Ảnh: `images/482_pnv-co-polyp_OCT-OCTA_PMC10164122-Fig2-CCBY.jpg`)
+   - **Đáp án:** **PNV có polyp = PCV** — điểm khác quyết định là **polyp trên ICGA** (OCTA có thể không thấy rõ dòng chảy của polyp). Điều trị phải **phối hợp anti-VEGF + PDT** (PDT nhắm polyp/CVH), không chỉ anti-VEGF; cần cảnh báo nguy cơ **xuất huyết/tơ huyết dưới võng mạc** và PED vòm nhọn.
+4. **[Thực hành]** PNV đã tiêm anti-VEGF đủ liều nạp nhưng dịch vẫn dai dẳng: bước tiếp theo là gì, và khi nào mới được ngừng/giãn liều?
+   - **Đáp án:** Làm **"rescue" half-dose hoặc half-fluence PDT** — lựa chọn được khuyến nghị khi đơn trị anti-VEGF thất bại. Chỉ ngừng/giảm liều khi **khô hoàng điểm ≥ 3 lần khám liên tiếp** và **không có hoạt tính trên OCTA**, không ngừng theo cảm nhận "bệnh nhân thấy tốt hơn".
+
 ## Bài liên quan chéo
 
 - [470 – CSCR do corticosteroid & tiếp cận mất thị lực không đau](../470-cscr-do-corticosteroid-mat-thi-luc-khong-dau/lesson.md) (khởi phát do thuốc, OCT/FA)

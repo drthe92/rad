@@ -163,6 +163,17 @@ flowchart TD
 - Đối chiếu nếu ổ **đồng nhất** + vỏ mỏng ≥ 4 tuần → **nang giả tụy** (dẫn lưu nội soi khi có triệu chứng).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân viêm tụy hoại tử 5 tuần trước, nay sốt; CT có ổ quanh tụy giới hạn rõ, vỏ dày ngấm thuốc, bên trong không đồng nhất và có khí. Đây là nang giả hay WON, và dấu hiệu nào chốt nhiễm trùng? (Ảnh: `images/135_WON-nhiem-trung_CT_PMC13372196.jpg`)
+   - **Đáp án:** WON nhiễm trùng — ổ không đồng nhất + vỏ ngấm + ≥ 4 tuần; khí trong ổ là dấu chốt nhiễm trùng. Xử trí kháng sinh + dẫn lưu tối thiểu, cân nhắc necrosectomy; không dẫn lưu bằng ống nhỏ đơn thuần như nang giả vì ống tắc ngay.
+2. **[Hình ảnh]** Hai ổ dịch đều ≥ 4 tuần: bên trái đồng nhất, thành mỏng; bên phải không đồng nhất, vỏ ngấm. Ổ nào sẽ tắc ngay nếu chỉ đặt ống dẫn lưu nhỏ, và vì sao? (Ảnh: `images/composite_135_nang-gia-vs-WON.jpg`)
+   - **Đáp án:** Ổ phải = WON, vì trong ổ có mảnh mỡ/mô hoại tử nên ống nhỏ tắc ngay — cần step-up (dẫn lưu rồi necrosectomy). Ổ trái = nang giả tụy (dịch thuần nhất, không mảnh hoại tử), chỉ dẫn lưu nội soi/stent khi có triệu chứng.
+3. **[Cơ chế]** Vì sao CT chụp trong 24 giờ đầu dễ báo "bình thường/nhẹ" và bỏ sót hoại tử?
+   - **Đáp án:** Sớm có co mạch + phù làm mất ranh giới vùng hoại tử nên vùng chết chưa hiện thành ổ không ngấm. Sau 72–96 giờ vùng hoại tử mới rõ (đậm độ thấp trong nhu mô ngấm thuốc) — vì vậy phải chụp lại sau 72 giờ khi bệnh nặng lên.
+4. **[Thực hành]** Nang giả tụy 5 cm, vô khuẩn, không triệu chứng, ở tuần thứ 3 sau viêm tụy cấp — xử trí gì và phải kiểm tra gì trước khi can thiệp?
+   - **Đáp án:** Theo dõi, vì 40–50% nang giả tan tự nhiên trong 6 tuần và nang vô khuẩn < 6 cm chưa cần can thiệp; chỉ dẫn lưu khi có triệu chứng và ≥ 4–6 tuần. Trước khi dẫn lưu phải tìm giả phình mạch/ngấm mạch trong ổ (nguy cơ chảy máu chết người).
+
 ## Bài liên quan chéo
 - [100 – Tổng quan hệ Bụng](../100-tong-quan-he-bung/lesson.md)
 - [110 – Giải phẫu bụng](../110-giai-phau-bung/lesson.md) (khoang trước thận)

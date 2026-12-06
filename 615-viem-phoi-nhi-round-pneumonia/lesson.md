@@ -144,6 +144,17 @@ flowchart TD
 - Nguồn ảnh: Watanabe et al., Cureus 2026, Fig. 1, CC BY 4.0. (Ca minh họa ở **người lớn** — đối chiếu bệnh cảnh nhi: hít dầu hỏa/dầu lửa ở trẻ nhỏ.)
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 7 tuổi ho + sốt, WBC và CRP tăng; X-quang ngực thẳng có đông đặc tròn đặc mô mềm ở thùy trên phải, không mức khí–dịch. Chẩn đoán, cơ chế và bước tiếp? (Ảnh: `images/615_round-pneumonia_XR_PMC6545655-CCBYNC.jpg`)
+   - **Đáp án:** Viêm phổi tròn do S. pneumoniae — trẻ < 8 tuổi chưa hoàn thiện thông khí bên (lỗ Kohn/kênh Lambert) nên dịch viêm bị "nhốt" thành hình cầu. Xử trí: kháng sinh theo kinh nghiệm + chụp lại X-quang sau 3–4 tuần, không CT ngay chỉ để truy u.
+2. **[Hình ảnh]** So sánh hai tổn thương tròn: bên nào là áp-xe và dấu hiệu nào chia đôi hai bên? (Ảnh: `images/composite_round-pneumonia-vs-apxe.jpg`)
+   - **Đáp án:** Bên phải là áp-xe — có mức khí–dịch ngang trên X-quang và hang có mức dịch + thành ngấm trên CT; bên trái là round pneumonia, đặc đều không khí. Sự hiện diện của mức khí–dịch là điểm chốt.
+3. **[Cơ chế]** Vì sao cùng là đông đặc mà trẻ < 8 tuổi thường thấy hình tròn, còn sau 8 tuổi lại lan theo phân thùy/thùy — và hệ quả khi gặp khối tròn ở trẻ lớn?
+   - **Đáp án:** Trước 8 tuổi lỗ Kohn và kênh Lambert chưa phát triển đủ nên không có đường khí nối giữa các tiểu thùy, dịch viêm bị nhốt tại một nhóm tiểu thùy; sau 8 tuổi đường thông khí bên hoàn thiện nên viêm lan theo thùy. Vì vậy khối tròn ở trẻ > 8 tuổi phải nghĩ nhiều hơn tới u/dị tật, không mặc định là round pneumonia.
+4. **[Thực hành]** Trẻ nhập viện sau hít dầu hỏa, khó thở, X-quang mờ hai bên ưu thế đáy: điều gì tuyệt đối không làm và theo dõi gì?
+   - **Đáp án:** CẤM gây nôn/rửa dạ dày (dầu trào lại đường thở làm tổn thương nặng hơn); điều trị hỗ trợ hô hấp, kháng sinh khi nghi bội nhiễm, steroid không cải thiện kết cục rõ. Theo dõi vì vài ngày sau có thể tạo hoại tử/pneumatocele.
+
 ## Bài liên quan chéo
 - [600 – Tổng quan Nhi khoa](../600-tong-quan-nhi-khoa/lesson.md)
 - [610 – Suy hô hấp sơ sinh & dị dạng phổi bẩm sinh](../610-suy-ho-hap-so-sinh-va-di-dang-phoi/lesson.md) (CPAM, phổi biệt lập — SRPL nhóm bẩm sinh)

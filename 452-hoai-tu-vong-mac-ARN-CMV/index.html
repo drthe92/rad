@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 8b5b3ffaad8b29d224f142108c54335972919bac70d577c0d11795071a2e741a -->
+<!-- lesson-sha256: 59f9b18369e8ed8b74f4e55d805eccc92e5a60ef2361147357d88f603ff0efca -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -24,6 +24,19 @@
 #lb .x{position:absolute;top:10px;right:16px;z-index:2;color:#fff;font-size:28px;line-height:1;cursor:pointer;background:none;border:0}
 #lb .orig{position:absolute;top:14px;left:16px;z-index:2;color:#cfe3ff;font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:5px 12px;background:rgba(0,0,0,.35)}
 #lb .orig:hover{background:rgba(255,255,255,.15);color:#fff}
+/* ── Tự kiểm tra (mục Câu hỏi ôn tập) ── */
+.on-tap{margin:24px 0 8px;border:1px solid #d8dee9;border-radius:10px;background:#f7f9fc;padding:10px 14px}
+.on-tap-box>summary{cursor:pointer;font-weight:600;font-size:1.02em}
+.on-tap-lead{font-size:.92em;color:#555;margin:6px 0 10px}
+.on-tap-list{padding-left:1.3em;margin:0}
+.on-tap-list>li{margin:0 0 14px}
+.on-tap-tag{display:inline-block;font-size:.72em;font-weight:600;letter-spacing:.02em;text-transform:uppercase;background:#e4ecff;color:#1d4ed8;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+.on-tap-q{display:inline;margin:0}
+.on-tap img{display:block;max-width:100%;height:auto;margin:8px 0;border-radius:6px;background:#000}
+.on-tap-a{margin:6px 0 0}
+.on-tap-a>summary{cursor:pointer;color:#1d4ed8;font-size:.9em}
+.on-tap-a p{margin:6px 0 0}
+@media (prefers-color-scheme:dark){.on-tap{background:#1b1e24;border-color:#333}.on-tap-lead{color:#aaa}.on-tap-tag{background:#26314d;color:#9db8ff}}
 </style>
 <meta name="author" content="Thư viện Chẩn đoán hình ảnh">
 <meta property="og:type" content="article">
@@ -229,6 +242,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Nam 35 tuổi HIV mới chẩn đoán, CD4 60/µL, nhìn mờ nhẹ một bên, không đau, viêm dịch kính rất ít; đáy mắt có vùng hoại tử trắng kèm xuất huyết dọc mạch, võng mạc giữa các tổn thương còn lành. Chẩn đoán là gì, và vì sao &quot;ít viêm&quot; là manh mối chứ không phải lý do loại trừ CMV?</p><img src="https://img.matcauvong.com/452-hoai-tu-vong-mac-ARN-CMV/images/452_cmv-hiv_Fundus_PMC13397873-Fig1-CCBY.jpg" alt="Nam 35 tuổi HIV mới chẩn đoán, CD4 60/µL, nhìn mờ nhẹ một bên, không đau, viêm dịch kính rất ít; đáy mắt có vùng hoại tử" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>CMV retinitis — CD4 &lt; 50 làm thiếu tế bào T nên phản ứng viêm nghèo dù virus lan mạnh, tổn thương theo mạch kiểu &quot;bánh pizza&quot; với võng mạc lành xen kẽ. ARN là phương án nhiễu vì ARN có viêm dịch kính nổi bật, viêm tắc mạch và hoại tử ngoại vi lan ở người miễn dịch tương đối tốt.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao cùng họ virus herpes mà ARN và CMV cho &quot;chân dung&quot; gần như ngược nhau?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Đề kháng virus chủ yếu do tế bào T CD4/CD8: còn miễn dịch → phản ứng mạnh (viêm tiền phòng, viêm dịch kính, viêm tắc mạch, hoại tử ngoại vi lan); suy giảm T nặng → gần như không viêm nhưng virus lan không cản trở → hạt/xuất huyết. Mức viêm tỷ lệ nghịch với mức suy giảm miễn dịch.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bệnh nhân đau mắt, viêm dịch kính nổi, hoại tử võng mạc ngoại vi lan: việc gì làm trước để chốt tác nhân, và phác đồ nền tảng ra sao?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Chụp góc rộng + OCT rồi PCR dịch tiền phòng/dịch kính (an toàn, dương ~96% trong loạt ARN; âm không loại trừ). Điều trị acyclovir IV 10 mg/kg mỗi 8 giờ, sau đó valacyclovir uống ≥ 3 tháng, kèm tiêm nội nhãn và laser chắn; corticoid chỉ dùng sau khi đã khống chế virus.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Sau khi tổn thương ARN đã &quot;lặng&quot;, cần theo dõi thế nào và vì sao không được dừng?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Soi đáy mắt + chụp góc rộng mỗi 1–2 tuần đến khi tổn thương ngừng lan và bờ bắt đầu co. Bong võng mạc do co kéo (RRD) xảy ra 44–56%, trung bình 105 ngày và có thể muộn tới ~180 ngày nên phải hẹn dài hạn; ARN hai bên khoảng 1/3 nên mắt còn lại cũng phải theo dõi.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế

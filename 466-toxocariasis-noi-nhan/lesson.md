@@ -218,6 +218,19 @@ flowchart TD
 - Nguồn: Cureus 2025 (PMC12795621) CC BY 4.0 + J Vitreoretin Dis 2026 (PMC13038477) CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 7 tuổi, mất thị lực mắt trái tiến triển 3 tháng, nhà nuôi chó; vùng thái dương-dưới có u hạt vàng–trắng kèm dây xơ và bao mạch. Chẩn đoán, thể bệnh và bệnh nào phải loại trừ trước tiên? (Ảnh: `images/466_toxocariasis_u-hat-ngoai-vi_Fundus_PMC12795621-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Toxocariasis nội nhãn thể u hạt ngoại vi** (kèm viêm mạch võng mạc ngoại vi); xác nhận bằng ELISA *Toxocara* dương + soi đáy mắt/UBM vùng pars plana. Phải loại trừ **retinoblastoma** trước tiên (tìm canxi hóa thô), rồi Coats và PFV.
+2. **[Cơ chế]** Vì sao tổn thương là u hạt và vì sao lại có dây co kéo chạy từ u hạt tới đĩa thị?
+   - **Đáp án:** Tổn thương do **phản ứng miễn dịch viêm u hạt quanh ấu trùng** (nhất là khi ấu trùng chết, giải phóng kháng nguyên), không do ấu trùng "ăn" võng mạc. Khi u hạt xơ hóa, mô xơ co kéo dính võng mạc với dịch kính tạo **dải từ u hạt tới đĩa thị** — dấu chữ ký của thể ngoại vi, gây nếp gấp võng mạc, màng trước võng mạc và bong co kéo.
+3. **[Thực hành]** ELISA *Toxocara* huyết thanh âm ở trẻ có u hạt ngoại vi điển hình: có loại trừ được bệnh? Làm gì tiếp, và eosinophil máu có giúp gì?
+   - **Đáp án:** Không — ELISA nhạy ~91%, đặc hiệu ~90% nên **âm không loại trừ**; phải tìm kháng thể kháng *Toxocara* trong dịch tiền phòng/dịch kính và tính **hệ số Goldmann–Witmer**. Eosinophil máu thường nhẹ hoặc bình thường ở thể chỉ có mắt nên không dùng để chẩn đoán/loại trừ; huyết thanh dương đơn thuần cũng không xác nhận vì **19%** dân số toàn cầu dương.
+4. **[Hình ảnh]** Hai đáy mắt: một bên có dây xơ dày từ u hạt ngoại vi tới đĩa thị, bên kia có màng trắng hình phễu sau thủy tinh thể. Dấu nào chốt bên nào? (Ảnh: `images/composite_466_toxocariasis-vs-mang-PFV.jpg`)
+   - **Đáp án:** Bên có **u hạt + dây co kéo tới đĩa thị + viêm** là OLM; bên **màng phễu dính từ đĩa thị tới bao sau thủy tinh thể, không viêm, không u hạt** là PFV/PHPV. Vẫn phải loại trừ retinoblastoma trước mọi can thiệp.
+5. **[Thực hành]** Nguyên tắc điều trị theo bậc và biến chứng cần cảnh báo sau mổ?
+   - **Đáp án:** **Corticoid** (uống/tiêm quanh nhãn) là nền tảng kiểm soát viêm và giảm tạo màng co kéo; thuốc diệt giun còn tranh luận nên phải dùng kèm "ô dù steroid"; anti-VEGF khi có tân mạch, PPV khi co kéo nặng/bong võng mạc. Sau mổ, **bong võng mạc tái phát tới 24–42%** do viêm tồn dư nên cần theo dõi lâu dài.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [450 – Mắt nhi: ROP, Coats, PHPV](../450-mat-nhi/lesson.md)

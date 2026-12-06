@@ -188,6 +188,17 @@ flowchart TD
 - Nguồn ảnh: Wang SY et al., Blood Sci 2025 (PMC12047895) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 62 tuổi, nhìn mờ hai mắt 4 tháng, được điều trị "viêm màng bồ đào" bằng corticoid: đỡ rồi tái phát. Ảnh góc rộng cho thấy đục dịch kính dày 3+ và nhiều ổ dẹt, loang lổ dưới võng mạc. Vì sao không được chốt là viêm màng bồ đào? (Ảnh: `images/462_pvrl-fundus_WF_PMC13050609-Fig1-CCBY.jpg`)
+   - **Đáp án:** Bộ ba tuổi > 60 + hai mắt + tổn thương dưới RPE/võng mạc, kèm đáp ứng corticoid một phần rồi tái phát là chân dung **PVRL**. Viêm màng bồ đào trung gian thường đục dịch kính **nhiều viêm**, đau đỏ và đáp ứng corticoid rõ; ở đây thị lực giảm **không tương xứng** với mức đục dịch kính.
+2. **[Hình ảnh]** Cùng bệnh nhân, MRI não sau gadolinium có khối trong trục ngấm thuốc mạnh ở thùy đỉnh–chẩm. Vì sao phải chụp MRI/PET ngay khi nghi PVRL? (Ảnh: `images/462_pvrl-nao-MRI_PMC13050609-Fig2-CCBY.jpg`)
+   - **Đáp án:** Khoảng **1/3** ca PVRL đã có tổn thương CNS lúc chẩn đoán và **42–92%** tiến triển thành u lympho não trong **8–29 tháng**. Phát hiện CNS đổi hẳn phác đồ (HD-MTX/ASCT/rdWBRT toàn thân thay vì chỉ điều trị tại mắt) — "mắt lành" không đồng nghĩa "não lành".
+3. **[Cơ chế]** Vì sao corticoid trước sinh thiết là bẫy chí mạng, và vì sao tế bào học dịch kính âm không loại trừ PVRL?
+   - **Đáp án:** Corticoid làm tổn thương thoái triển tạm thời nhưng **ly giải tế bào u** → sinh thiết âm tính giả; tế bào học chỉ nhạy **45–81%**, âm tính giả **30–45%** vì quá ít tế bào và tế bào dễ vỡ. Vì vậy phải lấy mẫu trước/ngừng corticoid hợp lý, gửi song song cytokine + MYD88 (chỉ cần ~4 tế bào) và **sinh thiết lại** nếu vẫn nghi.
+4. **[Thực hành]** Ngưỡng cytokine nào dùng để phân biệt, và mẫu dịch kính phải xử lý thế nào?
+   - **Đáp án:** **IL-10 dịch kính > 400 pg/mL** (Se 80%, Sp 99%) hoặc **IL-10 dịch tiền phòng > 50 pg/mL** (Se 89%, Sp 93%), kèm **tỉ lệ IL-10:IL-6 > 1**. Lấy dịch kính **không pha loãng trước**, chuyển ngay và **không cố định**, gửi đồng thời 4 nhóm: tế bào học, miễn dịch tế bào, sinh học phân tử, cytokine.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [451 – Biểu hiện mắt của bệnh hệ thống (sarcoid/GPA/IgG4/lymphoma)](../451-he-thong-mat/lesson.md)
