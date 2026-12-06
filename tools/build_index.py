@@ -789,7 +789,7 @@ def build_page():
     old = root.joinpath("index.html").read_text(encoding="utf-8") if root.joinpath("index.html").exists() else ""
     keep = curated_copy(old)
 
-    recs, card_html, overviews, unclassified = [], [], [], []
+    recs, card_html, unclassified = [], [], []
     thumbs = {}
     for d in dirs:
         fm = frontmatter(f"{d}/lesson.md")
@@ -831,23 +831,11 @@ def build_page():
                 thumbs[uid] = "^" + th.rsplit(".", 1)[0]
             else:
                 thumbs[uid] = th
-        if "tong-quan" in d or "overview" in d:
-            vi = fm["h1"].split(" / ")[0].strip()
-            vi = re.sub(r"^\d{3}\s*[—–-]\s*", "", vi)
-            vi = re.sub(r"^Tổng quan\s+", "", vi, flags=re.I).split(":")[0].strip()
-            vi = vi[:1].upper() + vi[1:]
-            overviews.append((uid, d, f"{uid} · {vi}"))
 
     if unclassified:
         print("BUILD_INDEX FAIL: chưa phân loại chuyên mục cho:", ", ".join(unclassified))
         print("  → thêm ID vào CLASSIFY_4D trong tools/build_index.py (hoặc gắn tag vung: hợp lệ)")
         return None, 0, 0, []
-
-    ov_options = ['<option value="">📚 Bài tổng quan hệ (' + str(len(overviews)) + ")</option>"]
-    ov_options += [f'<option value="/{d}/">{html.escape(label)}</option>'
-                   for _, d, label in sorted(overviews)]
-    ov_select = '<select id="fOverview" title="Nhảy nhanh tới bài tổng quan của từng hệ">' \
-                + "".join(ov_options) + "</select>"
 
     present = sorted({s for _, tags in recs for t in tags
                       for s in ([t.split(":", 1)[1]] if t.startswith("score:") else [])})
@@ -861,7 +849,7 @@ def build_page():
     thumbs_json = json.dumps(thumbs, ensure_ascii=False, separators=(",", ":"),
                              sort_keys=True).replace("<", "\\u003c")
     page = (page.replace("__TABS__", tabs)
-                .replace("__OVSELECT__", ov_select).replace("__CARDS__", "\n".join(card_html))
+                .replace("__CARDS__", "\n".join(card_html))
                 .replace("__THUMBS__", thumbs_json).replace("__CDNBASE__", cdn_base())
                 .replace("__N__", str(len(card_html))))
     return page, len(card_html), len(present), present

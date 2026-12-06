@@ -33,7 +33,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:system-ui,-apple-system,sans-serif;max-width:1100px;margin:0 auto;padding:0 16px 16px;line-height:1.5;background:var(--bg);color:var(--fg);overflow-wrap:break-word}
 header.sticky{position:sticky;top:0;background:var(--bg);padding:12px 0 8px;z-index:10;border-bottom:1px solid var(--line)}
 h1{font-size:20px;margin:0}
-.searchrow{display:flex;gap:8px}
+.searchrow{display:flex;gap:8px;flex-wrap:wrap}
 /* mobile: ô tìm kiếm được tách ra khỏi header (xem JS) và ghim ở đỉnh */
 .searchrow.stickybar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -12px;padding:8px 12px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
 #q{flex:1;padding:10px;font-size:15px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
@@ -48,7 +48,6 @@ button{cursor:pointer}
 .tab .n{font-size:11px;opacity:.65;margin-left:3px;font-variant-numeric:tabular-nums}
 .tab.on .n{opacity:.9}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center}
-.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;min-width:0;flex:1 1 auto}
 select{padding:8px;font-size:14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);max-width:100%}
 #count{font-size:13px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:8px;margin-top:8px;list-style:none;padding:0}
@@ -86,9 +85,6 @@ footer{margin-top:24px;font-size:13px;color:var(--muted)}
   .iconbtn{padding:0 10px;font-size:15px}
   /* thanh lọc: 1 hàng cuộn ngang cho gọn, không chiếm nửa màn hình */
   .row{gap:2px;margin:0 0 6px}
-  .filters{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:4px;-webkit-overflow-scrolling:touch}
-  .filters>*{flex:0 0 auto}
-  .filters select{max-width:none;padding:6px 6px;font-size:13px}
   .tabs,.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin:6px 0;-webkit-overflow-scrolling:touch}
   .tab,.chip{flex:0 0 auto}
   .grid{grid-template-columns:1fr;gap:10px;margin-top:6px}
@@ -105,21 +101,17 @@ footer{margin-top:24px;font-size:13px;color:var(--muted)}
 <header class="sticky">
 <h1>rad.matcauvong.com — Thư viện Chẩn đoán hình ảnh thực chiến</h1>
 <div class="row">
-<div class="filters">
-<select id="fChieu"><option value="">— Lọc chiều 1–4 —</option><option value="pattern">1. Mẫu hình+Vị trí</option><option value="score">2. Phân độ &amp; điểm</option><option value="anatomy">3. Giải phẫu &amp; biến thể</option><option value="protocol">4. Protocol &amp; tình cờ</option></select>
-<select id="fLearn" title="Lọc theo tiến độ học — tick ✓ trên mỗi thẻ để đánh dấu"><option value="">🎓 Tiến độ: tất cả</option><option value="no">📖 Chưa học</option><option value="yes">✅ Đã học</option></select>
-<select id="fOverview" title="Nhảy nhanh tới bài tổng quan của từng hệ"><option value="">📚 Bài tổng quan hệ (10)</option><option value="/001-tong-quan-he-nguc/">001 · Hệ Ngực</option><option value="/100-tong-quan-he-bung/">100 · Hệ Bụng</option><option value="/200-tong-quan-he-than-kinh/">200 · Hệ Thần kinh</option><option value="/300-tong-quan-he-co-xuong-khop/">300 · Hệ Cơ – Xương – Khớp</option><option value="/400-tong-quan-mat-thi-giac/">400 · Mắt &amp; thị giác</option><option value="/500-tong-quan-vu-san-phu-khoa/">500 · Hệ Vú &amp; Sản Phụ khoa</option><option value="/600-tong-quan-nhi-khoa/">600 · Hệ Nhi khoa</option><option value="/700-head-neck-overview/">700 · Đầu Mặt Cổ &amp; mạc cổ sâu</option><option value="/800-cardiovascular-overview/">800 · Tim mạch</option><option value="/901-ir-overview/">901 · Điện quang Can thiệp</option></select>
-<button class="iconbtn" id="reset">✖ Xóa lọc</button>
-<button class="iconbtn" id="expLearn" title="Xuất tiến độ đã học dạng base64 để dùng ở trình duyệt khác">⤓ Xuất</button>
-<button class="iconbtn" id="impLearn" title="Nhập tiến độ đã học (base64) — hợp nhất với hiện tại">⤒ Nhập</button>
-<button class="iconbtn" id="clearLearn" title="Xóa toàn bộ đánh dấu đã học">🗑 Xóa</button>
-<span id="syncMsg" class="syncmsg"></span>
-</div>
 <span id="count"></span> <span id="progress"></span>
 <a id="reviewLink" class="review-link off" href="/review.html" hidden>📚 Ôn tập</a> <span id="reviewStat"></span>
 </div>
 <div class="searchrow">
 <input id="q" placeholder="Tìm tức thì: số ID, tên Việt/Anh, tag… (vd: 230, TI-RADS, Bosniak, nốt phổi)" autocomplete="off">
+<select id="fLearn" title="Lọc theo tiến độ học — tick ✓ trên mỗi thẻ để đánh dấu"><option value="">🎓 Tiến độ: tất cả</option><option value="no">📖 Chưa học</option><option value="yes">✅ Đã học</option></select>
+<button class="iconbtn" id="reset">✖ Xóa lọc</button>
+<button class="iconbtn" id="expLearn" title="Xuất tiến độ đã học dạng base64 để dùng ở trình duyệt khác">⤓ Xuất</button>
+<button class="iconbtn" id="impLearn" title="Nhập tiến độ đã học (base64) — hợp nhất với hiện tại">⤒ Nhập</button>
+<button class="iconbtn" id="clearLearn" title="Xóa toàn bộ đánh dấu đã học">🗑 Xóa</button>
+<span id="syncMsg" class="syncmsg"></span>
 <button class="iconbtn" id="theme" title="Chế độ Sáng/Tối">🌓</button>
 <button class="iconbtn" id="viewbtn" title="Chuyển Thẻ/Bảng">📋</button>
 </div>
@@ -1253,7 +1245,7 @@ footer{margin-top:24px;font-size:13px;color:var(--muted)}
 <li class="card" data-id="482" data-spec="mat" data-t="p:tan-mach-hac-mac p:bong-thanh-dich p:hac-mac-day s:OCT-SIRE t:OCT-EDI t:OCTA t:FA-ICGA t:anti-VEGF"><a class="ctitle" href="/482-tan-mach-hac-mac-sau-cscr-man/">482 — Tân mạch hắc mạc sau CSCR mạn (pachychoroid neovasculopathy): OCTA, phân biệt CSCR hoạt động &amp; chọn anti-VEGF/PDT / Pachychoroid neovasculopathy (PNV)</a><div class="meta">482 · MAT · Tổng hợp y văn</div><p>Tân mạch hắc mạc sau CSCR mạn (pachychoroid neovasculopathy) nằm dưới biểu mô sắc tố, chốt bằng OCTA và phân biệt với drusen.</p></li>
 <li class="card" data-id="483" data-spec="mat" data-t="p:sang-loc p:khuc-xa p:lac t:chinh-thi-tre-mam-non s:NCCVEH-2025"><a class="ctitle" href="/483-sang-loc-thi-luc-tre-mam-non/">483 — Sàng lọc thị lực trẻ mầm non: photoscreener/autorefractor, ngưỡng chuyển tuyến &amp; vì sao bỏ sót lác nhỏ / Preschool vision screening: photoscreeners, referral thresholds and why small-angle strabismus is missed</a><div class="meta">483 · MAT · Tổng hợp y văn</div><p>Mục tiêu (goal): tìm trẻ 3 – dưới 6 tuổi có tật khúc xạ đáng kể chưa chỉnh, nhược thị (amblyopia), lác (strabismus)…</p></li>
 <li class="card" data-id="484" data-spec="mat" data-t="p:mat-EZ-canh-hoang-diem s:AAO-nguy-co t:SD-OCT-FAF-thi-truong-10-2"><a class="ctitle" href="/484-nhiem-doc-vong-mac-hydroxychloroquine/">484 — Nhiễm độc võng mạc do hydroxychloroquine: sàng lọc, ngưỡng liều &amp; phân biệt với bệnh võng mạc lupus / Hydroxychloroquine retinopathy</a><div class="meta">484 · MAT · Tổng hợp y văn</div><p>Nhiễm độc võng mạc do hydroxychloroquine mất lớp ellipsoid zone cạnh hoàng điểm nhưng còn nguyên hố trung tâm — dấu hiệu sàng lọc sớm.</p></li>
-<li class="card" data-id="485" data-spec="mat" data-t="p:khuc-xa p:lac p:nhuoc-thi t:khuc-xa-ly-liet t:atropine s:SE"><a class="ctitle" href="/485-khuc-xa-ly-liet-dieu-tiet-tre-mam-non/">485 — Đo khúc xạ dưới lý liệt điều tiết ở trẻ mầm non: atropine vs cyclopentolate, kỹ thuật &amp; quy tắc kê kính viễn thị / Cycloplegic refraction in preschoolers: agent choice, technique and hyperopia prescribing</a><div class="meta">485 · MAT · Tổng hợp y văn</div><p>Ở trẻ mầm non, khúc xạ không lý liệt là khúc xạ sai — trẻ điều tiết 10–15 D, nên viễn thị bị đo thiếu, cận thị bị đo…</p></li>
+<li class="card" data-id="485" data-spec="mat" data-t="p:khuc-xa p:lac p:nhuoc-thi t:khuc-xa-ly-liet t:atropine s:SE"><a class="ctitle" href="/485-khuc-xa-ly-liet-dieu-tiet-tre-mam-non/">485 — Đo khúc xạ dưới lý liệt điều tiết ở trẻ mầm non: atropine vs cyclopentolate, kỹ thuật &amp; quy tắc kê kính viễn thị / Cycloplegic refraction in preschoolers: agent choice, technique and hyperopia prescribing</a><div class="meta">485 · MAT · Tổng hợp y văn</div><p>Ở trẻ mầm non, khúc xạ không liệt điều tiết là khúc xạ sai — trẻ điều tiết 10–15 D, nên viễn thị bị đo thiếu, cận thị bị…</p></li>
 <li class="card" data-id="486" data-spec="mat" data-t="p:lac p:lac-trong p:lac-dieu-tiet p:khuc-xa t:do-goc-lac t:khuc-xa-ly-liet s:goc-lac-PD"><a class="ctitle" href="/486-lac-trong-dieu-tiet-theo-doi-sau-kinh/">486 — Lác trong điều tiết sau khi đeo kính: theo dõi, lác phần còn lại, lăng kính &amp; ngưỡng mổ / Follow-up of accommodative esotropia after glasses: residual deviation, prisms and surgical thresholds</a><div class="meta">486 · MAT · Tổng hợp y văn</div><p>Sau 6–8 tuần đeo kính đúng độ, trẻ rơi vào một trong 5 kiểu — mỗi kiểu có quyết định khác nhau. Gợi nhớ 5P:</p></li>
 <li class="card" data-id="487" data-spec="mat" data-t="p:ton-thuong-vong-mac-ngoai-do-thuoc s:AAO-nguy-co t:SD-OCT-FAF"><a class="ctitle" href="/487-nhiem-doc-vong-mac-thuoc-khac-ngoai-hcq/">487 — Nhiễm độc võng mạc do thuốc KHÁC ngoài HCQ: tamoxifen, clofazimine, deferoxamine, ức chế MEK / Non-HCQ drug retinopathy</a><div class="meta">487 · MAT · Tổng hợp y văn</div><p>Bài này trả lời &quot;khi nào độc tính võng mạc KHÔNG do hydroxychloroquine&quot; — bốn nhóm thuốc hay bị gộp nhầm vào HCQ nhưng…</p></li>
 <li class="card" data-id="488" data-spec="mat" data-t="p:ton-thuong-vong-mac-ngoai-do-thuoc s:AAO-nguy-co t:SD-OCT-FAF-thi-truong-10-2"><a class="ctitle" href="/488-hcq-trong-thai-ky-va-cho-con-bu/">488 — Hydroxychloroquine trong THAI KỲ &amp; cho con bú: an toàn mẹ–thai, lịch sàng lọc mắt và theo dõi thị giác trẻ phơi nhiễm / Hydroxychloroquine in pregnancy and lactation</a><div class="meta">488 · MAT · Tổng hợp y văn</div><p>Hydroxychloroquine trong thai kỳ ít gây độc võng mạc vì tổn thương cần tích lũy nhiều năm, nhưng vẫn phải theo lịch sàng lọc mắt.</p></li>
@@ -1629,10 +1621,9 @@ var q = document.getElementById("q"), grid = document.getElementById("grid"),
     count = document.getElementById("count"), empty = document.getElementById("empty"),
     tview = document.getElementById("tview"), progress = document.getElementById("progress"),
     cards = Array.prototype.slice.call(grid.children),
-    spec = "", score = "", chieu = "", learnState = "";
+    spec = "", score = "", learnState = "";
 // ── Thẻ gọn: chuỗi tìm + điểm/RADS dựng từ chính nội dung thẻ (không nhồi data-* trùng) ──
 // data-t dùng prefix 1 ký tự: p=pattern, a=anatomy, t=protocol, s=score (xem build_index.py)
-var CHIEU_PFX = {pattern: "p", score: "s", anatomy: "a", protocol: "t"};
 var REQUIRED_SCORES = ["LI-RADS", "Lung-RADS", "BI-RADS", "O-RADS", "TI-RADS",
                        "PI-RADS", "Bosniak", "ASPECTS", "Atlanta"];
 function scOf(c){
@@ -1852,9 +1843,8 @@ function filt(){
     var okS = !s || stext(c).indexOf(s) >= 0;
     var okP = !spec || c.dataset.spec === spec;
     var okR = !score || scOf(c).indexOf(score) >= 0;
-    var okC = !chieu || (c.dataset.t || "").split(" ").some(function(t){ return t.indexOf(CHIEU_PFX[chieu] + ":") === 0; });
     var okL = !learnState || (learnState === "yes") === isLearned(c.dataset.id);
-    var show = okS && okP && okR && okC && okL;
+    var show = okS && okP && okR && okL;
     c.style.display = show ? "" : "none";
     if (show) n++;
   });
@@ -1881,9 +1871,7 @@ document.getElementById("chips").addEventListener("click", function(e){
   Array.prototype.forEach.call(chipsBox.querySelectorAll(".chip"), function(x){ x.classList.toggle("on", x === b); });
   filt();
 });
-document.getElementById("fChieu").addEventListener("change", function(e){ chieu = e.target.value; filt(); });
 document.getElementById("fLearn").addEventListener("change", function(e){ learnState = e.target.value; filt(); });
-document.getElementById("fOverview").addEventListener("change", function(e){ if(e.target.value) location.href = e.target.value; });
 grid.addEventListener("click", function(e){
   var b = e.target.closest(".learn"); if(!b) return;
   toggleLearn(b.dataset.learn);
@@ -1893,9 +1881,8 @@ tview.addEventListener("click", function(e){
   toggleLearn(b.dataset.learn);
 });
 document.getElementById("reset").addEventListener("click", function(){
-  q.value = ""; spec = ""; score = ""; chieu = ""; learnState = "";
+  q.value = ""; spec = ""; score = ""; learnState = "";
   chipsExpanded = false;
-  document.getElementById("fChieu").value = "";
   document.getElementById("fLearn").value = "";
   var t = tabsBox.querySelectorAll(".tab"); for (var i=0;i<t.length;i++) t[i].classList.toggle("on", i===0);
   var c = chipsBox.querySelectorAll(".chip"); for (var j=0;j<c.length;j++) c[j].classList.toggle("on", j===0);
