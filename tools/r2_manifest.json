@@ -36420,7 +36420,37 @@
    "sha256": "cca2479a86c8cfcf36620d609a2ffbbc7327a784c8aced954cbc124ce0f315ce",
    "size": 267133,
    "etag": "eb9ee500c34de6e301e45282697ac397"
+  },
+  "3323-toxo-neuroretinitis/images/3323_toxo-neuroretinitis_Fundus-OCT-sau-2-tuan_CaseRepOphthalmol-PMC9944202-F2.jpg": {
+   "sha256": "0471303f91030b86f12bf17c3a527e86dcd5365694c0250138dcb4c1c9fdd509",
+   "size": 61391,
+   "etag": "123f9bf0efb9f8c70ec8e4afba9664eb"
+  },
+  "3323-toxo-neuroretinitis/images/3323_toxo-neuroretinitis_Fundus-OCT_CaseRepOphthalmolMed-PMC13416399-F1.jpg": {
+   "sha256": "d3ebaa1236b3fc07bd68f0904a5cc2ce99f5e3acde6be4d49311fe97892bc4fe",
+   "size": 75424,
+   "etag": "5413c61dd1e7b5486992ca90bb005ade"
+  },
+  "3323-toxo-neuroretinitis/images/3323_toxo-neuroretinitis_Fundus-OCT-sau-6-tuan_CaseRepOphthalmolMed-PMC13416399-F2.jpg": {
+   "sha256": "ef72ecddf4ebf75ae7a4fe80e0874e7622c1e155bda72f284ee7376b7a34f70e",
+   "size": 70849,
+   "etag": "21d369ea1318b42e714cf48f0825d078"
+  },
+  "3323-toxo-neuroretinitis/images/3323_toxo-neuroretinitis_Fundus-ton-thuong-hoat-dong_IntOphthalmol-PMC13676675-F1.webp": {
+   "sha256": "5856f2671a85aa0b9ccea16e84cf8af3a6c7c7d04dd53ab47756666e2cf8f514",
+   "size": 158644,
+   "etag": "c455163b9d5cf09377320712d82a1980"
+  },
+  "3323-toxo-neuroretinitis/images/composite_toxo-neuroretinitis_truoc-sau-6-tuan.jpg": {
+   "sha256": "1d4af8f0e1f9e428a1cb49f3c54a28fe27667cc4ef570fcd22c72ca6a72d3c27",
+   "size": 96973,
+   "etag": "f52a1eb1415c49b758887d0eb0bf252f"
+  },
+  "3323-toxo-neuroretinitis/images/3323_toxo-neuroretinitis_Fundus-OCT_CaseRepOphthalmol-PMC9944202-F1.jpg": {
+   "sha256": "0af8961b63413033765feb87a73f5407fa42250a0c19d687ba548a23704d8d0a",
+   "size": 58259,
+   "etag": "e1fd0b3e287678931f81d0555d980bf9"
   }
  },
- "generated_at": "2026-12-06T08:50:41Z"
+ "generated_at": "2026-12-06T11:25:49Z"
 }
