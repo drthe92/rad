@@ -36355,7 +36355,32 @@
    "sha256": "adae2c880f79a884ee42ecec75930b0004b0a9f28450c05c8a6be1bbe2982908",
    "size": 70155,
    "etag": "e021f34e11c12afd8cd437ce22a117cd"
+  },
+  "3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-CT-tim-phai_Fig3_PMC13581347.webp": {
+   "sha256": "cbecc408f9d1edb35bd8c92254e530a939844bae17b2519ca951732e74e72b50",
+   "size": 90580,
+   "etag": "40c3f44d1499902d1de56c8e7faedf36"
+  },
+  "3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-sinh-ly-benh_Fig1_PMC12839898.png": {
+   "sha256": "267925bb36738a9095d0fe11e591423764c9aeef192b666c84c2216c319b5e68",
+   "size": 2128999,
+   "etag": "711ef0615811a8b9ffd08d54bb407513"
+  },
+  "3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-CXR-CT-sieu-am_Fig1_PMC13581347.webp": {
+   "sha256": "7cb789bbaddf5382d20d635962fa925ebc86e62003ff5f35c5b82824233d3940",
+   "size": 150142,
+   "etag": "0a37f7c1e1c41e945c2857e578161d3f"
+  },
+  "3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-CMR_Fig5_PMC13581347.webp": {
+   "sha256": "fd7344a64e293f6b593532f34d6dc092f6a07d19e93bae0704321a899e0c82f7",
+   "size": 121718,
+   "etag": "7cadef4d069adb60d8f4c11d0551c7d4"
+  },
+  "3160-hoi-chung-giam-thong-khi-do-beo-phi-o-tre/images/3160_OHS-thuat-toan_Fig2_PMC12839898.png": {
+   "sha256": "a8af3ee552eeaf9f24704ca1aad859a8eebf182e1e79591f1f9a449df4c2e6d6",
+   "size": 1613997,
+   "etag": "20f1cb862d61fc149b316025d9ea974e"
   }
  },
- "generated_at": "2026-11-26T08:35:50Z"
+ "generated_at": "2026-12-06T07:58:12Z"
 }

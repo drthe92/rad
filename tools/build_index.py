@@ -273,6 +273,7 @@ CLASSIFY_4D = {
     "3150": "bung",   # viêm gan E mạn sau ghép gan ở trẻ (ghép tạng – nhiễm)
     "3154": "nhi",    # van niệu đạo sau (PUV) ở trẻ trai
     "3156": "nhi",    # bàng quang thần kinh ở trẻ — thành dày, MRI cột sống
+    "3160": "nhi",    # OHS ở trẻ — giảm thông khí do béo phì, tăng áp phổi, tim phải
     "1892": "thankinh",  # theo dõi sau ODS — giai đoạn hồi phục (thần kinh)
     "3135": "nhi",       # rò ống noãn hoàng ra rốn & dây xơ mạc treo Meckel (nhi – tiêu hóa)
     "1946": "bung",   # chèn ép khoang bụng (ACS) — thành bụng/hồi sức
