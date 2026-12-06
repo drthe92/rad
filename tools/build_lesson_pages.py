@@ -1772,7 +1772,7 @@ def collect_review_questions():
             continue
         _, qs = split_review_section(body)
         for i, q in enumerate(qs, 1):
-            item = {"id": f"{uid}-q{i}", "lesson": uid, "type": q["type"] or "unknown",
+            item = {"id": f"{uid}-q{i}", "lesson": uid, "slug": slug, "type": q["type"] or "unknown",
                     "q": q["q"], "a": q["a"]}
             if q["img"]:
                 item["img"] = f"{slug}/{q['img']}"

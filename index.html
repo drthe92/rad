@@ -1943,6 +1943,7 @@ document.getElementById("theme").addEventListener("click", function(){
 var reviewLink = document.getElementById("reviewLink"), reviewStat = document.getElementById("reviewStat");
 function ymd(d){ return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
 function todayInt(){ return ymd(new Date()); }
+function addDays(t, n){ var y = Math.floor(t / 10000), m = Math.floor(t / 100) % 100, d = t % 100; return ymd(new Date(y, m - 1, d + n)); }
 (function loadReview(){
   var st = {};
   try { st = JSON.parse(localStorage.getItem("rad-review") || "{}") || {}; } catch(e){ st = {}; }
@@ -1969,6 +1970,14 @@ function todayInt(){ return ymd(new Date()); }
   }).then(function(data){
     if (!data || !data.questions) return;
     var t = todayInt(), n = 0, mastered = 0;
+    // Khởi tạo state cho câu mới học: ôn lần đầu vào ngày mai (thiết kế §5).
+    // Không có bước này thì câu mới không bao giờ vào lịch ôn.
+    var changed = false;
+    data.questions.forEach(function(q){
+      if (!learned[q.lesson]) return;
+      if (!st[q.id]) { st[q.id] = {r: 0, i: 0, d: addDays(t, 1), l: 0}; changed = true; }
+    });
+    if (changed) { try { localStorage.setItem("rad-review", JSON.stringify(st)); } catch(e){} }
     data.questions.forEach(function(q){
       if (!learned[q.lesson]) return;
       var s = st[q.id];
