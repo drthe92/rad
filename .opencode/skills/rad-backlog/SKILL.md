@@ -83,10 +83,9 @@ git stash pop                      # khôi phục NGAY, không để treo
 ## 3. Chọn việc
 
 - Lấy **đúng 1** mục `chờ viết`.
-- **Ưu tiên nhãn khoa/mắt trước:** nếu hàng đợi có mục thuộc mắt (tag `vung:mat`,
+- **CHỈ viết bài nhãn khoa/mắt:** chỉ chọn mục thuộc mắt (tag `vung:mat`,
   hoặc chữ: mắt, nhãn khoa, giác mạc, võng mạc, thể thủy tinh, glôcôm, OCT, hốc mắt,
-  thị thần kinh, lác, mi), chọn mục nhãn khoa ưu tiên cao nhất **trước** mọi mục khác.
-  Không có mục mắt mới chọn mục đầu theo thứ tự thường.
+  thị thần kinh, lác, mi). Nếu hàng đợi không còn mục mắt thì **DỪNG** — không viết bài chuyên khoa khác.
 - Nếu có mục backfill-ảnh: chỉ làm sau khi đã xử lý mục nhãn khoa (nếu có).
 - Mỗi lượt **tối đa 1 bài** — không nhồi thêm vì "còn thời gian".
 
