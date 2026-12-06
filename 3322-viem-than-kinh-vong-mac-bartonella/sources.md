@@ -1,0 +1,27 @@
+# Nguồn — 3322 Viêm thần kinh võng mạc do *Bartonella henselae* (cat-scratch neuroretinitis)
+
+Truy vấn Europe PMC + PubMed, rà soát **2026-12-06**. Chỉ dùng bài open access để lấy **số liệu**; ảnh chỉ lấy từ bài **CC BY 4.0** cho phép tái bản và tạo ảnh phái sinh (xem `images/CREDITS.md`).
+
+## Nguồn chính (số liệu cốt lõi)
+
+| # | Bài | PMCID / DOI | Giấy phép | Dùng cho |
+|---|---|---|---|---|
+| 1 | *Clinical and imaging characteristics of neuroretinitis secondary to cat scratch disease from tertiary centers in Malaysia: a retrospective study.* J Ophthalmic Inflamm Infect 2025;15:96 | **PMC12748332** / 10.1186/s12348-025-00539-w | CC BY 4.0 | **33 mắt/28 bệnh nhân** có huyết thanh chứng minh; tuổi **34,3 ± 12,47**, nam **71,4%**; tiếp xúc mèo **78,6%**, bị cào **39,3%**, sốt **64,3%**; một bên **82,1%**; thời gian triệu chứng trung vị **7,0 ngày (4–14)**; thị lực **0,8 → 0,2 logMAR** (p < 0,001); ngưỡng IFA **IgM > 1:24 / IgG > 1:128**, đặc hiệu ~**95%**, **67,9% dương cả hai**; **sao hoàng điểm vắng 24,2%** lúc đầu; **CST 303 → 262 µm**; **SRF quanh đĩa 81,3%**, **SRF dưới hoàng điểm 71,9%**, **dịch trong võng mạc 37,5%**, **đường viền hõm bất thường 68,8%**; **đốm sáng dịch kính 50,0%**; **tổn thương mạch máu đĩa 27,3%**; **thâm nhiễm võng mạc 51,5%** (66,7% nếu < 1 tuần); **FFA rỉ đĩa 10/15 (66,7%)**; điều trị kháng sinh **60,7%**, thêm corticoid **39,3%**, **doxycycline 100 mg × 2/ngày ≥ 6 tuần** ở **64,3%**; dịch tễ CSD chiếm **~90%** viêm thần kinh võng mạc trong một số loạt (dẫn y văn); IgM dương **50%** ở 3 tháng, IgG **25%** ở 1 năm |
+| 2 | *Cat-Scratch Disease Presenting as Isolated Neuroretinitis (Bartonella henselae): A Case Report.* Cureus 2025;17(10):e95383 | **PMC12642306** / 10.7759/cureus.95383 | CC BY 4.0 | Ca nguyên văn **không sốt/hạch**: mờ mắt trái 1 tuần, thị lực **0,1**, **RAPD dương**; **phù đĩa + sao hoàng điểm**; ESR **28 mm/h**, CRP **14,2 mg/L**; **MRI T2 tăng tín hiệu đoạn trước dây thị**; **FFA rỉ đĩa, không rỉ hoàng điểm**; **OCT: đốm sáng dịch kính + dày lớp thần kinh cảm thụ**; sau **2 tuần** phù đĩa giảm rõ; dùng cho 4 hình minh họa và quiz |
+| 3 | *Visual outcomes and etiologic distribution of neuroretinitis: a 12-year retrospective study from a tertiary eye center.* BMC Ophthalmol 2026;26:735 | **PMC13741448** / 10.1186/s12886-026-05214-9 | CC BY-NC-ND | **58 đợt/34 bệnh nhân**; tuổi **38,3 ± 12,3**, nữ/nam **1,25:1**; **25 một bên, 9 hai bên**, **8 tái phát**; thị lực **0,81 ± 0,64 → 0,27 ± 0,42 logMAR**; nguyên nhân **Bartonella 9, Toxoplasma 9, Borrelia 3, Brucella 2, Behçet 1, vô căn 10**; Bartonella chiếm **39% (9/23) ca nhiễm**; tái phát **6/23 (26,1%)**; thị lực cuối theo điều trị: **kháng sinh đơn thuần 0,45 → 0,02**, **kháng sinh + corticoid uống 0,58 → 0,06**, **corticoid xung + kháng sinh 0,62 → 0,08**, **corticoid đơn thuần 0,79 → 0,44**; nhóm Bartonella **70% ≥ 20/40** |
+| 4 | *Recovery course of photoreceptor damage in a patient with cat scratch disease neuroretinitis: 2.5-year observation using adaptive optics retinal imaging.* Am J Ophthalmol Case Rep 2026;44:102665 | **PMC13625793** / 10.1016/j.ajoc.2026.102665 | CC BY-NC-ND | Ca nữ **29 tuổi**, thị lực **0,8** (0,10 logMAR) mắt phải; IgG **1:256**, IgM **1:80**; phù đĩa + sao không hoàn chỉnh + SRF; điều trị clarithromycin + prednisolone **30 mg** giảm liều, hết hình ảnh trong **9 tháng**; **adaptive optics 2,5 năm**: mật độ cone **14.625/mm² (84,7%)** thái dương và **12.237/mm² (66,5%)** mũi so với mắt lành; **rối loạn interdigitation zone** dai dẳng; **vi phẫu trường bình thường** ở 2 năm — dùng cho mục 5 và mục 7 (chỉ dẫn link, không lấy ảnh) |
+
+## Nguồn tham khảo thêm (chỉ bối cảnh, không lấy số)
+
+- **DOI 10.1111/aos.13684** — *Cat-scratch disease: ocular manifestations and treatment outcome* (Acta Ophthalmol 2018;96:e524–e532): loạt **107 mắt/86 bệnh nhân**, phối hợp kháng sinh + corticoid cải thiện thị lực cuối ở nhóm giảm thị lực trung bình–nặng so với kháng sinh đơn thuần. Không có toàn văn OA trong Europe PMC tại thời điểm rà soát → **chỉ trích số liệu từ phần thảo luận của PMC12748332**, không tải ảnh.
+- **DOI 10.1016/j.joco.2019.03.005** — *Update on Bartonella neuroretinitis* (J Curr Ophthalmol 2019;31:254–261): tổng quan cơ chế, chẩn đoán, điều trị; dùng làm bối cảnh cho mục 7 (khác biệt ngưỡng huyết thanh).
+- **PMC13741448** cũng cung cấp bảng so sánh điều trị (kháng sinh đơn thuần vs phối hợp vs corticoid đơn thuần) — xem mục 1.3.
+
+## Ghi chú trung thực nguồn
+
+- **Không ghi tên tác giả trong bài**: attribution dùng **tạp chí + năm + PMCID** (đối chiếu Europe PMC ngày 2026-12-06). Tên tác giả đầy đủ chỉ ghi trong `images/CREDITS.md` sau khi đối chiếu `authorString` của từng PMCID.
+- **Số "CSD ~90%"** là con số **dẫn từ y văn cũ** trong PMC12748332, **không phải tỷ lệ đo được** trong loạt đó; loạt Thổ Nhĩ Kỳ 2026 chỉ thấy **39%** ca nhiễm là Bartonella — bài trình bày **cả hai**, không chọn một.
+- **Ngưỡng huyết thanh khác nhau giữa các trung tâm** (IgM > 1:24 / IgG > 1:128 tại Malaysia; các lab khác dùng ngưỡng khác) — đã ghi rõ trong mục 4 và mục 7.
+- **PMC13741448 là nghiên cứu hồi cứu, không hiệu chỉnh** yếu tố nền khi so sánh điều trị; các số 0,02 / 0,06 / 0,08 / 0,44 logMAR là **mô tả**, không phải hiệu quả điều trị đã chứng minh.
+- **Ca adaptive optics** (PMC13625793) là **một ca**, không suy rộng tỷ lệ; ảnh **không tải** vì giấy phép **CC BY-NC-ND** không cho tạo ảnh phái sinh.
+- Mọi số "chưa rõ" trong bài đều ghi rõ là chưa có dữ liệu, không suy diễn.

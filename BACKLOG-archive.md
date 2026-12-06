@@ -3055,3 +3055,6 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-11-26: append gap **6217** (Ochoa/urofacial) sau khi check_duplicates; flip #2094 → xong.
 ## 2026-12-06 — 3160 OHS ở trẻ
 - Viết **3160**: **3,9%** (102 trẻ béo phì), **17/41 (41,5%)** (41 trẻ SDB), **4/41 không OSA**, **25% vẫn tăng CO₂ dù PAP**; mạch gian thùy **> 16 mm**, **MPA/AA > 1,25**, **RV EF 40%**; 5 ảnh CC BY. Flip #2108; append #3322 Bartonella; verify 8/8; push OK.
+## 2026-12-06 — 3322 Bartonella neuroretinitis
+- Viết **3322**: **33 mắt/28 BN**, sao vắng **24,2%** lúc đầu, SRF quanh đĩa **81,3%**, CST **303 → 262 µm**, đốm sáng dịch kính **50,0%**, mạch máu đĩa **27,3%**, **0,8 → 0,2 logMAR**, **70% ≥ 20/40**, doxycycline **100 mg × 2/ngày ≥ 6 tuần**; 5 ảnh + 1 composite CC BY 4.0.
+- Flip #2413; append gap **#3323 Toxoplasma neuroretinitis** (đã check_duplicates 2026-12-06); verify 8/8; push OK.

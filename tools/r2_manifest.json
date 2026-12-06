@@ -36380,7 +36380,47 @@
    "sha256": "a8af3ee552eeaf9f24704ca1aad859a8eebf182e1e79591f1f9a449df4c2e6d6",
    "size": 1613997,
    "etag": "20f1cb862d61fc149b316025d9ea974e"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_Fundus-OCT-FFA_J-Ophth-Inflamm-Infect-PMC12748332-F1.jpg": {
+   "sha256": "3a650cdf8f76f38cbe25631cdac37b82d8bfa86f02b57686eeb7cacaa219f330",
+   "size": 93205,
+   "etag": "0769e51b8f0bba0d2316802d8652b549"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_FFA_Cureus-PMC12642306-F3.jpg": {
+   "sha256": "a0b4a0665034f1428eaad6beecc7453b67ffb80bbb0b203a0d07a7fd18d85c41",
+   "size": 66667,
+   "etag": "8fda32d232261993092c919ff32fbba9"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_Som-Fundus-OCT_J-Ophth-Inflamm-Infect-PMC12748332-F2.jpg": {
+   "sha256": "41cdd6d4ca3ac7fdd77196b245dcd11eba8b172eaf3ff64f4c302a5da6ddf742",
+   "size": 98135,
+   "etag": "f70293098afe1fc8ce68b0a01d0257c0"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_Fundus_Cureus-PMC12642306-F1.jpg": {
+   "sha256": "9cc8813936e84fa0969b3514aca44119a807ff7e77ad2aebea762b580632c391",
+   "size": 54880,
+   "etag": "7e36c216de62c8966e67d91020673321"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_OCT_Cureus-PMC12642306-F4.jpg": {
+   "sha256": "0d716b916e0bd091bffe4adb2705e6216cb64b78349b1ff4e7a5b9f551d78180",
+   "size": 104229,
+   "etag": "6e0a1f540958208ddb3d8dccf2304dc4"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_Fundus-truoc-sau_Cureus-PMC12642306-F5.jpg": {
+   "sha256": "bed051a1d923496f9c663deca145571dbb4e51bb5443b8d98a6e5fee879a0793",
+   "size": 65279,
+   "etag": "3a04f173436af4db8b2c1b0aa98df065"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/3322_bartonella-neuroretinitis_MRI-T2_Cureus-PMC12642306-F2.jpg": {
+   "sha256": "6e4d42a5c36fa13ecb67fb9b6fcae5631711d82d4b00edc71c4f3bc84554a00e",
+   "size": 62037,
+   "etag": "5073ebe5824026f958d61e1dce5f2332"
+  },
+  "3322-viem-than-kinh-vong-mac-bartonella/images/composite_bartonella_disc-oct-ffa.jpg": {
+   "sha256": "cca2479a86c8cfcf36620d609a2ffbbc7327a784c8aced954cbc124ce0f315ce",
+   "size": 267133,
+   "etag": "eb9ee500c34de6e301e45282697ac397"
   }
  },
- "generated_at": "2026-12-06T07:58:12Z"
+ "generated_at": "2026-12-06T08:50:41Z"
 }
