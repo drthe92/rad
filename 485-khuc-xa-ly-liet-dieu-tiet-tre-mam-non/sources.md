@@ -1,4 +1,4 @@
-# Nguồn — 485 Đo khúc xạ dưới lý liệt điều tiết ở trẻ mầm non
+# Nguồn — 485 Đo khúc xạ dưới liệt điều tiết ở trẻ mầm non
 
 ## Nguồn chính (đã đọc full text)
 
@@ -24,7 +24,7 @@
 
 6. **Holmes JM et al.** *A Randomized Clinical Trial of Immediate versus Delayed Glasses for Moderate Hyperopia in Children 3 to 5 Years of Age.* American Journal of Ophthalmology 2019. PMCID **PMC6889016**; DOI 10.1016/j.ajo.2019.06.021. Bản thảo NIH (dùng số liệu, không dùng ảnh).
    - https://pmc.ncbi.nlm.nih.gov/articles/PMC6889016/
-   - Dùng cho: +3,00 đến +6,00 D, thất bại **12% vs 9%** (P = 0,72); quy tắc khi kê: **không giảm quá +1,00 D SE**, chỉnh đủ dị khúc xạ, loạn thị trong **0,50 D**; lác điều tiết → chỉnh đủ.
+   - Dùng cho: +3,00 đến +6,00 D, thất bại **12% vs 9%** (P = 0,72); quy tắc khi kê: **không giảm quá +1,00 D SE**, chỉnh đủ lệch khúc xạ, loạn thị trong **0,50 D**; lác điều tiết → chỉnh đủ.
 
 7. **Yagasaki T et al.** *Stereopsis outcome in refractive accommodative esotropia successfully aligned by full hypermetropic correction.* Japanese Journal of Ophthalmology 2025. PMCID **PMC12125039**; DOI 10.1007/s10384-025-01181-8. Giấy phép **CC BY 4.0**.
    - https://pmc.ncbi.nlm.nih.gov/articles/PMC12125039/
@@ -40,7 +40,7 @@
 
 10. **Bin Hashim et al.** *Paediatric refraction practices: access to cycloplegia, barriers, and disparities among eye care professionals.* BMC Pediatrics 2026. PMCID **PMC13471644**; DOI 10.1186/s12887-026-07069-x. Giấy phép **CC BY 4.0**.
     - https://pmc.ncbi.nlm.nih.gov/articles/PMC13471644/
-    - Dùng cho: thực hành lý liệt giảm sau 5–9 tuổi (Fig. 1).
+    - Dùng cho: thực hành liệt điều tiết giảm sau 5–9 tuổi (Fig. 1).
 
 11. **Mohan K et al.** *Optimal dosage of cyclopentolate 1% for cycloplegic refraction in hypermetropes with brown irides.* Indian Journal of Ophthalmology 2011. PMCID **PMC3214430**; DOI 10.4103/0301-4738.86329. Giấy phép **CC BY-NC-SA 3.0**.
     - https://pmc.ncbi.nlm.nih.gov/articles/PMC3214430/
