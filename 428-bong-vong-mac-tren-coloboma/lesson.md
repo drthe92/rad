@@ -173,6 +173,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu đoàn hệ tiến cứu ghi nhận tổn thương ICM, can thiệp và kết cục; thống nhất định nghĩa "dịch dưới ICM" trên OCT.
    - **Nguồn:** PMC12456910 (2025); PMC11727969 (2024); PMC7904408 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đa phương thức của bong võng mạc khu trú ở bờ coloboma: B-scan cho thấy gì quanh đĩa thị, và vì sao OCT là yếu tố quyết định thay vì B-scan? (Ảnh: `images/428_coloboma-RD_Fundus-TJO-PMC12456910-f1.jpg`)
+   - **Đáp án:** B-scan có hố đào/củng mạc lồi (excavated staphyloma) quanh đĩa thị và một màng mảnh trong hố. Màng trung gian (ICM) cũng mỏng, hồi âm nên giả làm bong võng mạc trên B-scan; OCT phân giải µm mới thấy tách schisis ở bờ, ICM liên tục, dịch dưới ICM và dính dịch kính.
+2. **[Cơ chế]** Vì sao laser phải đặt trên võng mạc lành NGOÀI bờ khuyết mà không đặt trong lòng khuyết?
+   - **Đáp án:** Trong khuyết không có RPE, màng Bruch, hắc mạc và tế bào Müller → không thể tạo sẹo dính hắc–võng mạc. Đốt trong khuyết chỉ làm tổn thương ICM mỏng; muốn bịt phải đốt trên võng mạc lành quanh bờ.
+3. **[Thực hành]** Sau PPV + laser, OCT còn khoang dịch dưới ICM nhưng võng mạc ngoài đã dính. Có mổ lại không?
+   - **Đáp án:** Không. Đây là dịch khu trú trong khuyết, không đồng nghĩa tái bong; theo dõi bằng OCT. Đốt thêm vào ICM vô ích và nguy hiểm.
+4. **[Thực hành]** Trước mổ coloboma, vì sao bắt buộc soi 360° có ấn sclera chứ không chỉ tập trung vào khuyết?
+   - **Đáp án:** 33,3% mắt có rách ngoài khuyết và 60% ca tái bong có rách chính ở vùng võng mạc lành. Bỏ sót rách ngoại vi là nguyên nhân thất bại/tái bong; đồng thời phải loại CNV (13,7%) và bong hắc mạc kèm theo (8,1%).
+
 ## Bài liên quan chéo
 
 - [415 – Phổ nhãn cầu nhỏ – coloboma (MAC)](../415-phe-nhan-cau-nho-coloboma/lesson.md) (giải phẫu, MRI hốc mắt, phân loại)

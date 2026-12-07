@@ -130,6 +130,17 @@ flowchart TD
 - Nguồn ảnh: Lowe et al., Pract Neurol 2026 Fig. 5 (PMC13479234), CC BY-NC 4.0 (dùng nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên nào phải MRI + chọc dịch, bên nào chỉ cần theo dõi, và vì sao thứ tự MRI trước LP là bắt buộc? (Ảnh: `images/composite_papilledema-vs-drusen.jpg`)
+   - **Đáp án:** Trái là papilledema — RNFL dày lan tỏa, không có lõi canxi → MRI/MRV loại u và huyết khối xoang rồi mới LP. Phải là drusen — lõi tối + viền sáng, không phù lan tỏa → EDI-OCT và theo dõi. Chọc dịch trước MRI khi có tắc nghẽn có thể gây tụt kẹt.
+2. **[Hình ảnh]** OCT đĩa thị: RNFL 413–550 µm kèm dịch trong võng mạc lan từ đĩa và dịch dưới hoàng điểm. Mức độ nào và xử trí ra sao? (Ảnh: `images/433_papilledema-nang_OCT_PMC13479234-Fig4-CCBYNC40.jpg`)
+   - **Đáp án:** Papilledema đe dọa thị lực (sight-threatening) — đủ bộ ba dấu nặng. Phải cấp cứu tăng áp lực nội sọ (thuốc tối đa ± phẫu thuật), không hẹn tái khám thường; GCL còn nguyên nghĩa là can thiệp kịp vẫn cứu được thị lực.
+3. **[Cơ chế]** Vì sao tăng áp lực nội sọ gây phù đĩa, và vì sao drusen lại "bắt chước" phù?
+   - **Đáp án:** Áp lực dịch não tủy truyền theo bao sợi thị vào nhãn cầu → ứ trệ vận chuyển sợi trục (axoplasmic stasis) → sợi thần kinh phù. Drusen là canxi đội đĩa nhô lên và che lõm nhưng không rò rỉ, không sung huyết thật, mạch máu vẫn nét.
+4. **[Thực hành]** Thiếu niên soi tình cờ đĩa nhô, thị lực 10/10. OCT có PHOMS sáng đều và drusen lõi tối–viền sáng. Có chọc dịch không, và cạm bẫy nào dễ bỏ sót?
+   - **Đáp án:** Không chọc dịch — giả phù do drusen + PHOMS, đủ tiêu chuẩn ODDS, không triệu chứng tăng áp lực nội sọ. Theo dõi EDI-OCT + tự phát sáng + thị trường. Cạm bẫy: ~50% drusen chôn sâu, soi đáy mắt "sạch" không loại được drusen.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác](../430-duong-thi-giac/lesson.md) (viêm vs NAION vs phù)

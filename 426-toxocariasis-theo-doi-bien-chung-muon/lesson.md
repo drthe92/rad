@@ -159,6 +159,17 @@ flowchart TD
 - **Nguồn ảnh:** Hashida N et al., Case Rep Ophthalmol 2014 (PMC3934803), **CC BY-NC**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đối chiếu hai biến chứng muộn của u hạt toxocariasis: bên nào là co kéo và bên nào là bong xuất tiết, mỗi bên đi theo hướng xử trí nào? (Ảnh: `images/composite_cokep-vs-xuat-tiet.jpg`)
+   - **Đáp án:** Trái là dải co kéo từ u hạt tới đĩa thị kèm nếp gấp võng mạc → bong co kéo, cần PPV bóc màng/giải phóng co kéo. Phải là bong xuất tiết (dịch lan, không rách, không dải co kéo) → kháng viêm trước (implant dexamethasone), không mổ dịch kính ngay vì dễ bong lại.
+2. **[Cơ chế]** Vì sao CNV trong toxocariasis phải điều trị bằng anti-VEGF chứ không phải "tăng corticoid"?
+   - **Đáp án:** Viêm mạn phá RPE–màng Bruch, thiếu oxy và cytokin viêm làm tăng VEGF → mạch hắc mạc mọc dưới võng mạc. Anti-VEGF đánh đúng cơ chế; corticoid chỉ giảm viêm, không ức chế mạch mới, và CNV hoạt động sẽ tái phát dịch sau mỗi lần hết thuốc.
+3. **[Thực hành]** Bé đã điều trị toxocariasis, mắt "yên lặng" 6 tháng, thị lực tốt. Có thể cho ra hẹn 1 năm không?
+   - **Đáp án:** Không. U hạt xơ vẫn co kéo khi không viêm, TRD có thể xuất hiện nhiều năm sau; lịch tối thiểu 1–3–6–12 tháng rồi 6–12 tháng, mỗi lần soi tới chu biên + OCT. Đồng thời khám cả mắt thứ hai: 10/10 ca hai mắt khởi phát không đồng thì, mắt đến sau có TRD 60%.
+4. **[Hình ảnh]** Ảnh đáy mắt/OCT của bệnh nhân đã ngưng thuốc 4 tháng: tổn thương trắng nhô từ bề mặt võng mạc vào dịch kính. Đây là sẹo cũ hay tái phát, và cần loại trừ gì trước khi tăng corticoid? (Ảnh: `images/426_toxocariasis_tai-phat-sau-dieu-tri_Fundus-OCT_PMC3934803.jpg`)
+   - **Đáp án:** Tái phát u hạt hoạt động — sẹo xơ không nhô và không kèm viêm dịch kính. Trước khi tăng corticoid phải loại trừ CNV (FA/OCT-A) và nhiễm trùng khác; nếu do giun còn sống thì dùng albendazole + corticoid, không corticoid đơn thuần.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [466 – Toxocariasis nội nhãn: chẩn đoán, 3 thể và điều trị ban đầu](../466-toxocariasis-noi-nhan/lesson.md)

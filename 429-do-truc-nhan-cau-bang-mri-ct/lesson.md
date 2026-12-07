@@ -177,6 +177,17 @@ flowchart TD
 - Nguồn: sơ đồ tự vẽ, CC0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: đường đo trên MRI T2 (trái) có chứng minh đi qua hoàng điểm không, và giới hạn đồng thuận trên Bland–Altman (phải) nghĩa là gì cho việc đặt IOL? (Ảnh: `images/composite_429_cua-so-do-va-dong-thuan.jpg`)
+   - **Đáp án:** Không — thước đặt giữa nhãn cầu trên lát 4 mm, không reformat qua hoàng điểm. Lệch trung bình tốt nhất −0,1 mm nhưng giới hạn đồng thuận trải 0,9 đến −2,6 mm, tức một cá nhân có thể lệch tới ~2,6 mm (~7 D); chỉ dùng số khi hai lần đo lệch ≤ 0,2 mm và khớp AL cũ/mắt bên ±0,5 mm.
+2. **[Cơ chế]** Vì sao MRI/CT không bị lỗi +0,80 mm (dầu) hay −25,1% (khí) như sinh trắc quang và A-scan?
+   - **Đáp án:** MRI/CT đo độ dài hình học (mm), không chia cho chiết suất nhóm 1,336 và không nhân vận tốc 1532 m/s, nên dầu (n = 1,403; 987 m/s) hay khí (n ≈ 1,000) không tạo sai số hệ thống. Sai số chỉ đổi chỗ: bờ đo, trục đo và độ phân giải voxel 0,7–1 mm.
+3. **[Hình ảnh]** CT sọ không cản quang ở bệnh nhân bơm dầu silicone: vì sao nhãn cầu tăng đậm độ, và có nên đo AL trên chính lát này để tính công suất IOL? (Ảnh: `images/429_do-truc-nhan-cau_CT_BMC2025-Fig1.jpg`)
+   - **Đáp án:** Dầu silicone 106–139 HU (máu 50–90 HU) nên nhãn cầu và dây thị giác tăng đậm độ; khối trong não thất là dầu di chuyển, không phải xuất huyết. Không nên: ở 12 mắt bơm dầu, CT chỉ đạt ±1 D ở 50%, ±2 D ở 75%, và cả 3 mắt sai > 2 D đều có AL ≥ 27 mm.
+4. **[Thực hành]** Mắt bơm dầu, sinh trắc quang không ra số, bắt buộc phải có AL để mổ. Nêu thứ tự ba lựa chọn tốt hơn CT.
+   - **Đáp án:** (1) Lục AL cũ trước khi bơm dầu (AL bền, ICC 0,97 sau 2 năm); (2) B-scan ngâm phân đoạn với vận tốc riêng cho dầu; (3) mổ hai thì — lấy dầu rồi đo lại. Nếu vẫn phải mổ một thì, nhắm dư +0,25 đến +0,50 D và tư vấn trước khả năng đổi IOL.
+
 ## Bài liên quan chéo
 - [451 – Biểu hiện mắt của bệnh hệ thống](../451-he-thong-mat/lesson.md) (tổng quan hệ Mắt)
 - [1477 – Sinh trắc và công suất IOL ở mắt bơm dầu silicone](../1477-sinh-trac-iol-mat-bom-dau-silicone/lesson.md) (đọc dài +0,80 mm; công thức chiết suất)

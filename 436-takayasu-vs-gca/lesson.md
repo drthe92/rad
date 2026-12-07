@@ -195,6 +195,17 @@ flowchart TD
 - Nguồn ảnh: Heidari A et al., Case Rep Med 2026 (PMC13575784) Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép siêu âm B-mode: bên nào là Takayasu, bên nào là GCA, và vì sao kiểu hồi âm thành mạch khác nhau? (Ảnh: `images/composite_macaroni-vs-halo.jpg`)
+   - **Đáp án:** Trái là Takayasu — thành dày đều, tăng âm vừa ("macaroni sign"), IMT 1,3–1,5 mm (bình thường ≤ 0,9 mm) do xơ hóa mạn. Phải là GCA — thành giảm hồi âm dày đồng tâm ("halo sign") do phù cấp; halo mất độ nhạy sau ~4 ngày corticoid nên phải siêu âm sớm.
+2. **[Thực hành]** Nữ 72 tuổi đau đầu thái dương mới + đau hàm, bờ động mạch thái dương đau. Làm gì NGAY trước khi có sinh thiết?
+   - **Đáp án:** Lấy ESR/CRP và bắt đầu corticoid liều cao NGAY (methylprednisolone TM nếu đã mất thị lực), không chờ sinh thiết vì nguy cơ mù mắt đối diện. Siêu âm mạch thái dương + nách làm sớm; sinh thiết sau đó nếu còn cần, trì hoãn 2 tuần không giảm độ nhạy.
+3. **[Cơ chế]** Vì sao ¹⁸F-FDG PET/CT theo dõi được đáp ứng điều trị nhưng không phát hiện được hẹp xơ cố định?
+   - **Đáp án:** FDG phản ánh tế bào viêm tăng chuyển hóa glucose (GLUT-1) nên giảm khi kiểm soát viêm. Tổn thương xơ/hẹp cố định có thể âm FDG dù bệnh vẫn tiến triển → vẫn phải CTA/MRA đánh giá lòng mạch.
+4. **[Hình ảnh]** Bệnh nhân 30 tuổi tăng huyết áp kháng trị, CTA bụng có dày thành ĐMC bụng dưới thận ~4 mm và hẹp nặng nhánh thận. Chẩn đoán và vì sao kháng trị? (Ảnh: `images/436_cta-aortitis_CT_PMC13380848-Fig2-CCBY.jpg`)
+   - **Đáp án:** Takayasu thể IV (Numano IV) — ĐMC bụng ± động mạch thận; hẹp động mạch thận hai bên (75% một bên, 30% bên kia) gây tăng huyết áp do thiếu máu thận. Ở người trẻ, aortitis + hẹp nhánh rất gợi ý TAK; can thiệp mạch chỉ khi viêm đã kiểm soát.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [435 – GCA & AAION vs NAION](../435-gca-va-naion-aion/lesson.md) (biến chứng mắt của GCA; halo sign, TAB)

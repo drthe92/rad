@@ -142,6 +142,17 @@ flowchart TD
 - Nguồn ảnh: PMC11942728 Fig. 2–3 + PMC12460111 Fig. 5, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đa phương thức LHON tại 2 tuần, 4 tháng, 1 năm: lớp nào mất SỚM khi RNFL còn phù, và nghịch lý này giải thích thế nào? (Ảnh: `images/434_lhon_Fundus-OCT_PMC11942728-Fig2-CCBY.jpg`)
+   - **Đáp án:** GCL hoàng điểm mất rõ ngay ở 2 tuần trong khi RNFL còn phù; sau 120 ngày RNFL mới mỏng nặng. Vì GCL là thân tế bào, chết trước do thiếu ATP ty thể, sợi trục mất theo kiểu Waller về sau — nên đĩa "giả phù" mà thị lực đã mất.
+2. **[Hình ảnh]** RNFL bánh xe ở ngộ độc ethambutol: ô nào mỏng chọn lọc, và ba chẩn đoán phân biệt của mẫu hình này? (Ảnh: `images/434_ethambutol-mong-thai-duong_OCT_PMC12460111-Fig5-CCBY.jpg`)
+   - **Đáp án:** Ô thái dương (T) 44/41 µm tụt chọn lọc so với mũi 67/68 µm và trên/dưới ~117–126 µm — teo bó nhúi thái dương. Phân biệt LHON (thêm GCL + mtDNA), DOA/OPA1 (gia đình trội, khởi phát nhỏ) và teo sau phù đĩa (tiền sử phù/IIH).
+3. **[Thực hành]** Bệnh nhân lao dùng ethambutol 3 tháng, thị lực giảm hai bên, đĩa sung huyết, thị trường mất trung tâm. Xử trí ngay?
+   - **Đáp án:** Ngưng ethambutol ngay và thay phác đồ an toàn, không chờ "đủ liều trình"; xét B12/folate, theo dõi OCT RNFL/GCL. Hồi phục thường trong vài tuần đến vài tháng, nên ngưng càng sớm càng tốt.
+4. **[Thực hành]** MRI sọ–hốc mắt bình thường, không ngấm ở một ca teo thị hai bên không đau. Đã loại được LHON/độc chất chưa?
+   - **Đáp án:** Chưa. LHON hiếm khi ngấm và độc chất cũng không ngấm; MRI âm chỉ loại chèn ép/viêm. Chẩn đoán dựa vào OCT GCL/RNFL, bệnh sử thuốc–dinh dưỡng và xét nghiệm (B12/MMA, mtDNA).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác](../430-duong-thi-giac/lesson.md) (viêm thị, NAION, định khu thị trường)

@@ -283,6 +283,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu sau chấn thương với **UWF + SS-OCT theo lịch cố định**, tính **tỷ lệ phát hiện**, **thời gian tới bong**, và **chi phí–hiệu quả** so với soi đáy mắt đơn thuần.
    - **Nguồn:** PMC11834908 (2025); PMC13688648 (2026); PMC12650825 (2025); PMC12729268 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh UWF vùng mũi của mắt bong võng mạc: dải bờ lượn sóng (mũi tên vàng) có phải lỗ rách không, và lỗ thật lộ ra nhờ thao tác nào? (Ảnh: `images/427_dut-chan-vong-mac_UWF_PMC6727708-Fig1.jpg`)
+   - **Đáp án:** Không — đó là thoái hóa hắc–võng mạc kiểu bờ biển (CCRD) ~6 giờ cung, bờ lượn sóng, không nâng võng mạc, là dấu hiệu nền. Lỗ thật là dialysis trên–mũi 1 giờ cung, chỉ lộ khi soi ấn sclera vì vùng ora bị pars plana che khuất.
+2. **[Cơ chế]** Vì sao bệnh nhân dialysis thường đến muộn (triệu chứng trung bình ~6,9 tháng, 77,4% đã bong hoàng điểm) mà PVR lại thấp?
+   - **Đáp án:** Người trẻ chưa có PVD nên không có nhá đèn/ruồi bay báo trước, dịch tích tụ chậm. Bờ sau dialysis dính chặt vitreous base tạo hàng rào với tế bào RPE → PVR chỉ ~5,6%, tiên lượng tốt hơn bong võng mạc thường.
+3. **[Thực hành]** Nam 25 tuổi, dialysis 2 giờ cung + bong võng mạc, mắt còn thể thủy tinh, PVR-A. Lựa chọn đầu tay và điều gì KHÔNG nên làm theo thói quen?
+   - **Đáp án:** Đai củng mạc (tire/encircling ± cryo/laser), dính 84,9% sau một mổ. Không dẫn lưu dịch dưới võng mạc thường quy (87,5% không cần; 8,3% ca có dẫn lưu bị xuất huyết dưới võng mạc). PPV dành cho giant > 3 giờ cung, PVR-B/C, đục môi trường hoặc mắt pseudophakic.
+4. **[Hình ảnh]** Ảnh mắt trái 10 năm sau đai củng mạc: gờ nổi hình cung là gì, võng mạc có tái bong không, và vì sao vẫn phải khám định kỳ? (Ảnh: `images/427_dut-chan-vong-mac_Dai-cung-mac_PMC13688648-Fig4.jpg`)
+   - **Đáp án:** Gờ nổi là đai củng mạc tạo indentation; võng mạc dính, không màng bong/lỗ mới. Vẫn khám hằng năm vì mắt bên kia có thể có dialysis (5/53 ca) và mắt đã mổ còn nguy cơ lỗ mới/PVR.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

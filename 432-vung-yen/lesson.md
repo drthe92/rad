@@ -126,6 +126,17 @@ flowchart TD
 - **Nguồn ảnh:** Tay EZY et al., Cureus 2026 (PMC13600235) — CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** T1W sau tiêm: khối vùng yên đo bao nhiêu, bao cấu trúc nào, và giao thoa bị gì? (Ảnh: `images/432_u-tuyen-yen_MRI_PMC13600235.jpg`)
+   - **Đáp án:** Macroadenoma ~2,8 × 2,0 × 1,8 cm, lan xoang hang phải, bao động mạch cảnh trong hai bên, nâng/nén giao thoa → bán manh thái dương và liệt dây III. Bước tiếp: tìm dấu đột quỵ (mức dịch FLAIR, blooming SWI) và lấy cortisol trước mổ.
+2. **[Cơ chế]** Vì sao "blooming" trên SWI/T2* lại là dấu hiệu khóa của đột quỵ tuyến yên?
+   - **Đáp án:** Deoxyhemoglobin/hemosiderin gây bất đồng cảm ứng từ (susceptibility) làm mất tín hiệu lan rộng, mạnh hơn kích thước thật của máu. Kèm mức dịch–dịch trên FLAIR (huyết thanh nổi trên huyết khối lắng) là hai dấu chốt chảy máu trong u.
+3. **[Thực hành]** Bệnh nhân khối vùng yên đau đầu dữ đột ngột, liệt dây III kèm ĐỒNG TỬ GIÃN. Việc đầu tiên là gì?
+   - **Đáp án:** Nghĩ phình động mạch thông sau trước tiên — CTA/MRA cấp cứu song song MRI, vì quy tắc đồng tử: giãn = nguy hiểm mạch máu. Đồng thời lấy cortisol và chuẩn bị xử trí đột quỵ tuyến yên nếu loại được phình.
+4. **[Thực hành]** Nghi đột quỵ tuyến yên có suy thượng thận cấp, MRI chưa xong. Có chờ ảnh rồi mới điều trị không?
+   - **Đáp án:** Không — cortisol tĩnh mạch NGAY vì suy thượng thận cấp đe dọa tính mạng; mổ nội soi qua xoang bướm giải áp cấp cứu khi giảm thị nặng/liệt vận nhãn/rối loạn tri giác. Không trì hoãn vì chờ chẩn đoán hình ảnh.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác](../430-duong-thi-giac/lesson.md) (giao thoa)

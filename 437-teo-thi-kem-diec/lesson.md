@@ -179,6 +179,17 @@ flowchart TD
 - Nguồn ảnh: Roberts JP et al. (PMC13224583) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép "teo thị + điếc": bên nào là OPA1/DOA+ và bên nào là WFS1 trội, dấu nào trên OCT đặc trưng cho WFS1? (Ảnh: `images/composite_OPA1-vs-WFS1.jpg`)
+   - **Đáp án:** Trái là OPA1 — đĩa thị nhợt thái dương hai bên, ERG/VEP giảm biên độ. Phải là WFS1 trội — OPL lamination: dải lớp rối ngoài phân lớp rõ, gặp 6/8 ca, đặc trưng hơn "RNFL mỏng" chung chung.
+2. **[Thực hành]** Trẻ có teo thị hai bên + điếc. Ba câu hỏi nào định hướng gen, và vì sao thứ tự xuất hiện lại quan trọng?
+   - **Đáp án:** (1) Điếc hay teo thị trước? — điếc sớm (mẫu giáo) gợi WFS1 trội, teo thị trước rồi điếc muộn gợi OPA1. (2) Có ĐTĐ/đái tháo nhạt/tiết niệu? → WFS1. (3) ERG giảm + RNFL thái dương mỏng (OPA1) hay OPL lamination (WFS1). WFS1 trội: điếc trung vị 2 tuổi, teo thị 10 tuổi.
+3. **[Thực hành]** Trẻ "điếc tiếp âm": ABR mất sóng nhưng còn cochlear microphonic, máy trợ thính ít hiệu quả. Cờ đỏ và bước tiếp theo?
+   - **Đáp án:** ANSD (tổn thương dây/bó sợi, không phải ốc tai) là cờ đỏ hướng OPA1/WFS1 → khám mắt + OCT RNFL/GCL, NGS panel teo thị + điếc, tư vấn di truyền. Cấy ốc tai cho kết quả tốt (kể cả p.A684V), dù máy trợ thính kém hiệu quả.
+4. **[Thực hành]** Trẻ được chẩn đoán "đái tháo đường typ 1" nhưng không tự miễn, kèm teo thị và điếc. Nghĩ bệnh gì và phải tầm soát gì?
+   - **Đáp án:** Wolfram syndrome 1 thể lặn (DIDMOAD, WFS1) — ĐTĐ + đái tháo nhạt + teo thị + điếc, bất thường tiết niệu. Tầm soát osmolality niệu/huyết + test nhịn nước, siêu âm thận–tiết niệu, tuyến giáp/sinh dục; tiên lượng nặng, tử vong trung vị 30–40 tuổi.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác & viêm TK thị vs NAION](../430-duong-thi-giac/lesson.md)

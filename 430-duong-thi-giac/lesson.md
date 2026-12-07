@@ -155,6 +155,17 @@ flowchart TD
 - Chốt: **đau/không đau** + **chiều dài ngấm** + **kháng thể** là ba trục phân loại.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép MRI ổ mắt T1+Gd: bên nào là bệnh mạch máu và bên nào là viêm miễn dịch, dấu hiệu nào buộc dùng steroid NGAY? (Ảnh: `images/composite_thieu-mau-vs-viem.jpg`)
+   - **Đáp án:** Trái là thiếu máu (AION/NAION): ngấm mỡ quanh dây, mỡ sau nhãn cầu và động mạch mắt → nghĩ GCA, steroid liều cao NGAY; nếu chỉ ngấm đầu thần kinh thị hoặc bình thường + không đau thì là NAION, không steroid. Phải là viêm miễn dịch, phải đo chiều dài đoạn ngấm và xét AQP4/MOG.
+2. **[Hình ảnh]** OCT RNFL (hàng trên) và GCL (hàng dưới) của MS/MOG/AQP4: nhóm nào mất GCL sớm–nặng nhất, nhóm nào bảo tồn tương đối? (Ảnh: `images/430_viem-TK-thi_RNFL-MOG-AQP4_OCT_PMC12938181-Fig4-CCBY.jpg`)
+   - **Đáp án:** AQP4-ON mất GCL sớm và nặng nhất; MOG-ON bảo tồn tương đối; MS-ON trung bình. Vì AQP4 là bệnh tế bào hình sao (astrocytopathy) phá thân tế bào hạch, còn MOG/khử myelin bảo tồn sợi trục tốt hơn.
+3. **[Thực hành]** Ông 65 tuổi tăng huyết áp, tỉnh dậy mờ một mắt, không đau, đĩa phù. Có cho steroid không, và còn phải hỏi/xét gì?
+   - **Đáp án:** Không steroid — bệnh cảnh điển hình NAION. Nhưng phải hỏi đau hàm, đau đầu thái dương và làm ESR/CRP để loại GCA (nếu ngấm mỡ quanh dây → A-AION, steroid ngay). Kiểm soát yếu tố mạch máu, không hứa hồi phục.
+4. **[Cơ chế]** Vì sao KHÔNG thể dùng tốc độ tan phù đĩa để phân biệt NAION với viêm thị?
+   - **Đáp án:** Thời gian phù NAION 1,5 ± 0,6 tháng so với viêm 1,3 ± 0,7 tháng; pRNFLT lúc chẩn đoán 215,7 so với 199,1 µm — khác biệt không có ý nghĩa. Phải dựa vào đau khi đảo mắt, chiều dài đoạn ngấm trên MRI và kháng thể.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [431 – U TK thị](../431-u-than-kinh-thi/lesson.md) (chèn ép mạn)
