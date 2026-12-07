@@ -172,6 +172,15 @@ flowchart TD
 - Nguồn: Ryan et al., Acad Pathol 2026 (PMC13475203) CC BY 4.0 + Kurdiani et al., Ophthalmol Sci 2026 (PMC12719147) CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: trẻ có khối đặc ngấm thuốc trong nhãn cầu; người lớn có khối hắc mạc (A = nevus, B = melanoma). Hai trục nào quyết định chẩn đoán, và dấu nào nghiêng về mỗi bên? (Ảnh: `images/composite_412_RB-vs-melanoma.jpg`)
+   - **Đáp án:** Hai trục là **tuổi** và **vôi hóa**. Trẻ + khối đặc + vôi hóa thô → retinoblastoma; người lớn + khối nấm, **không vôi hóa**, có orange pigment và dịch dưới võng mạc → melanoma hắc mạc.
+2. **[Cơ chế]** Vì sao không dùng CT ở trẻ nghi retinoblastoma, và MRI thay thế bằng cách nào để vẫn đánh giá được vôi hóa?
+   - **Đáp án:** Khoảng 40% RB do đột biến dòng mầm *RB1*; tế bào nhạy cảm bức xạ nên tia X lặp lại làm tăng nguy cơ u thứ phát. MRI dùng **GRE/SWI** — vôi hóa làm méo từ trường cục bộ gây "blooming" (tối) — đồng thời thấy lan theo thần kinh thị, thứ CT không đánh giá tốt bằng.
+3. **[Thực hành]** Người lớn có tổn thương hắc mạc sắc tố: khi nào gọi là melanoma thay vì nevus, và sau khi chẩn đoán phải tầm soát gì?
+   - **Đáp án:** Nghi melanoma khi đủ tiêu chuẩn **TFSOM**: dày > 2 mm, dịch dưới võng mạc, triệu chứng, orange pigment, bờ tổn thương; nevus thì dẹt, không orange pigment, không dịch. Sau chẩn đoán: tầm soát **di căn gan** (PET/CT hoặc MRI gan) và xét gen **BAP1**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md) (vôi hóa siêu âm)

@@ -186,6 +186,15 @@ flowchart TD
 - Nguồn ảnh: Zhu Y et al., *BMC Ophthalmol* 2025, PMC11954234 Fig. 1, **CC BY-NC-ND 4.0** (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM ba kiểu mống mắt: "U", "Y", và mống mắt áp sát giác mạc. Xếp độ I–III, kiểu nào nhãn áp cao nhất/tiền phòng nông nhất, và vì sao độ III là cấp cứu? (Ảnh: `images/414_CFPMSG-types-UBM_PMC8581037-Fig1-CCBY.jpg`)
+   - **Đáp án:** A–C = độ I ("U", ACD 1,97 mm, IOP 26,5 mmHg), D–F = độ II ("Y", 1,34 mm, 33,8), G–I = độ III (ACD 0, 35,2). Độ III cấp cứu vì không còn tiền phòng để can thiệp, góc bị PAS hoàn toàn và nhãn áp cao nhất → tổn thương thị thần kinh nhanh, không hồi phục.
+2. **[Cơ chế]** Nghịch lý "mắt vốn nhỏ mà vẫn tăng nhãn áp": giải thích bằng trục nhãn cầu và độ dày giác mạc, và vì sao không được tin tuyệt đối con số nhãn áp đo được?
+   - **Đáp án:** Ở trẻ củng mạc–giác mạc còn đàn hồi nên nhãn áp cao làm mắt **giãn ra (buphthalmos)**: AL có thể dài hơn mắt lành 3,4 mm và HCD tăng dù bản chất mắt PFV vốn nhỏ. CCT dày (629 so với 528 µm) làm nhãn áp đo **cao giả**, nên phải dựa thêm vào lõm đĩa thị và AL/HCD tiến triển.
+3. **[Thực hành]** Trẻ CFPMSG: vì sao không đặt van Ahmed ngay từ đầu, và trình tự xử trí đúng là gì?
+   - **Đáp án:** Nguyên nhân tăng áp là **bít đồng tử**; đặt van khi chưa giải phóng màng sẽ không sửa được cơ chế, dễ tắc van và mất tiền phòng. Trình tự: thuốc hạ nhãn áp như cầu nối → **membranectomy + cắt mống mắt ngoại vi + synechiolysis + goniosynechialysis (± lấy thể thủy tinh)** → đo lại nhãn áp → van Ahmed nếu còn cao.
+
 ## Bài liên quan chéo
 - [413 – PFV/PHPV: dây xơ dịch kính + nhãn cầu nhỏ](../413-PFV-PHPV-day-xo-the-thuy-tinh/lesson.md)
 - [442 – Glaucoma: OCT & theo dõi](../442-glaucoma-OCT/lesson.md)

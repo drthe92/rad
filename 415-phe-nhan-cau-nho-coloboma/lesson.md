@@ -153,6 +153,15 @@ flowchart TD
 - Nguồn ảnh: J Ophthalmol 2024 (PMC10846927) Fig. 6, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI T2: trái là nhãn cầu nhỏ có khuyết cực sau, phải là nhãn cầu nhỏ dẹt kèm nang lớn. Dấu nào phân biệt "nhãn cầu nhỏ kèm nang" với "nang mắt bẩm sinh"? (Ảnh: `images/composite_nhan-cau-nho-vs-nang.jpg`)
+   - **Đáp án:** Nhãn cầu nhỏ kèm nang có **cổ nang thông với củng mạc/nhãn cầu** trên T2 nhiều bình diện; nang mắt bẩm sinh là nang nhiều thùy **không có mô nhãn cầu/thể thủy tinh** bên trong.
+2. **[Cơ chế]** Vì sao "mất viền hắc mạc T1 sáng" ở đáy khuyết là dấu chốt của coloboma, và vì sao dấu này hữu ích trên MRI không tiêm?
+   - **Đáp án:** Đáy coloboma là mô xơ, không có hắc mạc/mạch máu nên không có lớp trung gian T1 sáng và không ngấm thuốc; hắc mạc bình thường T1 sáng. Vì vậy chỉ cần T1 trước tiêm cũng phân biệt được với staphyloma (viền hắc mạc còn) — dấu rẻ tiền nhưng ổn định nhất.
+3. **[Thực hành]** Trẻ được chẩn đoán coloboma hắc–võng mạc. Ngoài mô tả tổn thương mắt, trên MRI và trên lâm sàng còn bắt buộc làm gì, và vì sao?
+   - **Đáp án:** Phải **đọc não** (thể chai, tuyến yên, hố sau) vì 15–30% coloboma có CHARGE và nhiều hội chứng đường giữa đi kèm — đây là phần thay đổi tiên lượng. Đồng thời tầm soát CHARGE (tim, choanae, thính lực, sinh dục), theo dõi **bong võng mạc** (2,4–47,5%) và khúc xạ/nhược thị.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md) (B-scan đo trục, phân biệt mắt nhỏ/nang)

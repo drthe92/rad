@@ -70,6 +70,15 @@ certainty: tong-hop-y-van
 - **Xuất huyết dịch kính:** aftermovement (+) + không dính — theo dõi tan, soi tìm rách võng mạc khi máu tan.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan: màng dày bong kèm xuất tiết, không có rách thấy được. Chẩn đoán và phân biệt với bong do rách và xuất huyết dịch kính? (Ảnh: `images/411_B-scan-bong-vm_CT_PMC-Kishi-CCBYNCND40.jpg`)
+   - **Đáp án:** **Bong võng mạc xuất tiết** (Coats/đái tháo đường): màng **dày + xuất tiết**. Bong do rách có màng mỏng, dính đĩa + ora, cứng ít aftermovement; xuất huyết dịch kính là chấm/mây di động mạnh, không có màng.
+2. **[Cơ chế]** Vì sao màng bong võng mạc có hình chữ V/Y dính đĩa thị, còn bong hắc mạc có hình vòm + T-sign và không đi qua đĩa?
+   - **Đáp án:** Võng mạc dính chặt ở **đĩa thị và ora serrata** nên khi bong vẫn neo hai đầu → chữ V/Y; hắc mạc dính ở **lỗ thoát vortex và phía trước**, không có dính ở đĩa nên bong thành vòm ngoại vi, màng + dịch dưới hắc mạc tạo **T-sign**.
+3. **[Thực hành]** B-scan cho bong võng mạc; làm gì để quyết định mổ cấp cứu, và điều gì tuyệt đối không làm khi nghi vỡ nhãn cầu?
+   - **Đáp án:** Phải xác định **hoàng điểm còn dính (macula-on) hay đã bong (macula-off)** — macula-on mổ trong 24–48 giờ vì bong hoàng điểm lâu gây mù không hồi phục; quét 4 góc + đo aftermovement. Khi nghi vỡ nhãn cầu: **không đè đầu dò**, khám CT trước.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md)

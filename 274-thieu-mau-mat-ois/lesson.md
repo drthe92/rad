@@ -180,6 +180,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt: gai thị lõm CDR 0,7, nhiều xuất huyết điểm (dot-blot) ở vùng giữa ngoại vi bốn góc phần tư, động mạch hẹp; nhãn áp 52 mmHg. Dấu nào nghiêng về OIS hơn CRVO, và vì sao nhãn áp lại cao? (Ảnh: `images/274_ois_anh-day-mat_PMC12126846.jpg`)
+   - **Đáp án:** Xuất huyết điểm **giữa ngoại vi** (không lan tới hậu cực, không có tĩnh mạch giãn ngoằn ngoèo như CRVO) + động mạch hẹp. Nhãn áp cao vì tân mạch mống mắt/góc bít đường thoát thủy dịch, cộng viêm tiền phòng — tức đã có glôcôm tân mạch.
+2. **[Hình ảnh]** Trên FFA, dấu nào đặc hiệu nhất cho OIS và ngưỡng thời gian nào dùng để chẩn đoán? (Ảnh: `images/274_ois_FFA_PMC12126846.jpg`)
+   - **Đáp án:** **Chậm đổ đầy hắc mạc từng mảng** (60% ca) là dấu đặc hiệu nhất; ngưỡng: arm-to-choroid > 15 giây, arm-to-retina > 18 giây, AV > 11 giây (nhạy 95% nhưng kém đặc hiệu). CRVO có hắc mạc đổ đầy bình thường vì bệnh nằm ở tĩnh mạch võng mạc.
+3. **[Thực hành]** Bệnh nhân có triệu chứng mắt và hẹp cảnh 25% trên CTA. Có được loại trừ OIS vì "hẹp nhẹ"? Trước can thiệp cảnh phải khám gì và theo dõi gì sau can thiệp?
+   - **Đáp án:** Không — hẹp nhẹ vẫn gây OIS khi tuần hoàn bàng hệ kém; phải đọc hướng dòng động mạch mắt và bàng hệ. Trước can thiệp: thị lực, nhãn áp hai mắt, soi góc 360°, soi đáy mắt giãn đồng tử; sau can thiệp: đo nhãn áp + soi góc ngày 1, 3, 7, 10.
+4. **[Cơ chế]** Vì sao tái thông cảnh (CEA/CAS) có thể làm glôcôm tân mạch bùng lên, kể cả ở mắt đối bên?
+   - **Đáp án:** Mắt đã có tân mạch bít góc nhưng thể mi còn "đói" nên sản xuất thủy dịch thấp; khi áp lực tưới máu tăng đột ngột, thể mi hồi phục sản xuất nhanh hơn khả năng thoát qua góc đã bít → nhãn áp tăng vọt. Tân mạch đã hình thành không tan theo dòng máu, nên chỉ có lợi khi tái thông trước khi có tân mạch.
+
 ## Bài liên quan chéo
 
 - [271 – Hội chứng tăng tưới máu não sau can thiệp cảnh](../271-hoi-chung-tang-tuoi-mau-nao/lesson.md) (ca NVG ngày 10 sau CAS, mù không hồi phục)

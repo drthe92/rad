@@ -114,6 +114,17 @@ certainty: tong-hop-y-van
 - Nguồn ảnh: Cureus 2026 (PMC13588649), CC BY 4.0 (nhóm ca CME giả thủy tinh thể).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan kỹ thuật "bể nước": vỡ nhãn cầu kèm dị vật nội nhãn (trái) và bong hắc mạc (phải). Sau chấn thương, mắt mờ, không soi được đáy mắt — làm CT hay B-scan trước, và có được đè đầu dò không? (Ảnh: `images/composite_401_Bscan_vo-nhan-cau-vs-det-choroid.jpg`)
+   - **Đáp án:** **CT ≤ 1 mm + MPR trước** để loại trừ vỡ/dị vật; **không đè** đầu dò khi nghi vỡ vì có thể làm thoát tổ chức nội nhãn. Khi đã loại vỡ (hoặc dùng kỹ thuật bể nước không đè), B-scan cho thấy dị vật echo sáng hoặc bong hắc mạc (T-sign).
+2. **[Thực hành]** Trẻ leukocoria nghi retinoblastoma: chọn CT hay MRI đầu tiên, và vì sao?
+   - **Đáp án:** **MRI hốc mắt–sọ** (T1 sau tiêm + T2 fat-sat + GRE/SWI + DWI). Tránh CT vì đột biến dòng mầm *RB1* làm tế bào nhạy cảm với bức xạ → tia X lặp lại tăng nguy cơ u thứ phát; MRI GRE vẫn phát hiện vôi hóa ("blooming") và thấy lan theo thần kinh thị.
+3. **[Cơ chế]** Dị vật kim loại nhỏ: siêu âm và CT 1–2 mm đều âm tính nhưng MRI GRE thấy giả ảnh dị từ. Vì sao có nghịch lý này và cảnh báo khi dùng MRI là gì?
+   - **Đáp án:** Dị vật quá nhỏ có thể lọt cả CT lẫn siêu âm, còn kim loại làm méo từ trường cục bộ nên GRE/SWI rất nhạy (giả ảnh dị từ). Vì vậy không được kết luận "không dị vật" chỉ vì CT/SA âm tính; nhưng nếu đã biết/nghi dị vật sắt từ thì **chống chỉ định MRI** vì nguy cơ di chuyển/nóng tổn thương.
+4. **[Hình ảnh]** OCT hoàng điểm sau mổ đục thể thủy tinh: nang dịch nội võng mạc, không đau, soi đáy mắt khó thấy. Phương thức nào cho chẩn đoán và vì sao không dùng CT/MRI? (Ảnh: `images/401_OCT_hoang-diem_PMC13588649.jpg`)
+   - **Đáp án:** **OCT hoàng điểm** — phân giải micron, thấy nang dịch nội võng mạc sớm hơn soi đáy mắt; đây là phù hoàng điểm giả thủy tinh thể (Irvine-Gass). CT/MRI có độ phân giải 0,3–1 mm nên không trả lời được câu hỏi ở mức micron của hoàng điểm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md)

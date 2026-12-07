@@ -82,6 +82,15 @@ certainty: tong-hop-y-van
 - Nguồn ảnh: Wikimedia Commons, Mikael Häggström M.D., CC0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT sọ–hốc mắt lát ngang mức nhãn cầu: gọi tên nhãn cầu, thần kinh thị và cho biết xoang sàng/hàm kề tường nào; vì sao tường trong và sàn lại là đường vỡ kinh điển? (Ảnh: `images/410_hoc-mat-cat-lop_CT_Wikimedia-Haggstrom-CC0.png`)
+   - **Đáp án:** Nhãn cầu hai bên, thần kinh thị đi từ cực sau nhãn cầu về đỉnh hốc mắt; xoang sàng kề **tường trong (lamina papyracea)** và xoang hàm kề **sàn (maxilla)**. Hai tường này mỏng nhất và tựa vào xoang kề nên áp lực chấn thương thoát qua đây → vỡ blow-out.
+2. **[Cơ chế]** Vì sao đọc CT hốc mắt phải xem cả cửa sổ xương và cửa sổ mô mềm, và vì sao cần MPR coronal thay vì chỉ lát ngang?
+   - **Đáp án:** Cửa sổ xương để tìm vỡ sàn/giọt lệ, cửa sổ mô mềm để tìm kẹt cơ, máu tụ, tụ dịch — một cửa sổ không trả lời được cả hai câu hỏi. MPR coronal thấy rõ sàn hốc mắt và cơ thẳng dưới, đồng thời tránh **thể tích trung bình (volume averaging)** làm dày giả cơ trên lát ngang.
+3. **[Thực hành]** Trẻ chấn thương nhẹ, X-quang/CT ít thấy vỡ nhưng nhìn đôi dọc, nôn và nhịp chậm. Cơ nào bị kẹt, vì sao trẻ nguy hiểm hơn người lớn và thái độ xử trí?
+   - **Đáp án:** **Cơ thẳng dưới** bị kẹt trong kiểu **trapdoor**: xương trẻ đàn hồi, sập lại kẹp cơ → thiếu máu cơ nhanh dù hình ảnh vỡ ít. Đây là cấp cứu mổ sớm, không chờ theo dõi — nôn và nhịp chậm là dấu của phản xạ mắt–tim.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [420 – Vỡ sàn hốc mắt](../420-vo-san-hoc-mat/lesson.md)

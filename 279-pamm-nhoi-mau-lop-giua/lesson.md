@@ -179,6 +179,17 @@ flowchart TD
 - Nguồn: Fumi D và cs., Vision 2025;9:19 — PMC11946784, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** SD-OCT: hai dải tăng phản xạ rời rạc chủ yếu trong lớp nhân trong ở vùng cạnh trung tâm, EZ/IZ còn nguyên. Tổn thương ở lớp nào, thể gì, và vì sao đáy mắt không trắng như CRAO? (Ảnh: `images/279_pamm_skip-OCT_PMC11946784.jpg`)
+   - **Đáp án:** Tổn thương trong **lớp nhân trong (INL)**, thể **"skip" PAMM**; EZ/IZ nguyên nên không phải AMN. Đáy mắt không trắng vì lớp trong (RNFL/tế bào hạch) không phù nên không tán xạ ánh sáng thành mảng trắng.
+2. **[Cơ chế]** Vì sao lớp nhân trong lại là vùng dễ nhồi máu nhất khi tưới máu giảm nhẹ, thoáng qua?
+   - **Đáp án:** Đám rối mao mạch sâu (DCP) không có nhánh động mạch đi thẳng từ đám rối nông mà chỉ được cấp qua đám rối trung gian, với tiểu động mạch nhỏ hơn tĩnh mạch dẫn lưu. INL nằm ở vùng nước chia giữa tuần hoàn hắc mạc và võng mạc (mô hình Krogh cylinder) và chứa tế bào ngang có nhu cầu chuyển hóa cao → chỉ cần giảm lưu lượng nhẹ là đủ nhồi máu, trong khi lớp trong vẫn nguyên.
+3. **[Thực hành]** Bệnh nhân than "một điểm xám cố định" cạnh trung tâm nhưng thị lực 20/20, đáy mắt bình thường. Làm gì để không bỏ sót, và FFA bình thường có loại trừ PAMM không?
+   - **Đáp án:** Chụp **SD-OCT khối thể tích** hoàng điểm (một nhát cắt đơn có thể lọt khe giữa các dải "skip"), hỏi ám điểm bằng lưới Amsler, làm OCTA/en-face. FFA bình thường **không loại trừ** vì FFA không phân biệt được DCP với ICP; đồng thời tầm soát huyết áp, HbA1c, lipid và bệnh võng mạc nền.
+4. **[Hình ảnh]** OCT lớp giữa "gợn sóng": INL mỏng, OPL nâng cao, không còn dải tăng phản xạ cấp. Đây là tổn thương cấp hay mạn, và vì sao vẫn có ý nghĩa lâm sàng? (Ảnh: `images/279_pamm_resolved-OCT_PMC11946784.jpg`)
+   - **Đáp án:** **Mạn** — resolved PAMM/RIPL (di chứng). Số lượng RIPL tương quan với nguy cơ tim mạch và tỷ lệ cao hơn hẳn ở mắt bệnh nhân RVO (71,1% BRVO, 71,4% CRVO so với 19,3% người khỏe), nên phải khám mắt còn lại và tầm soát tim mạch.
+
 ## Bài liên quan chéo
 
 - [276 – Tắc động mạch trung tâm võng mạc (CRAO)](../276-tac-dong-mach-trung-tam-vong-mac/lesson.md) (PAMM là **dấu tiên lượng tốt** khi kèm CRAO)

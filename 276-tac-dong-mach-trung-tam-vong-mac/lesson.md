@@ -215,6 +215,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Võng mạc trắng đục lan tỏa cực sau, hõm trung tâm vẫn đỏ thẫm, động mạch nhỏ và box-carring. Vì sao hõm còn đỏ và "điểm đỏ anh đào" có phải là tổn thương? (Ảnh: `images/276_crao_day-mat-dien-hinh_PMC11329807.jpg`)
+   - **Đáp án:** Hõm trung tâm không có lớp võng mạc trong và được hắc mạc (động mạch mi) nuôi nên vẫn tưới máu; hắc mạc đỏ lộ qua vùng hõm mỏng khi võng mạc quanh đó phù đục. Vì vậy đây là phần võng mạc còn lành nhất, không phải tổn thương — cũng là lý do bảo tồn động mạch mi–võng mạc giữ được thị lực trung tâm.
+2. **[Hình ảnh]** OCT cấp: tăng phản xạ lớp trong, có khoang bầu dục thành tăng phản xạ/lòng giảm phản xạ. Dấu này tên gì, chứng minh điều gì và vì sao thấy trước khi đáy mắt trắng? (Ảnh: `images/276_crao_OCT-dau-hieu_PMC11329807.jpg`)
+   - **Đáp án:** **Dấu mạch rỗng** — lòng mạch không còn máu, bằng chứng trực tiếp của tắc. Đáy mắt trắng cần phù tế bào lan tỏa nên xuất hiện muộn hơn; OCT phân giải micron bắt được thay đổi sớm.
+3. **[Thực hành]** Bệnh nhân 68 tuổi, mù một bên đột ngột, không đau. Hai việc phải làm trong 30 phút đầu và vì sao không được hẹn khám mắt 1 tuần?
+   - **Đáp án:** (1) Kích hoạt đường đột quỵ để xét tiêu sợi huyết tĩnh mạch trong cửa sổ 4,5 giờ; (2) ESR/CRP + hỏi đau đầu/đau hàm — nếu nghi GCA thì methylprednisolone ngay, không chờ sinh thiết. CRAO là "đột quỵ mắt": 32,3% đã có đột quỵ não trước đó và nguy cơ tăng tới 10 lần trong 3,5 năm đầu.
+4. **[Cơ chế]** Trên FFA, mao mạch trung tâm hoàng điểm không đầy thuốc dù mạch chính đã có dòng. Điều này có nghĩa mạch chưa thông không, và nó thay đổi xử trí thế nào?
+   - **Đáp án:** Đó là hiện tượng **không tái thông (no re-flow)** do võng mạc phù chèn ép mao mạch, không phải huyết khối còn nguyên. Vì vậy không thêm tiêu sợi huyết vì "mạch chưa thông"; chuyển sang theo dõi tân mạch, phục hồi chức năng và kiểm soát yếu tố nguy cơ.
+
 ## Bài liên quan chéo
 
 - [444 – Tắc mạch võng mạc: CRVO/BRVO vs CRAO](../444-tac-mach-vong-mac/lesson.md) (ma trận phân biệt tắc tĩnh mạch – động mạch)

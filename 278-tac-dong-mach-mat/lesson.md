@@ -195,6 +195,17 @@ flowchart TD
 - Nguồn: DeMaria L, Tran AQ, Tooley AA, Abdelhakim A, Belinsky I, Kim E. *Indian J Ophthalmol Case Rep* 2021;1:280 — PMC8312523, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh tiếp xúc siêu rộng: trắng đục lan tỏa, phù đĩa thị, mạch box-carring, KHÔNG có điểm đỏ anh đào; OCT mất toàn bộ các lớp. Vì sao mất điểm đỏ và OCT khác CRAO ở đâu? (Ảnh: `images/278_oao_day-mat-OCT_PMC7774192.jpg`)
+   - **Đáp án:** Động mạch mi cũng tắc nên hắc mạc không tưới máu → không còn "nền đỏ" của hõm để lộ ra. OCT mất cả lớp trong và lớp ngoài (CRAO chỉ tổn thương lớp trong vì hắc mạc còn nuôi lớp ngoài).
+2. **[Hình ảnh]** Ba tam giác trắng đục ở ngoại vi, đáy hướng ra xích đạo, đỉnh về cực sau; FFA tam giác tăng huỳnh quang ~1 phút và rò muộn, nhưng ICGA không thấy tam giác. Dấu này tên gì và nghịch lý FFA–ICGA nói lên điều gì? (Ảnh: `images/278_oao_amalric_day-mat_PMC5678308.jpg`)
+   - **Đáp án:** **Dấu Amalric** — thiếu máu động mạch mi sau. FFA thấy tam giác nhưng ICGA không thấy nghĩa là tổn thương nằm ở lớp võng mạc ngoài/biểu mô sắc tố do thiếu máu hắc mạc gây ra, không phải tổn thương hắc mạc thực thể; ICGA chỉ cho thấy chậm đổ thuốc hắc mạc.
+3. **[Cơ chế]** Bệnh nhân "mắt đỏ, đau, mất thị lực, tiền phòng có tế bào, nhãn áp lệch hai mắt". Vì sao đây có thể là thiếu máu đoạn trước chứ không phải viêm màng bồ đào, và dấu nào dẫn đường?
+   - **Đáp án:** Động mạch mi sau dài và nhánh cơ nuôi mống mắt–thể mi–tiền phòng; khi tắc gây phù giác mạc, KP, flare, tế bào giống viêm. Dấu dẫn đường: RAPD dương tính, đồng tử giãn không đáp ứng, nhãn áp lệch hai mắt, đáy mắt trắng đục không điểm đỏ, và hoại tử da vùng tiêm filler.
+4. **[Thực hành]** Bệnh nhân mất thị lực ngay sau tiêm filler vùng gian mày, da vùng tiêm hoại tử. Việc gì phải làm trong giờ đầu và vì sao không "theo dõi 24 giờ"?
+   - **Đáp án:** **Hyaluronidase liều cao quanh hốc mắt/đường đi mạch**, giải áp khoang hốc mắt nếu nhãn áp cao, gọi can thiệp mạch — đồng thời khám mắt khẩn và tầm soát thuyên tắc não. Cửa sổ chỉ vài giờ; chờ 24 giờ thì tổn thương võng mạc–hắc mạc–thị thần kinh đã không hồi phục.
+
 ## Bài liên quan chéo
 
 - [276 – Tắc động mạch trung tâm võng mạc (CRAO)](../276-tac-dong-mach-trung-tam-vong-mac/lesson.md) (thể **một tầng**: điểm đỏ anh đào, OCT chỉ lớp trong)
