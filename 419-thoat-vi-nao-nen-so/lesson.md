@@ -155,6 +155,15 @@ flowchart TD
 - Nguồn ảnh: Hasnaoui M, Guizani R. *Pan Afr Med J* 2020 (PMC7755373) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 66 tuổi, chảy nước mũi trong dai dẳng + viêm màng não tái diễn: khuyết xương ở đâu, bờ ra sao, khối đồng đậm độ/tín hiệu gì, và vì sao nghĩ bẩm sinh? (Ảnh: `images/419_thoat-vi-nao-nen-so_CT-MRI_PMC3917367-F1.jpg`)
+   - **Đáp án:** Khuyết xương sàng phải bờ nhẵn; khối đồng đậm độ mô não (30–40 HU), MRI T1 sau tiêm không ngấm thuốc, T2 theo tín hiệu vỏ não → thoát vị não thể qua xương sàng. Chỉ số góc mắt 38,5 (hypertelorism) và lác mắt phải từ nhỏ là dấu vết bẩm sinh.
+2. **[Cơ chế]** Vì sao "khuyết xương bờ nhẵn + mô đồng đậm độ não + dải dịch não tủy liên tục" chốt thoát vị não, còn "phá xương bờ nham nhở + ngấm thuốc mạnh" là u?
+   - **Đáp án:** Mô não thoát vị giữ đậm độ 30–40 HU và tín hiệu vỏ não, không ngấm thuốc, không hạn chế khuếch tán; dịch não tủy T1 tối/T2 sáng/FLAIR tối tạo dải liên tục qua cửa xương. U phá xương bờ nham nhở, ngấm thuốc mạnh, có hoại tử; còn polyp/dịch nhầy chỉ 5–25 HU và không có thành phần nội sọ.
+3. **[Thực hành]** Bé 10 tuổi hở hàm ếch có "polyp" mềm, màu niêm mạc, đập theo mạch trong vòm miệng. Việc tuyệt đối không làm là gì, trình tự xử trí và tầm soát nào trước mổ?
+   - **Đáp án:** Không sinh thiết/cắt khối trước khi có CT nền sọ lát mỏng — có thể thủng màng não, rò dịch não tủy, viêm màng não. Trình tự: CT 0,6–1 mm + MRI xác nhận thành phần → tầm soát nội tiết (GH, IGF-1, cortisol, FT4/TSH, prolactin, ADH) vì 47,1% suy tuyến yên và 48,5% xấu đi sau mổ → mổ nội soi qua mũi khi có chỉ định.
+
 ## Bài liên quan chéo
 
 - [417 – Hội chứng Morning Glory: hõm đĩa thị và bất thường nền sọ đường giữa](../417-hoi-chung-morning-glory/lesson.md)

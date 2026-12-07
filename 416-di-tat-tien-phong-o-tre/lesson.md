@@ -190,6 +190,17 @@ flowchart TD
 - Nguồn ảnh: Ophthalmol Sci 2026 (PMC13524468) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT so sánh Peters type I và type II: cấu trúc nào "đi ra trước" trong type II, và điều đó đổi xếp độ cùng kế hoạch mổ thế nào? (Ảnh: `images/416_Peters_AS-OCT_PMC13091872-Fig3-CCBY.jpg`)
+   - **Đáp án:** Type I chỉ có dây mống mắt bắc tới bờ khuyết, mặt sau thể thủy tinh còn cách giác mạc; type II có thể thủy tinh/cataract đi ra trước áp vào bờ khuyết → độ 3 (glaucoma tới 75%), phải có UBM trước mổ và chuẩn bị tháo thể thủy tinh; PKP không được khuyến cáo thường quy.
+2. **[Hình ảnh]** Ảnh sáu kiểu hình ASD: một mắt đục toàn bộ, mất ranh giới rìa, có mạch máu mọc vào. Gọi tên thể bệnh, nêu thể cần phân biệt (giác mạc lồi ra trước) và vì sao không nên hứa "ghép giác mạc là sáng". (Ảnh: `images/416_ASD-the-loai_Anh-mat_PMC13091872-Fig1-CCBY.jpg`)
+   - **Đáp án:** Sclerocornea (mất rìa + mạch hóa + đục đều, không tiến triển); thể lồi ra trước là anterior staphyloma. Rìa không xác định + mạch hóa + bệnh mắt phối hợp → kết quả ghép kém, guideline 2026 không khuyến cáo PKP thường quy vì tiên lượng dài hạn chưa rõ và nguy cơ glaucoma/tổn thương thể thủy tinh.
+3. **[Cơ chế]** Vì sao trẻ đục giác mạc dày phải dùng UBM 35–50 MHz để phân loại, thay vì soi sinh hiển vi hay AS-OCT?
+   - **Đáp án:** Giác mạc đục chặn ánh sáng nên sinh hiển vi chỉ thấy "mờ trắng", không thấy bờ khuyết hậu mạc/dây mống mắt. UBM bước sóng ngắn xuyên 4–5 mm qua giác mạc đục, phân giải trục ~50 µm, đọc được mặt sau giác mạc, góc và quan hệ thể thủy tinh; AS-OCT phân giải cao hơn nhưng xuyên kém, tín hiệu tắt sớm ở giác mạc đục dày.
+4. **[Thực hành]** Bé 4 tháng Peters độ 2, nhãn áp bình thường ở lần khám đầu. Có được kết luận "chưa glaucoma" và hẹn 1 năm không? Vì sao?
+   - **Đáp án:** Không. Glaucoma trong Peters tăng từ 26,7% (0–6 tháng) lên 53,6% (> 6 tháng, p = 0,03) và theo độ là 0%/52%/75% (độ 1/2/3); phải đo nhãn áp mọi lần khám khi trẻ không khóc, kèm HCD và AL, theo dõi nhiều năm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu học mắt](../410-giai-phau-hoc-mat/lesson.md) (tiền phòng, góc, thể thủy tinh)

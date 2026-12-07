@@ -70,6 +70,15 @@ certainty: tong-hop-y-van
 - **Cellulitis:** kháng sinh TM đầu (sốt + xoang + trẻ) — tìm áp-xe để dẫn lưu; steroid chỉ khi loại trừ nhiễm khuẩn.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI T1 axial/coronal: cơ dày bao nhiêu so với bên lành, gân có to không, xoang có mờ không — chẩn đoán và thuốc gì? (Ảnh: `images/422_viem-co-gan_MRI_PMC-Flindris-CCBY40.webp`)
+   - **Đáp án:** Cơ thẳng trong trái 7,4 mm so với 3,8 mm bên lành (gấp ~2 lần), to cả gân, xoang sạch, không sốt → viêm cơ vô căn/giả u; điều trị steroid, đáp ứng trong 24–48 giờ.
+2. **[Thực hành]** Trẻ sốt + sưng mi + xoang hàm mờ + phù lan: kháng sinh hay steroid trước, và vì sao?
+   - **Đáp án:** Kháng sinh tĩnh mạch trước (sốt + xoang mờ + trẻ ủng hộ cellulitis), đồng thời tìm áp-xe để dẫn lưu; chỉ dùng steroid khi đã loại trừ nhiễm khuẩn, vì bỏ sót cellulitis nguy hiểm hơn.
+3. **[Cơ chế]** Vì sao "kháng sinh không đỡ" lại là manh mối của giả u, và dấu nào giúp phân biệt với Graves một bên?
+   - **Đáp án:** Giả u là viêm vô khuẩn nên không đáp ứng kháng sinh, nhưng đáp ứng steroid nhanh. Graves chừa gân, thường hai bên và TRAb (+); giả u to cả gân, đau khi vận nhãn, xoang sạch — Graves một bên giai đoạn sớm vẫn phải theo dõi mắt kia và TRAb.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md) (thân/gân cơ)

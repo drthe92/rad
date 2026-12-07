@@ -163,6 +163,17 @@ flowchart TD
 - Nguồn: Desai A và cs, *Indian J Ophthalmol* 2022 (PMC9940597) Fig. 2–3, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT và MRI T2 ở trẻ 3 tuổi: nhãn cầu ngắn, củng mạc dày. Vì sao củng mạc tăng đậm độ trên CT mà giảm tín hiệu trên T2, chẩn đoán là gì và nguy cơ nhãn áp ra sao? (Ảnh: `images/418_nanophthalmos_CT-MRI_PMC7528587-Fig2.jpg`)
+   - **Đáp án:** Củng mạc là collagen đặc (80–120 HU so với dịch kính 0–10 HU) nên tăng đậm độ trên CT; ít proton tự do nên tối trên T2. AL 18,1/18,3 mm + giác mạc nhỏ + thể thủy tinh to = nanophthalmos; nguy cơ glaucoma góc đóng 51,88% (gộp 44 nghiên cứu, 1.397 mắt), AL càng ngắn càng cao.
+2. **[Cơ chế]** Vì sao nanophthalmos lại ứ dịch vào khoang trên hắc mạc?
+   - **Đáp án:** Củng mạc dày, collagen xếp rối loạn, lắng đọng proteoglycan/GAG → tăng trở lực thoát dịch xuyên củng mạc và chèn ép tĩnh mạch xoáy. Hệ quả là ứ máu hắc mạc → tăng tính thấm → dịch giàu protein vào khoang trên hắc mạc; vòng xoắn này còn làm góc hẹp nên dễ glaucoma góc đóng và bùng phát tràn dịch sau mổ nội nhãn.
+3. **[Hình ảnh]** Đáy mắt + B-scan/OCT/UBM của UES: phân biệt bong võng mạc tiết dịch với bong hắc mạc, và bước tiếp theo? (Ảnh: `images/composite_ueal-effusion_fundus-sieu-am.jpg`)
+   - **Đáp án:** Bong võng mạc tiết dịch là màng võng mạc di động, trong, có dịch dưới võng mạc; bong hắc mạc là vòm đặc, dày, nâu–xám, không di chuyển theo tư thế. Bước tiếp: loại trừ nguyên nhân thứ phát (thuốc, VKH, viêm củng mạc sau, u, CCF, hạ nhãn áp), đo AL/độ dày củng mạc rồi điều trị corticoid ± acetazolamide.
+4. **[Thực hành]** Bệnh nhân tràn dịch hắc mạc, AL 23 mm, củng mạc dày, không viêm: xếp type nào, điều trị đầu tay và khi nào mổ?
+   - **Đáp án:** UES type 2 (AL bình thường nhưng củng mạc bất thường). Loại trừ nguyên nhân thứ phát rồi điều trị nội khoa 4–8 tuần (corticoid + acetazolamide); không đáp ứng/tái phát → cắt củng mạc lá + mở củng mạc 4 góc ± giải ép tĩnh mạch xoáy (96,2% thành công sau 1 lần mổ).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [405 – Pachychoroid quanh đĩa thị (PPS)](../405-pachychoroid-quanh-dia-thi-pps/lesson.md)

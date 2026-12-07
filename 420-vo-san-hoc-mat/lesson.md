@@ -70,6 +70,15 @@ certainty: tong-hop-y-van
 - Nguồn: Brotzman et al., Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT axial: máu ở đâu, cơ nào bị kẹt, chẩn đoán và phải xử trí trong bao lâu? (Ảnh: `images/420_mau-sau-nhan-cau_CT_PMC-Brotzman-CCBY40.jpg`)
+   - **Đáp án:** Máu sau nhãn cầu trái + kẹt cơ thẳng dưới trên nền vỡ sàn → hội chứng khoang hốc mắt (OCS); phải mở góc mắt ngoài (canthotomy/cantholysis) trong 2 giờ, không chờ chuyển viện.
+2. **[Cơ chế]** Vì sao OCS làm mù nhanh và vì sao không được chờ CT đủ liều trước khi can thiệp?
+   - **Đáp án:** Máu sau nhãn cầu trong hốc xương kín làm áp lực tăng, ép thần kinh thị và mạch → thiếu máu thần kinh thị không hồi phục sau 60–90 phút. IOP > 40 mmHg + lồi mắt + cứng + giảm thị lực/vận nhãn đã đủ chẩn đoán OCS lâm sàng nên can thiệp ngay, CT chỉ làm trễ.
+3. **[Thực hành]** Trẻ chấn thương, CT chỉ "vỡ mờ" nhưng nôn, nhịp chậm, nhìn đôi, mắt ngoài gần như bình thường. Thái độ?
+   - **Đáp án:** Nghĩ trapdoor: vỡ ít nhưng kẹt cơ nhiều, cơ thiếu máu nhanh, kèm phản xạ mắt–tim gây nôn/nhịp chậm. Mổ sớm, không để "white-eyed" và hình ảnh nhẹ làm yên tâm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1510 – Hội chứng khoang hốc mắt cấp (OCS): **IOP không đáng tin**, co kéo thần kinh thị + PGA, canthotomy 60–120 phút, thất bại 32%](../1510-hoi-chung-khoang-hoc-mat/lesson.md)

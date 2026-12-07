@@ -70,6 +70,15 @@ certainty: tong-hop-y-van
 - **Pleomorphic:** mổ nguyên khối — sinh thiết rạch gieo rắc.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 56 tuổi sưng mi trên hai bên, không đau, 3 năm; IgG4 450 mg/dL. Đọc ảnh: tuyến lệ to mấy bên, chẩn đoán, và vì sao vẫn phải sinh thiết? (Ảnh: `images/424_viem-tuyen-le_MRI_PMC-Song-CCBY40.jpg`)
+   - **Đáp án:** Tuyến lệ to hai bên, không đau + IgG4 450 + > 70 tương bào/HPF → viêm tuyến lệ IgG4. Sinh thiết để loại lymphoma — lymphoma cũng to tuyến lệ hai bên, không đau và không đáp ứng steroid.
+2. **[Thực hành]** Khối tuyến lệ một bên 10 năm, xương lõm nhưng không hủy: sinh thiết rạch hay mổ nguyên khối, vì sao?
+   - **Đáp án:** Mổ nguyên khối — nghĩ pleomorphic adenoma; sinh thiết rạch gây gieo rắc và tái phát, có thể ác tính hóa.
+3. **[Cơ chế]** Vì sao adenoid cystic carcinoma phải xử trí khác pleomorphic adenoma dù cùng là khối tuyến lệ một bên?
+   - **Đáp án:** ACC ác tính: đau, phá hủy xương, lan quanh thần kinh → mổ rộng + xạ bổ trợ. Pleomorphic lành tính, chậm, chỉ làm xương lõm (scalloping) không phá hủy → mổ nguyên khối là đủ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md) (tuyến lệ trên-ngoài)

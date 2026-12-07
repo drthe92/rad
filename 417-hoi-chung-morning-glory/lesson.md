@@ -150,6 +150,17 @@ flowchart TD
 - Nguồn: Zou Y và cs, *Front Med* 2021 (PMC8818885) Fig. 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ảnh đáy mắt (trái → phải) là ba thể hõm đĩa thị khác nhau. Ảnh nào là Morning Glory, ba dấu hiệu bắt buộc, và hai thể kia khác ở điểm nào? (Ảnh: `images/417_hom-dia-thi_Anh-day-mat_PMC10932420-Fig1.jpg`)
+   - **Đáp án:** Ảnh phải là MGDA: đĩa to – lõm sâu, búi glia trắng trung tâm, mạch tỏa tia từ mép, quầng sắc tố quanh đĩa. Ảnh trái là hố đĩa thị (hố nhỏ khu trú, phần đĩa còn lại bình thường); ảnh giữa là coloboma đĩa thị (hõm bát, bờ rõ, không búi glia, mạch bình thường).
+2. **[Hình ảnh]** B-scan MGDA: phải đo những gì, tỷ lệ nào dự báo bong võng mạc, và vì sao AL phải đo tới mép khoang? (Ảnh: `images/417_do-hoc_B-scan_PMC8818885-Fig2.jpg`)
+   - **Đáp án:** Đo AL, độ sâu và độ rộng khoang rồi tính độ sâu/AL; tỷ lệ ≥ 0,25 có OR 2,101 (95% CI 1,469–3,003) cho bong võng mạc. Nếu cộng độ sâu khoang vào AL thì AL dài giả, tỷ lệ thấp giả → đánh giá nguy cơ sai.
+3. **[Cơ chế]** Vì sao MRI T2 nặng (BFFE/CISS) lát ≤ 1–2 mm lại là chuỗi xung chốt để thấy "mất liên tục củng mạc" trong MGDA?
+   - **Đáp án:** Dịch não tủy và dịch kính > 98% là nước nên T2 rất sáng, còn củng mạc (collagen đặc) tối trên mọi chuỗi xung. Tương phản CSF sáng – củng mạc tối – dây thị tối làm nổi phễu, màng võng mạc nâng và đoạn đứt dải củng mạc; lát dày > 3 mm gây hiệu ứng thể tích làm mất dấu này.
+4. **[Thực hành]** Trẻ MGDA một bên, thị lực còn tốt, không triệu chứng thần kinh: có chỉ định MRI não + MRA không, và vì sao không dựa vào con số "45% bất thường mạch máu"?
+   - **Đáp án:** Có — chụp MRI não + MRA một lần cho mọi trẻ MGDA. Tỷ lệ bất thường nội sọ dao động 10,7% (đoàn hệ 249 trẻ) đến 20–45% (nhóm chọn chụp mạch) nên không dùng một con số để quyết định từng trẻ; bỏ sót Moyamoya, hẹp mạch, loạn sản tuyến yên hay thoát vị não nền sọ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [415 – Phổ nhãn cầu nhỏ – coloboma (MAC)](../415-phe-nhan-cau-nho-coloboma/lesson.md)

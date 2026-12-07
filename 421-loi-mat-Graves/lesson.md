@@ -71,6 +71,15 @@ certainty: tong-hop-y-van
 - **Giả u viêm:** 1 bên + cả gân + đau + đáp ứng nhanh — khác Graves (chừa gân, 2 bên, TRAb).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI hốc mắt ở nam 57 tuổi sau pembrolizumab: cơ nào to, gân có to không, T2 sáng hay tối, CAS và chẩn đoán? (Ảnh: `images/421_co-mat-phi-dai_MRI_MDPI-Pan-CCBY40.png`)
+   - **Đáp án:** Nhiều cơ hai bên (trong/trên/dưới/ngoài) to nhưng chừa gân, T2 sáng → Graves hoạt tính (CAS 5/7), TRAb (+), khởi phát sau pembrolizumab. Điều trị steroid/ức chế miễn dịch, giảm liều chậm vì bệnh dễ tái phát và thận trọng do ung thư nền.
+2. **[Cơ chế]** Vì sao TED to thân cơ mà chừa gân, và vì sao dấu này quan trọng khi phân biệt với giả u viêm?
+   - **Đáp án:** Viêm tự miễn ở bụng cơ (thân cơ) do kháng thể thụ thể TSH, gân ít bị thâm nhiễm nên "tendon-sparing". Giả u viêm thâm nhiễm cả gân, một bên, đau nhiều và đáp ứng steroid nhanh; cơ trực ngoài to đơn độc còn chốt loại trừ Graves (thứ tự I'M SLOW).
+3. **[Thực hành]** Lồi mắt một bên + cơ vận nhãn to lan tỏa + tĩnh mạch mắt trên giãn + tiếng thổi: Graves hay CCF, xác nhận bằng gì, và vì sao không dùng steroid mù?
+   - **Đáp án:** Nghĩ CCF giai đoạn muộn — cơ to do ứ máu tĩnh mạch chứ không phải bệnh cơ; TED chừa gân + TRAb (+). Xác nhận bằng CTA/DSA thấy đổ đầy sớm xoang hang và giãn tĩnh mạch mắt trên, rồi nút mạch; steroid không sửa được shunt.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md) (thân/gân cơ)

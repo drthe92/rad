@@ -169,6 +169,17 @@ flowchart TD
 - **Nguồn ảnh:** Sodhi SK et al., Am J Ophthalmol Case Rep 2021 (PMC8170075), **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt: cấu trúc trắng dài ~10 mm, uốn cong, dưới võng mạc. Đây là gì, nằm ở khoang nào, và là DUSN xác định hay giả định? (Ảnh: `images/425_dusn_giun-song_Fundus_PMC5324813.jpg`)
+   - **Đáp án:** Ấu trùng giun móc (*Ancylostoma ceylanicum*) trong khoảng dưới võng mạc; đốm trắng quanh là phản ứng viêm, không phải mô giun. Nhìn thấy ấu trùng → DUSN xác định; đốt laser bao quanh ± albendazole.
+2. **[Hình ảnh]** Bốn khung ảnh chụp liên tiếp cùng vùng võng mạc: chúng chứng minh điều gì, vì sao mạnh hơn một ảnh tĩnh, và vì sao đốm trắng "di chuyển/mất đi"? (Ảnh: `images/425_dusn_di-chuyen-4-khung_Fundus_PMC8170075.jpg`)
+   - **Đáp án:** Sợi giun đổi vị trí/hình dạng → vật sống đang di chuyển (trên bề mặt ILM); chuyển động loại trừ giả ảnh (phản xạ, sợi bông) và xác nhận DUSN xác định. Đốm trắng là phản ứng viêm quanh vị trí giun đứng nên mờ ở chỗ cũ và mọc ở chỗ mới — chụp lại sau vài ngày là "nghiệm pháp hình ảnh".
+3. **[Cơ chế]** Vì sao ERG trong DUSN là "âm", và vì sao ELISA *Toxocara* âm không loại trừ được bệnh?
+   - **Đáp án:** Tổn thương tế bào lưỡng cực/võng mạc trong làm sóng b giảm nhiều hơn sóng a (negative ERG), có thể bất thường ngay giai đoạn sớm. ELISA chỉ dương 47,62% và đã ghi nhận 2 ca có giun sống vẫn âm, nên huyết thanh không dùng để loại trừ.
+4. **[Thực hành]** Nghi DUSN, khám nhiều lần vẫn không thấy giun: gọi là gì, điều trị cụ thể và mức bằng chứng?
+   - **Đáp án:** DUSN giả định; albendazole 400 mg/ngày × 30 ngày, uống cùng bữa ăn béo, chụp lại 4–6 tuần. Bằng chứng mức thấp (liều suy từ phác đồ neurocysticercosis, chưa có thử nghiệm so sánh); chỉ đốt laser khi nhìn thấy giun.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [466 – Toxocariasis nội nhãn (u hạt + dây co kéo)](../466-toxocariasis-noi-nhan/lesson.md)

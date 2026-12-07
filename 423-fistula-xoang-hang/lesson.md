@@ -76,6 +76,15 @@ certainty: tong-hop-y-van
 - **Huyết khối xoang hang:** sốt + nhiễm trùng + lan 2 bên — kháng sinh + kháng đông.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT/CTA: tĩnh mạch nào giãn, có dấu hiệu gì ở xoang hang, chẩn đoán và bước vàng tiếp theo? (Ảnh: `images/423_TM-mat-gian_CT_PMC-Cochrane-CCBY40.webp`)
+   - **Đáp án:** Tĩnh mạch mắt trên giãn + đổ đầy sớm xoang hang → fistula động mạch cảnh–xoang hang (CCF); DSA là tiêu chuẩn vàng và nút mạch cùng lúc (coil/bóng, giữ dòng động mạch cảnh trong).
+2. **[Cơ chế]** Vì sao CCF giai đoạn muộn giống TED (lồi mắt, cơ to lan tỏa), và dấu nào chốt loại TED?
+   - **Đáp án:** Tăng áp tĩnh mạch ổ mắt làm giãn cơ và phù mỡ, không phải bệnh cơ. TED chừa gân + TRAb (+); CCF có tiếng thổi, tĩnh mạch mắt trên giãn, đổ đầy sớm xoang hang, thường một bên và giãn mạch kết mạc.
+3. **[Thực hành]** Sốt + sưng hai mắt + liệt nhiều dây thần kinh sau nhọt mặt: fistula hay huyết khối, xử trí?
+   - **Đáp án:** Huyết khối xoang hang (sốt, nhiễm trùng, lan hai bên, nhiều dây thần kinh) — kháng sinh + kháng đông + dẫn lưu ổ nhiễm; không phải CCF nên không nút mạch.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [421 – Lồi mắt Graves](../421-loi-mat-Graves/lesson.md) (lồi không mạch)
