@@ -142,6 +142,17 @@ flowchart TD
 - Nguồn ảnh: Mohapatra A et al., *Indian J Ophthalmol* 2026 (PMC13674869) Fig. 1, **CC BY-NC-ND 4.0 — nguyên bản, không crop/ghép**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 13 tuổi, chấn thương bóng cricket, bơm dầu 1.000 cS; tái khám sau 1 năm vì mờ mắt, nhãn áp 48 mmHg, không đau. Dầu trong ảnh khác dầu chuẩn thế nào? Vì sao nhãn áp cao mà không đau? (Ảnh: `images/1417_dau-duc_Syringe_PMC8126750-Fig2-CCBY.jpg`)
+   - **Đáp án:** Dầu hút ra **trắng đục** và **nặng hơn** nên **lắng xuống dưới** lớp dịch truyền (dầu bình thường nổi trên) — dầu đã **ngậm nước/tạp chất**, **không có nhũ tương hóa** trên đèn khe. Không đau vì **glôcôm tiến triển âm thầm** ở mắt đã mổ nhiều lần, và **dầu đục che đáy mắt** nên không đánh giá được đĩa thị. Bài học: "dầu đục" là chỉ định **thay/lấy**, không phải "chờ".
+2. **[Cơ chế]** Vì sao **thời gian giữ dầu** là biến số độc lực, chứ không chỉ là "thời gian chờ"?
+   - **Đáp án:** Ba quá trình chạy song song: (1) **nhũ tương hóa** do lực cắt khi mắt chuyển động (0,7–56%, tăng theo thời gian; **bơm thiếu thể tích** làm tăng diện dầu–nước và lực cắt); (2) **tương tác bề mặt** — dầu bám nội mô gây **bệnh giác mạc 2–30%**, bít bè gây glôcôm; (3) **độc thần kinh–võng mạc** — **SORVL 3,3–50%**. Tháo muộn còn làm thị lực sau tháo kém hơn (**OR 1,226 mỗi tháng**, p = 0,003).
+3. **[Thực hành]** Nêu **3 tình huống nên GIỮ dầu vĩnh viễn** và **một điều kiện bắt buộc** phải có trước khi quyết định giữ.
+   - **Đáp án:** Giữ khi: **PVR nặng/đã cắt võng mạc 360° và thất bại nhiều lần** (võng mạc chỉ áp nhờ dầu); **mắt độc nhất**; **nhãn áp thấp/nguy cơ teo nhãn cầu**; (thêm) **trẻ nhỏ không thể nằm sấp**. Điều kiện bắt buộc: **bệnh nhân theo dõi được** theo lịch có ngưỡng (nhãn áp **≥ 25 mmHg** hoặc tăng **≥ 10 mmHg** so nền; UWF 3–6 tháng) — "bơm rồi quên" là cách mất mắt.
+4. **[Hình ảnh]** Hai ảnh UWF của mắt giữ dầu 10 tháng: (a) dầu đầy, (b) mặt thoáng dầu thấp. Chúng khác nhau ở đâu, vì sao **thiếu thể tích** lại thúc đẩy nhũ tương hóa, và xử trí? (Ảnh: `images/1417_dau-thieu-the-tich_UWF_PMC13674869-Fig1-CCBYNCND.webp`)
+   - **Đáp án:** (a) dầu **đầy (optimal fill)** nhưng đã có nhũ tương thấy được (mũi tên); (b) **thiếu thể tích (suboptimal fill)** với mặt thoáng thấp (dấu hoa thị) và dầu đục/nhũ tương lan rộng hơn — **58%** mắt trong loạt có bơm thiếu thể tích. Thiếu thể tích làm **tăng diện tiếp xúc dầu–nước và chuyển động tương đối** → lực cắt lớn hơn → nhũ tương sớm. Xử trí: **bổ sung/thay dầu cho đầy** nếu võng mạc còn nguy cơ.
+
 ## Bài liên quan chéo
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, giọt tăng phản xạ trên OCT, bong tái phát sau lấy dầu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)
 - [1416 – Glôcôm do dầu silicone: pupillary block, bít bè do nhũ tương, lấy dầu – van – CPC](../1416-glaucom-do-dau-silicone/lesson.md)

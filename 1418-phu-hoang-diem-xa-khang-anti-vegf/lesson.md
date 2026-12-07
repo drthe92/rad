@@ -227,6 +227,17 @@ flowchart TD
    - **Nguồn:** PMC13363278 (2026); PMC13608844 (2026).
 
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba mắt phù hoàng điểm do xạ: (A) nang 499 µm, EZ nguyên; (B) nang 274 µm, **đứt EZ**; (C) nang 942 µm kèm **teo RPE**. Xếp nhóm CEA và kỳ vọng thị lực khác nhau thế nào? (Ảnh: `images/1418_phu-hoang-diem-xa_OCT-CEA_PMC13608844.webp`)
+   - **Đáp án:** (A) nhóm **EZ nguyên vẹn → +6,4 chữ ETDRS** (mục tiêu đảo ngược phù, lấy lại thị lực); (B) **đứt EZ → −2,8 chữ** (mục tiêu giữ thị lực); (C) **teo RPE → −11,7 chữ** (yếu tố tiên lượng xấu mạnh nhất, p = 0,007; chỉ giảm phù triệu chứng, **cân nhắc không đặt implant**).
+2. **[Cơ chế]** Vì sao "kháng anti-VEGF" trong bệnh hoàng điểm do xạ là **chuyện sinh học**, không phải chuyện tăng liều?
+   - **Đáp án:** Ngoài VEGF còn **viêm thần kinh–võng mạc** (hoạt hóa microglia, loạn điều hòa cytokine, dấu hiệu **I-HRF** trên OCT) và **mất dần giường mao mạch**. Anti-VEGF không trúng đích viêm này nên phù chỉ giảm một phần rồi tái phát; **corticoid ức chế phiên mã VEGF, giảm IL-6/MCP-1, tăng occludin/claudin-5** — tác dụng **đa đích**, nên vẫn hiệu quả khi anti-VEGF thất bại.
+3. **[Thực hành]** Nữ 58 tuổi, phù do xạ tái phát **5 lần/2 năm**, đã 9 mũi anti-VEGF + 3 mũi DEX; IOP nền 16 mmHg, **chưa từng tăng nhãn áp**; BCVA 68 chữ, CFT 410 µm. Chọn DEX lần nữa hay FAc 0,19 mg? Theo dõi gì và tới bao lâu?
+   - **Đáp án:** **FAc 0,19 mg** — tác dụng **~36 tháng**, giảm gánh nặng tiêm (**3,2 → 0,2 mũi/năm**), hợp vì tái phát **> 3 lần/năm** và **đã dung nạp corticoid**. Theo dõi IOP **tháng 1–3–6 rồi mỗi 3 tháng tới 36 tháng**: tăng nhãn áp **24,6% (42/171)**, **57% chỉ cần thuốc**, **SLT 7,0%**, **mổ 3,5%**; nguy cơ cao ở **tuổi trẻ** và **tiền sử tăng nhãn áp**.
+4. **[Hình ảnh]** OCT trước tiêm và 2 tháng sau một mũi dexamethasone: (A) phù nang trung tâm + dịch dưới võng mạc, (B) sau 2 tháng. Mô tả thay đổi và vì sao **không được** coi "hết phù = thành công"? (Ảnh: `images/1418_phu-hoang-diem-xa_OCT-truoc-sau-DEX_PMC7693915.jpg`)
+   - **Đáp án:** (B) **nang xẹp, đường viền hố trung tâm hồi phục** — kiểu đáp ứng "đảo ngược được" của nhóm EZ nguyên vẹn. Nhưng ở **nhóm B/C**, CST có thể giảm **200 µm** trong khi BCVA **giảm 11,7 chữ**: phù là phần chữa được, **tế bào quang thụ là phần không chữa được** — phải đặt mục tiêu chức năng trước khi tiêm.
+
 ## Bài liên quan chéo
 - [1409 – Bệnh võng mạc do xạ sau xạ trị u nội nhãn/hốc mắt](../1409-benh-vong-mac-do-xa-sau-xa-tri/lesson.md) (liều, thời gian ủ bệnh, phân biệt với tái phát u)
 - [1411 – Tăng nhãn áp do corticoid nội nhãn](../1411-tang-nhan-ap-do-corticoid-noi-nhan/lesson.md) (biến chứng của chính implant)

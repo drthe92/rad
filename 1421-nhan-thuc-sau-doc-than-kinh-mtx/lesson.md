@@ -178,6 +178,17 @@ flowchart TD
 - **Nguồn:** PMC7956780 (43 bệnh nhân CR ≥ 1 năm); PMC13159545 (MoCA); PMC11148853 (IPCG battery); PMC10211308 (phục hồi chức năng).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 64 tuổi, PCNSL, đang HD-MTX tuần thứ 2, đột ngột yếu và tê hai tay, khó nuốt. Vùng nào là **độc tính**, vùng nào là **u**? Dấu hiệu nào chốt? Có nên ngừng MTX không? (Ảnh: `images/1421_mtx-benh-nao_MRI-PMC10792151-Fig1.jpg`)
+   - **Đáp án:** **FLAIR tăng đối xứng** ở trung tâm bán bầu dục/vành tia, **chừa U-fiber dưới vỏ**, DWI sáng tương ứng, **không ngấm** = **tLE do MTX**. Ổ **ngấm quanh não thất và đồi thị trái** = **u lympho còn lại** (hai loại cùng tồn tại). **Không ngừng MTX chỉ vì hình ảnh**: tLE phần lớn không triệu chứng, sống còn không khác (**EFS HR 1,07**); việc cần làm là **đo nhận thức** và **đếm số lần IT-MTX** (HR 4,50) — quyết định giảm/ngừng do hội chẩn.
+2. **[Cơ chế]** Vì sao bệnh nhân vẫn nói đúng từ, nhớ đúng việc nhưng **chậm, mau mệt, khó lập kế hoạch** — và vì sao **MMSE 30/30 không loại trừ** suy giảm?
+   - **Đáp án:** Tổn thương là **hủy myelin các sợi liên kết dài trán–đỉnh** chạy qua trung tâm bán bầu dục/vành tia → **giảm tốc độ dẫn truyền** dù từng vùng vỏ não còn nguyên, nên suy giảm sớm nhất ở **tốc độ xử lý và điều hành**. MMSE **không đo** các miền này (trần 30/30); trong loạt tLE, **8/33 ca có suy giảm** nhưng **phần lớn không than phiền** — phải chủ động test.
+3. **[Hình ảnh]** Sơ đồ vùng DWI: (a) MTX, (b) 5-FU/capecitabine. Phân bố tổn thương của mỗi thuốc và vì sao phân bố lại **quan trọng trên lâm sàng**? (Ảnh: `images/1421_mtx-so-do_DWI-PMC10792151-Fig4.jpg`)
+   - **Đáp án:** **MTX**: **trung tâm bán bầu dục và vành tia**, có thể một bên/hai bên/đối xứng hoặc không; hiếm gặp tổn thương thể chai. **5-FU/capecitabine**: vành tia, chất trắng sâu, **bó vỏ–tủy, cuống tiểu não giữa, thể chai**. Phân bố giúp xác định **thuốc nào là thủ phạm** khi bệnh nhân dùng nhiều phác đồ — tránh **cắt oan MTX** hoặc bỏ qua capecitabine đang gây triệu chứng.
+4. **[Thực hành]** Nữ 55 tuổi, PCNSL lui bệnh hoàn toàn 2 năm; gia đình than "chậm, dễ cáu, hiểu sai ý người khác"; **MoCA 27/30**, MRI ổn định. Bạn làm gì tiếp?
+   - **Đáp án:** **Không trấn an bằng MoCA 27/30** — ngưỡng gốc **< 26** có **dương tính giả cao** và MoCA **không đo nhận thức xã hội**. Làm **IPCG battery đầy đủ** (kể cả đồng cảm/giải quyết vấn đề xã hội): **z ≤ −1,5 = suy giảm**, **giảm > 1 z = thay đổi có ý nghĩa**; thêm **PHQ-9**, sàng lọc mệt mỏi/OSA, **TSH/B12**, và **hỏi người chăm sóc**. MRI có **DWI/T1 sau tiêm** nếu có cờ đỏ mới; can thiệp bằng **cognitive rehab + tập luyện + điều trị trầm cảm/mệt mỏi**.
+
 ## Bài liên quan chéo
 - [494 – Độc thần kinh methotrexate: đọc MRI DWI/ADC, phân biệt tái phát](../494-doc-than-kinh-methotrexate/lesson.md)
 - [491 – PVRL: theo dõi & tái phát](../491-pvrl-theo-doi-tai-phat/lesson.md)

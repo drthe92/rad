@@ -147,6 +147,17 @@ flowchart TD
 - Nguồn ảnh: Murakami T, Nudleman E, *Taiwan J Ophthalmol* 2026 (PMC13431205), Fig. 1, CC BY-NC-ND 4.0 — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 12 tuổi, sinh 32 tuần/2.000 g, không điều trị ROP; mắt trái đột ngột giảm thị lực. Trên ảnh, hai mắt giống nhau ở đâu và mắt trái khác ở đâu? Chẩn đoán? (Ảnh: `images/1415_bong-vong-mac-muon_Fundus_PMC11590703-Fig1.jpg`)
+   - **Đáp án:** Hai bên đều có **kéo – lệch hoàng điểm (macular drag)** và **vùng võng mạc không có mạch ngoại vi (PAR)**; mắt trái có **bong võng mạc có lỗ ở góc thái dương trên**. Chẩn đoán: **bong có lỗ muộn trên nền ROP hồi phục** — cơ chế lỗ trong PAR + co kéo gờ xơ, không phải viêm.
+2. **[Cơ chế]** Vì sao bong xuất hiện ở tuổi 12 chứ không ngay sau sinh, dù vùng không có mạch đã có từ nhỏ?
+   - **Đáp án:** Võng mạc là mô thần kinh **không tăng sinh theo thể tích nhãn cầu**; khi trẻ lớn, nhãn cầu dài ra trong khi võng mạc ngoại vi **dính vào gờ xơ cũ**, tạo **lực căng ly tâm tích lũy nhiều năm** → rách muộn ở tuổi 3–26 (trung bình 12). Dịch kính dính chắc vào gờ cũ làm bong vừa có lỗ vừa có co kéo, nên **PVR sớm (67% ngay lúc nhập viện)**.
+3. **[Thực hành]** Bong võng mạc ở mắt ROP hồi phục đã có **PVR + co kéo sau cực**: chọn đai củng mạc (SB), PPV đơn thuần hay SB + PPV? Vì sao?
+   - **Đáp án:** **SB + PPV phối hợp** — PPV đơn thuần **thất bại 100%** trong loạt có PVR (bóc dịch kính ngoại vi rất khó vì dính chắc vào gờ cũ), còn SB + PPV thất bại lần đầu **40%**. SB đơn thuần chỉ hợp khi **còn thể thủy tinh, lỗ ở mid-zone 2, không co kéo sau cực** (thất bại 33%). Phải tư vấn trước: **mổ 2–3 lần là bình thường**, thành công giải phẫu cuối chỉ **73%**.
+4. **[Hình ảnh]** Nữ 34 tuổi, tiền sử ROP type 2 (ảnh d): vì sao mắt này vẫn nguy cơ cao dù "chỉ" type 2? Ngưỡng nào trên FA được gọi là PAR bệnh lý? (Ảnh: `images/1415_vong-mac-khong-mach_Fundus_PMC13431205-Fig1.jpg`)
+   - **Đáp án:** Ảnh cho thấy **PAR thái dương + thoái hóa dạng lưới + lỗ hoại tử** — type 2 không điều trị vẫn để lại PAR và tổn thương ngoại vi nhiều thập kỷ sau. Ngưỡng: **> 2 đường kính đĩa (DD) tính từ ora serrata**, vì trẻ bình thường chỉ có **0,9 DD thái dương (0,5–1,5)** và **0,6 DD mũi**; dưới ngưỡng đó **không overcall**.
+
 ## Bài liên quan chéo
 - [456 – Bệnh võng mạc trẻ sinh non: zone–stage–plus & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md)
 - [458 – Di chứng & theo dõi dài hạn sau ROP](../458-di-chung-theo-doi-dai-han-sau-rop/lesson.md)

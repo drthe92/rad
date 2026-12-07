@@ -196,6 +196,17 @@ flowchart TD
 - Nguồn ảnh: *Am J Ophthalmol Case Rep* 2022 (PMC9254334) Fig. 4, **CC BY-NC-ND 4.0 — nguyên bản, không crop/ghép**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé gái 11 tuổi, u mầm tuyến yên, xạ **23,4 Gy/13 lần**; 2 tháng sau đáy mắt hai bên có vùng **trắng mạch ngoại vi**, bé nhìn tốt. Đây là bệnh võng mạc do xạ hay phản ứng thoáng qua? Có đốt laser không? (Ảnh: `images/1419_vong-mac-xa-tre_UWF-SLO_PMC11973395.jpg`)
+   - **Đáp án:** **Phản ứng thoáng qua** — **OCTA vẫn có dòng chảy**, thị trường bình thường, và tổn thương **tự hết sau 2 tháng** (ảnh C). **Không đốt laser** vì chỉ "trắng mạch" mà mạch còn sống; chụp lại OCTA sau 2 tháng, chỉ can thiệp khi **mất tín hiệu dòng** hoặc có **tân mạch**.
+2. **[Cơ chế]** Vì sao phải so **BED₂** thay vì so tổng liều khi đánh giá nguy cơ mạch máu ở trẻ? Tính cho **40 Gy/20 lần × 2 Gy** và **23,4 Gy/13 lần × 1,8 Gy**.
+   - **Đáp án:** Với **α/β = 2 Gy** cho tổn thương mạch muộn, **BED₂ = nd(1 + d/2)**: 40 Gy → **80 Gy₂**; 23,4 Gy → **44,5 Gy₂**. Nghĩa là 23,4 Gy chia nhỏ vẫn **"nhẹ" hơn** 40 Gy chuẩn, còn **liều lớn mỗi lần làm BED₂ tăng nhanh** — lý do phác đồ trẻ dùng **1,8–2 Gy/lần**.
+3. **[Hình ảnh]** Bé gái 2 tuổi, retinoblastoma nhóm D, plaque I-125 liều đỉnh **45 Gy**; 6 tháng sau **xuất huyết tại vùng u đã thoái triển**, không có khối mới. Đây là tái phát hay biến chứng xạ? Khi nào mới xạ lại? (Ảnh: `images/1419_vong-mac-xa-tre_Fundus-RB-125I_PMC11901221.jpg`)
+   - **Đáp án:** **Biến chứng xạ (xuất huyết sau xạ)** — không có khối đặc mới, **tự hết trong 6 tháng**; trong loạt 20 mắt đặt plaque 45 Gy, **xuất huyết u 30%**, thường trong 6 tháng đầu. Theo dõi **B-scan + ảnh màu mỗi 3 tháng**; chỉ **xạ lại** khi có **khối đặc dày lên hoặc hạt giống mới**.
+4. **[Thực hành]** Trẻ sau xạ trị retinoblastoma/u não có **phù hoàng điểm CST 511 µm**. Chọn điều trị gì, và vì sao nguyên tắc là **"hạ ngưỡng theo dõi, không hạ ngưỡng can thiệp"**?
+   - **Đáp án:** **Bevacizumab 1,25 mg** nội nhãn, **treat-and-adjust khởi đầu 6 tuần** (8,2 mũi năm 1 → 5,9 mũi năm 5; CST **511 → 263 µm** lúc 2 năm). Không hạ ngưỡng can thiệp vì **chưa có ngưỡng liều riêng cho trẻ** — thay đổi mạch ở liều thấp phần lớn **thoáng qua**; nhưng phải **hạ ngưỡng theo dõi** (EUA + UWF + OCT cầm tay mỗi 3 tháng trong 2 năm, 6 tháng tới 5 năm) vì trẻ **không tự báo mờ mắt** và phù kéo dài trong cửa sổ nhược thị gây mất thị lực vĩnh viễn.
+
 ## Bài liên quan chéo
 - [1409 – Bệnh võng mạc do xạ sau xạ trị u nội nhãn/hốc mắt](../1409-benh-vong-mac-do-xa-sau-xa-tri/lesson.md) (người lớn, ngưỡng 45–55 Gy, BED)
 - [1418 – Phù hoàng điểm do xạ dai dẳng: chọn implant corticoid](../1418-phu-hoang-diem-xa-khang-anti-vegf/lesson.md) (bước tiếp khi kháng anti-VEGF)

@@ -168,6 +168,17 @@ flowchart TD
 - **Phản biện:** nếu **giác mạc còn trong và CCT < 600 µm**, có thể theo dõi **3 tháng** vì một số mắt **hồi phục một phần**; nhưng **ECD < 1.000** là dấu hiệu **không còn khả năng bù**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 66 tuổi, phaco + IOL xuyên củng mạc; 2 tuần sau tiêm Ozurdex cho phù hoàng điểm, mờ mắt không đau. Dấu hiệu chính ở tiền phòng và giác mạc? Ba chẩn đoán phân biệt? Dấu hiệu nào **chốt**? (Ảnh: `images/1428_phu-giac-mac-implant_AnteriorSegment_PMC10924725-Fig2-CCBY.jpg`)
+   - **Đáp án:** **Thanh trắng 6 mm, hai đầu bo tròn, nằm ngang ở 6 giờ tiền phòng**; khe sáng thấy **nếp Descemet + phù mô đệm**; B-scan không còn implant trong dịch kính. Phân biệt: **mảnh thể thủy tinh/bao còn sót**, **vòng Soemmering**, **đầu ống dẫn lưu/gai IOL** (đều "trắng"). Chốt: **tiền sử tiêm ≤ 4 tuần + đúng kích thước 6 × 0,46 mm + ở góc dưới + mắt đã PPV/pseudophakic**.
+2. **[Cơ chế]** Vì sao implant lạc luôn nằm ở **góc dưới** tiền phòng, và vì sao **đo CCT trung tâm có thể bình thường** dù giác mạc đã mất bù?
+   - **Đáp án:** Thanh **PLGA nặng hơn thủy dịch** nên **chìm xuống 6 giờ**, gây phù **khu trú vùng dưới** — đo độ dày trung tâm có thể bình thường trong khi vùng dưới đã mất bù. Dấu hiệu sớm nhất là **nếp Descemet**, xuất hiện **trước khi CCT tăng rõ**; phải soi toàn bộ giác mạc, không chỉ đo một điểm.
+3. **[Thực hành]** Mắt đã **PPV + IOL xuyên củng mạc**, implant **chạm nội mô**, giác mạc phù. Xử trí ngay? Nếu phù dai dẳng, chọn **DSAEK hay DMEK**, vì sao?
+   - **Đáp án:** **Lấy implant trong 24–48 giờ** qua đường rìa 1 mm + **viscoelastic** để tách khỏi nội mô + **catheter 20 G/forceps**, lấy **nguyên khối**. Đưa về sau bằng giãn đồng tử + tư thế chỉ thành công **14%** và **3/32 ca tái lạc**; theo dõi để tự tan **không an toàn** (2/4 ca vẫn phải ghép). Phù dai dẳng → **DSAEK** hợp hơn ở mắt PPV/IOL xuyên củng mạc (mất phản áp mống mắt–thể thủy tinh, DMEK dễ bong do khí ra dịch kính).
+4. **[Hình ảnh]** Ba mắt sau tiêm Ozurdex, implant nằm ngang ở 6 giờ, mức phù từ (a) đến (c). Mô tả mức độ; tỉ lệ phải ghép giác mạc trong loạt 32 ca; **biến số tiên lượng** quan trọng nhất là gì? (Ảnh: `images/1428_phu-giac-mac-implant_AnteriorSegment3-cases_PMC6537356-Fig1-CCBY.jpg`)
+   - **Đáp án:** (a) phù nhẹ/nếp Descemet; (b, c) **phù lan tỏa + nếp Descemet rõ**. Trong loạt 32 ca, **37,5% (12/32) phải ghép giác mạc** (6,3% ghép lần hai). Biến số tiên lượng: **thời gian từ khởi phát triệu chứng đến can thiệp** — nhóm phải ghép có khoảng cách **dài hơn có ý nghĩa (p = 0,007)**, vì nội mô **không tái sinh**.
+
 ## Bài liên quan chéo
 - [1411 – Tăng nhãn áp do corticoid nội nhãn](../1411-tang-nhan-ap-do-corticoid-noi-nhan/lesson.md) — **cùng thuốc, biến cố khác**: theo dõi IOP, không lấy implant.
 - [1410 – Lấy dầu silicone và dầu tồn lưu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md) — **vật liệu nội nhãn** và biến chứng cơ học trên giác mạc.

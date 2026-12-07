@@ -161,6 +161,17 @@ flowchart TD
 - **Nguồn ảnh:** *BMC Ophthalmology* 2025; Fig. 3 — PMC12057116, **CC BY-NC-ND 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 66 tuổi, tiêm dexamethasone implant 0,7 mg cho phù hoàng điểm do tắc nhánh tĩnh mạch; **ngày 3** đau và nhìn mờ nhiều. Mô tả tiền phòng và B-scan; ba chẩn đoán phân biệt; dấu hiệu nào chốt hướng điều trị? (Ảnh: `images/1425_viem-noi-nhan-sau-tiem_AnteriorSegment-Bscan_PMC12057116.jpg`)
+   - **Đáp án:** (A) **sung huyết kết mạc + mủ tiền phòng**; (B) B-scan **đục dịch kính lan tỏa, dày đặc** kèm dải tăng hồi âm, không thấy bong võng mạc. Phân biệt: **nhiễm khuẩn**, **viêm vô khuẩn do implant**, **TASS/masquerade**. Chốt: **mủ đặc + đau tăng + ngày thứ 3** nghiêng về nhiễm → **chọc dịch kính + vancomycin 1 mg + ceftazidime 2,2 mg**, **PPV nếu LP hoặc xấu đi trong 24 giờ**. (Implant dexamethasone có tỉ lệ **0,125%**, cao hơn anti-VEGF **0,033%**.)
+2. **[Cơ chế]** Vì sao **B-scan** là phương thức chốt khi không soi được đáy mắt, còn **OCT và CT/MRI không dùng đầu tay**?
+   - **Đáp án:** Tế bào viêm + fibrin làm **tăng trở kháng âm** trong dịch kính vốn đồng nhất → B-scan thấy **đốm/màng tăng hồi âm**, phân biệt màng dịch kính với **bong võng mạc** (Doppler màu: màng không có dòng). OCT bị **tán xạ** khi dịch kính đục nên tín hiệu không tới võng mạc; CT/MRI có **độ phân giải dưới ngưỡng** cho tổn thương trong vài mL dịch kính — chỉ dùng tìm ổ nhiễm ngoài mắt/hốc mắt.
+3. **[Thực hành]** Bệnh nhân viêm nội nhãn sau tiêm, thị lực vào viện **đếm ngón tay (HM)**. Chọc–tiêm hay PPV? Nêu ngưỡng thị lực quyết định và mốc theo dõi.
+   - **Đáp án:** **HM trở lên: chọc–tiêm tương đương PPV** (theo EVS) → chọc dịch kính 0,1–0,2 mL + **vancomycin 1 mg + ceftazidime 2,2 mg/0,1 mL**; kháng sinh toàn thân **không thêm lợi ích**. **LP hoặc kém hơn → PPV sớm (CEVE)** + kháng sinh nội nhãn. Khám lại **24 giờ**: xấu đi → PPV. B-scan **trước và sau** mỗi lần can thiệp.
+4. **[Hình ảnh]** Nam 64 tuổi, 24 giờ sau mũi bevacizumab thứ 6: nhìn mờ nhanh, **đau nhẹ**. Ảnh cho thấy gì, và vì sao **cấy âm mà vẫn phải mổ**? (Ảnh: `images/1425_viem-noi-nhan-sau-tiem_Fundus-OCT-Bscan_PMC12507134.jpg`)
+   - **Đáp án:** (A–B) trước tiêm: phù hoàng điểm; (C) 24 giờ sau: **đáy mắt mờ do viêm dịch kính**; (D) B-scan **đục dịch kính dày đặc**, không bong võng mạc. Đây là **viêm nội nhãn vô khuẩn**: khởi phát **24 giờ**, **đau nhẹ**, cấy dịch kính và lọ thuốc **âm**. Vẫn mổ vì **không xét nghiệm nào loại trừ nhiễm trong 24 giờ đầu**; **CEVE** vừa lấy mẫu vừa giải áp mủ/fibrin, thị lực về nền trong **30 ngày**.
+
 ## Bài liên quan chéo
 - [495 – Viêm nội nhãn do nấm ngoại sinh sau mổ/tiêm vs TASS](../495-viem-noi-nhan-nam-ngoai-sinh-vs-TASS/lesson.md)
 - [475 – Viêm nội nhãn nội sinh do vi khuẩn](../475-viem-noi-nhan-noi-sinh-vi-khuan/lesson.md)

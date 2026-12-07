@@ -175,6 +175,17 @@ flowchart TD
 - **Nguồn:** PMC10776529; PMC7487656; PMC11549328.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 56 tuổi, đái tháo đường 8 năm, sốt 5 ngày rồi mờ mắt trái 1 ngày. Dấu hiệu nào ở tiền phòng, dấu hiệu nào ở dịch kính? Ba chẩn đoán phân biệt và **việc đầu tiên trong 1 giờ**? (Ảnh: `images/1420_viem-noi-nhan_anh-mat-PMC7487656-Fig2.jpg`)
+   - **Đáp án:** **Mủ tiền phòng (hypopyon) + fibrin**, phù giác mạc; siêu âm 3D: **dịch kính đục dạng hạt/dải**. Chẩn đoán **viêm nội nhãn nội sinh do *Klebsiella*** từ ổ gan (vi khuẩn → tuần hoàn → lắng ở hắc mạch có lỗ cửa sổ → ổ mủ dưới võng mạc → dịch kính). Phân biệt: viêm nội nhãn ngoại sinh sau can thiệp, viêm màng bồ đào bùng phát, TASS/masquerade. Việc đầu tiên: **cấy máu 2 bộ + tiêm nội nhãn ngay** (vancomycin 1 mg + ceftazidime 2,25 mg/0,1 mL), **không chờ CT hay cấy**.
+2. **[Hình ảnh]** Cùng bệnh nhân, CT bụng thì cửa: mô tả ổ (vị trí, bờ, vách, đậm độ); có chỉ định dẫn lưu không; **dẫn lưu gan trước hay tiêm mắt trước**? (Ảnh: `images/1420_ap-xe-gan_CT-PMC7487656-Fig1.jpg`)
+   - **Đáp án:** Ổ **giảm đậm độ không đồng nhất ở thùy phải**, bờ **đa cung**, có **vách**; sau dẫn lưu ổ xẹp, catheter đúng vị trí. Chỉ định dẫn lưu khi ổ **> 5 cm** (hoặc có khí, đa ổ/vách dày) → **catheter** ưu tiên hơn kim. Thứ tự: **tiêm nội nhãn trước/đồng thời**, dẫn lưu gan **song song** — cửa sổ mắt là **48 giờ**, dẫn lưu gan không phải điều kiện tiên quyết.
+3. **[Cơ chế]** Vì sao "chờ dẫn lưu gan xong rồi mới tiêm mắt" là sai, dù ổ gan mới là nguồn nhiễm?
+   - **Đáp án:** Hai khoang có **dược động học ngược nhau**: ổ gan có vỏ xơ–fibrin, **không có mao mạch bên trong** nên kháng sinh toàn thân không vào được trung tâm — phải **dẫn lưu cơ học**; dịch kính là gel **vô mạch**, có **hàng rào máu–dịch kính** nên kháng sinh tĩnh mạch đạt nồng độ điều trị **chậm nhiều giờ** — phải **tiêm nội nhãn**. Tế bào quang thụ bị phá hủy **không hồi phục trong 48 giờ**, nên chờ vài giờ làm dẫn lưu gan là **mất cửa sổ vàng**.
+4. **[Thực hành]** Bệnh nhân áp-xe gan đã dẫn lưu 3 ngày, đột nhiên mờ mắt phải; soi đáy mắt **không thấy đĩa thị vì mủ đặc**. Làm gì trong 24 giờ và tư vấn tiên lượng thế nào?
+   - **Đáp án:** **Tiêm nội nhãn ngay + cắt dịch kính sớm ngay lần khám đầu** — viêm dịch kính đặc che đĩa thị/cung mạch là ngưỡng mổ sớm, **không chờ 24 giờ**. Theo dõi nhãn áp tuần đầu (thể *K. pneumoniae* tăng nhãn áp **73,3%**), soi lại hai mắt. Tư vấn thật: thị lực cuối **≥ đếm ngón tay chỉ 31%**, **NLP 31%**, **khoét nhãn cầu 16%** — "đã mổ" không đồng nghĩa "đã cứu".
+
 ## Bài liên quan chéo
 - [103 – Áp-xe gan do *Klebsiella*: đọc CT, phân tầng nguy cơ, ngưỡng dẫn lưu](../103-ap-xe-gan-klebsiella/lesson.md)
 - [475 – Viêm nội nhãn nội sinh do vi khuẩn: "tiền phòng im lặng"](../475-viem-noi-nhan-noi-sinh-vi-khuan/lesson.md)

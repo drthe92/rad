@@ -150,6 +150,17 @@ flowchart TD
 - Nguồn ảnh: Takagi K et al., *Cureus* 2025 (PMC12548765) Fig. 5, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 51 tuổi, 1 ngày sau phaco + cắt dịch kính + bơm dầu; ngày 2 đau nhiều, tiền phòng dẹt, nhãn áp 60 mmHg. Mô tả (A), (B), (C) và chẩn đoán? Vì sao đây là cấp cứu? (Ảnh: `images/1416_dau-tien-phong_Slitlamp-AS-OCT_PMC12548765-Fig2-CCBY.jpg`)
+   - **Đáp án:** (A, B) **dầu silicone trong tiền phòng** — phản xạ khác nước, bờ cong theo giác mạc; (C) AS-OCT: khối **tăng phản xạ trong tiền phòng đẩy mống mắt ra sau**, tiền phòng nông → **góc đóng**. Chẩn đoán **pupillary block do dầu**. Cấp cứu vì nhãn áp tăng **rất nhanh (60–67 mmHg)** và mù trong vài ngày nếu không mở thông đồng tử; xử trí là **mở iridotomy tại đèn khe**, không phải tháo dầu.
+2. **[Cơ chế]** Cùng là dầu silicone, vì sao **pupillary block** tăng nhãn áp trong vài giờ còn **glôcôm do nhũ tương hóa** lại tiến triển qua tháng–năm?
+   - **Đáp án:** Dầu có tỷ trọng **0,97 g/cm³** (nhẹ hơn nước) nên **nổi lên trên**, đi qua đồng tử và **chặn lưu thông thủy dịch** → áp sau mống mắt tăng, mống mắt vồng ra trước, góc đóng **cấp**. Ngược lại, nhũ tương là giọt **< 1 µm** bị **đại thực bào ăn dầu bít bè**, kèm viêm và xơ hóa bè — tổn thương **tích lũy dần**, khởi phát trung bình **13,2 ± 4,8 tháng** và tăng theo thời gian giữ dầu.
+3. **[Thực hành]** Mắt bơm dầu 8 tháng, nhãn áp 28 mmHg, giác mạc trong, soi góc thấy **giọt dầu trên bè**, đã dùng 3 thuốc mà nhãn áp vẫn 26 mmHg. Chọn **lấy dầu đơn thuần**, **cắt bè + MMC** hay **van dẫn lưu**? Vì sao?
+   - **Đáp án:** **Van dẫn lưu** (Ahmed/Baerveldt/PAUL) — thành công **62–80%** ở 12–24 tháng, nên **đặt phía dưới** vì ít bị dầu bít hơn. **Lấy dầu đơn thuần** chỉ kiểm soát **45,5–62%** và **14/16 ca vẫn cần thuốc** (bè đã xơ); **cắt bè + MMC** kém hơn (**21,1%** có thuốc lúc 1 năm) vì bờ kết mạc đã mổ và dầu dễ bít lỗ. Cảnh báo: van có thể **hạ áp quá mức tới 50%**.
+4. **[Hình ảnh]** Ảnh OCT hậu cực của mắt bơm dầu 8 tháng: (a) đĩa thị, (b) các lớp võng mạc. Dấu hiệu là gì, chứng tỏ điều gì, và **kết luận nào không được phép** rút ra? (Ảnh: `images/composite_dau-tien-phong-nhu-tuong-hoa.jpg`)
+   - **Đáp án:** **Giọt tăng phản xạ trên đĩa thị** (a) và **trong các lớp võng mạc kèm bóng phía sau** (b) = dầu đã **nhũ tương hóa và đi vào nội võng mạc/đĩa thị**, không chỉ nằm trong dịch kính. **Không được kết luận "không có dầu trong tiền phòng"** chỉ vì đèn khe/gonioscopy âm: giọt **< 1 µm không thấy được**, phải dùng AS-OCT/OCT.
+
 ## Bài liên quan chéo
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, giọt tăng phản xạ trên OCT, bong tái phát sau lấy dầu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)
 - [1411 – Tăng nhãn áp do corticoid nội nhãn: DEX-I, implant lạc tiền phòng](../1411-tang-nhan-ap-do-corticoid-noi-nhan/lesson.md)

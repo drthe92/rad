@@ -171,6 +171,17 @@ flowchart TD
 - **Nguồn ảnh:** *American Journal of Ophthalmology Case Reports* 2026; Fig. 1 — PMC12914102, **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 51 tuổi, tiêm implant dexamethasone 0,7 mg; **33 ngày sau** đau, mủ tiền phòng; đã PPV lấy implant. Trên dòng thời gian, biến cố nào xảy ra **20 ngày sau PPV**? Vì sao "đã lấy implant" mà vẫn tái phát? (Ảnh: `images/1426_viem-noi-nhan-tai-phat_Timeline_PMC13683054.webp`)
+   - **Đáp án:** Ngày **17/01/2026: mủ tiền phòng tái phát 20 ngày sau PPV**. Vì **biofilm/ổ fibrin còn trên vỏ bao sau** dù đã lấy implant — kháng sinh không diệt được vi khuẩn trong màng sinh học; cần **PPV + cắt bao sau**, không chỉ lấy implant. Tác nhân: *S. epidermidis* (**mNGS 24.904 reads, 99,96%**).
+2. **[Cơ chế]** Vì sao "không đáp ứng điều trị" là một **thực thể riêng**, không phải "nhiễm trùng nặng hơn"? Nêu **4 khả năng** và **mốc thời gian** phải đánh giá.
+   - **Đáp án:** Sau chọc–tiêm, phản ứng viêm **đỉnh 24–48 giờ rồi phải giảm**; không giảm hoặc nặng lên sau **48–72 giờ** = **kiểm soát ổ nhiễm thất bại**, do: (1) **ổ kín chưa mở** (mủ/fibrin), (2) **vi khuẩn kháng vancomycin** (11,1% gram dương cấy dương), (3) **nấm**, (4) **chẩn đoán sai** (viêm màng bồ đào bùng phát/masquerade).
+3. **[Hình ảnh]** Nam 83 tuổi, 1 ngày sau aflibercept: đau, thị lực **cảm giác sáng (LP)**. Hai dấu hiệu trên B-scan (mũi tên, dấu hoa thị) là gì? Vì sao **vẫn phải mổ** dù đã chọc–tiêm ngay? (Ảnh: `images/1426_viem-noi-nhan-tai-phat_Bscan_PMC12914102.jpg`)
+   - **Đáp án:** **Đục dịch kính + màng fibrin (mũi tên)** và **bong hắc mạc nông (hoa thị)**; không có bong võng mạc. Phải mổ vì **LP + màng fibrin tổ chức hóa + bong hắc mạc = ổ kín**, kháng sinh không tới; **EVS chỉ định PPV khi LP**, và **không cải thiện sau 24 giờ** củng cố chỉ định (PPV + bóc màng hyaloid + tiêm lại kháng sinh).
+4. **[Thực hành]** Khi nào **chọc lại (second tap)** và khi nào **PPV**? Vì sao **không chọc lại theo lịch**?
+   - **Đáp án:** **Chọc lại** chỉ khi: chẩn đoán còn nghi ngờ (mẫu lần đầu lấy **sau** kháng sinh), **nghi nấm**, hoặc cần **kháng sinh đồ** để đổi thuốc. **PPV** khi: **LP hoặc kém hơn**, **không cải thiện sau 48–72 giờ**, **mủ tăng**, **B-scan có màng/mủ tổ chức hóa**, **implant/IOL còn nghi biofilm**. Không chọc lại theo lịch vì **độ nhạy cấy lần hai rất thấp** và chọc vào mắt đang viêm có nguy cơ **bong võng mạc**.
+
 ## Bài liên quan chéo
 - [1425 – Viêm nội nhãn sau tiêm nội nhãn: chẩn đoán và phân tầng lần đầu](../1425-viem-noi-nhan-sau-tiem-noi-nhan/lesson.md)
 - [1433 – Viêm nội nhãn ở mắt bơm dầu silicone: cấy dầu–dịch, lấy dầu hay giữ](../1433-viem-noi-nhan-mat-bom-dau/lesson.md)
