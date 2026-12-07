@@ -159,6 +159,17 @@ flowchart TD
 - Nguồn ảnh: *Diagnostics* 2024 (PMC11083341), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép ba kiểu hình **PRPH2**: trái = 6 kiểu hình kèm phóng đại **EZ dày, xếp rối**; giữa = **butterfly** ở nam 50 tuổi, thị lực **20/25**; phải = **sector** hai bên ở nữ 30 tuổi. EZ dày bao nhiêu so với chứng, và **nghịch lý** ở giai đoạn sớm là gì? (Ảnh: `images/composite_489_ba-kieu-loan-duong.jpg`)
+   - **Đáp án:** EZ dày ở **34/36 bệnh nhân**, trung bình **44,3 ± 11,3 µm (P) / 42,7 ± 11,6 µm (T)** so với **~17 µm** ở chứng — **gấp ~2,5 lần**; **55,6%** có **hyperreflective foci** khớp đốm tăng huỳnh quang. Nghịch lý: giai đoạn sớm **EZ dày chứ không mỏng** vì **đoạn ngoài dài ra và xếp rối trước khi teo** → "EZ dày" là **dấu sớm của PRPH2, không phải độc tính**.
+2. **[Hình ảnh]** OCT qua hõm: **mất EZ dưới hõm** thành "**optical gap**", độ dày võng mạc còn tốt; đáy mắt, FAF và **ffERG bình thường**. Vì sao gọi là "occult", xét nghiệm nào **bắt buộc**, và phân **3 giai đoạn** thế nào? (Ảnh: `images/489_omd-optical-gap_OCT_PMC11083341.jpg`)
+   - **Đáp án:** "Ẩn" vì **đáy mắt/FAF/ffERG bình thường**, tổn thương chỉ ở **tế bào nón vùng hõm** → **occult macular dystrophy (RP1L1)**. Bắt buộc **mfERG/focal ERG** (giảm **ring 1–2**, ngoại vi bình thường) + **gen RP1L1** (p.Arg45Trp hay gặp nhất). Giai đoạn: **I = IZ mờ**, **II = mất IZ**, **III = EZ mờ/gián đoạn kèm mất IZ**; giai đoạn càng cao thị lực càng kém.
+3. **[Cơ chế]** Cùng tổn thương **RPE – võng mạc ngoài**, vì sao PRPH2 cho **EZ dày + đốm trong hõm**, còn HCQ cho **mất EZ 2–6° quanh hõm với hõm còn nguyên**? Điều gì — chứ không phải hình dạng — quyết định phân biệt?
+   - **Đáp án:** **PRPH2** là protein **viền đĩa** của đoạn ngoài → đĩa dị dạng, vật liệu tế bào cảm quang **ứ ở mặt RPE** → **lipofuscin tăng** (FAF đốm) và **đoạn ngoài dài ra xếp rối** → **EZ dày**. **HCQ** tích lũy trong **lysosome RPE/tế bào Müller nhiều năm** → độc tế bào **vùng cạnh hõm** → mất EZ **2–6° quanh hõm**, **hõm bảo tồn** ("flying saucer"). Phân biệt dựa vào **đối xứng – bờ tổn thương – bối cảnh phơi nhiễm – tốc độ tiến triển – phả hệ**.
+4. **[Thực hành]** Bệnh nhân dùng **HCQ 6 năm**, FAF có **đốm quanh hõm**, OCT **EZ dày 43 µm**, **không mất EZ cạnh hõm**. Có ngừng HCQ không, và bước tiếp theo?
+   - **Đáp án:** **Không ngừng** — **đốm FAF đơn thuần không đủ**; ngưỡng ngừng là **mất EZ cạnh hõm đối xứng + FAF/thị trường tương ứng**. **EZ > 35 µm + đốm trong hõm** gợi **PRPH2** → **xét gen PRPH2 + khám thân nhân**, theo dõi **6–12 tháng**; tư vấn thị lực giảm chậm **~0,02–0,03 logMAR/năm**, chưa có điều trị đặc hiệu, theo dõi **CNV** (có thì anti-VEGF).
+
 ## Bài liên quan chéo
 - [484 – Nhiễm độc võng mạc do hydroxychloroquine](../484-nhiem-doc-vong-mac-hydroxychloroquine/lesson.md) — ngưỡng liều, lịch sàng lọc, "flying saucer"
 - [487 – Nhiễm độc võng mạc do thuốc khác ngoài HCQ](../487-nhiem-doc-vong-mac-thuoc-khac-ngoai-hcq/lesson.md) — tamoxifen, clofazimine, deferoxamine/sắt, MEKAR

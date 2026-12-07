@@ -193,6 +193,17 @@ flowchart TD
 - **Nguồn ảnh:** Choo PP et al., *World J Diabetes* 2021 (PMC8472492), CC BY-NC 4.0 — Fig. 1.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chuỗi ảnh đáy mắt: (A) trước thai chỉ **vi phình mạch rải rác**, (B) **22 tuần** có tân mạch/xuất huyết hai bên, (C) sau PRP còn xuất huyết, (D) ảnh góc rộng có **đốm laser toàn chu vi**. HbA1c giảm **68 → 39 mmol/mol**, TIR 68% — vì sao võng mạc **nặng hơn** và theo dõi đến khi nào? (Ảnh: `images/490_dr-thai-ky_Retina-serial_PMC12899314.jpg`)
+   - **Đáp án:** **Early worsening** khi HbA1c giảm nhanh (DCCT **13% vs 7,6%**, OR **2,7** khi HbA1c nền **> 6 SD**): giảm tưới máu đột ngột → thiếu oxy tương đối → VEGF tăng trong **6–12 tháng đầu**; cộng yếu tố thai kỳ và kiểu gen **ABCC8-MODY** (thể hiếm, tiến triển nhanh). Đã **PRP 4 đợt hai bên từ 22–33 tuần**; **PDR còn hoạt động đến 61 tuần sau sinh** → khám **1–3 tháng/lần** trong thai, **1–2 tháng sau sinh**, theo dõi **≥ 12 tháng**.
+2. **[Hình ảnh]** Ảnh góc rộng **1 tuần sau một mũi faricimab**: xuất huyết dịch kính tan nhiều, thấy **màng xơ + tân mạch đĩa thị**, đáy mắt rõ hơn. Vì sao **PRP không làm được**, vì sao chọn anti-VEGF **muộn**, và có phải **mổ lấy thai vì mắt**? (Ảnh: `images/490_dr-thai-ky_Fundus_PMC13676271.jpg`)
+   - **Đáp án:** **VH dày che đáy mắt** → không thấy võng mạc ngoại vi để đặt laser, **PRP mù gây biến chứng**. Chọn anti-VEGF **muộn** vì **tránh tam cá nguyệt 1** (báo cáo sảy thai sau bevacizumab tuần 5–12); ưu tiên **ranibizumab** (bán thải ngắn), ca này dùng **faricimab** (kháng VEGF-A + Ang-2) sau **hội chẩn + đồng thuận**; thị lực **CF → 20/25 sau 1 tháng**. **Không mổ lấy thai vì mắt** — DR **không phải chỉ định**; ca này mổ ở 36 tuần 1 ngày vì **tim thai**, chỉ cần **tránh Valsalva** khi PDR không kiểm soát.
+3. **[Cơ chế]** Nêu **bốn cơ chế** làm DR "động" hơn trong thai, rồi giải thích vì sao đoàn hệ ghép cặp 2025 lại kết luận nguy cơ tiến triển PDR **không tăng** (**aHR 0,64; 0,32–1,31**).
+   - **Đáp án:** (1) **Huyết động**: thể tích huyết tương **+40–50%**, lưu lượng võng mạc tăng, mao mạch đã **mất tự điều hòa**; (2) **nội tiết nhau thai**: hPL, progesterone, estrogen, cortisol, **IGF-1**, mất cân bằng **sFlt-1/PIGF** → tăng tính thấm; (3) **RAAS nội nhãn** hoạt hóa; (4) **early worsening** khi siết đường huyết nhanh. Đoàn hệ **1.041 thai phụ + 1.041 chứng** cho thấy với chăm sóc hiện đại **PRP 1,2% vs 1,1%** → **không tăng nguy cơ điều trị**; yếu tố quyết định là **DR nặng lúc đầu, type 1 lâu năm, HbA1c cao, tăng HA** — nên **không hù bệnh nhân nhưng không bỏ sàng lọc nhóm nguy cơ cao**.
+4. **[Thực hành]** Thai **9 tuần**, ĐTĐ type 1, **không DR** trên ảnh, **HbA1c 50 mmol/mol**. Lịch khám tiếp theo, và yếu tố nào buộc **rút ngắn** lịch?
+   - **Đáp án:** Theo **NICE/RCO/ICO**: khám đầu bình thường → **lặp 28 tuần**; theo **ADA**: **tam cá nguyệt 1 và 3**; có **HbA1c < 53 mmol/mol + không DR** thì dữ liệu đoàn hệ cho **0/175 tiến triển STDR**, **94% vẫn không có DR** → có thể giảm tần suất an toàn. Rút ngắn khi: **DR trung bình–nặng/PDR**, **type 1 lâu năm**, **HbA1c không đạt mục tiêu**, **tăng huyết áp/tiền sản giật**, **bệnh thận**, **giảm thị lực mới**. Sau sinh: khám **1–2 tháng**, rồi **6 và 12 tháng**.
+
 ## Bài liên quan chéo
 - [443 – Bệnh võng mạc đái tháo đường: phân độ, OCT, laser](../443-vong-mac-dai-thao-duong/lesson.md)
 - [488 – Hydroxychloroquine trong THAI KỲ & cho con bú](../488-hcq-trong-thai-ky-va-cho-con-bu/lesson.md)

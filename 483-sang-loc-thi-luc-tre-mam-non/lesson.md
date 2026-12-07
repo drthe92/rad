@@ -163,6 +163,17 @@ flowchart TD
 - Nguồn: Oatts JT et al., JAMA Ophthalmol 2026, PMC13195499 Fig. 2, CC BY-NC-ND 4.0 (giữ nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Spot báo **"vị trí mắt trong giới hạn bình thường"**, chỉ ghi viễn thị loạn nhẹ (**OD +3,00/−1,25; OS +3,50/−1,50**) — trong khi khúc xạ lý liệt là **+4,50 D hai mắt**. Nêu **hai lý do vật lý** khiến máy bỏ sót lác, và bước khám nào "lật" chẩn đoán? (Ảnh: `images/483_sang-loc-thi-luc_spot-khong-thay-lac_PMC13045761-Fig1-CCBY.jpg`)
+   - **Đáp án:** (1) Máy đo ở **~1 m**, **không đủ kích thích điều tiết** → lác trong điều tiết chỉ hiện **khi nhìn gần**; (2) thuật toán ước lượng **vị trí/độ lệch ánh phản xạ**, **không đo góc lác** như cover test → **lác < 10 Δ, gián đoạn, chỉ khi nhìn gần** rơi khỏi ngưỡng phát hiện. Bước lật chẩn đoán: **cover test gần/xa + khúc xạ lý liệt** (đo không lý liệt làm **đo thiếu viễn thị**).
+2. **[Cơ chế]** Vì sao **không được quy đổi** kết quả "pass/refer" của máy thành điểm thị lực, và vì sao sàng lọc chuẩn vẫn phải đo **thị lực gần + lập thể**?
+   - **Đáp án:** NCCVEH nêu rõ **không thể chuyển điểm pass/refer của máy thành điểm thị lực**; máy chỉ đo khúc xạ qua ảnh hồng ngoại nên có thể **bỏ sót viễn thị chưa chỉnh và lác góc nhỏ**. Viễn thị trung bình–cao có thể vẫn "qua" **thị lực xa** nhưng **giảm thị lực gần/lập thể** → máy chỉ được thay **thị lực xa + lập thể**, vẫn phải đo **thị lực gần**.
+3. **[Thực hành]** Trẻ **4 tuổi**: thị lực **OD 20/25, OS 20/40** — mỗi mắt đều đạt ngưỡng tuổi. Có chuyển tuyến không, và ngưỡng "đạt" theo tuổi là gì?
+   - **Đáp án:** **Có** — **chênh ≥ 2 dòng giữa hai mắt → chuyển tuyến**, kể cả khi mỗi mắt đều "đạt" (nghi **nhược thị do dị khúc xạ**; xác nhận bằng khúc xạ lý liệt, ngưỡng **chênh ≥ 1,50 D**). Ngưỡng đạt: **3 tuổi 20/50**, **4 tuổi 20/40**, **≥ 5 tuổi 20/32**; đúng **≥ 3/4 hoặc 3/5 optotype** mỗi dòng, có **crowding bar**.
+4. **[Thực hành]** Trong một chương trình sàng lọc, xử lý thế nào với trẻ **"không test được"**, và bằng số liệu nào để bảo vệ việc **không bỏ thị lực** khi đã có máy?
+   - **Đáp án:** "Không test được" → **sàng lọc lại trong cùng ngày, muộn nhất 2 tuần**; vẫn không được thì **chuyển tuyến như trẻ trượt** (nhóm này nguy cơ rối loạn thị giác **cao gấp ≥ 2 lần**; trẻ không làm được **PASS Test 2** nguy cơ **gấp 5,75 lần**). Bằng chứng: chương trình Nhật **813 trẻ** — trượt **cả hai tiêu chuẩn 10/15 → 66%** bệnh cần điều trị, **chỉ trượt máy 13/45 (28%)**, **chỉ trượt thị lực 6/33 (18%)**, p = 0,0031 → máy **tăng phát hiện nhưng không thay thế** thị lực.
+
 ## Bài liên quan chéo
 - [469 – Lác & nhược thị ở trẻ sinh non/ROP](../469-lac-nhuoc-thi-tre-sinh-non-rop/lesson.md)
 - [471 – Rung giật nhãn cầu ở trẻ nhũ nhi & trẻ sinh non](../471-rung-giat-nhan-cau-tre-nhu-nhi/lesson.md)

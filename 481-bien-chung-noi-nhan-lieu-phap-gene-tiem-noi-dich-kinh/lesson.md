@@ -160,6 +160,17 @@ flowchart TD
 - Vì sao: phân biệt với endophthalmitis bằng **thời điểm (1–4 tuần vs 1–7 ngày)**, **đau**, **hypopyon**, và **đáp ứng corticoid**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan **1 ngày** sau tiêm aflibercept: **đục dịch kính + màng**, **bong hắc mạc nông**. Vì sao **không** dùng OCT ở ca này, và vì sao B-scan bình thường **không loại trừ** endophthalmitis? (Ảnh: `images/481_tiem-noi-dich-kinh_viem-noi-nhan_Bscan_PMC12914102-Fig1-CCBY.jpg`)
+   - **Đáp án:** Môi trường **đục dịch kính** nên OCT **không đọc được** — **B-scan là chốt hình ảnh** (màng tăng âm di động + bong hắc mạc nông). B-scan có thể **bình thường trong 24 giờ đầu**, nên quyết định dựa **lâm sàng**: **đau + thị lực giảm trong 1–7 ngày + hypopyon/fibrin** → chọc dịch kính + kháng sinh nội nhãn ngay, không chờ cấy.
+2. **[Cơ chế]** Vì sao CRA **thấy trên FAF trước** khi thấy trên ảnh màu, và bằng chứng nào cho thấy **stress cơ học tại điểm tiêm** là một phần cơ chế?
+   - **Đáp án:** Vùng **RPE mất** → không còn **lipofuscin** phát huỳnh quang → **ổ giảm huỳnh quang** xuất hiện **2 tuần sau mổ**, trước ảnh màu; OCT tương ứng **mất dải EZ + mỏng RPE + lộ mạch hắc mạc**. Bằng chứng cơ học: **bóc ILM bảo vệ điểm tiêm — 0/4 mắt bóc ILM so với 2/2 mắt không bóc**; thêm yếu tố nồng độ vector cao cục bộ và bơm khí dưới võng mạc.
+3. **[Thực hành]** Bệnh nhân **3 tuần** sau tiêm gene: mờ nhẹ, **không đau**, tiền phòng **tế bào 1+**. Chẩn đoán, xử trí, và ba dấu hiệu **chốt loại** endophthalmitis?
+   - **Đáp án:** **IOI vô khuẩn do vector** (SUN **1+ = 6–15 tế bào/field**). Xử trí **corticoid tại chỗ** (± toàn thân nếu nặng), theo dõi **1–2 tuần**; chỉ chọc dịch kính nếu hypopyon/mủ/không đáp ứng. Chốt loại endophthalmitis: **thời điểm 1–4 tuần** (so với 1–7 ngày), **không đau, không hypopyon**, **đáp ứng corticoid trong 1–2 tuần + cấy âm**.
+4. **[Thực hành]** Ca CRA 4 năm: diện tích **5,74 → 12,74 mm²** nhưng BCVA **9 → 34 chữ ETDRS**. Có được kết luận "điều trị thất bại" không, và khi theo dõi phải làm gì để không bỏ sót?
+   - **Đáp án:** **Không** — đây là **phân ly cấu trúc–chức năng**: vector phục hồi phototransduction ở tế bào còn sống nên thị lực vẫn hơn nền dù teo lan. Theo dõi: **đo diện tích CRA (mm²) trên FAF/IR mỗi 3–6 tháng**, ghi vị trí **điểm tiêm/trung tâm/ngoại vi**, **chồng ảnh nền**, và đọc đủ **3 lớp** (giác mạc–dịch kính–võng mạc) để không bỏ **ERM/đục TTT/tăng nhãn áp**.
+
 ## Bài liên quan chéo
 - [440 – Theo dõi & điều trị teo thị di truyền](../440-theo-doi-dieu-tri-teo-thi-di-truyen/lesson.md) (bối cảnh liệu pháp gene LHON)
 - [460 – Can thiệp mạch mắt + xạ trị](../460-can-thiep-mat/lesson.md)

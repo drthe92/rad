@@ -168,6 +168,17 @@ flowchart TD
 - Nguồn ảnh: Choe HR et al., PLoS One 2019, PMC6886759 Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Lưu đồ 124 trẻ PAET đeo lăng kính: sau **12 tháng** nhóm **> 10 PD** được chuyển mổ (n = 21); sau 36 tháng **38 thành công / 86 thất bại**. Tỷ lệ thành công và tỷ lệ **bỏ được lăng kính** là bao nhiêu, mốc nào để tuyên bố thất bại? (Ảnh: `images/486_lac-dieu-tiet_luu-do-prism_PMC6886759-Fig3.jpg`)
+   - **Đáp án:** Thành công **30,6%** (còn ≤ 10 PD), chỉ **7,3% bỏ được lăng kính** sau ≥ 3 năm. **Mốc thất bại: sau 12 tháng** còn **> 10 PD** hoặc dung hợp xấu đi → chuyển mổ. Yếu tố dự báo thành công: **ít góc ẩn khi thích nghi lăng kính** (P = 0,001) và **Worth 4-dot gần tốt** (P = 0,033); lập thể cải thiện **60,5% vs 27,9%**.
+2. **[Hình ảnh]** Đường góc lác xa/gần sau **lùi một cơ trực trong** ở PAET: giảm mạnh rồi **tái lác nhẹ dần** đến lần khám cuối (4,4 năm). Vì sao phải tư vấn trước mổ, và con số nào nói điều đó? (Ảnh: `images/486_lac-dieu-tiet_goc-lac-sau-mo_PMC11833039-Fig1.jpg`)
+   - **Đáp án:** Góc trước mổ **15,5 ± 3,7 PD**, liều lùi **5,6 ± 0,7 mm**, theo dõi **4,4 ± 3,1 năm**; thành công dài hạn (định nghĩa **≤ 5 PD**) chỉ **53,6%**. Tái lác nhẹ vì còn **thành phần không do điều tiết** và **khúc xạ giảm dần theo tuổi**; thành công gắn với **tuổi mổ lớn hơn**, **đeo lăng kính lâu hơn trước mổ**, **liều lùi lớn hơn**.
+3. **[Cơ chế]** Vì sao chỉnh kính đủ lại là **bậc 1** trong lác điều tiết, và vì sao **phải đo góc cả khi nhìn gần** trước khi kết luận "thất bại chỉnh kính"?
+   - **Đáp án:** Viễn thị chưa chỉnh → ảnh mờ → **điều tiết** → theo **tỷ lệ AC/A** làm **quy tụ tăng** → lác trong; kính đủ **cắt vòng lặp điều tiết–quy tụ**. Tổng quan **34 nghiên cứu/3.877 trẻ**: chỉnh kính thành công **79,31%**, mổ cơ **71,4%**, Botox **61,24%** (thành công = lệch < 10 PD). Thể **AC/A cao** chỉ lác **khi nhìn gần** (thường > 6 PD/D) — nếu chỉ đo xa sẽ xếp nhầm vào PAET và **mổ oan**; đúng ra thử **add +2,50 đến +3,00 D**.
+4. **[Thực hành]** Trẻ lác điều tiết nay còn viễn thị **+1,50 D**, bố mẹ xin **bỏ kính vì "độ đã giảm"**. Có nên đồng ý theo con số, và bằng chứng nào?
+   - **Đáp án:** **Không bỏ theo số độ** — trong 92 trẻ có khúc xạ giảm **< +2,00 D**, **28% (26 trẻ) vẫn lác ≥ 10 PD khi bỏ kính** và nhóm này có **lập thể kém hơn rõ** (**Lang I dương 3,8% vs 33,3%**, P = 0,003). Phải **thử bỏ kính có đo góc xa/gần + lập thể**; nếu còn lác thì tiếp tục kính, khúc xạ lý liệt lại **6–12 tháng** ở trẻ < 7 tuổi vì viễn thị còn tăng đến 7–8 tuổi.
+
 ## Bài liên quan chéo
 - [483 – Sàng lọc thị lực trẻ mầm non](../483-sang-loc-thi-luc-tre-mam-non/lesson.md) (phát hiện lác/khúc xạ)
 - [485 – Khúc xạ lý liệt điều tiết ở trẻ mầm non](../485-khuc-xa-ly-liet-dieu-tiet-tre-mam-non/lesson.md) (đo và kê kính)

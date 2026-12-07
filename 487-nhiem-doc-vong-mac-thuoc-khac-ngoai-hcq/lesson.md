@@ -152,6 +152,17 @@ flowchart TD
 - **Nguồn ảnh:** Kasturi N, Srinivasan R, *J Pharmacol Pharmacother* 2016 (PMC5020777), CC BY-NC-SA 4.0 — Fig. 2–3.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép ba kiểu tổn thương: **trái** = khoang giảm hồi âm nhỏ ở hố trung tâm + mất EZ; **giữa** = FAF đốm rải rác + teo võng mạc ngoài; **phải** = bong thanh dịch hình lều hai bên, IZ dày, **không nâng RPE**. Gán mỗi kiểu với thuốc và nêu **một dấu hiệu loại trừ** tương ứng. (Ảnh: `images/composite_487_ba-kieu-ton-thuong-OCT.jpg`)
+   - **Đáp án:** Trái = **tamoxifen** (loại **MacTel type 2** bằng **OCTA bình thường**; MacTel có giãn mao mạch/mất mạch) · Giữa = **deferoxamine/quá tải sắt** (loại **loạn dưỡng hoa văn di truyền** khi **không truyền máu + ferritin bình thường**) · Phải = **MEKAR** (loại **CSCR**: MEKAR **không nâng RPE, hắc mạc không dày 152/129 µm, FA không có điểm rò**, dịch dao động **trong 1–2 giờ**).
+2. **[Cơ chế]** Vì sao **MEKAR tự khỏi dù vẫn tiếp tục thuốc**, và vì sao tên **"deferoxamine retinopathy"** có thể là **đặt sai**?
+   - **Đáp án:** Ức chế **MEK → ERK** ở RPE làm **mất chức năng bơm dịch** → bong thanh dịch; khi **tái hoạt ERK** thì dịch tái hấp thu → **tự cải thiện sau 3–6 tháng** (khởi phát trung vị **ngày 38**; gặp **> 90%** người dùng, **40,6%** ở pha III phối hợp BRAF + MEK). Với deferoxamine: mất thị lực xuất hiện trên nền **ferritin tăng > 1.000 ng/mL nhiều năm**, **không tương quan thời điểm với thuốc chelat**, và **thử nghiệm động vật cho thấy chính sắt gây thoái hóa võng mạc** → **quá tải sắt** có thể mới là nguyên nhân thật.
+3. **[Thực hành]** Nữ 50 tuổi, melanoma di căn, **encorafenib + binimetinib 4 tháng**, đột ngột mờ nhìn hai mắt nhưng **thị lực 20/16**, OCT có bong thanh dịch đối xứng. Có ngừng thuốc ung thư không, và khi nào mới tạm ngừng?
+   - **Đáp án:** **Không ngừng** — đây là **MEKAR**, biểu hiện **dược lý** chứ không phải tiến triển u; ngừng thuốc ung thư vì MEKAR là **sai lầm điều trị nghiêm trọng**. Chỉ **tạm ngừng/giảm liều** khi **dịch dai dẳng, gây triệu chứng hoặc giảm thị lực**. Theo dõi: **OCT nền → 1 tháng → mỗi 3 tháng**, chụp lại **ngay khi mờ nhìn** vì dịch đổi **trong vài giờ**.
+4. **[Thực hành]** Bệnh nhân dùng **clofazimine** có **ám điểm trung tâm** nhưng **đáy mắt và FA bình thường**. Vì sao hình ảnh bình thường mà vẫn mất thị lực, cần thăm dò gì, và **mức bằng chứng** của ca này là gì?
+   - **Đáp án:** Tổn thương khởi đầu ở **đoạn ngoài tế bào cảm quang trước khi RPE mất** → **triệu chứng đi trước hình ảnh**; cần **thị trường 10-2 + SD-OCT**, **không chờ đáy mắt đổi màu**. Ca gốc chỉ đạt **Naranjo 3 = "có thể"** (liều thấp **100 mg/tuần**, **một bên**, kèm **methoxsalen** cảm quang) → **không đủ khẳng định clofazimine đơn thuần gây bệnh**; xử trí: **ngừng thuốc nghi ngờ + theo dõi** (cải thiện ~3 tháng; hình "mắt bò" đã hình thành **không hồi phục**).
+
 ## Bài liên quan chéo
 - [484 – Nhiễm độc võng mạc do hydroxychloroquine](../484-nhiem-doc-vong-mac-hydroxychloroquine/lesson.md)
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md)

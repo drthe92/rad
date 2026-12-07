@@ -143,6 +143,17 @@ flowchart TD
 - Nguồn ảnh: Alsaqr A et al., BMC Ophthalmol 2024, PMC11134738 Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Panel B–C: nhóm nào lộ viễn thị nhiều hơn, **DSE** mỗi thuốc là bao nhiêu, và hệ quả lên **tỷ lệ phân loại**? (Ảnh: `images/485_khuc-xa-ly-liet_density_PMC12464850-Fig1.jpg`)
+   - **Đáp án:** **Atropine** lệch về phía viễn thị hơn; **DSE 1,56 D (atropine) vs 0,97 D (cyclopentolate)**, chênh **0,59 D (95% CI 0,54–0,64)**. Hệ quả: **viễn thị trung bình–cao 7,2% vs 2,7%**, **tiền cận thị 8,7% vs 21,6%** — cyclopentolate **bỏ sót gần 2/3** trẻ viễn thị trung bình–cao và **thổi phồng** nhãn tiền cận thị.
+2. **[Hình ảnh]** Bland–Altman khi đo **cùng một trẻ** bằng cả hai thuốc: chênh trung bình và giới hạn đồng thuận là bao nhiêu? Vậy hai thuốc có **thay nhau** được không? (Ảnh: `images/485_atropine-vs-cyclopentolate_bland-altman_PMC10788739-Fig3.jpg`)
+   - **Đáp án:** Chênh trung bình **0,18 D (95% CI 0,07–0,29)**, tương quan **r = 0,975**, giới hạn đồng thuận **−0,71 đến +1,06 D**. Trung bình gần nhau nhưng **từng trẻ có thể lệch ~1 D** — đủ đổi quyết định kê kính → **không thay thế mù quáng**; vẫn dùng **atropine** khi **viễn thị > 5 D**, lác điều tiết lớn, hoặc nghi cyclopentolate liệt điều tiết chưa đủ.
+3. **[Cơ chế]** Vì sao trẻ **mống mắt sẫm** cần **≥ 2 giọt** cyclopentolate, và vì sao atropine "thấy thêm độ" **không** đồng nghĩa "kê thêm độ"?
+   - **Đáp án:** Ở mống mắt sẫm, liệt điều tiết **yếu hơn** cùng phác đồ → **viễn thị đo được thấp hơn 1,02–1,84 D** và **điều tiết tồn dư cao hơn**; **1 giọt kém hơn 2 giọt** có ý nghĩa, **2 giọt cách 10 phút ≈ 3 giọt**. Atropine mạnh hơn nên có thể lộ thêm **0,5–1 D**: ở **lác điều tiết kê toàn bộ**, nhưng ở trẻ **không lác giảm tối đa 1,00 D SE** và theo dõi — giảm quá tay gây **nhược thị do thiếu chỉnh**.
+4. **[Thực hành]** Bé **5 tuổi**, viễn thị **+4,00 D hai mắt**, thị lực và lập thể bình thường, **không lác**: kê kính ngay hay theo dõi? Nếu kê thì được giảm tối đa bao nhiêu?
+   - **Đáp án:** **Có thể theo dõi** — RCT ở trẻ 3–5 tuổi với **+3,00 đến +6,00 D** cho thấy thất bại **12% (kính ngay) vs 9% (theo dõi)** sau 3 năm, **P = 0,72**. Nếu kê: **không giảm quá +1,00 D SE**, chỉnh **đủ lệch khúc xạ**, loạn thị trong **0,50 D**; theo dõi không kính **6–12 tháng/lần**; nếu xuất hiện lác điều tiết → **kê toàn bộ**.
+
 ## Bài liên quan chéo
 - [483 – Sàng lọc thị lực trẻ mầm non](../483-sang-loc-thi-luc-tre-mam-non/lesson.md)
 - [469 – Lác & nhược thị ở trẻ sinh non/ROP](../469-lac-nhuoc-thi-tre-sinh-non-rop/lesson.md)

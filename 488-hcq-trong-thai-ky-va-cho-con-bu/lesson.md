@@ -143,6 +143,17 @@ flowchart TD
 - **Nguồn ảnh:** Izmirly PM et al., *Lupus Sci Med* 2026 (PMC13218190), CC BY 4.0 — Fig. 1.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Thai **32 tuần**, protein niệu **3+**, huyết áp cao nhất **138/94 mmHg**, giảm thị lực mắt trái (20/32). OCT: mắt phải **dịch mỏng liên gai thị–hoàng điểm**, mắt trái **bong thanh dịch quanh đĩa lan vào hố trung tâm**. Chẩn đoán, cơ chế, và nếu bệnh nhân **đang dùng HCQ** thì xử trí ra sao? (Ảnh: `images/488_tien-san-giat-SRD_OCT_PMC13032843.jpg`)
+   - **Đáp án:** **Bong thanh dịch võng mạc (SRD) do TIỀN SẢN GIẬT** — thể **không tăng huyết áp rõ**; cơ chế **thiếu tưới máu hắc mạc → suy bơm RPE**, biến chứng **hiếm (~0,1–2%)** của tiền sản giật. Xử trí: coi là **tiền sản giật có đặc điểm nặng** → **mổ lấy thai (32+3 tuần)**; SRD **thường tự hết** (hồi phục 20/20 sau 1 tháng, tối đa 12 tuần). **HCQ: TIẾP TỤC** — HCQ **không gây dịch dưới võng mạc**, ngừng chỉ làm lupus bùng phát.
+2. **[Hình ảnh]** OCT hai mắt trẻ **5 tuổi** phơi nhiễm HCQ **400 mg/ngày** suốt thai kỳ: các lớp võng mạc phân tách rõ, **ellipsoid zone liên tục**. Số liệu độ dày nói gì, vì sao phải đợi 5 tuổi, và có cần sàng lọc thường quy? (Ảnh: `images/488_tre-phoi-nhiem-HCQ_OCT_PMC13218190.jpg`)
+   - **Đáp án:** Nhóm phơi nhiễm **288,92 ± 13,77 µm** so với chứng **297,70 ± 10,53 µm** (**p = 0,18**), cả hai trong chuẩn **279 µm (95% CI 260–298)** → **không có độc tính**. Đợi 5 tuổi vì võng mạc trẻ **đạt hình thái người lớn ~5 tuổi**, còn **ERG nhũ nhi không đáng tin** (chỉ bắt tổn thương rất nặng). **Không sàng lọc mắt thường quy** cho trẻ chỉ vì mẹ dùng HCQ; nếu cần đánh giá thì **SD-OCT quanh 5 tuổi**.
+3. **[Cơ chế]** Vì sao phơi nhiễm trong tử cung **tối đa 9 tháng** gần như không gây độc võng mạc, và vì sao **ngừng HCQ** khi mang thai lại nguy hiểm hơn tiếp tục?
+   - **Đáp án:** HCQ gây độc theo **tích lũy nhiều năm**, không theo liều cấp: nguy cơ **< 1% trong 5 năm đầu**, **< 2% tới 10 năm**, **~20% sau 20 năm** — 9 tháng **ngắn hơn ngưỡng hàng chục lần**. Ngừng thuốc làm **bùng phát lupus** và tăng **lupus sơ sinh**: ca gốc **tự ngừng ở tuần 8** → **tuần 27+4** nhập viện với **tăng áp lực động mạch phổi**; dùng lại **HCQ 200 mg × 2/ngày + corticoid** → hồi phục, PASP còn **40 mmHg**, hết triệu chứng **3 tháng sau sinh**. EULAR 2024/ACR 2020: **tiếp tục HCQ**.
+4. **[Thực hành]** Thai phụ lupus dùng HCQ **≤ 5 mg/kg/ngày** than mờ mắt. Phải loại trừ gì **trước khi** quy kết cho HCQ, và nếu **nồng độ HCQ máu toàn phần 180 ng/mL** thì đọc thế nào?
+   - **Đáp án:** Trước hết **đo huyết áp + protein niệu + khám sản khoa** ("thai kỳ + mờ mắt = nghĩ **sản khoa trước, thuốc sau**": **P**reeclampsia/**PRES**, **C**SCR, **I**IH, **T**hrombosis, **D**iabetes). Nồng độ **≤ 200 ng/mL = không tuân thủ nghiêm trọng**, **không phải độc tính** (≤ 500 ng/mL ở 3 tháng đầu gắn bùng phát nặng **8,8% vs 0,7%**, p = 0,02) — đây là công cụ phân biệt **"bệnh nặng" với "không uống thuốc"**; nhớ **máu toàn phần ≈ 2× huyết thanh**, đừng so sai loại mẫu.
+
 ## Bài liên quan chéo
 - [484 – Nhiễm độc võng mạc do hydroxychloroquine: sàng lọc, ngưỡng liều, phân biệt lupus retinopathy](../484-nhiem-doc-vong-mac-hydroxychloroquine/lesson.md)
 - [455 – Behçet & lupus tại mắt](../455-behcet-lupus-mat/lesson.md)

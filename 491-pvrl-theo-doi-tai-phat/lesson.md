@@ -178,6 +178,17 @@ flowchart TD
 - Nguồn ảnh: Shiozaki N et al., J Clin Med 2026 (PMC13027321) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT **trước–sau** một đợt rituximab nội nhãn: cột trái có **khối tăng phản hồi dưới võng mạc/dưới RPE + bong RPE**, cột phải khối **biến mất**, võng mạc ngoài tái cấu trúc. Vì sao đây là **tái phát** chứ không phải **bệnh võng mạc do xạ**, và dấu hiệu nào chứng minh đáp ứng? (Ảnh: `images/491_pvrl-OCT-truoc-sau-IVR_PMC13271570-Fig4-CCBYNCND.jpg`)
+   - **Đáp án:** Khối **tăng phản hồi dưới RPE** + dịch/bong RPE = **tế bào u hồi lưu về khoang dưới RPE** — tổn thương **dưới RPE** nên đèn khe không thấy, OCT mới thấy. Bệnh do xạ cho **giãn mao mạch, xuất tiết cứng, phù hoàng điểm, thiếu tưới máu**, **không tạo khối dưới RPE** và **không mất sau một đợt kháng thể**. Đáp ứng: khối biến mất, **võng mạc ngoài tái cấu trúc** (rituximab **1 mg/0,1 mL**, trung bình **4 mũi**, CR **10/10 mắt**, 1 mắt tái phát sau **14 tháng**).
+2. **[Hình ảnh]** Ảnh màu + **B-scan** ở lần tái phát đầu: tế bào trắng tập trung nhiều nhất ở **vùng thái dương ngoại vi**, B-scan cho thấy **tế bào dịch kính tăng dần**. Vì sao B-scan lại quan trọng trong theo dõi PVRL? (Ảnh: `images/491_pvrl-tai-phat-lan-2_PMC11931297-Fig2-CCBYNCND.jpg`)
+   - **Đáp án:** Khi **đục dịch kính dày/đục thể thủy tinh** che võng mạc (thường gặp sau nhiều mũi tiêm) thì **OCT không chụp được**; **B-scan** phát hiện **tế bào dịch kính tăng dần** — dấu hiệu **tái phát sớm** và là mốc **khách quan**. Vì vậy **không được bỏ theo dõi chỉ vì không thấy đáy mắt**.
+3. **[Cơ chế]** Vì sao **mắt sạch (CR 80–100%)** mà **60–90%** vẫn tiến triển CNS, và vì sao "thời gian tới tiến triển CNS **11,8 tháng**" ngắn hơn các loạt **16,2–30 tháng** lại **không** có nghĩa bệnh nặng hơn?
+   - **Đáp án:** Ba lý do: (1) **~1/3** đã có tổn thương CNS lúc chẩn đoán (IL-10 trong CSF tăng dù tế bào học/MRI âm); (2) **điều trị tại mắt quá tốt** (> 80–90% CR) trong khi **ổ ngoài mắt không được chạm tới**; (3) mắt là **"nơi trú ẩn"** vì **hàng rào máu–võng mạc ≈ hàng rào máu–não**. Con số 11,8 tháng là **lead-time bias**: MRI định kỳ **4–6 tháng** phát hiện khi **chưa có triệu chứng**, và **chưa chứng minh lợi ích sống còn**. Trong loạt 44 bệnh nhân: **17 người tái phát/18 biến cố — 17 ở não, chỉ 1 tại mắt**.
+4. **[Thực hành]** Bệnh nhân PVRL đã CR: OCT còn **dày RPE không đổi** qua 2 lần chụp cách 3 tháng, **không tế bào dịch kính**, **IL-10 tiền phòng 12 pg/mL**. Đây có phải tái phát không, và theo dõi tiếp thế nào?
+   - **Đáp án:** **Chưa đủ gọi tái phát** — tổn thương **bất biến = sẹo**; ngưỡng tái phát là **ổ dưới RPE MỚI + tế bào dịch kính mới + IL-10 tăng lại** (> **50 pg/mL** hoặc **> 50% so với đáy**). Số **12 pg/mL** tuy **chưa đạt âm tính hóa tuyệt đối (< 10 pg/mL)** nhưng **dưới ngưỡng tái phát** → **lặp IL-10 + OCT sát hơn**, không đổi điều trị ngay. Theo dõi: **OCT/FAF mỗi 1–3 tháng** (năm 1), **3–6 tháng** (năm 2–5), **MRI não có gadolinium mỗi 4–6 tháng**. Nếu nghi tái phát: **sinh thiết lại** (âm tính giả **30–45%**) + **MRI khẩn**; đừng chẩn đoán chỉ vì "IL-10 dương tính nhẹ" (dùng ngưỡng tuyệt đối + **IL-10:IL-6 > 1**).
+
 ## Bài liên quan chéo
 - [462 – U lympho nội nhãn (PVRL) vs viêm màng bồ đào giả danh](../462-u-lympho-noi-nhan-PVRL/lesson.md) (chẩn đoán, IL-10/MYD88, khung điều trị)
 - [492 – Sinh thiết hắc–võng mạc & quy trình lấy mẫu dịch kính](../492-sinh-thiet-hac-vong-mac-dich-kinh/lesson.md) (khi tái phát mà mẫu âm)

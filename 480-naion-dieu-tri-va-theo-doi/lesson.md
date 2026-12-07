@@ -151,6 +151,17 @@ flowchart TD
 - Nguồn ảnh: Maartensson MB et al., Front Ophthalmol 2026 (PMC13021419) Fig. 1, CC BY 4.0 — ca **A-AION** (không phải NAION), dùng làm **đối chứng**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT đầu thị hai mắt: **OS RNFL trung bình 155 µm**, **OD 95 µm**, OD có **C/D 0,25** và **đĩa đệm 0,018 mm³**. Mắt nào đang phù, chỉ số nào nói **"đĩa chật"**, và vì sao RNFL đo tuần đầu **không** dùng để tiên lượng? (Ảnh: `images/480_naion-oct-dia-thi_PMC13340861-Fig1-CCBY.jpg`)
+   - **Đáp án:** **OS phù** (155 so với 95 µm). **Đĩa chật** = **C/D nhỏ 0,25 + đĩa đệm 0,018 mm³** ở mắt **chưa bị**. RNFL tuần đầu **dày vì phù**, không phản ánh mức mất sợi trục — 41 mắt cho thấy **RNFL khởi phát không dự báo hồi phục**; tiên lượng dựa **MD/VFI nền + BCVA khởi phát**.
+2. **[Cơ chế]** Vì sao **không có thuốc nào "cứu"** NAION, và vì sao corticoid liều cao lại đặc biệt bất lợi ở đúng nhóm bệnh nhân này?
+   - **Đáp án:** Nhồi máu đầu thị **đã xảy ra trước khi bệnh nhân đến**; sợi trục trong nhãn cầu không myelin chết kiểu **"chết ngược"**, phù đĩa chỉ là **hậu quả** → không có vùng tranh tối–tranh sáng để tái tưới máu. Corticoid giảm phù nhưng **không hồi sinh sợi trục đã nhồi máu**, lại gây **tăng đường huyết, loãng xương, nhiễm trùng** — đúng nhóm đã có đái tháo đường/tăng huyết áp. **IONDT** thất bại và có xu hướng hại.
+3. **[Thực hành]** Bệnh nhân NAION mắt trái, huyết áp 150/90 đang dùng thuốc hạ áp buổi tối. Trước khi **tăng** thuốc, phải làm gì và vì sao?
+   - **Đáp án:** Làm **ABPM 24 giờ** trước — ngưỡng **hạ huyết áp đêm** trong cohort 895 bệnh nhân là **SBP đêm < 100 mmHg hoặc DBP < 60 mmHg**, và đây là yếu tố **sửa được**. Tăng thuốc mù quáng có thể gây **nhồi máu đầu thị mắt kia**; nếu tụt đêm thì **dời/giảm thuốc buổi tối**, tránh lợi tiểu ban đêm, mục tiêu chung **< 140/90**.
+4. **[Thực hành]** Bệnh nhân đã NAION đang tiêm semaglutide 8 tháng, hỏi *"có phải thuốc làm tôi mù?"*. Trả lời thế nào và xử trí ra sao?
+   - **Đáp án:** Nêu **con số tuyệt đối**: HR **2,33** (95% CI 1,54–3,54) so với SGLT2i, gộp **HR 1,96–2,17**, tương ứng **thêm ~1 ca/7.000 người–năm (0,014%)**; EMA/WHO xếp **"rất hiếm"**. **Không ngừng thuốc mù quáng** vì lợi ích tim–thận, nhưng **người đã NAION không phải ứng viên lý tưởng** → thảo luận bác sĩ nội tiết để cân nhắc đổi thuốc + theo dõi mắt kia.
+
 ## Bài liên quan chéo
 - [435 – GCA & AAION vs NAION: cấp cứu mù ở người > 50 tuổi](../435-gca-va-naion-aion/lesson.md) (chẩn đoán, ESR/CRP, sinh thiết)
 - [430 – Đường thị giác: viêm vs thiếu máu](../430-duong-thi-giac/lesson.md)
