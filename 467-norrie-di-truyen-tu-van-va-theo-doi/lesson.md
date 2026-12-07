@@ -179,6 +179,17 @@ Lợi ích của phòng khám đôi giác quan:
 *Sơ đồ tổng hợp lợi ích của **Dual Sensory clinics** cho bệnh nhân Norrie: phối hợp đa chuyên khoa, giảm số buổi hẹn/di chuyển, hỗ trợ tâm lý xã hội. Nguồn: Sowden JC et al., BMJ Paediatr Open 2020, PMC7670942 Fig. 5, CC BY-NC 4.0.*
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt của người bệnh và người mang gen trong một gia đình Norrie: mắt nào là người bệnh, mắt nào là người mang gen, và vì sao vẫn phải khám mẹ? (Ảnh: `images/467_norrie_day-mat-nguoi-benh-va-nguoi-mang-gen_PMC9062296-Fig2-CCBY.jpg`)
+   - **Đáp án:** Người bệnh (nam): tân mạch, keratoleukoma, dịch kính đục nặng; người mang gen (nữ): phần lớn không triệu chứng, có thể có bất thường nhẹ (tân mạch, keratoleukoma). Phải khám + xét gen mẹ vì đáy mắt bình thường không loại trừ mang gen, và nguy cơ cho con phụ thuộc tình trạng mang gen của mẹ.
+2. **[Hình ảnh]** Audiogram chuỗi thời gian ở bệnh nhân Norrie: mất thính lực bắt đầu ở tần số nào, từ khi nào, và vì sao phải theo dõi suốt đời? (Ảnh: `images/467_norrie_thinh-luc-do-PMC8855802-Fig1-CCBY.jpg`)
+   - **Đáp án:** Tần số cao trước, kiểu "boat-shaped" trên ABR, có thể bất đối xứng; khởi phát từ 5 tuổi và muộn tới 48 tuổi, gặp ở 30–50% ca. Theo dõi suốt đời vì bệnh lý mạch máu ốc tai xuất hiện trước khi mất thính lực và thính lực xấu đi âm thầm.
+3. **[Cơ chế]** Vì sao ốc tai điện tử vẫn có cơ sở sinh lý để hoạt động ở bệnh nhân Norrie?
+   - **Đáp án:** Ở ốc tai, bệnh lý mạch máu (rối loạn hàng rào máu–mê lộ, giảm điện thế nội dịch) làm tổn thương tế bào lông, nhưng tế bào hạch xoắn ốc còn bảo tồn — nên kích thích điện vẫn có đường dẫn truyền. Đó là lý do ốc tai điện tử được dùng và cho kết quả tích cực.
+4. **[Thực hành]** Mẹ được xác định mang đột biến *NDP*, đã có một con trai bệnh. Tư vấn nguy cơ cho thai kỳ sau và cách chẩn đoán trước sinh?
+   - **Đáp án:** Mỗi con trai 50% mắc, mỗi con gái 50% mang gen. Thai kỳ sau: chọc ối/CVS tìm đúng đột biến *NDP* đã biết (hoặc PGD). Siêu âm thai bình thường KHÔNG loại trừ — thai nữ mang gen vẫn có siêu âm hoàn toàn bình thường.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [457 – Bệnh "giả ROP" ở trẻ đủ tháng: FEVR, Norrie, incontinentia pigmenti & Coats](../457-benh-gia-rop-tre-du-thang/lesson.md) (chẩn đoán/hình ảnh Norrie)

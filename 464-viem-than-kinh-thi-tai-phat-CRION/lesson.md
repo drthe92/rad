@@ -163,6 +163,17 @@ flowchart TD
 - **Nguồn ảnh:** Lana-Peixoto MA et al., Biomedicines 2026 (PMC12938181), Fig. 5, CC BY 4.0 (sơ đồ thuật toán).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Soi đáy mắt hai mắt của nữ 42 tuổi có tiền sử viêm thần kinh thị mắt trái, nay đau và mờ mắt phải: mô tả từng đĩa thị và vì sao mắt trái nhợt? (Ảnh: `images/464_CRION_Fundus_PMC6031225-Fig2.jpg`)
+   - **Đáp án:** (A) mắt phải: phù đĩa thị lan tỏa, bờ mờ, sung huyết = đợt cấp; (B) mắt trái: đĩa nhợt, bờ rõ = teo thị sau nhiều đợt. Nhợt vì mất sợi trục tích lũy sau mỗi cơn (pRNFL/GCL mỏng dần).
+2. **[Hình ảnh]** Bảng MRI T1 sau gadolinium gồm bốn nhóm ON: nhóm nào là CRION, và dấu nào tách CRION khỏi MS-ON? (Ảnh: `images/464_CRION_MRI_PMC12938181-Fig3.jpg`)
+   - **Đáp án:** (C, D) CRION âm tính MOG — ngấm thuốc dài, hai bên; (A, B) MS-ON — ổ ngắn, khu trú. Chốt: CRION = ngấm dài + brain MRI bình thường + AQP4 âm + phụ thuộc steroid; MS = ổ ngắn + OCB/tổn thương não quanh não thất.
+3. **[Cơ chế]** Vì sao OCT là công cụ theo dõi mất sợi trục trong CRION, và vì sao đo quá sớm có thể "bình thường"?
+   - **Đáp án:** Mỗi cơn làm sợi trục thoái hóa → pRNFL mỏng; tế bào hạch (GCL) mất sớm hơn và phản ánh mất sợi trục ngược dòng. CRION có pRNFL trung bình 39,33 ± 1,8 µm (NMOSD 81,67; RRMS+ON 86,4; người khỏe 92,0). Đo sớm có thể bình thường vì phù đĩa che lấp → đo lại sau 3–6 tháng.
+4. **[Thực hành]** Bệnh nhân CRION đang uống prednisone, đột ngột mờ mắt nhưng KHÔNG đau. Nghĩ gì ngoài tái phát ON, và xét nghiệm nào chốt?
+   - **Đáp án:** Bệnh võng mạc trung tâm thanh dịch do corticosteroid (CSCR) — nguyên nhân mất thị lực không đau ở người đang dùng steroid. Chốt bằng OCT hoàng điểm (bong thanh dịch dưới võng mạc); ca nguyên văn tự hồi phục sau 4 tháng dù tiếp tục steroid.
+
 ## Bài liên quan chéo
 - [430 – Đường thị giác: viêm vs thiếu máu vs chèn ép](../430-duong-thi-giac/lesson.md)
 - [431 – U thần kinh thị](../431-u-than-kinh-thi/lesson.md)

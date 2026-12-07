@@ -173,6 +173,17 @@ flowchart TD
 - Nguồn: Agrawal, Kalafatis & Shields, Am J Ophthalmol Case Rep 2022 (PMC9513731) Fig. 1 & 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đáy mắt màu (trái) và FA (phải) của Coats plus: bên nào cho thấy xuất tiết/telangiectasia, bên nào cho thấy vô mạch ngoại vi, và một mình ảnh màu có đủ? (Ảnh: `images/composite_465_fundus-vs-FA.jpg`)
+   - **Đáp án:** Trái (ảnh màu) = mạch xơ, telangiectasia, lắng đọng dạng drusen (dấu rò huyết tương/xuất tiết); phải (FA) = vô mạch ngoại vi (dấu thoái hóa vi mạch). Ảnh màu không đủ: mắt có thể trông bình thường mà vẫn vô mạch trên FA → bắt buộc FA góc rộng hai mắt.
+2. **[Hình ảnh]** Ảnh ghép não của Coats plus: hai dấu nằm lòng là gì, và vì sao nang dễ bị nhầm là "u thân não"? (Ảnh: `images/composite_465_voi-hoa-vs-nang-nao.jpg`)
+   - **Đáp án:** Vôi hóa thô đối xứng nhân xám (chủ yếu thalamus; đen trên FLAIR/DWI, sáng trên SWI) + nang nhu mô não (điển hình cầu não, ca 4,9 × 5,0 cm gây hiệu ứng khối + úng thủy). Dễ nhầm u vì nang lớn gây hiệu ứng khối; mô bệnh chỉ là chất đạm vô bào, không có tế bào u.
+3. **[Cơ chế]** Vì sao một đột biến *CTC1* lại gây bệnh ở cả võng mạc, não và ruột?
+   - **Đáp án:** CTC1 cùng STN1–TEN1 tạo phức hợp CST bảo vệ telomere; hỏng CTC1 → telomere ngắn dần → tế bào ngừng phân chia/già sớm ở mô sinh sản nhanh. Vi mạch ở võng mạc, não và niêm mạc ruột cùng thoái hóa → vô mạch ngoại vi/xuất tiết, vôi hóa–nang não, giãn mạch ruột gây chảy máu.
+4. **[Thực hành]** Bé trai 5 tuổi được chẩn đoán Coats MỘT bên. Những bước nào phải làm để không bỏ sót Coats plus?
+   - **Đáp án:** Vẫn phải FA góc rộng hai mắt (mắt "lành" có thể chỉ lộ vô mạch trên FA), khám dấu hệ thống (chiều cao < bách phân vị 3, đầu nhỏ, tóc bạc sớm, loạn dưỡng móng, gãy xương tự phát, thiếu máu/chảy máu tiêu hóa), MRI/CT não tìm vôi hóa nhân xám + nang, và giải trình tự *CTC1*. Theo dõi định kỳ vì bệnh tiến triển theo thời gian.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [457 – Bệnh "giả ROP" ở trẻ đủ tháng: FEVR, Norrie, incontinentia pigmenti & Coats](../457-benh-gia-rop-tre-du-thang/lesson.md) (Coats/Coats-like, phân biệt)

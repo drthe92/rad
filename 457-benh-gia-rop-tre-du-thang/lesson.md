@@ -184,6 +184,17 @@ flowchart TD
 - Nguồn: Almutairi F et al. Sci Prog 2026 (PMC13525312) CC BY-NC 4.0 + Naruse S et al. Int J Mol Sci 2026 (PMC13115744) CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt góc siêu rộng ở bé trai 5 tuổi, một mắt: dấu chính là gì, ba chẩn đoán phân biệt hàng đầu, và việc gì phải làm TRƯỚC khi can thiệp? (Ảnh: `images/457_gia-ROP_Coats-xuat-tiet-fundus_PMC13525312-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** Xuất tiết lipid vàng lan rộng vùng dưới/thái dương-dưới + giãn mạch–teo mao mạch kiểu "light bulb" → Coats. DDx: retinoblastoma (loại trừ trước), FEVR, toxocariasis. Phải loại trừ RB bằng MRI/siêu âm tìm canxi hóa thô trước khi laser — đốt khi chưa loại trừ RB có nguy cơ gieo rắc u.
+2. **[Hình ảnh]** WFFA của một bé gái có tổn thương da vệt xoáy: panel (B) và (C) tương ứng phân độ nào theo đồng thuận ICIP, và xử trí mỗi mức? (Ảnh: `images/457_gia-ROP_IP-phan-do-WFFA_PMC13425831-Fig5-CCBY.jpg`)
+   - **Đáp án:** (B) stage 1 — rò + vùng vô mạch lớn, chưa đủ bằng chứng để laser/anti-VEGF thường quy → theo dõi (khám ≥ 3 tháng/lần, WFFA ≥ 6 tháng/lần trong 1–2 năm); (C) stage 2 — tân mạch ngoài võng mạc → laser vùng vô mạch. Stage 3 (bong võng mạc) → hội chẩn võng mạc nhi mổ ngay.
+3. **[Cơ chế]** Vì sao ảnh màu/soi đáy mắt bình thường không loại trừ bệnh giả ROP, và vì sao FA ngoại vi mới là "chốt"?
+   - **Đáp án:** Ở IP, > 70% trẻ có dấu bệnh trên WFFA dù ảnh màu bình thường; ở FEVR người mang gen có thể chỉ có vô mạch ngoại vi rất kín đáo (mô hình học sâu trên ảnh màu chỉ đạt độ nhạy 31,6%, độ đặc hiệu 96,4%). Vùng vô mạch không ngấm thuốc nên chỉ FA mới thấy được.
+4. **[Thực hành]** Bé trai 3 tháng đủ tháng, mắt trắng hai bên, giảm thính lực, chậm phát triển. Chẩn đoán, kiểu di truyền và vì sao tiên lượng thường tối?
+   - **Đáp án:** Norrie — X-linked lặn, gen *NDP* (norrin). Tiên lượng tối vì 82% mắt đã bong võng mạc stage 5 ngay lúc chẩn đoán (tuổi trung vị 2,5 tháng); laser/mổ chỉ còn giá trị ở stage 4.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [450 – Mắt nhi: ROP, Coats, PHPV](../450-mat-nhi/lesson.md)

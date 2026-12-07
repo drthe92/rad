@@ -105,6 +105,17 @@ certainty: tong-hop-y-van
 - Nguồn ảnh: Yang Y et al., Radiat Oncol 2026, PMC13555848 Fig. 3, CC BY-NC-ND 4.0 (giữ nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** DSA trong IAC cho retinoblastoma: panel nào dòng xuôi chiều, panel nào đảo chiều, và vì sao hướng dòng quyết định hiệu quả? (Ảnh: `images/460_can-thiep-mat_IAC-dong-mach-mat_DSA_PMC12475354-Fig2-CCBYNC.jpg`)
+   - **Đáp án:** (A) dòng ĐM mắt xuôi chiều — thuốc vào được mắt; (B) đảo chiều, reflux vào ĐM cảnh trong — thuốc không tới mắt đủ. Vì vậy phải bơm siêu chọn lọc và xác nhận hướng dòng; không chọn được ĐM mắt thì dùng đường bàng hệ (IMAX).
+2. **[Hình ảnh]** DSA CCF chấn thương hai bên: dấu "chốt vào" để nút mạch, dấu "chốt loại", và can thiệp đã dùng? (Ảnh: `images/460_can-thiep-mat_CCF-nut-mach_DSA_PMC13510772-Fig2-CCBY.jpg`)
+   - **Đáp án:** Chốt vào = tiếng thổi + giãn tĩnh mạch mắt trên (SOV) + đổ đầy sớm; chốt loại = không tiếng thổi + khuyết thuốc trong xoang → huyết khối xoang hang (kháng sinh/kháng đông, không nút). Can thiệp: stent flow-diverter (hoặc coil) tại lỗ rò; theo dõi hết tiếng thổi + xẹp SOV.
+3. **[Cơ chế]** Vì sao xạ lập thể phân liều 25 Gy/5 vẫn được coi là "thành công" khi u ONSM thoái triển nhưng thị lực không cải thiện?
+   - **Đáp án:** Mục tiêu SRS là kiểm soát u + giữ thị lực còn lại (và hết đau/lồi), không phục hồi thị lực đã mất. U ngấm dọc bao thần kinh ("tram-track") thoái triển trên MRI sau 6 tháng là đạt mục tiêu kiểm soát.
+4. **[Thực hành]** Brachytherapy u hắc mạc bằng plaque ruthenium: ba bước tại phòng mổ để đủ liều vào u mà chừa thần kinh thị, và theo dõi gì sau đó?
+   - **Đáp án:** Tháo chèn cơ → đánh dấu nền u trên củng mạc qua xuyên sáng → đặt plaque giả kiểm tra vị trí trước khi cố định. Sau đó theo dõi siêu âm/OCT (teo u, biến chứng khô mắt/đục thể thủy tinh) và tầm soát di căn gan.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [423 – Fistula xoang hang](../423-fistula-xoang-hang/lesson.md) (nút mạch CCF)

@@ -210,6 +210,17 @@ flowchart TD
 - Nguồn ảnh: Das T et al., Eye Vis 2025 (PMC12516872) Fig. 5, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chín ô đáy mắt theo mức đục dịch kính ở bệnh nhân candidemia không triệu chứng: gọi tên các dấu trắng trong dịch kính, và vì sao vẫn phải soi đáy mắt? (Ảnh: `images/463_efe-fundus-haze_Fundus_PMC13153087-Fig1-CCBY.jpg`)
+   - **Đáp án:** "Quả cầu tuyết" (snowballs) ở mức đục 4+/3+, "fluff ball" (D, E) và "chuỗi ngọc trai" (string of pearls, G) ở mức 2+, một ổ fluff ball ở 1+. Phải soi vì ~89% (Thái Lan) và 60% (Hà Lan) ca tổn thương không có triệu chứng; kết quả soi đổi phác đồ kháng nấm ở 77,8–100%.
+2. **[Hình ảnh]** Đối chiếu ổ chorioretinitis do nấm men và nấm mốc: khác biệt hình thái, và ba dữ liệu ngoài ảnh dùng để phân biệt? (Ảnh: `images/composite_nam-men-vs-nam-moc.jpg`)
+   - **Đáp án:** Nấm men (*Candida*): ổ vàng–kem, tròn, bờ tương đối rõ, khu trú; nấm mốc (*Aspergillus*): hoại tử lan, mờ đục, không giới hạn rõ. Dữ liệu ngoài ảnh: thời gian triệu chứng 3,8 vs 21,0 ngày (p = 0,002), hypopyon 37,5% vs 6,0% (p = 0,001), enucleation 25% vs 0%.
+3. **[Cơ chế]** Vì sao tổn thương sớm nhất của viêm nội nhãn nội sinh do nấm lại là viêm hắc mạc dẹt, chứ không phải tổn thương dịch kính?
+   - **Đáp án:** Nấm theo đường máu bám vào hắc mạc và phá vỡ hàng rào máu–võng mạc ngoài, nên ổ đầu tiên nằm sâu dưới võng mạc (chưa thấy rõ trên nền võng mạc). Khi ổ nhô lên và bạch cầu trung tính + khối nấm đùn vào dịch kính mới thành "fluff ball"/"chuỗi ngọc trai".
+4. **[Thực hành]** Bệnh nhân đang điều trị candidemia, không than phiền gì về mắt. Có chỉ định soi đáy mắt không, và điều gì tuyệt đối phải tránh?
+   - **Đáp án:** Có — soi đáy mắt giãn đồng tử bắt buộc ở mọi candidemia, kể cả không triệu chứng (hai mắt 77,8%). Tuyệt đối tránh corticoid nội nhãn/toàn thân khi nghi nấm: trong ổ dịch 2026, 2 bệnh nhân tiêm steroid nội nhãn đúng lúc đang nhiễm nấm đã mất thị lực hoàn toàn (NLP).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [450 – Mắt nhi (bệnh cảnh mắt trẻ em)](../450-mat-nhi/lesson.md)

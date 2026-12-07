@@ -180,6 +180,17 @@ flowchart TD
 - Nguồn ảnh: Azad MAK et al., Cureus 2025 (PMC12373494) Fig. 3, 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đáy mắt Behçet (trái) và lupus (phải): bên nào là Behçet, và hai dấu nào tách hai bên về mặt hình ảnh? (Ảnh: `images/composite_behcet-vs-lupus.jpg`)
+   - **Đáp án:** Trái = Behçet (ổ viêm võng mạc kèm xuất huyết + viêm dịch kính rõ); phải = lupus (nhiều đốm bông hai mắt, ít viêm dịch kính). Chốt phân biệt: mức viêm dịch kính + kiểu thoát thuốc trên FFA ("dương xỉ" ở Behçet).
+2. **[Hình ảnh]** FFA Behçet dưới đây: kiểu thoát thuốc này tên là gì, và vì sao FFA là xét nghiệm số một trước khi giảm ức chế miễn dịch? (Ảnh: `images/455_behcet-ffa-leakage_FFA_PMC11964342-Fig2-CCBYNCSA.jpg`)
+   - **Đáp án:** Thoát thuốc mao mạch lan tỏa kiểu "dương xỉ" (fern-like) + ngấm đĩa thị. Giữa các đợt mắt có thể yên lặng về lâm sàng nhưng vẫn còn thoát thuốc dưới lâm sàng, nên chỉ giảm/ngừng thuốc khi FFA hết leakage.
+3. **[Cơ chế]** Vì sao OCTA không thể thay FFA để chứng minh viêm mạch võng mạc còn hoạt động?
+   - **Đáp án:** OCTA thấy mất tưới máu mao mạch và giãn vùng không mạch trung tâm, nhưng không thấy hiện tượng rò (leakage). Không có leakage thì không có bằng chứng "còn rò" — tức không chứng minh được viêm đang hoạt động hay đã lui.
+4. **[Thực hành]** Nữ 26 tuổi SLE mới chẩn đoán, giảm thị lực hai mắt, đốm bông + ít viêm dịch kính. Hướng chẩn đoán và việc gì phải làm song song để tránh điều trị oan?
+   - **Đáp án:** Bệnh võng mạc lupus (thể vi mạch, có thể kèm viêm thần kinh thị). Song song phải đánh giá hoạt tính SLE (ANA/anti-dsDNA, bổ thể, SLEDAI, thận/TKTW) và loại trừ lao/toxoplasma — tổn thương lupus thể hạt từng bị đọc nhầm thành lao mắt.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [446 – Phù hoàng điểm viêm vs DME](../446-phu-hoang-diem-viem/lesson.md) (CME do viêm — quyết định steroid vs anti-VEGF)

@@ -169,6 +169,17 @@ flowchart TD
 - Nguồn ảnh: J Clin Med 2026 (PMC13665908) Fig. 1, CC BY 4.0 (không ghi tên tác giả — Europe PMC không trả authorString).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt bệnh nhân auto-HCT, tổn thương hai bên: mô tả tổn thương và vì sao viêm dịch kính lại ít? (Ảnh: `images/459_cmv-hoat-dong_Fundus_PMC12575373-Fig1-CCBY.jpg`)
+   - **Đáp án:** Đám vàng–trắng hoại tử lan dọc mạch ("brushfire") kèm xuất huyết, bờ đang tiến triển, cả hai mắt. Ít viêm dịch kính vì miễn dịch suy (tế bào T/CD4 giảm) — khác ARN có phản ứng viêm mạnh.
+2. **[Hình ảnh]** Ảnh ghép cùng một bệnh nhân ở hai thời điểm: ảnh nào chứng minh "còn hoạt động", và cần gì để gọi là "tái hoạt" chứ không phải di chứng? (Ảnh: `images/composite_cmv-hoat-dong-vs-seo.jpg`)
+   - **Đáp án:** Trái = đang hoạt động (bờ hoại tử + xuất huyết mới dọc mạch); phải = sẹo teo lành, không xuất huyết. Tái hoạt = tiến triển so với ảnh trước (bờ rộng ra, tổn thương/xuất huyết mới) → bắt buộc so chuỗi UWF, phải lưu ảnh nền tảng.
+3. **[Cơ chế]** Vì sao PCR CMV máu âm không loại trừ CMV retinitis?
+   - **Đáp án:** Đã có ca 251 ngày sau allo-HSCT: tổn thương võng mạc không triệu chứng, PCR máu âm tại thời điểm chẩn đoán nhưng PCR dịch tiền phòng dương. Virus khu trú nội nhãn nên khi nghi cao phải lấy dịch tiền phòng/dịch kính, không dừng ở PCR máu.
+4. **[Thực hành]** Ngưỡng ngừng kháng virus khác nhau thế nào giữa bệnh nhân HIV và bệnh nhân ghép tạng/HCT?
+   - **Đáp án:** HIV: xét ngừng khi đã điều trị ≥ 3 tháng + tổn thương không còn hoạt động + CD4 ≥ 100/µL duy trì ≥ 3 tháng trên ART. Không HIV: cá thể hóa, không có ngưỡng CD4 phổ quát — dựa vào quỹ đạo miễn dịch (lymphocyte, IgG, mức ức chế miễn dịch), thường phải duy trì lâu hơn.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [452 – Hoại tử võng mạc cấp (ARN) & CMV retinitis](../452-hoai-tu-vong-mac-ARN-CMV/lesson.md) (chẩn đoán + điều trị cảm ứng)

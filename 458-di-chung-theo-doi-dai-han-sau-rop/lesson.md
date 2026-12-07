@@ -198,6 +198,17 @@ flowchart TD
 - Nguồn ảnh: Stahl A et al., BMJ Open Ophthalmol 2025, PMC12382488 Fig. 2, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chuỗi ảnh góc rộng A→D của mắt trái sau tiêm ranibizumab: A→B thay đổi gì, C và D nói lên biến chứng gì? (Ảnh: `images/458_tai-hoat-crunch_UWF_PMC13370030-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** (A) ROP type 1; (B) tái hoạt sau mũi ranibizumab đầu (gờ/mạch bất thường tái xuất); (C) tuần thứ 5 — bong võng mạc co kéo "crunch syndrome" sau mũi 2 + laser; (D) võng mạc áp lại sau cắt dịch kính bảo tồn thể thủy tinh. Chỉ thấy được khi so chuỗi ảnh, không bằng một lần nhìn.
+2. **[Hình ảnh]** Bốn tàn dư đáy mắt muộn sau ranibizumab (A–D): tàn dư nào là "di chứng ổn định", và dấu nào chỉ điểm nguy cơ bong võng mạc muộn? (Ảnh: `images/458_di-chung-muon_UWF_PMC12382488-Fig2-CCBYNC.jpg`)
+   - **Đáp án:** Cả bốn — vằn mạch tồn dư, nhợt/teo đĩa thị, vùng vô mạch tồn dư, tàn dư gờ cũ — là di chứng ổn định khi không tiến triển qua các lần chụp. Nguy cơ bong muộn gắn với co kéo đĩa/bó mạch (dragged disc) + vùng vô mạch dài + tàn dư gờ xơ.
+3. **[Cơ chế]** Vì sao laser và anti-VEGF để lại hai kiểu di chứng khác nhau?
+   - **Đáp án:** Laser đốt vùng vô mạch nhưng phá mô + gây viêm quanh hoàng điểm, ảnh hưởng phát triển trục nhãn → cận thị cao, loạn thị nhiều hơn. Anti-VEGF ít phá mô → ít cận thị hơn, nhưng vùng vô mạch vẫn còn và mạch ngoại vi có thể không bao giờ mọc hết → tái hoạt muộn, cần theo dõi dài hơn.
+4. **[Thực hành]** Trẻ ROP zone I đã tiêm anti-VEGF, đáy mắt "trông sạch" ở tuần 45. Đã có thể giảm tần suất theo dõi?
+   - **Đáp án:** Chưa. Phải theo dõi tới ≥ 65 tuần PMA, cửa sổ nguy cơ cao 45–55 tuần; zone I tái phát ~gấp 2 lần zone II và bong võng mạc muộn đã gặp 38–120 tuần, có ca tái hoạt > 50 tuần sau điều trị.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [456 – Bệnh võng mạc trẻ sinh non (ROP): ICROP & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md) (chẩn đoán & ngưỡng điều trị)

@@ -170,6 +170,17 @@ flowchart TD
 - Nguồn ảnh: Chaibakhsh S et al., J Curr Ophthalmol 2025, PMC12668653 Fig. 6, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt trước và 7 ngày sau tiêm aflibercept nội nhãn: thay đổi gì, và vì sao vẫn phải theo dõi tiếp? (Ảnh: `images/461_antiVEGF_fundus-aflibercept-truoc-va-sau-7-ngay_PMC12985830-Fig2-CCBY.jpg`)
+   - **Đáp án:** Trước: tân mạch + plus; sau 7 ngày: plus giảm rõ, tân mạch thoái triển. Nhưng vùng vô mạch ngoại vi vẫn còn (PAR) — khi thuốc thải hết, VEGF tăng lại → tái hoạt, nên phải theo dõi tới khi mạch hoàn tất/≥ 65 tuần PMA.
+2. **[Hình ảnh]** Hai forest plot tái điều trị ở zone I và zone II (bevacizumab vs ranibizumab): vì sao ranibizumab cần tái điều trị nhiều hơn, và con số chốt là gì? (Ảnh: `images/composite_461_zone-I-vs-zone-II-bev-vs-ran.jpg`)
+   - **Đáp án:** Ranibizumab có thời gian tác dụng ngắn hơn (trung vị tái điều trị ~3,13 tuần so với BCZ ~6,72 tuần) nên tái hoạt sớm hơn. Zone I: IVR 36% vs IVB 6% (p = 0,03); zone II: IVR ~13% vs IVB ~0% (p = 0,03).
+3. **[Cơ chế]** Vì sao laser ít tái hoạt hơn anti-VEGF, và vì sao điều đó không có nghĩa "chọn laser cho mọi ca"?
+   - **Đáp án:** Laser đốt vĩnh viễn vùng vô mạch → cắt nguồn VEGF, hiệu quả tức thì, ít tái hoạt; nhưng phá vĩnh viễn võng mạc ngoại vi → cận thị cao, thị trường hẹp. Anti-VEGF bảo tồn võng mạc ngoại vi đang mọc (giảm cận thị cao) nhưng thuốc bị đào thải → tái hoạt. Vì vậy chọn theo vùng: zone I/posterior zone II/AP-ROP → anti-VEGF; zone II ngoại vi–zone III → laser.
+4. **[Thực hành]** Trẻ 29 tuần, 1.100 g, A-ROP zone I: vì sao chọn anti-VEGF thay vì laser, và mốc theo dõi?
+   - **Đáp án:** Vì laser ở zone I dễ phá hủy võng mạc đang mọc và gây co kéo/cận thị cao; anti-VEGF cho plus giảm trong ~1 tuần và mạch tiếp tục mọc vào zone II (10–16 tuần). Theo dõi 1–2 tuần/lần tới khi mạch hoàn tất hoặc ≥ 65 tuần PMA.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [456 – Bệnh võng mạc trẻ sinh non (ROP): ICROP zone–stage–plus & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md) (phân độ, chỉ định)
