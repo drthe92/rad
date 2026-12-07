@@ -162,6 +162,17 @@ flowchart TD
 - **Nguồn ảnh:** Juhong J et al., Int J Retina Vitreous 2026 (PMC13563838) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mắt đã mổ bong võng mạc, còn dầu, lỗ hoàng điểm không đóng. Trên ảnh OCT trước mổ, dấu hiệu nào cho biết **không thể làm vạt ILM**, và vì sao lỗ đóng kín mà thị lực chỉ cải thiện khoảng 66%? (Ảnh: `images/1429_lo-hoang-diem-thu-phat_OCT_PMC12942158-Fig2-CCBY.jpg`)
+   - **Đáp án:** Lỗ toàn lớp, **bờ teo, cứng, không còn ILM quanh lỗ** (đã bóc ở lần mổ trước) — không còn mô để lật vạt. Đóng lỗ 91–100% nhưng chỉ **66% cải thiện thị lực** vì **EZ/photoreceptor đã mất**; "đóng" trên OCT không đồng nghĩa "nhìn thấy".
+2. **[Hình ảnh]** Đọc phác đồ chọn kỹ thuật: bệnh nhân lỗ **600 µm** nhưng **ILM đã bóc hoàn toàn**, võng mạc áp, không PVR. Chọn nhánh nào và vì sao không chọn vạt ILM? (Ảnh: `images/1429_phac-do_OCT_PMC13514483-Fig6-CCBYNCND.jpg`)
+   - **Đáp án:** Đi theo nhánh **"ILM mất"** → **màng ối (nút dưới hoặc miếng đắp trên) hoặc ART**, không phải nhánh "lỗ < 800 µm còn ILM → vạt ILM". Kích thước nhỏ **không bù được** việc thiếu ILM; đây là lý do chính khiến kỹ thuật kinh điển thất bại ở mắt đã mổ bong võng mạc.
+3. **[Cơ chế]** Vì sao màng ối có thể thay vai trò của ILM, và vì sao graft màng ối trên OCT **không được đọc nhầm** là dầu dưới võng mạc?
+   - **Đáp án:** hAM có **màng đáy chứa collagen IV/VII, laminin, fibronectin** (đúng thành phần ILM), tiết **EGF/bFGF**, **ức chế TGF-β** (giảm co kéo) và **IL-1RA** (giảm viêm), **không biểu hiện HLA** nên ít thải — vừa là giá đỡ vừa là nút bịt cơ học. Graft là **dải tăng phản xạ không có bóng lưng**; dầu dưới võng mạc là **giọt tròn tăng phản xạ mạnh có bóng lưng**.
+4. **[Thực hành]** Mắt độc nhất, đã bóc ILM, lỗ **900 µm**, không PVR, võng mạc áp, thị lực còn đếm ngón tay. Chọn gì và **ba điều bắt buộc phải nói trước mổ**?
+   - **Đáp án:** Chọn **màng ối (hoặc ART nếu đủ mô lành)** + tamponade; lỗ lớn > 800 µm nhưng không có PVR nên chưa cần cắt võng mạc thư giãn. Tư vấn: (1) **đóng lỗ 91–100% nhưng cải thiện thị lực chỉ ~66%**; (2) **có thể phải mổ 2–3 lần**, graft trôi 3–6%; (3) **dầu có thể phải giữ**, kèm theo dõi nhãn áp/nhũ tương và OCT 1–3–6–12 tháng.
+
 ## Bài liên quan chéo
 - [1415 – Bong võng mạc muộn ở mắt ROP đã hồi phục](../1415-bong-vong-mac-muon-rop-da-hoi-phuc/lesson.md) (2 mắt lỗ hoàng điểm thứ phát, xử lý bằng màng ối)
 - [1406 – Tái bong co kéo sau mổ ROP](../1406-tai-bong-co-keo-sau-mo-rop/lesson.md)

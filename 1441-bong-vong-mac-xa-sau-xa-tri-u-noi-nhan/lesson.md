@@ -187,6 +187,17 @@ flowchart TD
 - Nguồn ảnh: *Ann Med Surg* 2023 (PMC10617836) Fig. 2, **CC BY-NC-ND 4.0 — nguyên bản**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 45 tuổi, mờ mắt 1 tháng, đáy mắt có **bong dạng bọng + rách móng ngựa 10 giờ**, dưới võng mạc bong là **khối vòm đặc**. B-scan cho khối **12,15 mm dày × 15,05 mm đáy**, hồi âm không đồng nhất. Vì sao **không được kết luận "bong lỗ rách đơn thuần"** và mổ ngay? (Ảnh: `images/1441_bong-vong-mac-xa_Sieu-am-B-scan_PMC10617836.jpg`)
+   - **Đáp án:** **Một lỗ rách không loại trừ u** — khối vòm đặc dưới dịch, A-scan hồi âm trung bình–cao là **melanoma hắc mạc bị che giấu** (mô bệnh: thể tế bào biểu mô, 15 phân bào/mm², xâm lấn thể mi). Phải **B-scan trước mọi ca bong lỗ rách không rõ nguyên nhân**; bỏ qua dẫn tới **gieo tế bào u khi cắt dịch kính** và bỏ lỡ điều trị ung thư.
+2. **[Hình ảnh]** Chín tháng sau xạ Ru-106 80 Gy: bong thanh dịch lan rộng + **xuất tiết lipid** nhiều, thị lực 20/40; B-scan cho u **dày lên ~4 mm và vỡ màng Bruch mới**. Đây là bong do u hay do rò lipid, và xử trí? (Ảnh: `images/1441_bong-vong-mac-xa_US-OCT-Fundus_PMC12359946.jpg`)
+   - **Đáp án:** Cả hai: **bong thanh dịch + rò lipid (TRLE) trên u còn hoạt động** (u dày lên, vỡ Bruch mới). Xử trí **kiểm soát u trước** — **xạ lại lần hai 80 Gy** + **aflibercept mỗi 8 tuần**; **không cắt dịch kính** vì dịch do rò và u chưa kiểm soát. Kết cục: u phẳng < 1 mm, hết dịch và lipid, thị lực **20/20**.
+3. **[Cơ chế]** Bốn cơ chế gây "dịch dưới võng mạc" sau xạ u nội nhãn là gì, và vì sao **T1/T2 trên MRI không phân biệt** được chúng?
+   - **Đáp án:** (1) **u còn hoạt động** (VEGF/cytokine → vỡ hàng rào máu–võng mạc); (2) **rò lipid do mạch đã xạ (TRLE)**; (3) **co kéo** (màng trước võng mạc, gặp **65,7%** mắt phải cắt dịch kính sau plaque); (4) **lỗ rách do võng mạc teo xạ**. Cả bốn đều là **dịch protein thấp–trung bình** (T1 tối, T2 sáng) trên MRI; thứ phân biệt là **hình thái OCT/B-scan + có/không lỗ rách + u còn hoạt động hay không**.
+4. **[Thực hành]** Bệnh nhân melanoma hắc mạc đặt plaque I-125 **88 tháng trước**, u đã teo còn 9 × 8,5 × 1 mm, không hoạt động, nay **bong thanh dịch khu trú ngay trên hoàng điểm**. Chỉ định mổ hay theo dõi, và làm gì để tránh gieo tế bào u?
+   - **Đáp án:** **Chỉ định mổ** vì bong **đe dọa hoàng điểm** và u đã ổn định 88 tháng (đúng nguyên tắc chờ u ổn định **≥ 6 tháng**, trừ khi hoàng điểm đang bong). Tránh gieo tế bào: **lấy mẫu dịch kính gửi tế bào học**, hạn chế thao tác vào u, **laser quanh u** (3/102 mắt có tế bào ác tính trong dịch kính). Tư vấn: loạt 102 mắt **36,2% đạt ≥ 20/50**, **9,8% < 5/200**, **6,86% phải mổ lại**, glôcôm tân mạch **8,8%**.
+
 ## Bài liên quan chéo
 - [1419 – Bệnh võng mạc do xạ ở trẻ sau xạ trị u não/retinoblastoma](../1419-vong-mac-xa-tre-sau-xa-tri/lesson.md) (ngưỡng liều, OCT/OCTA, tái phát u)
 - [1409 – Bệnh võng mạc do xạ sau xạ trị u nội nhãn/hốc mắt](../1409-benh-vong-mac-do-xa-sau-xa-tri/lesson.md) (người lớn, ngưỡng 45–55 Gy)

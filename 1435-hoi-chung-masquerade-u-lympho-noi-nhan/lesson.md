@@ -186,6 +186,17 @@ flowchart TD
    - **Nguồn:** PMC13453111 (2026); PMC12703111 (2025).
 
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh màu cho thấy **đốm kem–vàng "sâu"** ở cực sau; OCT có **lắng đọng tăng phản hồi dưới RPE + PED dạng vòm**. Vì sao **B-scan** thường bỏ sót tổn thương này, và đây là dấu chốt phân biệt với gì? (Ảnh: `images/1435_u-lympho-noi-nhan_Anh-mau-OCT_PMC12863966-Fig2-CCBY.jpg`)
+   - **Đáp án:** OCT phân giải **~5–7 µm** nên thấy tế bào u cư trú **giữa RPE và màng Bruch**; B-scan phân giải **~100 µm** nên **không thấy**. Đây là dấu chốt của **u lympho dịch kính–võng mạc (VRL)** so với viêm màng bồ đào — thể viêm thường **thâm nhiễm hắc mạc trong** (97,5% ca viêm) chứ không có đốm dưới RPE.
+2. **[Hình ảnh]** "Viêm màng bồ đào trước một bên" tái diễn: **giả mủ tiền phòng**, mống mắt phồng, KPs không dạng mỡ cừu, nhưng **B-scan KHÔNG có viêm dịch kính**. Vì sao bộ ba này gợi **masquerade** chứ không phải viêm nhiễm? (Ảnh: `images/1435_u-lympho-noi-nhan_AS-OCT-Bscan_PMC9334462-Fig2-CCBY.jpg`)
+   - **Đáp án:** Không đau, tái diễn nhiều tháng, **không đáp ứng kháng sinh/kháng virus**, và **mủ tiền phòng không kèm viêm dịch kính** — đặc trưng thể tiền phòng của u lympho. AS-OCT cho thấy **vật liệu tăng phản hồi dày trên nội mô** (mủ dính nội mô) và **mống mắt phồng**; chẩn đoán xác định chỉ bằng **lấy mẫu lặp** (cytology + flow CD19/CD20), có ca **3 lần mới dương**.
+3. **[Cơ chế]** Vì sao **IL-10/IL-6 > 1** giúp phân biệt u lympho với viêm, và vì sao **corticoid trước lấy mẫu** là cạm bẫy số 1?
+   - **Đáp án:** Tế bào lympho B ác tính **tự tiết IL-10** (yếu tố tăng trưởng tự tiết) còn **IL-6 do tế bào viêm** tiết → u lympho cho **IL-10 cao/IL-6 thấp**, viêm cho IL-6 cao. Corticoid gây **ly giải lympho bào**, làm mẫu **nghèo tế bào, tế bào dễ vỡ** → dịch kính chỉ dương ~**50%**; phải **ngừng corticoid toàn thân ≥ 2 tuần** trước lấy mẫu, chuyển mẫu **tươi trong 1 giờ**, dùng cell block.
+4. **[Thực hành]** Nam 68 tuổi, "viêm màng bồ đào trung gian" 8 tháng, **thị lực vẫn 20/25**, đã 3 đợt corticoid uống (đỡ rồi tái phát), dịch kính có tế bào. Làm gì **trước khi lấy dịch kính**, gửi những xét nghiệm nào, và theo dõi gì sau chẩn đoán?
+   - **Đáp án:** **Ngừng corticoid toàn thân ≥ 2 tuần** (thị lực tốt **không loại** u lympho); lên kế hoạch **PPV 25G lấy dịch kính không pha loãng**, gửi **cytology + IHC (CD19/CD20/Ki-67), flow cytometry, PCR IgH/IGK, IL-10/IL-6 (hoặc ISOLD), MYD88 L265P**. Sau chẩn đoán: **MRI não + dịch não tủy** (MRI âm không loại — 16,9% có dịch não tủy nghi ngờ), theo dõi **MRI 3 tháng/lần trong 2 năm đầu** vì 58% sẽ có tổn thương CNS.
+
 ## Bài liên quan chéo
 - [1425 – Viêm nội nhãn sau tiêm nội nhãn](../1425-viem-noi-nhan-sau-tiem-noi-nhan/lesson.md)
 - [1426 – Viêm nội nhãn tái phát/không đáp ứng](../1426-viem-noi-nhan-tai-phat-khong-dap-ung/lesson.md)

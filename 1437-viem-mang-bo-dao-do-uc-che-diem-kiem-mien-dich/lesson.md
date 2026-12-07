@@ -160,6 +160,17 @@ flowchart TD
 - Nguồn ảnh: Imai H và cs., *IJU Case Rep* 2025;8(1):36–40 (PMC11693107), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 52 tuổi, ung thư thực quản, sau 10 chu kỳ tislelizumab đột ngột mờ mắt trái; mắt phải bình thường, mắt trái **phù đĩa thị + bong võng mạc xuất tiết phía dưới**. Ba chẩn đoán phân biệt và xét nghiệm nào chốt hướng? (Ảnh: `images/1437_ici-vkh_Fundus_PMC13112615-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** Nghĩ **viêm màng bồ đào sau/toàn thể do ICI, thể VKH-like**; phân biệt **VKH tự phát** (không có thuốc), **di căn hắc mạc** (khối đặc, một bên), **nhiễm trùng** (lao/giang mai/CMV). Chốt hướng bằng **OCT** (SRD + hắc mạc dày), **FA** (đốm rò + đọng thuốc), và **loại trừ nhiễm** bằng PCR/huyết thanh; lưu ý **một bên không loại trừ** (26,9% ca không có bằng chứng hai bên lúc chẩn đoán).
+2. **[Hình ảnh]** OCT trước và sau corticoid ở cùng bệnh nhân: dịch dưới võng mạc giảm rõ nhưng **bất thường vùng ellipsoid zone (EZ) vẫn tồn tại**. Điều này nói gì về thời điểm điều trị? (Ảnh: `images/1437_ici-vkh_OCT_PMC13112615-Fig2-CCBYNCND.jpg`)
+   - **Đáp án:** SRD **hồi phục nhanh** nhưng **di chứng EZ** (tổn thương tế bào cảm thụ) **quyết định thị lực cuối** và có thể không hồi phục — nên **điều trị sớm** quan trọng hơn việc chỉ chờ dịch hết. OCT là công cụ theo dõi đáp ứng, không phải bằng chứng "đã khỏi".
+3. **[Cơ chế]** Vì sao ICI tạo ra thể **giống hệt VKH** (hai bên, hắc mạc dày, SRD, ù tai, vitiligo), và vì sao **không có "cửa sổ an toàn"** để loại trừ thể này?
+   - **Đáp án:** ICI **gỡ phanh ức chế T-cell**; ở người **HLA-DR4**, dòng T tự phản ứng nhận diện **kháng nguyên melanocyte** (Melan-A/MART-1, gp100, tyrosinase, TRP-1/2) có đồng thời ở **hắc mạc–mống mắt**, **da**, **tai trong**, **màng não** → viêm hệ thống hai bên. Thời gian từ dùng thuốc đến triệu chứng rất rộng (**22,2 ± 29,6 tuần**), có ca **sớm sau 2 tuần** hoặc **muộn sau nhiều tháng, kể cả sau ngưng thuốc**.
+4. **[Thực hành]** Bệnh nhân đang nivolumab, viêm màng bồ đào **độ 2 CTCAE** (có triệu chứng, đáp ứng corticoid tại chỗ). Có được tiếp tục ICI không, và khi nào phải ngưng?
+   - **Đáp án:** **Độ 1–2**: corticoid tại chỗ ± periocular, **tiếp tục ICI**, khám lại 1–2 tuần — **50%** ca trong đoàn hệ Pháp chỉ cần corticoid tại chỗ. **Độ 3** (trung gian/sau/toàn thể hoặc viêm trước nặng): **tạm ngưng ICI + prednisone 1 mg/kg/ngày**, giảm 4–6 tuần. **Độ 4** (thị lực ≤ 20/200): **ngưng vĩnh viễn + methylprednisolone IV 1–2 mg/kg/ngày**; quyết định dùng lại phải **đa chuyên khoa** (18% tái phát biến cố miễn dịch cùng loại).
+
 ## Bài liên quan chéo
 - [1436 – Bệnh Vogt–Koyanagi–Harada (VKH tự phát)](../1436-benh-vogt-koyanagi-harada/lesson.md) (thể không do thuốc — tiêu chuẩn Read/SUN, SFCT, sunset glow)
 - [1435 – Hội chứng masquerade: u lympho nội nhãn](../1435-hoi-chung-masquerade-u-lympho-noi-nhan/lesson.md) (IL-10/IL-6, tế bào dị hình)

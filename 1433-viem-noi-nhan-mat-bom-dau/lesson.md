@@ -159,6 +159,17 @@ flowchart TD
 - Nguồn ảnh: Imamura T et al., Transl Vis Sci Technol 2021 (PMC7938004) Fig. 1, **CC BY-NC-ND 4.0**, nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ngày 2 sau cắt dịch kính + dầu, bệnh nhân đau tăng, thị lực đếm ngón tay, **mủ tiền phòng 2 mm**, cấy thủy dịch **3 lần âm**. Chẩn đoán và vì sao cấy âm không loại trừ nhiễm? (Ảnh: `images/1433_viem-noi-nhan_Hypopyon_PMC10824177-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** **Viêm nội nhãn ở mắt bơm dầu, cấy âm** — trong mắt bơm dầu có tới **62% ca cấy âm**, và **mẫu dầu nguyên chất** càng dễ âm (vi khuẩn sống trong lớp dịch/dầu, không bắt màu Gram đều). Vẫn điều trị như nhiễm, lấy **mẫu trộn dầu + dịch**, cấy lại/PCR, và **không chờ cấy** mới tiêm.
+2. **[Hình ảnh]** Đường cong nồng độ vancomycin trong thủy dịch: mắt bơm dầu có **Cmax 543,5 µg/mL** nhưng **t½ 6,8 giờ**. Vì sao không được "tiêm một mũi rồi cho về", và lịch lặp là gì? (Ảnh: `images/1433_duoc-dong-hoc_Vancomycin_Bieu-do_PMC7938004-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** Vancomycin **tan nước, không tan dầu**; thể tích phân bố nước rất nhỏ → **đỉnh rất cao** (nguy cơ độc võng mạc) nhưng **thải rất nhanh**, tụt dưới **MIC 5 µg/mL sau 3 ngày**. Nếu giữ dầu: **vancomycin mỗi 3 ngày, ceftazidime mỗi 2 ngày** (ceftazidime Cmax 1.176,3 µg/mL, t½ 3,1 giờ), theo dõi đáp ứng và độc tính.
+3. **[Cơ chế]** Vì sao "dầu silicone có tính kháng khuẩn nên khó nhiễm" là lập luận sai, và vì sao **cùng một lô dầu** có thể gây nhiễm ở nhiều mắt?
+   - **Đáp án:** Dầu **kỵ nước**, chỉ tạo bất lợi dinh dưỡng và ức chế yếu in vitro; vi khuẩn sống trong **lớp dịch mỏng giữa dầu và võng mạc**/mặt phân cách dầu–dịch. **B. cepacia, P. aeruginosa, P. acnes** và nấm vẫn gây bệnh; lô dầu nhiễm là **nguồn cấy chung** — đã có cụm **5 mắt** nhiễm cùng lô 5.000 cSt (4 *B. cepacia*, 1 *P. aeruginosa*).
+4. **[Thực hành]** Cụm 5 mắt cùng lô dầu: 4 mắt được chẩn đoán "viêm vô khuẩn", **lấy dầu sau 6 tuần–3,5 tháng**; mắt thứ 5 **lấy dầu sau 2 tuần**. Yếu tố nào quyết định kết cục, và ngưỡng chuyển mổ là gì?
+   - **Đáp án:** **Thời điểm lấy dầu** quyết định: 4 mắt muộn → thị lực bàn tay/PL/NPL, **2 mắt teo nhãn cầu**; mắt thứ 5 lấy sớm + rửa + kháng sinh + C3F8 → **6/9**, võng mạc áp. Ngưỡng: nghi nhiễm là **tiêm nội nhãn ngay**; nếu **không cải thiện sau 48–72 giờ**, hoặc dầu đục nhiều/mủ–fibrin dày/nghi Gram âm hoặc nấm → **lấy dầu + rửa khoang dịch kính**.
+
 ## Bài liên quan chéo
 - [1432 – Thay dầu silicone: bơm thiếu thể tích, nhũ tương nặng, dầu đục](../1432-thay-dau-silicone/lesson.md)
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, giọt tăng phản xạ trên OCT](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)

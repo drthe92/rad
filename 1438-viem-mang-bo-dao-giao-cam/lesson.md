@@ -181,6 +181,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 45 tuổi, chấn thương đụng dập mắt trái có rách củng mạc được vá; **ngày 18** mắt phải mờ, OCT mắt phải có nhiều khoang dịch dưới võng mạc **và trong võng mạc**, có vách, hắc mạc dày. Chẩn đoán và dấu hiệu nào là **chốt**? (Ảnh: `images/1438_sog_Tien-su-vo-nhan-cau_PMC12520157-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Viêm màng bồ đào giao cảm (SO) khởi phát sớm** — chốt là **tiền sử chấn thương xuyên thấu/mổ nội nhãn ở mắt kia** + **viêm hai bên** + loại trừ nhiễm/dị vật. Khoảng tiềm tàng rất rộng (**5 ngày–66 năm**), **80% trong 3 tháng, 90% trong 1 năm**; SO sớm nhất đã ghi nhận **5 ngày**, nên "mới 18 ngày" không loại trừ.
+2. **[Hình ảnh]** So sánh hai thể SO trên ảnh ghép: **bong thanh dịch (SRD)** và **viêm hắc mạc đa ổ (MFC)**. Khác nhau ở đâu và thể nào tiên lượng xấu hơn? (Ảnh: `images/composite_sog_SRD-vs-MFC.jpg`)
+   - **Đáp án:** SRD (**85,4%**) có túi dịch vòm quanh đĩa/hoàng điểm, OCT **khoang giảm phản xạ dưới võng mạc không màng co kéo**, sau điều trị **92,7%** phục hồi dải võng ngoài. MFC (**14,6%**) có nhiều ổ vàng–trắng, tổn thương **dưới RPE**, FA **giảm huỳnh quang sớm + nhuộm muộn**; tiềm tàng **dài hơn** và tiên lượng **xấu hơn** — **100% mất dải võng mạc ngoài + xơ hóa**.
+3. **[Cơ chế]** Vì sao **mắt bên kia** (không bị chấn thương) lại viêm, và hệ quả thực hành của cơ chế đó là gì?
+   - **Đáp án:** Chấn thương/mổ làm **kháng nguyên võng mạc–hắc mạc (S-antigen, IRBP)** thoát vào **mô lympho kết mạc** — "cửa sau" miễn dịch vì tiền phòng có **TGF-β ức chế**, kết mạc thì không; tế bào T được mẫn cảm rồi **homing về cả hai mắt** (hai mắt chia sẻ kháng nguyên), nên viêm **đối xứng nhưng không đồng thời**. Hệ quả: **bảo tồn bao kết mạc và đóng kín vết thương sớm** để giảm phơi nhiễm kháng nguyên.
+4. **[Thực hành]** Mắt kích thích đã mù hoàn toàn, teo nhãn, đau; mắt còn lại **chưa** viêm. Có nên cắt bỏ nhãn cầu, và nói gì với bệnh nhân về "phòng ngừa"?
+   - **Đáp án:** **Cân nhắc cắt bỏ nhãn cầu trong 2 tuần** vì mắt kích thích **không còn tiềm năng thị lực** và SO có thể xuất hiện sớm nhất **5 ngày**. Phải nói rõ: cắt bỏ **không xóa hết nguy cơ** (vẫn **0,3–0,9%** SO sau cắt bỏ vì chấn thương xuyên thấu), và **một khi mắt giao cảm đã viêm, cắt bỏ mắt kích thích không còn tác dụng điều trị** — không được hứa "cắt mắt là khỏi". Điều trị SO: **methylprednisolone IV 1 g/ngày × 3 ngày** → **prednisone 0,5–2 mg/kg/ngày**, giảm chậm **≥ 6 tháng**, thêm **IMT** (azathioprine, mycophenolate...) khi nặng/tái phát.
+
 ## Bài liên quan chéo
 
 - [1436 — Bệnh Vogt–Koyanagi–Harada (VKH): thể "không tiền sử chấn thương" của cùng mô hình SRD + hắc mạc dày](../1436-benh-vogt-koyanagi-harada/lesson.md)

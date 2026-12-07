@@ -164,6 +164,17 @@ flowchart TD
 - Nguồn: sơ đồ CC0 do bài 1431 tự vẽ; thông số theo Khodeiry 2021 (PMC8404953), Szilagyi 2023 (PMC10220758), Keidel 2025 (PMC12505088).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM bốn góc ở mắt bơm dầu cho thấy **hồi âm tăng** ở góc trên với dầu 2.000/5.000 cS và góc dưới với dầu nặng, **dù đèn khe không thấy nhũ tương**. Dấu hiệu này có nghĩa gì và thay đổi xử trí ra sao? (Ảnh: `images/1431_the-mi_UBM_PMC11971159-Fig2-CCBY.jpg`)
+   - **Đáp án:** Đó là **dầu đã thấm vào bè/góc** trước khi nhũ tương nhìn thấy được — tổn thương bè có thể **không hồi phục**, nên "góc sạch" trên đèn khe không loại trừ glôcôm do dầu. Phải **theo dõi nhãn áp sớm và liên tục**, cân nhắc lấy/thay dầu nếu võng mạc cho phép, thay vì chờ nhũ tương rõ.
+2. **[Hình ảnh]** RCT so CW và micropulse: flare tiền phòng và độ dày hoàng điểm khác nhau thế nào, và vì sao bệnh nhân **có tiền sử phù hoàng điểm** nên chọn micropulse? (Ảnh: `images/1431_vien-tien-phong_Bieu-do_PMC12505088-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** CW gây **flare cao hơn rõ ở ngày 1 (p = 0,004) và tuần 1 (p = 0,000)**, bằng nhau từ tuần 6; độ dày trung tâm hoàng điểm tăng **165,5 µm với CW so với 55,8 µm với micropulse**. Ở người có tiền sử CME, chọn **micropulse** dù hiệu quả hạ áp tương đương, vì ít viêm và ít phù hơn.
+3. **[Cơ chế]** Ba chế độ cùng phá thể mi giảm sản xuất thủy dịch, nhưng vì sao **CW "pop"** dễ biến "hạ được áp" thành **mất cảm giác sáng**, còn micropulse thì không?
+   - **Đáp án:** CW dùng **1.500–2.000 mW × 1,5–2 giây**, đỉnh nhiệt rất cao và **đốt lan mô xung quanh** (nguy cơ viêm nặng, phù hoàng điểm, hạ áp, teo nhãn). Slow-coag dàn nhiệt hơn (**1.250 mW × 4 giây**); micropulse **2.000 mW nhưng 0,5 ms bật/1,1 ms tắt (duty 31,3%)** cho mô **tản nhiệt giữa nhịp**, nên tổn thương lan và viêm ít hơn.
+4. **[Thực hành]** Bệnh nhân dầu 9 tháng, nhãn áp **32 mmHg dù 4 thuốc**, góc mở, thị lực đếm ngón tay, OCT không phù hoàng điểm. Chọn chế độ, thông số, và **ba ngưỡng phải theo dõi** sau đốt.
+   - **Đáp án:** Chọn **slow-coag 1.250 mW × 4 giây (5 J/điểm)**, chừa **3 và 9 giờ**, đặt cách rìa **1,2 mm**; loạt 18 mắt cho **72,2% thành công**, nhãn áp **29,7 → 14,6 mmHg**. Theo dõi: (1) thành công = **6–21 mmHg và giảm ≥ 20%**; (2) **≤ 5 mmHg hai lần liên tiếp** = hạ áp quá mức; (3) **mất cảm giác sáng/teo nhãn** = dừng, không lặp.
+
 ## Bài liên quan chéo
 - [1416 – Glôcôm do dầu silicone: pupillary block, bít bè do nhũ tương, lấy dầu – van – CPC](../1416-glaucom-do-dau-silicone/lesson.md)
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, giọt tăng phản xạ trên OCT, bong tái phát](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)

@@ -165,6 +165,17 @@ flowchart TD
 - Nguồn ảnh: Zhang Z et al., BMC Ophthalmol 2025 (PMC12323066) Fig. 3, **CC BY-NC-ND 4.0 — nguyên bản**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mắt bơm dầu 4 năm, mất theo dõi, mờ mắt, nhãn áp **18 mmHg**, không đau, không thấy đáy mắt; đèn khe **không có giọt nhũ tương**, B-scan còn thấy võng mạc. Chẩn đoán và vì sao nhãn áp bình thường vẫn phải can thiệp? (Ảnh: `images/1432_dau-duc_Phau-thuat_PMC12580666-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Dầu silicone bị đục (opacification), không phải nhũ tương** — dầu mất độ trong toàn khối, không vỡ giọt, FTIR thêm nhóm **Si-OH/tạp chất**. Phải **lấy/thay dầu** vì dầu đục **che mất khả năng theo dõi võng mạc và đĩa thị**, không phải vì nhãn áp; chờ "nhũ tương" là bỏ mất cửa sổ can thiệp.
+2. **[Hình ảnh]** Các thì rửa dầu nhũ tương bằng PFCL: vì sao dùng **PFCL** thay vì trao đổi khí–dịch, và kết quả mong đợi? (Ảnh: `images/1432_thao-dau-PFCL_Phau-thuat_PMC13050964-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** PFCL **nặng hơn nước**, gom và đẩy **giọt dầu nổi lên** để hút; trao đổi khí–dịch đơn thuần có thể làm giọt **bám chặt vào võng mạc** hơn. Loạt 20 mắt: **85% sạch hoàn toàn** giọt thấy được, **65% tăng ≥ 2 dòng**, không mắt nào nhãn áp > 21 mmHg sau **24,2 tháng**.
+3. **[Cơ chế]** Vì sao **bơm thiếu thể tích** vừa gây **bong tái phát** vừa thúc đẩy **nhũ tương hóa**, và vì sao đổi sang dầu **5.000 cSt** không phải "bảo hiểm" chống bong?
+   - **Đáp án:** Thiếu thể tích để lại **lớp dịch mỏng giữa dầu và võng mạc** (vùng không được nâng đỡ → bong/PVR) và **tăng diện tiếp xúc dầu–nước + lực cắt** → nhũ tương sớm (58% mắt trong một đoàn hệ 81 mắt). Tamponade do **sức căng mặt phân cách (~35 mN/m)**, **không do độ nhớt**; 5.000 cSt chỉ ít nhũ tương hơn trong mô hình, **hút chậm hơn ~4 lần** (18 vs 4 mL/5 phút), bằng chứng lâm sàng về kết cục không đồng nhất.
+4. **[Thực hành]** Mắt dầu 12 tháng, nhũ tương nặng có giọt ở tiền phòng, **võng mạc áp ổn định 8 tháng, không PVR**. Chọn **lấy hẳn** hay **thay dầu**, và làm gì để tránh quá thể tích?
+   - **Đáp án:** **Lấy dầu hẳn + rửa PFCL** vì võng mạc đã ổn định, không còn phụ thuộc dầu, nhũ tương/glôcôm tiến triển; **thay dầu** chỉ khi còn nguy cơ bong/PVR. Ước tính thể tích **V = −4,16 + 0,37 × AL** (AL 24 mm → 4,72 mL), bơm đến khi thấy **bong bóng khí nhỏ/mạch đĩa thị đập** rồi dừng; quá thể tích gây tăng nhãn áp ngay, tiền phòng nông → **lấy bớt dầu**.
+
 ## Bài liên quan chéo
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, giọt tăng phản xạ trên OCT, bong tái phát](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)
 - [1417 – Khi nào GIỮ dầu silicone vĩnh viễn: chọn ca, theo dõi dầu tồn lưu](../1417-giu-dau-silicone-vinh-vien/lesson.md)

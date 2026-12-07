@@ -169,6 +169,17 @@ flowchart TD
 - Nguồn ảnh: Thomas M et al., Ophthalmol Ther 2015 (PMC4675727) Fig. 1 và Fig. 2, **CC BY-NC 4.0**, nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 31 tuổi, chấn thương đụng dập 3 tuần trước, nhãn áp **4 mmHg**, tiền phòng nông; UBM thấy **khe thể mi 2 giờ** ở góc dưới. Vì sao khe chỉ 2 giờ vẫn gây hạ áp nặng, và bước tiếp theo sau khi atropine + corticoid 2 tuần thất bại? (Ảnh: `images/1434_rach-the-mi_UBM_PMC12369265-Fig2-CCBYNCND.jpg`)
+   - **Đáp án:** **Không có tương quan giữa kích thước khe và mức hạ áp** — ngoài rò nội bộ, **thể mi giảm tưới máu/giảm sản xuất** mới quyết định. Atropine chỉ đóng khe **6,3% (1/16)**; khe < 1,5–3 giờ → **argon laser** (300–500 µm, 0,3–0,5 giây, 800–1.000 mW vào củng mạc trần; sau đó 100 µm, 0,1–0,2 giây, 600–800 mW, 80–100 điểm, đích bọt khí nhẹ); thất bại → **cyclopexy** hoặc **PPV + khí**.
+2. **[Hình ảnh]** Sáu tuần sau trabeculectomy + MMC: nhãn áp 2 mmHg, nhìn biến dạng, đáy mắt có **nếp hướng nan hoa từ hoàng điểm**. Cơ chế mất thị lực và vì sao OCT là chốt? (Ảnh: `images/1434_ha-nhan-ap_Vong-mac_PMC4675727-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** Nhãn cầu xẹp → **củng mạc lún vào trong** → **nếp hắc mạc–võng mạc** ở hoàng điểm → tế bào quang thụ **biến dạng cơ học và đổi trục**, gây mờ/biến dạng/cận thị hóa. OCT thấy nếp rõ **ngay cả khi đáy mắt khó thấy**, và dùng để theo dõi hồi phục sau khi nâng nhãn áp; nếp kéo dài có thể để lại di chứng.
+3. **[Cơ chế]** Vì sao **UBM** được coi là chuẩn để chẩn đoán rách thể mi, trong khi **AS-OCT 360°** không thay thế được?
+   - **Đáp án:** UBM **35–50 MHz**, phân giải **~50 µm**, xuyên **4–5 mm**, **không phụ thuộc môi trường trong suốt** → thấy **scleral spur, thể mi, khoang trên hắc mạc và đường thông**. AS-OCT phân giải cao hơn nhưng **xuyên nông**, **không hiển thị đầy đủ thể mi**, dễ **bỏ sót khe sau/ngoại vi**; gonioscopy vẫn cần nhưng khó ở mắt mềm/giác mạc phù.
+4. **[Thực hành]** Bệnh nhân glôcôm tân mạch đã đốt thể mi 2 lần, nay nhãn áp **3 mmHg**, tiền phòng nông, bong hắc mạc thanh dịch, **không thấy khe** trên UBM. Đây có phải "thành công quá mức" không, và xử trí?
+   - **Đáp án:** **Không phải thành công** — hạ áp đã gây **thay đổi thực thể** (bong hắc mạc, tiền phòng nông); đây là **suy thể mi** do giảm sản xuất. Xử trí: **ngừng thuốc hạ áp**, corticoid tại chỗ, atropine, theo dõi; bong hắc mạc **≥ 4 tuần** hoặc tiền phòng dẹt/kissing → **dẫn lưu dịch + PPV + SF6 20%**; **không lặp CPC khi nhãn áp ≤ 5 mmHg**.
+
 ## Bài liên quan chéo
 - [1431 – Quang đông thể mi ở mắt bơm dầu: slow-coag, micropulse, CW “pop”](../1431-quang-dong-the-mi-mat-bom-dau/lesson.md)
 - [1416 – Glôcôm do dầu silicone: pupillary block, bít bè do nhũ tương, lấy dầu – van – CPC](../1416-glaucom-do-dau-silicone/lesson.md)

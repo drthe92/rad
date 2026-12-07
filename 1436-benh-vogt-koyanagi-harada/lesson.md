@@ -209,6 +209,17 @@ flowchart TD
 - Nguồn ảnh: Nicolaou N et al., *Cureus* 2025 (PMC12790421) Fig. 1, **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 26 tuổi, mờ mắt hai bên 32 ngày, đau đầu–cứng gáy–ù tai, không chấn thương/mổ; OCT cho **SFCT 940 µm (phải), 898 µm (trái)** kèm **BALAD** và dịch dưới võng mạc. Ba con số này nói gì, và bình thường là bao nhiêu? (Ảnh: `images/1436_vkh_Anh-mau-FA-OCT_PMC12013148-Fig2-CCBY.jpg`)
+   - **Đáp án:** **Bề dày hắc mạc dưới hoàng điểm (SFCT)** bình thường **220–360 µm**, ở đây **gấp 2,5–4 lần** → viêm mô đệm hắc mạc cấp; **BALAD** là tách tại ranh giới myoid/ellipsoid do áp lực dịch tăng nhanh, gặp **48,2%** mắt lúc vào viện. Bộ ba **hai bên + hắc mạc dày lan tỏa + không tiền sử can thiệp** chốt **VKH khởi phát cấp**, cần điều trị ngay trong cửa sổ **2–4 tuần**.
+2. **[Hình ảnh]** Bệnh nhân VKH mạn "đáy mắt trông yên", không than phiền, thị lực không đổi; SS-OCT báo hắc mạc dày lên, ICGA có **HDD lốm đốm + tăng huỳnh quang muộn**. Vì sao phải điều trị dù **không triệu chứng**, và ngưỡng hành động là bao nhiêu? (Ảnh: `images/1436_vkh_SS-OCT-ICGA_PMC11612052-Fig3-CCBY.png`)
+   - **Đáp án:** Đây là **tái phát hậu đoạn không triệu chứng**: SFCT tăng **126 µm** ở nhóm không triệu chứng (so với 100 µm ở nhóm có triệu chứng); SS-OCT phát hiện **41,6%** tái phát không triệu chứng ở nhóm đang hồi phục và **25%** ở nhóm "yên". Bỏ qua → **sunset glow tiến triển + xơ hóa dưới võng mạc**; quy tắc: **tăng ≥ 50–100 µm so với chính bệnh nhân** là đủ nâng liều/thêm IMT.
+3. **[Cơ chế]** Vì sao VKH **bắt đầu ở hắc mạc** chứ không phải mống mắt, và vì sao **sunset glow** là dấu di chứng chứ không phải viêm đang hoạt động?
+   - **Đáp án:** Hắc mạc có **lớp tế bào hắc tố dày nhất cơ thể** và nhận **~80% lưu lượng máu mắt**; tế bào T tự phản ứng với **kháng nguyên melanocyte (TYR, TRP1, TRP2)**, gắn ưu tiên HLA-DRB1*0405/0410, nên viêm **khởi phát ở mô đệm hắc mạc** rồi mới lan ra trước/màng não/tai trong/da. Sunset glow là do **tế bào hắc tố bị phá hủy**, lộ ánh cam–đỏ của mạch hắc mạc qua RPE mỏng — xuất hiện **2–6 tháng** sau khởi phát.
+4. **[Thực hành]** Bệnh nhân VKH cấp được chẩn đoán sau **32 ngày**; sau 2 tuần corticoid, **dịch dưới võng mạc đã hết**. Nêu phác đồ điều trị và **ba sai lầm** phải tránh.
+   - **Đáp án:** **Methylprednisolone IV 1.000 mg/ngày × 3–5 ngày**, rồi **prednisone uống 1 mg/kg/ngày**, **giảm rất chậm, tổng ≥ 6 tháng**. Sai lầm: (1) **ngắt corticoid khi SRD hết** — viêm mô đệm vẫn còn trên ICGA; (2) **giảm liều nhanh** — tái phát và sunset glow; (3) **dùng corticoid liều cao trước khi loại lao/giang mai** (IGRA + RPR/TPHA trước, trừ khi đe dọa thị lực tức thì). Mỗi **1 ngày** chậm điều trị tăng **OR 1,17** cho xơ hóa dưới võng mạc.
+
 ## Bài liên quan chéo
 - [1435 – Hội chứng masquerade nội nhãn: u lympho nội nhãn giả viêm màng bồ đào](../1435-hoi-chung-masquerade-u-lympho-noi-nhan/lesson.md) — **đối cực**: một bên, corticoid chỉ đỡ tạm, IL-10/IL-6 > 1.
 - [1425 – Viêm nội nhãn sau tiêm nội nhãn](../1425-viem-noi-nhan-sau-tiem-noi-nhan/lesson.md)
