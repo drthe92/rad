@@ -180,6 +180,17 @@ flowchart TD
 - Nguồn ảnh: Blood Adv 2026 (PMC13682369), Fig 2, **CC BY-NC-ND 4.0**; giữ nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn panel PFS/OS của LVDP và GLIDE trước và sau ghép cặp (Ảnh: `images/496_LVDP-vs-GLIDE_song-con_PMC10166983-CCBY.jpg`). Kết luận là gì, và tiêu chí nào quyết định chọn phác đồ?
+   - **Đáp án:** Hai phác đồ asparaginase-based **không khác PFS/OS** (5 năm PFS 64,3%, OS 68,5%), nên chọn theo **độc tính và khả năng dung nạp**. Người 72 tuổi suy thận nhẹ nên tránh cisplatin (DDGP), cân nhắc P-GEMOX hoặc giảm liều; không chọn CHOP vì CR chỉ ~30%.
+2. **[Cơ chế]** Vì sao phác đồ ENKTL bắt buộc có asparaginase, và vì sao CHOP thất bại?
+   - **Đáp án:** Tế bào ENKTL **thiếu asparagine synthetase** nên phụ thuộc asparagine ngoại bào; L-asparaginase thủy phân asparagine → tế bào u chết. ENKTL **đề kháng đa thuốc**, CR với phác đồ anthracycline chỉ **~30%**, nên CHOP không thể thay thế.
+3. **[Thực hành]** ENKTL giai đoạn IV có tổn thương mắt: điều trị thế nào và vì sao chỉ tiêm mắt là không đủ?
+   - **Đáp án:** Điều trị **hệ thống asparaginase-based** theo giai đoạn + **MTX nội nhãn 400 µg/0,1 mL**; mắt là "sanctuary" do hàng rào máu–võng mạc nên cần tiêm nội nhãn, nhưng bệnh hệ thống quyết định sống còn (**50% tử vong** khi có biểu hiện mắt).
+4. **[Cơ chế]** Vì sao không được dùng IL-10/IL-6 < 1 để loại trừ u lympho T/NK nội nhãn?
+   - **Đáp án:** **71%** ca u lympho T nội nhãn đã công bố có IL-10/IL-6 **< 1**; tỷ lệ > 1 là gợi ý u lympho **B** (PVRL). Chẩn đoán ENKTL dựa vào mô học/EBER/CD56 và EBV DNA, không dựa vào cytokine.
+
 ## Bài liên quan chéo
 - [473 – U lympho T/NK & u lympho thứ phát ở mắt](../473-u-lympho-T-NK-va-u-lympho-thu-phat-o-mat/lesson.md)
 - [462 – U lympho nội nhãn (PVRL)](../462-u-lympho-noi-nhan-PVRL/lesson.md)

@@ -185,6 +185,17 @@ flowchart TD
 - **Nguồn ảnh:** Fukutsu K et al., *BMC Ophthalmol* 2020 (PMC7065374), CC BY 4.0 — Fig. 1.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đa phương thức: mảng hồng–cam kết mạc, thâm nhiễm nhạt dưới võng mạc + bong thanh dịch, OCT bề mặt hắc mạc nhấp nhô, FAF dạng leopard spot (Ảnh: `images/493_lympho-hac-mac_Fundus_PMC9035257.jpg`). Ba dấu hiệu nào khiến nghĩ lympho hắc mạc hơn melanoma, và vì sao bệnh thường bị trễ chẩn đoán?
+   - **Đáp án:** Dày hắc mạc **lan tỏa/dạng nốt** + bề mặt **"seasick"** + dịch dưới võng mạc; B-scan **hồi âm thấp, không canxi**, có thể lan ngoài củng mạc (salmon patch). Xâm nhập dạng thấm không tạo khối đẩy nên bề mặt võng mạc còn nguyên, triệu chứng chỉ mờ nhẹ kéo dài → trễ tới **2 năm**.
+2. **[Hình ảnh]** EDI-OCT hai mắt: hắc mạc **921 µm** (phải) và **827–882 µm** (trái), có dịch dưới võng mạc. Độ dày này nói gì, và vì sao IL-10/IL-6 trong dịch kính có thể âm dù là u lympho (Ảnh: `images/493_lympho-hac-mac_OCT_PMC9689627.jpg`)?
+   - **Đáp án:** Hắc mạc người lớn bình thường ~**250–350 µm**; 921 µm dày gấp ~2,5–3 lần, kèm dịch dưới võng mạc và bề mặt nhấp nhô → phù hợp u lympho hắc mạc. IL-10/IL-6 âm vì tổn thương **khu trú ở hắc mạc**, dịch kính không tiếp xúc trực tiếp với u nên cytokine không khuếch tán đủ; tỷ lệ này có giá trị nhất ở u lympho dịch kính–võng mạc.
+3. **[Cơ chế]** Vì sao ICGA được ưu tiên hơn FA ở thể hắc mạc, và "đốm giảm huỳnh quang" hình thành do đâu?
+   - **Đáp án:** ICGA dùng hồng ngoại **790–805 nm** xuyên qua RPE nên thấy tuần hoàn hắc mạc; tế bào u **che lấp (masking)** các mao mạch hắc mạc tạo đốm giảm huỳnh quang nhỏ rải rác (**100%** mắt trong loạt 34 mắt). FA chỉ cho thấy rò điểm, dễ bắt chước VKH.
+4. **[Thực hành]** Nữ 62 tuổi, hai mắt bong thanh dịch + dày hắc mạc, đã chẩn đoán VKH nhưng corticoid liều cao không cải thiện. Dấu hiệu nào không khớp VKH và bước tiếp theo là gì?
+   - **Đáp án:** Không đáp ứng corticoid, hắc mạc **vẫn dày** trong khi **tưới máu hắc mạc giảm kéo dài** (VKH hồi phục tưới máu song song với giảm độ dày). Không tăng corticoid mù; làm B-scan (tìm hồi âm thấp), ICGA (đốm giảm huỳnh quang), PET-CT + tủy xương, và sinh thiết khi cần — ca gốc là **DLBCL CD5+**.
+
 ## Bài liên quan chéo
 - [491 – PVRL: theo dõi và tái phát](../491-pvrl-theo-doi-tai-phat/lesson.md)
 - [492 – Sinh thiết hắc mạc & dịch kính: kỹ thuật, IL-10/IL-6](../492-sinh-thiet-hac-vong-mac-dich-kinh/lesson.md)

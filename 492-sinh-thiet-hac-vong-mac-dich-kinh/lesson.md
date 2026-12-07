@@ -183,6 +183,17 @@ flowchart TD
 - Nguồn ảnh: Mastropasqua R et al., J Clin Med 2019 (PMC6832563) Fig. 6, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trợ thủ hút dịch kính bằng tay trong lúc phẫu thuật viên cắt, trước khi bật dịch truyền (Ảnh: `images/492_lay-dich-kinh-khong-pha-loang_PMC6832563-Fig5-CCBY.jpg`). Vì sao phải lấy mẫu theo cách này, và lấy được bao nhiêu?
+   - **Đáp án:** Đây là "dry tap" lấy **0,5–1,0 mL dịch kính nguyên chất** (tối đa ~2 mL) trước khi bật infusion. IL-10/IL-6 và qPCR là phép đo nồng độ, nên mẫu bị BSS pha loãng cho kết quả **thấp giả tạo**; mẫu nguyên chất còn nhiều tế bào hơn chọc hút bằng kim và có thêm tác dụng làm sạch dịch kính.
+2. **[Cơ chế]** Vì sao chọn kim 27G vì "nhỏ thì an toàn hơn" lại là sai lầm ở ca nghi u lympho nội nhãn?
+   - **Đáp án:** Ở tế bào u lympho, 27G làm **giảm sống sót tế bào có ý nghĩa** (Kendall τ = −0,253; P = 0,00048), nên khuyến cáo dùng **23G hoặc 25G**. Tốc độ cắt 1500 hay 5000 cắt/phút **không khác biệt** về sống sót tế bào; đừng hy sinh độ nhạy để "cắt chậm cho an toàn".
+3. **[Thực hành]** PPV chẩn đoán đã làm đúng nhưng tế bào học dịch kính vẫn âm, bệnh nhân vẫn nghi PVRL. Trước khi kết luận "không phải lymphoma", phải kiểm tra những gì và làm gì tiếp?
+   - **Đáp án:** Rà lại các lỗi làm âm giả: thể tích/mẫu có nguyên chất không, độ trễ và cách cố định, cỡ kim (27G), corticoid trước sinh thiết, có lấy trúng vùng hoại tử, có nộp toàn bộ cassette (tế bào học 75% → 92%). Nếu vẫn nghi, **sinh thiết lại** hoặc **sinh thiết hắc–võng mạc toàn lớp**, cân nhắc **LCM** để tách tế bào u (độ nhạy PCR ~60% → gần 100%).
+4. **[Hình ảnh]** Kim 41G silicone được dùng cho tổn thương nào, và vì sao kỹ thuật này có chỗ đứng dù đã có PPV (Ảnh: `images/492_S-FNAB-41G_PMC11332377-Fig2-CCBYNCND.jpg`)?
+   - **Đáp án:** Chỉ định cho **tổn thương nhỏ dưới võng mạc/RPE khi dịch kính còn trong**; loạt 7 ca chẩn đoán **6/7**, lấy được mảnh võng mạc mỏng tới **231 µm**, và **4/5 ca trước đó tế bào học dịch kính đã âm**. Vì vậy khi PPV/dịch kính âm mà tổn thương khu trú dưới võng mạc, FNAB 41G là lựa chọn ít xâm lấn trước khi mở sinh thiết toàn lớp.
+
 ## Bài liên quan chéo
 - [462 – U lympho nội nhãn (PVRL) vs viêm màng bồ đào giả danh](../462-u-lympho-noi-nhan-PVRL/lesson.md)
 - [491 – Theo dõi & tái phát PVRL](../491-pvrl-theo-doi-tai-phat/lesson.md)

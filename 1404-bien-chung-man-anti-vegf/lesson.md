@@ -122,6 +122,17 @@ flowchart TD
 - Nguồn: Koksaldi S et al., *Med Hypothesis Discov Innov Ophthalmol* 2026, PMC13135659 Fig. 4, CC BY-NC 4.0 (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT + ảnh màu ở bệnh nhân "đáp ứng kém": trái teo hoàng điểm tiến triển, phải xơ dưới võng mạc (Ảnh: `images/1404_bien-chung-man-anti-vegf_OCT_PMC13062072.jpg`). Có nên tăng tần suất tiêm, và dấu hiệu OCT nào quyết định?
+   - **Đáp án:** **Không tăng tần suất tiêm**. Teo hoàng điểm = **mất lớp võng mạc ngoài/mỏng RPE, không dịch, không ngấm** → không có chỉ định anti-VEGF; xơ dưới võng mạc = mô tăng phản âm co kéo. Chỉ tiêm khi còn dịch/ngấm hoạt động của CNV.
+2. **[Hình ảnh]** PED cao, sau mũi anti-VEGF thứ hai đột ngột mờ, OCT có bờ RPE cuộn (Ảnh: `images/1404_anti-vegf_RPE-tear_OCT_PMC13135659.jpg`). Dấu hiệu chốt, yếu tố nguy cơ cần đo trước tiêm, và xử trí?
+   - **Đáp án:** PED xẹp đột ngột + **bờ RPE cuộn** + vùng mất RPE = **rách RPE**. Nguy cơ cao khi **PED > 400 µm**, PED lớn/có mạch máu, thường sau mũi đầu/tháng đầu (**1,9–7%**). Tiếp tục anti-VEGF nếu CNV còn hoạt động nhưng không kỳ vọng cải thiện thị lực.
+3. **[Cơ chế]** Vì sao tăng nhãn áp kéo dài sau tiêm anti-VEGF chỉ xảy ra ở một thiểu số bệnh nhân?
+   - **Đáp án:** Ba cơ chế cộng lại — **giọt silicone/protein aggregates tắc lưới bè**; **tác động trực tiếp lên tế bào lưới bè/Schlemm** làm giảm NO và thay đổi tính co; và giả thuyết **"2 đòn"** — chỉ mắt đã có suy dẫn lưu thủy dịch tiềm ẩn mới bị tăng kéo dài. Bệnh nhân **≥ 7 mũi/năm** có tỷ lệ phẫu thuật glaucoma cao hơn.
+4. **[Thực hành]** Bệnh nhân tiêm 4 năm, thị lực giảm dần dù OCT "không còn dịch": theo dõi gì và ngưỡng can thiệp nào?
+   - **Đáp án:** Đánh giá đồng thời **hoạt động CNV (OCT)**, **teo hoàng điểm (FAF/OCT)** và **IOP/RNFL** mỗi 3–6 tháng. **IOP ≥ 22 mmHg ở ≥ 3 lần đo hoặc tăng ≥ 5 mmHg** so nền → điều trị glaucoma, gonioscopy, cân nhắc giảm tần suất tiêm; MA mới **không phải chỉ định tiêm**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [481 – Biến chứng nội nhãn sau liệu pháp gene & tiêm nội dịch kính](../481-bien-chung-noi-nhan-lieu-phap-gene-tiem-noi-dich-kinh/lesson.md)

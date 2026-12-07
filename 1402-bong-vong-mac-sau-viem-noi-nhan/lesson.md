@@ -175,6 +175,17 @@ flowchart TD
    - **Nguồn:** PMC13672910 (2026); PMC12968533 (2026).
 
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan đối chiếu: màng trong dịch kính (trái) vs bong rách lồi gấp nếp (A) và bong co kéo "mặt bàn" (B) (Ảnh: `images/composite_1402_viem-vs-bong.jpg`). Ba câu hỏi nào phân biệt màng dịch kính với bong võng mạc thật?
+   - **Đáp án:** (1) dải có **dính về phía đĩa thị** không; (2) có **aftermovement/di động** sau khi ngừng đầu dò không; (3) có **lỗ và bong hoàng điểm** không. Bong thật thường dính đĩa, di động, có lỗ; màng viêm hồi âm thấp, không dính đĩa, ít di động.
+2. **[Hình ảnh]** Đáy mắt + OCT ca MRSA hậu sản: ổ chorioretinitis 1 đường kính đĩa thành lỗ toàn bộ bề dày + bong khu trú sau 2 ngày (Ảnh: `images/1402_bong-vong-mac-sau-viem-noi-nhan_Fundus-OCT_PMC13043155-Fig1-CCBYNCSA.jpg`). Vì sao bong xuất hiện nhanh như vậy?
+   - **Đáp án:** Độc tố và protease của bạch cầu trung tính gây **hoại tử toàn bộ bề dày** tại ổ chorioretinitis → ổ hoại tử **tự nó là lỗ rách**, không cần rách do co kéo dịch kính; đây là nhịp của tụ cầu độc lực cao.
+3. **[Thực hành]** Khi nào chọn dầu silicone, khi nào chọn khí, và khi nào không cần chèn?
+   - **Đáp án:** **PVR/ổ hoại tử bờ xơ/lỗ dưới hoặc đa lỗ → dầu silicone** (giữ laser, giảm nhãn áp thấp); **một lỗ phía trên, hoàng điểm còn áp, không PVR, bệnh nhân hợp tác tư thế → khí C3F8 14%/SF6 20%**; bong tiết dịch thuần → **không chèn**, điều trị nguyên nhân.
+4. **[Thực hành]** Vì sao không được dùng "hypopyon ít" để trấn an, và lịch theo dõi sau viêm nội nhãn nên thế nào?
+   - **Đáp án:** Trong đoàn hệ 108 ca, **hypopyon không tương quan** với bong; yếu tố nguy cơ có ý nghĩa là **aphakia** (p = 0,014) và **dính đồng tử sau** (p = 0,023). Vì **81,3% bong xảy ra trong 2 tháng**, theo dõi hợp lý là 1 tuần, 2 tuần, 1 tháng, 2 tháng rồi 3–6 tháng.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu: bong võng mạc vs xuất huyết dịch kính](../411-sieu-am-nhan-cau/lesson.md)

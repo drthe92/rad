@@ -194,6 +194,17 @@ flowchart TD
 - Nguồn ảnh: J Med Case Rep 2025 (PMC12225101), Fig 2, CC BY-NC-ND 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ngày 1 sau đục thủy tinh thể: phù giác mạc từ rìa này sang rìa kia, mủ tiền phòng, dịch kính trong, không đau (Ảnh: `images/495_TASS_slitlamp_PMC10841787-CCBYNCSA.jpg`). Dấu hiệu nào chốt vào TASS?
+   - **Đáp án:** Khởi phát **12–48 giờ** sau ca mổ trơn + **không đau** + phù giác mạc **limbus-to-limbus** + mủ tiền phòng vô khuẩn + **dịch kính trong** + đáp ứng corticoid. Đây là phản ứng độc chất, không phải nhiễm trùng.
+2. **[Cơ chế]** Vì sao TASS gây phù giác mạc toàn chu vi còn viêm nội nhãn nhiễm trùng thường khu trú?
+   - **Đáp án:** Độc chất làm hỏng bơm **Na⁺/K⁺-ATPase** của nội mô giác mạc → nước tích trong nhu mô **toàn chu vi**, không theo phân vùng mạch máu. Nhiễm trùng gây viêm/mủ khu trú và có viêm dịch kính.
+3. **[Hình ảnh]** Bốn tháng sau mổ, chùm sợi trắng mọc thành tia trên IOL/bao sau, rõ khi retroillumination (Ảnh: `images/495_nam-tren-IOL_PMC12225101-CCBYNCND.jpg`). Đây là TASS muộn hay nấm, và vì sao vị trí tổn thương quyết định lấy IOL?
+   - **Đáp án:** **Nấm ngoại sinh có ổ cố định** trên IOL/bao. IOL là bề mặt nhân tạo không mạch máu, nấm tạo **biofilm** nên kháng nấm không thấm tới; ca gốc cắt bao sau + tiêm vẫn tái phát, buộc phải lấy IOL để kiểm soát nguồn.
+4. **[Thực hành]** Nghiên cứu 55 mắt cho thấy lấy hay giữ IOL không khác thị lực/biến chứng. Vậy khi nào vẫn phải lấy IOL, và khi nào không lấy thường quy?
+   - **Đáp án:** Lấy IOL khi **nấm đã xác định và ổ trên IOL/bao còn sau PPV/cắt bao** (kiểm soát nguồn); nếu nấm chỉ ở dịch kính/võng mạc thì PPV + kháng nấm trước, cân nhắc lấy nếu tái phát. Với vi khuẩn hoặc TASS, **không lấy IOL thường quy**.
+
 ## Bài liên quan chéo
 - [474 – Kháng nấm nội nhãn: chọn thuốc theo loài & kháng sinh đồ](../474-khang-nam-noi-nhan-chon-thuoc-theo-loai/lesson.md)
 - [463 – Viêm nội nhãn do nấm nội sinh](../463-viem-noi-nhan-noi-sinh-nam/lesson.md)

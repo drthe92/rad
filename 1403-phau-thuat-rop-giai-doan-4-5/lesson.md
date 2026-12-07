@@ -168,6 +168,17 @@ flowchart TD
 - Nguồn ảnh: Kusaka S et al., Taiwan J Ophthalmol 2018 (PMC6302567 Fig. 4–5), CC BY-NC-SA 4.0, giữ nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh trước và sau mổ stage 4A (Ảnh: `images/1403_rop-gd4_vitrectomy_PMC10759917-Fig2.jpg`). Giai đoạn nào, chọn đai củng mạc hay cắt dịch kính chừa thể thủy tinh, và kết cục giải phẫu kỳ vọng?
+   - **Đáp án:** Bong co kéo một phần **chưa bắt hoàng điểm = 4A**. Nếu co kéo **ngoại vi > 6 giờ đồng hồ** và hoàng điểm còn áp → **đai củng mạc**; nếu co kéo lan ra sau hoàng điểm → **LSV**. 4A là nhóm tốt nhất, thành công **~90%**, nhưng vẫn có cận thị nặng và nhược thị.
+2. **[Hình ảnh]** Đồng tử trắng, siêu âm bong toàn bộ phễu mở, không vôi hóa; ảnh cho thấy màng trắng sau thể thủy tinh (Ảnh: `images/1403_rop-gd5_truoc-mo_PMC6302567-Fig4.jpg`). Vì sao phải cắt thể thủy tinh, tiên lượng và cần loại trừ gì?
+   - **Đáp án:** **Stage 5A** có **màng sau thể thủy tinh dày**, không tiếp cận được màng co kéo qua thể thủy tinh → **lensectomy-vitrectomy + bóc màng**. Tiên lượng **~25–33%**, thị lực thường rất kém. Phải loại trừ **retinoblastoma** (vôi hóa thô, không tiền sử sinh non), Coats, PFV, FEVR trước khi mổ.
+3. **[Cơ chế]** Vì sao đai củng mạc hiệu quả ở 4A co kéo ngoại vi nhưng không đủ ở 4B?
+   - **Đáp án:** Đai đẩy thành củng mạc vào trong, **giảm lực kéo ngoại vi** và đưa võng mạc ngoại vi áp lại. Khi lực kéo đã **ra sau hoàng điểm (4B)**, đai không giải quyết được màng co kéo trung tâm — phải cắt dịch kính/gỡ màng.
+4. **[Thực hành]** Vì sao không được chờ "võng mạc tự áp" ở stage 4, và phân giai đoạn 4A/4B thay đổi quyết định thế nào?
+   - **Đáp án:** Thành công giảm mạnh từ **4A (~90%) → 4B (57–79%) → stage 5 (25–33%)**, nên chờ là mất cửa sổ điều trị. **4A** (hoàng điểm chưa bắt) có thể đai hoặc LSV; **4B** (hoàng điểm đã bắt) phải LSV vì lực kéo đã ra sau.
+
 ## Bài liên quan chéo
 - [456 – Bệnh võng mạc trẻ sinh non: zone–stage–plus & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md) (phân loại, sàng lọc)
 - [461 – Chọn thuốc & phác đồ anti-VEGF cho ROP](../461-chon-thuoc-phac-do-anti-vegf-cho-rop/lesson.md) (anti-VEGF trước/ sau mổ)

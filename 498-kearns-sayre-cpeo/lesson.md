@@ -173,6 +173,17 @@ flowchart TD
 - Nguồn: Seemongal-Dass RV và cộng sự, Cureus 2025, PMC11709421, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI lúc 20 tuổi: FLAIR sáng và DWI hạn chế khuếch tán (Ảnh: `images/498_kearns-sayre_MRI_PMC11937629-Fig3.jpg`). Ba vùng tổn thương chính, ý nghĩa DWI, và phải phân biệt với nhóm bệnh nào?
+   - **Đáp án:** **Sợi U dưới vỏ + thể cầu nhạt/đồi thị + thân não/cuống tiểu não giữa**, đối xứng, không theo lãnh thổ mạch. DWI sáng/ADC tối = **phù độc tế bào** do thiếu năng lượng ty thể. Phân biệt **NIID, FXTAS, OPML, OPDM** (phổ FNOP) — dựa vào bệnh võng mạc sắc tố, block tim, DNT và mtDNA.
+2. **[Hình ảnh]** MRI hốc mắt: cơ vận nhãn teo lan tỏa, đối xứng (Ảnh: `images/498_kearns-sayre_MRI_PMC11937629-Fig4.jpg`). Dấu hiệu này khác TED và viêm cơ hốc mắt ở đâu?
+   - **Đáp án:** **Teo cơ lan tỏa, đối xứng, không dày thân cơ** là chữ ký bệnh cơ ty thể. TED có thân cơ **to nhưng chừa gân** và lồi mắt/co mi; viêm cơ hốc mắt **đau cấp**, ngấm cả thân và gân, đáp ứng corticoid.
+3. **[Thực hành]** KSS 45 tuổi, mạch 40, Holter 110 khoảng ngừng (dài nhất 3,6 giây), LVEF 62%. Đặt máy gì và vì sao không chờ block hoàn toàn?
+   - **Đáp án:** **Máy tạo nhịp hai buồng** (ESC 2021 IIa C khi có PR kéo dài/bất kỳ block AV/block phân nhánh). Bệnh dẫn truyền **dưới nút** tiến triển âm thầm, không đoán trước; chờ block hoàn toàn có thể ngừng tim. Chưa đặt ICD vì chưa có rối loạn chức năng thất/LGE/loạn nhịp thất.
+4. **[Cơ chế]** Vì sao ECG 12 chuyển đạo một lần bình thường không loại trừ block tim ở KSS?
+   - **Đáp án:** Block AV ở KSS **tiến triển từng đợt**, có thể từ block nhẹ đến block hoàn toàn trong vài tháng; Holter 24 giờ vẫn có thể bỏ sót cơn ngắn. Phải hỏi **ngất/khó thở khi gắng sức** mỗi lần khám và theo dõi ECG/Holter định kỳ.
+
 ## Bài liên quan chéo
 - [477 – Bệnh ty thể có biểu hiện thị giác & tai](../477-benh-ty-the-thi-giac-tai/lesson.md)
 - [479 – Tư vấn di truyền & xử lý biến thể VUS (OPA1/WFS1)](../479-tu-van-di-truyen-vus-opa1-wfs1/lesson.md)

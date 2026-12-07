@@ -175,6 +175,17 @@ flowchart TD
 - Nguồn: Ann Hematol 2025 (PMC11971226).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn panel DWI, ADC, T2W và T1 sau gadolinium của cùng một ổ tổn thương (Ảnh: `images/494_bach-cau-nao_DWI-ADC_Mshaymesh-2025-Fig2.jpg`). Vì sao T2 bình thường và không ngấm thuốc mà vẫn là tổn thương thật?
+   - **Đáp án:** DWI sáng + ADC tối = **hạn chế khuếch tán thật** do phù nội myelin, không phải T2 shine-through. Giai đoạn sớm lượng nước tăng ít nên T2/FLAIR có thể bình thường; hàng rào máu não còn nguyên nên **không ngấm gadolinium** — khác khối u.
+2. **[Cơ chế]** Vì sao ADC tối là chốt phân biệt MTX-LEP với tái phát PCNSL, hoại tử phóng xạ và PRES?
+   - **Đáp án:** MTX-LEP gây phù **độc tế bào/nội myelin** → giảm khuếch tán, **ADC tối**. Tái phát PCNSL, hoại tử phóng xạ và PRES gây phù **mạch (vasogenic)** → **ADC tăng**; thêm vào đó u/hoại tử phóng xạ thường ngấm thuốc và có hiệu ứng khối.
+3. **[Thực hành]** Bệnh nhân PCNSL lui bệnh, tháng thứ 4 chậm chạp; MRI T2/FLAIR tăng đối xứng quanh não thất, không ngấm, không hiệu ứng khối. Chẩn đoán là gì, có phải tái phát, có ngừng thuốc?
+   - **Đáp án:** **Treatment-related leukoencephalopathy (MTX-LEP)**, không phải tái phát (tái phát là khối ngấm có hiệu ứng khối). Không ngừng thuốc chỉ vì hình ảnh: phần lớn không triệu chứng, EFS/OS không khác (HR 1,07); cần đánh giá nhận thức có công cụ, chụp lại 3–6 tháng và đếm số lần IT MTX (HR 4,50).
+4. **[Thực hành]** Trước khi quy kết tổn thương chất trắng cho methotrexate, điều kiện hình ảnh nào bắt buộc, và corticoid làm sai lệch tiêu chí nào?
+   - **Đáp án:** Phải có **MRI nền trước điều trị** để loại tổn thương có sẵn (định nghĩa tLE loại trừ tổn thương trước điều trị). Corticoid liều cao có thể làm **mất dấu ngấm** của khối tái phát, khiến tiêu chí "không ngấm" mất giá trị; đồng thời phải tìm khối ngấm ở nơi khác vì LEP và tái phát có thể cùng tồn tại.
+
 ## Bài liên quan chéo
 - [200 – Tổng quan hệ Thần kinh](../200-tong-quan-he-than-kinh/lesson.md)
 - [213 – U não: tiếp cận khối ngấm thuốc](../213-u-nao/lesson.md)

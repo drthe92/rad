@@ -146,6 +146,17 @@ flowchart TD
 - Điểm thực hành: **không dùng "ĐTĐ + điếc" để mặc định WFS1** — kiểu hình đáy mắt quyết định hướng.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT hoàng điểm của 5 bệnh nhân WFS1 trội (Ảnh: `images/499_hattersley-urano_OCT-OPL_PMC13224583-Fig4-CCBY.jpg`). Dấu hiệu mũi tên vàng là gì, gặp bao nhiêu ca, và giúp phân biệt với OPA1 ra sao?
+   - **Đáp án:** **Phân lớp lớp rối ngoài (OPL lamination)**, gặp **6/8 (75%)** ca có OCT và **không có ở OPA1/DOA**. Thêm vào đó WFS1 có sắc giác **đỏ–lục**, RNFL mỏng **lan tỏa**; OPA1 có sắc giác xanh–vàng, RNFL mỏng chủ yếu **thái dương**.
+2. **[Hình ảnh]** Đường hồi quy RNFL theo tuổi gần như nằm ngang (Ảnh: `images/499_hattersley-urano_OCT-RNFL_PMC13224583-Fig3-CCBY.jpg`). Kết luận gì về tiến triển teo thị, và cạm bẫy khi tư vấn?
+   - **Đáp án:** Trong cohort 15 ca, BCVA giảm **0,052 logMAR/năm** (p = 0,159) và RNFL **0,038 µm/năm** (p = 0,829) — tức **ổn định nhiều năm**, khác LHON mất thị lực cấp. Nhưng đây là trung bình; vẫn có ca nặng nên không được hứa "mắt sẽ ổn định mãi", vẫn theo dõi OCT.
+3. **[Thực hành]** Sơ sinh 3 tuần: ĐTĐ ngày 18, sàng lọc thính lực thất bại hai tai, đục thể thủy tinh hai bên, gia đình không ai bị gì. Ba chẩn đoán hàng đầu, xét nghiệm chốt, và phải hỏi bố mẹ gì ngay?
+   - **Đáp án:** **Hattersley–Urano (WFS1 trội nặng)**, **Wolfram lặn**, **ĐTĐ sơ sinh do kênh KATP**. Chốt bằng **WFS1 giải trình tự + MLPA** và giải trình tự bố mẹ (de novo 4/5 nhưng vẫn có 1/5 di truyền). Hỏi ngay bố/mẹ có điếc/teo thị/ĐTĐ không vì nguy cơ **50%** cho mỗi con nếu bố/mẹ mang biến thể.
+4. **[Cơ chế]** Vì sao câu "trội thì nhẹ" sai trong phổ WFS1?
+   - **Đáp án:** Mức nặng phụ thuộc **loại và vị trí biến thể**, không phụ thuộc kiểu di truyền. Biến thể missense ở **domain lòng ER** tạo protein gấp sai gây **stress ER trội**, có thể biểu hiện thể rất nặng Hattersley–Urano (ĐTĐ sơ sinh + điếc bẩm sinh + đục thể thủy tinh).
+
 ## Bài liên quan chéo
 - [437 – Teo thị kèm điếc: DOA+/OPA1 & WFS1 trội](../437-teo-thi-kem-diec/lesson.md) (nhận diện, OCT, audiometry)
 - [479 – Tư vấn di truyền & xử lý VUS OPA1/WFS1](../479-tu-van-di-truyen-vus-opa1-wfs1/lesson.md) (ACMG/AMP, phân ly, tiền sản)
