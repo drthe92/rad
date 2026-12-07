@@ -70,6 +70,15 @@ certainty: tong-hop-y-van
 - **ROP:** sàng lọc zone/stage — laser/anti-VEGF khi ngưỡng.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt + FA + B-scan của bé trai xuất tiết và xuất huyết toàn bộ: có vôi hóa không, là RB hay Coats-like, và hướng xử trí khác nhau thế nào? (Ảnh: `images/450_Coats-like_CT_PMC-Kishi-CCBYNCND40.jpg`)
+   - **Đáp án:** Không vôi hóa + xuất huyết + telangiectasia → Coats-like (không phải RB vôi hóa thô > 90%); xử trí laser/vitrektomy thay vì khoét mắt/mổ bảo tồn như RB. Nhầm Coats thành RB dẫn tới khoét mắt oan.
+2. **[Thực hành]** Sơ sinh non 28 tuần có gờ võng mạc. Chẩn đoán gì và điều trị dựa trên yếu tố nào?
+   - **Đáp án:** ROP — điều trị theo zone/stage (laser hoặc anti-VEGF khi tới ngưỡng), không chờ leukocoria; sàng lọc theo tuần tuổi sinh non (< 30–32 tuần/< 1500 g).
+3. **[Cơ chế]** Vì sao trẻ leukocoria nghi u nguyên bào võng mạc nên tránh CT và chọn MRI/siêu âm?
+   - **Đáp án:** CT cho liều tia ở trẻ và kém đặc hiệu; MRI phát hiện vôi hóa (GRE blooming), lan thần kinh thị/não và không tích lũy tia. Vôi hóa thô vẫn là dấu chốt phân biệt RB với Coats/PHPV.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md) (B-scan xuất tiết)

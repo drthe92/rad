@@ -134,6 +134,17 @@ flowchart TD
 - Nguồn ảnh: Simaku et al., Cureus 2026 Fig. 8 (PMC13270606), CC BY 4.0 (đồ thị gốc).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép uveitic CME (trái) và DME (phải): bên nào bắt đầu anti-VEGF, bên nào nghĩ steroid trước, và vì sao OCT một mình không đủ? (Ảnh: `images/composite_uveitic-CME-vs-DME.jpg`)
+   - **Đáp án:** Trái = uveitic CME → steroid nội nhãn ± ức chế miễn dịch (cơ chế cytokine viêm); phải = DME → anti-VEGF first-line. Nang hai bên đều tối (hyporeflective) gần như trùng nhau nên phải dựa vào bối cảnh viêm/đái tháo đường và đáp ứng thuốc.
+2. **[Cơ chế]** Vì sao anti-VEGF đơn thuần thường không đủ trong phù hoàng điểm viêm?
+   - **Đáp án:** Chất trung gian chính là cytokine viêm (IL-6, TNF-α) phá hàng rào máu–võng mạc chứ không phải VEGF; ức chế VEGF không chặn được con đường viêm, nên phải corticosteroid nội nhãn (triamcinolone/Ozurdex) ± ức chế miễn dịch.
+3. **[Thực hành]** Sau 3 mũi anti-VEGF tải hàng tháng, CFT từ 487 µm tăng lên 673 µm. Định nghĩa "thất bại" và bước tiếp theo?
+   - **Đáp án:** Thất bại = sau 3 mũi tải CFT không giảm > 10% hoặc thị lực không cải thiện (ca này còn tệ hơn) → đổi sang triamcinolone nội nhãn (tác dụng nhanh) hoặc dexamethasone implant (duy trì 4–6 tháng), đánh giá lại bằng OCT + thị lực.
+4. **[Thực hành]** Trước khi dùng corticoid dài hạn cho phù hoàng điểm "viêm", bắt buộc loại trừ gì và theo dõi gì sau tiêm?
+   - **Đáp án:** Loại trừ nhiễm trùng (lao, toxoplasma, CMV) vì steroid mù làm bùng viêm nhiễm trùng; sau tiêm đo nhãn áp mỗi lần (nguy cơ steroid responder/glaucoma) và theo dõi đục thủy tinh thể ở mắt còn thể thủy tinh.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md) (nang trong vs dịch dưới — DME/AMD)

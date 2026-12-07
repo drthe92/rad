@@ -218,6 +218,17 @@ flowchart TD
 - Nguồn ảnh: Saudi J Ophthalmol 2025, Fig. 9 (PMC12240278), CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT ngang hai nhãn cầu: mắt phải nhỏ hơn, bờ không đều. Đây là dấu gì, vì sao chứng minh chấn thương hở, và ba việc tuyệt đối không làm? (Ảnh: `images/449_CT_mat-the-tich_PMC12240278.jpg`)
+   - **Đáp án:** Mất thể tích nhãn cầu so mắt bên kia — chỉ xảy ra khi dịch thoát qua lỗ toàn chiều dày nên chứng minh chấn thương hở. Không đè ép, không đo nhãn áp, không siêu âm thường quy — thay bằng che chắn + kháng sinh + khâu trong 12–24 giờ.
+2. **[Hình ảnh]** CT có đốm khí trong nhãn cầu nhưng bờ nguyên, thể tích bình thường, bệnh nhân mới bơm gas 3 tuần. Vì sao khí đơn độc không đủ chốt vỡ nhãn cầu? (Ảnh: `images/449_CT_gia-khi_PMC12240278.jpg`)
+   - **Đáp án:** Bơm C3F8/SF6 để lại bóng khí 4–8 tuần; khí phải đi kèm bờ củng mạc gián đoạn hoặc mất thể tích mới đủ chốt. Ca này là dương tính giả, mổ xác nhận không vỡ → không mổ cấp cứu chỉ vì "khí", hỏi tiền sử và so phim cũ.
+3. **[Thực hành]** CT hốc mắt có nốt > 1.000 HU kèm giả ảnh tia ở người đập kim. Vì sao cấm MRI, và hai "kẻ bắt chước" cần loại?
+   - **Đáp án:** Từ trường MRI kéo dị vật kim loại, rách thêm võng mạc — cấm tới khi loại trừ kim loại. Hai kẻ bắt chước: mảng củng mạc vôi hóa (đối xứng, không tia) và dầu silicone > 100 HU; gỗ/kính thấu quang thì CT có thể không thấy.
+4. **[Cơ chế]** Vì sao tiền phòng nông khi vết rách ở giác mạc/rìa nhưng lại sâu bất thường khi rách củng mạc sau xích đạo?
+   - **Đáp án:** Vết trước làm thoát thủy dịch → tiền phòng nông (ví dụ 2,5 mm so 3,3 mm mắt lành); vết sau làm mất dịch kính, màng mống–thể thủy tinh bị kéo ra sau → tiền phòng sâu. Rách nhỏ tự bít thì tiền phòng có thể bình thường — bẫy.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [401 – Phương thức chẩn đoán hình ảnh mắt](../401-phuong-thuc-mat/lesson.md) (chọn CT/B-scan/MRI)

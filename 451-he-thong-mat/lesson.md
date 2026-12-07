@@ -142,6 +142,17 @@ flowchart TD
 - Nguồn ảnh: Ishak F et al., Cureus 2024 (PMC11531250) Fig. 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT hốc mắt: tuyến lệ to hai bên, kèm hạch rốn phổi/dưới carina và gan–lách to. Chẩn đoán và hai phân biệt chính? (Ảnh: `images/451_sarcoid-lacrimal-gland_CT_PMC10696406-Fig2-CCBY.jpg`)
+   - **Đáp án:** Sarcoidosis hốc mắt — tuyến lệ hai bên + hạch rốn phổi hai bên + u hạt không hoại tử; phân biệt GPA (ANCA + hoại tử) và IgG4 (IgG4 máu ≥ 135 mg/dL + > 10 tương bào/HPF + đa cơ quan). Điều trị prednisolone 1 mg/kg giảm dần.
+2. **[Hình ảnh]** Khối hốc mắt xuyên khoang (ngoài + trong nón) kèm nhiều nốt phổi hang. Chẩn đoán và xét nghiệm chốt? (Ảnh: `images/451_gpa-o-mat-trans-spatial_CT_PMC12542495-Fig3-CCBY.jpg`)
+   - **Đáp án:** GPA (viêm mạch u hạt) — bộ đôi "hốc mắt + phổi hang"; chốt bằng ANCA (c-ANCA/PR3) + sinh thiết viêm mạch hoại tử u hạt; điều trị cyclophosphamide hoặc rituximab + corticoid.
+3. **[Thực hành]** Cụ 72 tuổi sưng/đỏ hốc mắt tái phát nhiều lần, điều trị như "cellulitis" không khỏi. Bước bắt buộc và vì sao phải làm trước khi cho steroid?
+   - **Đáp án:** Sinh thiết (trước steroid) vì tuổi cao + kháng trị + tái phát cùng chỗ = lymphoma cho tới khi loại trừ; steroid trước sẽ che mờ mô bệnh, làm chậm chẩn đoán.
+4. **[Cơ chế]** Vì sao với khối hốc mắt mạn/tái phát nên làm kháng thể + tổng thể trước sinh thiết, nhưng vẫn không được để steroid "che" chẩn đoán?
+   - **Đáp án:** ANCA, IgG4 huyết thanh, ACE + CT ngực rẻ, ít xâm lấn và định hướng chẩn đoán (S-G-I-L); nhưng nếu khối không điển hình/kháng trị hoặc nghi lymphoma thì phải sinh thiết lấy mô trước khi cho steroid, nếu không mô bệnh bị che mờ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [422 – Viêm giả u hốc mắt](../422-viem-gia-u/lesson.md) (loại trừ nhiễm khuẩn/giả u)

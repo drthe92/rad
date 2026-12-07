@@ -161,6 +161,17 @@ flowchart TD
 - Nguồn ảnh: Bioengineering 2026 (PMC13603191) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt có đốm bông, xuất huyết dạng tia và sao hoàng điểm: bệnh gì, xếp độ nào, và nếu thêm phù gai thì đổi gì? (Ảnh: `images/453_htr-grade3_Fundus_PMC12659824-Fig1-CCBYNCSA.jpg`)
+   - **Đáp án:** Bệnh võng mạc tăng huyết áp KWB III; thêm phù gai → KWB IV = tăng huyết áp ác tính, cấp cứu tổn thương cơ quan đích, phải hạ HA có kiểm soát (≤ 20–25% MAP giờ đầu) và tìm nguyên nhân (thận, tiền sản giật).
+2. **[Cơ chế]** Vì sao xuất huyết dạng tia nằm ngang theo sợi còn xuất huyết chấm–đốm lại tròn?
+   - **Đáp án:** Xuất huyết dạng tia nằm nông ở lớp sợi thần kinh (RNFL) nên xòe theo hướng sợi; chấm–đốm nằm ở lớp sâu hơn nên tròn — gợi ý đái tháo đường, nhưng ở bệnh nhân vừa ĐTĐ vừa tăng HA hai kiểu có thể cùng tồn tại.
+3. **[Thực hành]** Bé 9 tuổi phù gai + sao hoàng điểm hai bên, trước đó chẩn đoán "neuroretinitis". Việc gì bị bỏ sót và bài học?
+   - **Đáp án:** Bỏ sót đo huyết áp — bé HA 165/118 mmHg do hẹp động mạch thận một bên + thận thiểu sản; hạ HA 6 tháng làm sạch sao hoàng điểm + phù gai và hồi phục thị lực. Trẻ có phù gai/sao hoàng điểm phải đo HA trước khi kết luận viêm.
+4. **[Hình ảnh]** Ảnh ghép HTR (trái) và bệnh hồng cầu hình liềm (phải): vị trí tổn thương và bối cảnh hệ thống khác nhau thế nào? (Ảnh: `images/composite_453_tang-huyet-ap-vs-benh-mau.jpg`)
+   - **Đáp án:** Trái = HTR, tổn thương trung tâm/hoàng điểm (sao hoàng điểm, xuất huyết dạng tia, đốm bông) hai bên + HA cao; phải = SCR, tổn thương ngoại vi ("mặt trời"/black sunburst + sẹo hắc mạc) + bệnh cảnh thiếu máu tán huyết. Chốt bằng vị trí + bối cảnh hệ thống.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx mắt)
 - [443 – Võng mạc đái tháo đường](../443-vong-mac-dai-thao-duong/lesson.md) (xuất huyết chấm–đốm sâu; HA hay đi kèm)

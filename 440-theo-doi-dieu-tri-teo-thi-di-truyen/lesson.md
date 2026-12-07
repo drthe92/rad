@@ -180,6 +180,17 @@ flowchart TD
 - Nguồn ảnh: Life 2023 (PMC10608457) Scheme 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Cơ chế]** Vì sao idebenone có thể dùng cho cả ba đột biến LHON chính (11778/14484/3460) dù chúng ở vị trí khác nhau?
+   - **Đáp án:** Idebenone là benzoquinone chuỗi ngắn, chuyển điện tử trực tiếp cho phức hợp III, bỏ qua phức hợp I bị hỏng → khôi phục ATP và giảm ROS mà không phụ thuộc đúng locus đột biến; hiệu quả nhất khi RGC còn sống ("cửa sổ chữa được").
+2. **[Hình ảnh]** Ảnh ghép RNFL thì cấp (trái) và sau 9 tháng idebenone (phải): thì nào là "cửa sổ vàng" để điều trị, và dấu OCT nào cho biết đã sang thì teo? (Ảnh: `images/composite_440_phu-cap-vs-teo-sau-dieu-tri.jpg`)
+   - **Đáp án:** Trái (RNFL dày do phù) là cửa sổ tốt nhất vì sợi trục còn đó, RGC chỉ mất chức năng; phải là thì teo — RNFL ô thái dương + dưới tụt còn 25–32 µm (ngoài giới hạn bình thường), đối xứng RNFL 89% → 79%.
+3. **[Thực hành]** Bệnh nhân LHON đã mất thị lực > 5 năm hỏi "còn đáng điều trị không?". Trả lời và nêu mốc ngừng idebenone.
+   - **Đáp án:** Còn — nhóm mạn > 5 năm vẫn cải thiện −0,33 ± 0,28 logMAR (p < 0,001), chỉ kém nhóm cấp (−0,52). Ngừng khi thị lực + thị trường ổn định 12 tháng không cải thiện thêm, và vẫn theo dõi sau khi ngừng.
+4. **[Thực hành]** Người mang đột biến LHON nhưng chưa có triệu chứng, xin uống idebenone "phòng bệnh". Xử trí?
+   - **Đáp án:** Không chỉ định — sơ đồ chọn bệnh ghi rõ "don't start idebenone" cho người mang gene không triệu chứng; chỉ theo dõi định kỳ, tư vấn dòng mẹ và tránh độc chất ty thể.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [439 – Teo thị di truyền: DOA/OPA1 & Wolfram](../439-teo-thi-di-truyen/lesson.md) (nửa đầu: chẩn đoán – gene)

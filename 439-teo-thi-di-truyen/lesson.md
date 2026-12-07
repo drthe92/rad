@@ -184,6 +184,17 @@ flowchart TD
 - Nguồn ảnh: Diagnostics 2025 (PMC12732145) Fig. 2–3, CC BY 4.0. *(Lưu ý phản biện: hình chỉ mô tả đại thể theo chú thích nguồn; đối chiếu thêm chuỗi xung trước khi chốt vị trí từng ổ.)*
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đáy mắt và bản đồ RNFL của teo thị OPA1: vì sao cùng một bệnh mà đáy mắt chỉ "hơi nhợt" còn RNFL lại mất chọn lọc ô thái dương, và kiểu di truyền nào? (Ảnh: `images/composite_teo-thi-di-truyen_OPA1-day-mat-vs-RNFL.jpg`)
+   - **Đáp án:** Bó nhúi hoàng điểm (sợi mảnh, mật độ ty thể cao) đi vào đĩa phía thái dương nên chết trước → nhợt thái dương + RNFL ô T mỏng chọn lọc; di truyền trội (OPA1/DOA), tư vấn 50% và sàng lọc người thân.
+2. **[Thực hành]** Bé 9 tuổi, bố mờ mắt từ nhỏ, teo thị hai bên không đau, giải trình tự OPA1 âm tính. Bước xét nghiệm tiếp theo?
+   - **Đáp án:** MLPA/CNV tìm mất đoạn lớn (gia hệ lớn nhất từng mô tả do mất đoạn 10 kb exon 30–31, lọt giải trình tự thường); nếu vẫn âm mới mở panel lặn (TMEM126A, NBAS, PTPN23, WFS1).
+3. **[Cơ chế]** Vì sao xét nghiệm gene (NGS) teo thị hai bên không đáng làm ở người khởi phát muộn không rõ nguyên nhân?
+   - **Đáp án:** Hiệu suất NGS 46,2% (18/39) khi khởi phát nhũ nhi/đầu trẻ nhưng 0% (0/18) khi khởi phát muộn; nhóm muộn ưu tiên tìm nguyên nhân mắc phải (độc chất, thiếu máu, chèn ép, viêm).
+4. **[Hình ảnh]** MRI sọ ở bệnh nhân Wolfram: tổn thương thân não/chất trắng trên DWI–FLAIR nói gì, và vì sao teo thị di truyền nghi Wolfram bắt buộc chụp MRI sọ? (Ảnh: `images/439_Wolfram-cau-nao-DWI_MRI_PMC12732145-Fig2.jpg`)
+   - **Đáp án:** Hình cho thấy thoái hóa thần kinh trung ương (tăng tín hiệu cầu não trên DWI, chất trắng trên FLAIR) — 93% bệnh nhân Wolfram có biểu hiện thần kinh khởi phát ~23–26 tuổi. MRI phân biệt teo thị đơn thuần (DOA) với bệnh thoái hóa thần kinh, kèm kiểm tra mất tín hiệu sáng thùy sau tuyến yên (dấu đái tháo nhạt trung ương).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [434 – Teo thị do độc–chuyển hóa & LHON](../434-teo-thi-than-kinh-thi-doc-va-LHON/lesson.md) (LHON dòng mẹ; GCL/RNFL lệch pha)

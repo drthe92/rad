@@ -128,6 +128,17 @@ flowchart TD
 - Nguồn ảnh: Sen et al., Oman J Ophthalmol 2024 Fig. 1 + Fig. 4 (PMC11620295), CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép MEWDS (trái) và serpiginous (phải): bên nào chỉ theo dõi, bên nào phải loại lao + ức chế miễn dịch, và dấu nào phân biệt? (Ảnh: `images/composite_MEWDS-vs-serpiginous.jpg`)
+   - **Đáp án:** Trái = MEWDS, tự khỏi 2–10 tuần, chỉ theo dõi OCT/FAF, không ức chế miễn dịch; phải = serpiginous, bờ lan amoeboid quanh đĩa, phải IGRA/Quantiferon loại lao rồi ức chế miễn dịch. Phân biệt bằng động học tổn thương (tan nhanh vs bờ lan), không bằng số lượng đốm.
+2. **[Cơ chế]** Vì sao trên FAF, đốm sáng (hyperautofluorescent) là tổn thương đang hoạt động còn đốm tối là sẹo?
+   - **Đáp án:** FAF phản ánh lipofuscin trong tế bào RPE: RPE còn sống nhưng đang viêm/ứ lipofuscin → sáng (hoạt động, như vành AZOOR, bờ serpiginous); RPE đã mất → tối (teo/sẹo, không hồi phục). Vì vậy điều trị nhắm vào vành sáng, không phải ổ tối.
+3. **[Thực hành]** Nữ trẻ cận thị, đốm vàng nhỏ hội tụ trung tâm (nghi PIC) đột nhiên mờ thêm. Cần tìm gì và xử trí?
+   - **Đáp án:** Tìm màng tân mạch hắc mạc (CNV) bằng OCT/OCTA/FFA — CNV là nguyên nhân mờ đột ngột; nếu có CNV thì anti-VEGF sớm để giữ thị lực, không có thì theo dõi.
+4. **[Thực hành]** Trước khi cho ức chế miễn dịch ở serpiginous/birdshot, vì sao bắt buộc tầm soát lao và nhiễm trùng?
+   - **Đáp án:** Steroid đơn thuần không loại lao sẽ làm tổn thương lan rộng; phải IGRA/Quantiferon + X-quang phổi (và loại giang mai/nấm) trước khi ức chế miễn dịch.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt](../400-tong-quan-mat-thi-giac/lesson.md)
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md) (dịch dưới võng mạc/CNV)

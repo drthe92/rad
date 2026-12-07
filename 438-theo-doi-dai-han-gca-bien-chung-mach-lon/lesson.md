@@ -184,6 +184,17 @@ flowchart TD
 - Nguồn ảnh: Gorlen TF et al., Ther Adv Musculoskelet Dis 2026 (PMC13487055) Fig. 3, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép phình ĐMC lên (trái) và FDG-PET/CT thành ĐMC (phải) ở bệnh nhân GCA: hình nào quyết định "còn viêm đang điều trị", hình nào quyết định "phải theo dõi kích thước/mổ"? (Ảnh: `images/composite_phinh-dmc-vs-hoat-tinh-viem.jpg`)
+   - **Đáp án:** Phải (FDG-PET/CT) = hoạt tính viêm → chỉnh kháng viêm, theo dõi tắt ngấm. Trái (CTA 3D, phình 54,5 mm) = tổn hại cấu trúc → đo tốc độ giãn, ≥ 50–55 mm hoặc giãn nhanh thì hội chẩn mạch máu/tim. Hai "ngăn" không song hành nên phải đọc cả hai.
+2. **[Cơ chế]** Vì sao túi phình ĐMC vẫn có thể tiếp tục lớn dù ESR/CRP đã bình thường và bệnh nhân hết đau đầu?
+   - **Đáp án:** Viêm u hạt phá hủy lớp áo giữa, đứt sợi elastin/collagen → thành mạch mất chức năng đàn hồi. Đây là tổn hại cấu trúc cố định, có thể âm FDG và không hồi phục, vẫn tiến triển dù phần viêm đã "cháy hết" — nên phải theo dõi CTA/MRA định kỳ song song.
+3. **[Thực hành]** Bệnh nhân LV-GCA điều trị tocilizumab, PET/CT lặp lại tắt ngấm chuyển hóa hoàn toàn. Đã có thể ngừng theo dõi hình ảnh chưa?
+   - **Đáp án:** Chưa. Tắt ngấm làm nguy cơ phình giảm (1% so với 18%) nhưng không về 0; vẫn phải CTA/MRA theo lịch (6–12 tháng rồi hằng năm) vì tổn hại cấu trúc tiến triển độc lập với hoạt tính viêm.
+4. **[Hình ảnh]** Đồ thị tốc độ giãn túi phình ĐMC ngực: nhóm aortitis giãn nhanh hơn chứng thoái hóa bao nhiêu lần, và thể nào giãn nhanh nhất? (Ảnh: `images/438_toc-do-phinh-aortitis_PMC13264951-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** Aortitis giãn 0,177 mm/tháng (≈2,12 mm/năm) so với 0,039 mm/tháng (≈0,47 mm/năm) = gấp 4,5 lần; trong đó aortitis đơn độc lâm sàng (CIA) giãn gấp đôi GCA. Nghĩa là aortitis viêm cần khoảng theo dõi ngắn hơn để bắt tốc độ giãn bất thường.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [435 – GCA & AAION vs NAION](../435-gca-va-naion-aion/lesson.md) (chẩn đoán cấp, halo sign, TAB, corticoid liều cao)

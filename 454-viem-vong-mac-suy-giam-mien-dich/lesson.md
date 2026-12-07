@@ -161,6 +161,17 @@ flowchart TD
 - Nguồn ảnh: Front Med 2026 (PMC12945748) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UWF ba kiểu hình thái CMV retinitis sau ghép tế bào gốc: kiểu nào sớm nhất/không triệu chứng, kiểu nào dễ bỏ sót và vì sao cần UWF? (Ảnh: `images/454_cmvr-UWF_Fundus_PMC13265437-Fig1-CCBY.jpg`)
+   - **Đáp án:** (A) viêm quanh tĩnh mạch ngoại vi là kiểu sớm nhất, thường không triệu chứng; (C) thể hạt ít xuất huyết, ở ngoại vi nên dễ bỏ sót. Soi đáy mắt thường chỉ thấy cực sau nên phải dùng UWF (~200°) mới thấy tổn thương ngoại vi.
+2. **[Thực hành]** Bệnh nhân ghép tế bào gốc có CMV DNAemia, tổn thương ngoại vi nghi CMV, nhưng CMV PCR máu âm tại thời điểm khám. Kết luận và xét nghiệm chốt?
+   - **Đáp án:** PCR máu âm không loại trừ CMV retinitis (ca sàng lọc chỉ dương PCR dịch tiền phòng ở ngày 251 sau ghép); chốt tác nhân bằng PCR CMV dịch tiền phòng, quyết định dựa trên đáy mắt + PCR nội nhãn chứ không dựa vào máu.
+3. **[Cơ chế]** Vì sao CMV retinitis ở người không HIV lại "nhiều viêm" hơn và dễ bị nhầm với ARN?
+   - **Đáp án:** Ở HIV giai đoạn muộn CD4 rất thấp nên viêm rất ít (hình "bánh pizza"); ở người ghép/ung thư máu miễn dịch bị ức chế nhưng không triệt để → viêm dịch kính nhiều hơn (độ +2: 34,8% vs 19,7%, p = 0,009), giống ARN. Vì vậy phải gửi PCR đa tác nhân trước khi chốt, không dựa vào "thấy viêm là ARN".
+4. **[Thực hành]** CMV retinitis tái phát 5 tháng ở người suy giảm miễn dịch không giải thích, kèm nốt phổi. Nghĩ gì và làm gì?
+   - **Đáp án:** Tìm u lympho ẩn (ca EBV+ DLBCL-NOS, CD4 102/µL) — CMV tái phát + suy giảm miễn dịch không giải thích phải tầm soát ung thư máu bằng PET-CT rồi sinh thiết xác nhận mô bệnh học.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [452 – Hoại tử võng mạc cấp (ARN) & CMV retinitis ở HIV](../452-hoai-tu-vong-mac-ARN-CMV/lesson.md) (so sánh trực tiếp: HIV vs không HIV)
