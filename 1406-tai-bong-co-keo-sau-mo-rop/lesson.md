@@ -164,6 +164,17 @@ flowchart TD
 - Nguồn ảnh: Kottaridou E et al., *Cureus* 2024, PMC11743321 Fig. 2, CC BY; Iwahashi C et al., *Int J Mol Sci* 2023, PMC9916407 Fig. 1, CC BY.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ảnh (A)–(C) của cùng một mắt: (B) là ảnh sau **lần mổ đầu tiên**. (B) cho thấy gì — "thành công" hay "thất bại một phần"? Khi nào phải mổ lại? (Ảnh: `images/1406_tai-bong_mo-lai-lan-2_Fundus_PMC10759917-Fig4.jpg`)
+   - **Đáp án:** (B) còn **màng sau và co kéo tồn dư**, võng mạc chưa áp hoàn toàn → **thất bại một phần**, không phải thành công. Mổ lại khi **co kéo tiến tới hoàng điểm** hoặc **bong mới bắt hoàng điểm** trên 2 lần khám cách 2–4 tuần; (C) sau mổ lần 2 đã áp, hết co kéo.
+2. **[Hình ảnh]** Forest plot gộp 10 nghiên cứu/214 mắt: đai củng mạc đạt bao nhiêu % áp võng mạc, độ không đồng nhất bao nhiêu, thị lực thuận lợi bao nhiêu? Kết luận thực hành? (Ảnh: `images/1406_tai-bong_forest-dai-cung-mac_Chart_PMC11743321-Fig2.jpg`)
+   - **Đáp án:** Áp **65% (95% CI 49–82)**, **I² = 95,88%**, thị lực thuận lợi **41% (29–52)** → **1/3 mắt vẫn bong, hơn nửa thị lực kém**. Đai hợp khi **co kéo ngoại vi, chưa bong trung tâm**; vẫn phải tư vấn **mổ lại 8–23%** và theo dõi **≥ 10 năm**.
+3. **[Cơ chế]** Vì sao tái bong sau mổ ROP có thể xuất hiện **nhiều năm** sau mổ chứ không chỉ trong 6 tuần đầu?
+   - **Đáp án:** Võng mạc là **mô thần kinh không tăng sinh theo thể tích nhãn cầu**; khi nhãn cầu lớn dần, võng mạc chịu **lực căng thường trực** và chỗ yếu nhất — **hoàng điểm** — dễ rách muộn. Cộng thêm **co kéo tồn dư** không lấy hết → thành công **94,2% → 88,2% (4A)** và **63,6% → 30,3% (stage 5)** qua ~9 năm.
+4. **[Thực hành]** Môi trường đục, siêu âm B-scan: phân biệt **màng dịch kính dày** với **võng mạc bong** bằng hai dấu hiệu nào, và khi không chắc thì làm gì?
+   - **Đáp án:** **Màng dính đĩa thị + di động theo mắt (aftermovement)** = võng mạc; **màng không dính đĩa thị** = màng dịch kính → **không mổ**. Không chắc thì **OCT cầm tay** hoặc soi đáy mắt khi đục đã tan, không kết luận chỉ vì không thấy đường bong.
+
 ## Bài liên quan chéo
 - [1403 – Phẫu thuật ROP giai đoạn 4–5: đai củng mạc vs LSV vs LV](../1403-phau-thuat-rop-giai-doan-4-5/lesson.md) (mổ lần đầu, chọn đường)
 - [456 – Bệnh võng mạc trẻ sinh non: zone–stage–plus & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md) (phân loại, sàng lọc)

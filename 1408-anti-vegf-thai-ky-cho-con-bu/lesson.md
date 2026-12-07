@@ -197,6 +197,17 @@ flowchart TD
 - Nguồn ảnh: *Case Rep Ophthalmol* 2026, Figure 2 — PMC13688658, **CC BY-NC** (Juratli LN et al.).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ dược động sau **một mũi ranibizumab 0,5 mg** ở mẹ đang cho bú: đỉnh thuốc trong máu và trong sữa là bao nhiêu, tỉ lệ sữa/máu, và VEGF-A trong sữa thay đổi ra sao? (Ảnh: `images/1408_anti-vegf-thai-ky_PK-serum-sua_FrontMed-f001.jpg`)
+   - **Đáp án:** Máu mẹ đỉnh **15,35 ng/mL**, sữa đỉnh **3,14 ng/mL** → sữa/máu **≈ 20%**; **VEGF-A trong sữa 29,49 → 12,75 ng/mL trong 3 ngày (giảm ~57%)** rồi hồi phục; VEGF-A trong máu mẹ ổn định.
+2. **[Cơ chế]** Vì sao "có phân đoạn Fc hay không" quyết định cả **phơi nhiễm toàn thân** lẫn **khả năng qua nhau thai**?
+   - **Đáp án:** **FcRn** gắn IgG trong endosome và **đưa trở lại tuần hoàn** → t½ plasma tính bằng **tuần**; phân tử **không Fc** bị phân giải/thải qua thận → t½ tính bằng **giờ**. IgG mẹ qua nhau thai bằng **vận chuyển tích cực nhờ FcRn ở nguyên bào nuôi**, nên phân tử có Fc mới có "vé vào" — ranibizumab (Fab 48 kDa) qua ít hơn nhiều.
+3. **[Thực hành]** Nữ 30 tuổi đang cho con bú 6 tháng, cần tiêm vì phù hoàng điểm do tắc nhánh tĩnh mạch: chọn thuốc nào, tư vấn cho bú thế nào, và liều tương đối cho trẻ (RID) ước tính bao nhiêu?
+   - **Đáp án:** **Ranibizumab 0,5 mg**; **vắt và bỏ sữa 3 ngày** (pump-and-dump) rồi cho bú lại; **RID ≈ 5,6%** (dưới ngưỡng 10%) và **sinh khả dụng đường uống của Fab ≈ 0** → nguy cơ hệ thống rất thấp, nhưng đây là suy luận từ dược động, không phải kết luận thử nghiệm.
+4. **[Hình ảnh]** Thai 28 tuần 1 ngày, ĐTĐ type 1, mắt trái mất thị lực đột ngột, đáy mắt không thấy rõ. Dấu hiệu chính? Vì sao không laser được? Đã chọn gì và cần lưu ý gì về bằng chứng? (Ảnh: `images/1408_anti-vegf-thai-ky_Fundus_OMCR-f001.jpg`)
+   - **Đáp án:** **Xuất huyết dịch kính đang tan**, lộ **màng xơ** và **tân mạch đĩa lan dọc mạch thượng thời**; máu che võng mạc → **không đốt PRP được**. Ca gốc dùng **faricimab 6 mg lúc 29 tuần 6 ngày** sau hội chẩn sản–mắt (thị lực 20/25 sau 1 tháng, sinh mổ 37 ngày sau, không biến cố) — đây là **ca đầu tiên**, **không** biến thành khuyến cáo; ưu tiên vẫn là **ranibizumab**.
+
 ## Bài liên quan chéo
 - [490 – Bệnh võng mạc đái tháo đường trong thai kỳ](../490-vong-mac-dai-thao-duong-trong-thai-ky/lesson.md)
 - [488 – Hydroxychloroquine trong thai kỳ và cho con bú](../488-hcq-trong-thai-ky-va-cho-con-bu/lesson.md)

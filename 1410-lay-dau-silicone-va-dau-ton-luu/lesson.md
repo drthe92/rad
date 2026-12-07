@@ -164,6 +164,17 @@ flowchart TD
 - Nguồn ảnh: Park HW et al., *Korean J Ophthalmol* 2024 (PMC11321828) Fig. 1 — CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân đã lấy dầu silicone 8 tháng, không đau, ngoại vi có nhiều "đốm trắng". Mô tả dấu hiệu, ba chẩn đoán phân biệt và dấu hiệu chốt. (Ảnh: `images/1410_lay-dau-silicone_Widefield_PMC11232747-Fig1-CCBYNCSA.jpg`)
+   - **Đáp án:** **Cụm giọt xếp thành đám kiểu "đảo nổi"** ở ngoại vi → **dầu silicone nhũ tương tồn lưu**. Phân biệt: **asteroid hyalosis** (hạt di động toàn bộ, không khu trú), **xuất huyết dịch kính** (lan tỏa, hồi âm thấp–trung bình), **foci tăng phản xạ trong bệnh hoàng điểm** (nằm **trong** võng mạc). Chốt: tiền sử bơm dầu + giọt **tròn, rời, tăng phản xạ**, xuất hiện **≥ 3 tháng** sau bơm.
+2. **[Hình ảnh]** AS-OCT tiền phòng ở mắt bơm dầu: thấy gì, và vì sao đèn khe bình thường vẫn không loại trừ dầu tiền phòng? (Ảnh: `images/1410_dau-tien-phong_AS-OCT_PMC11543845-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Điểm/nốt tăng phản xạ trên mặt mống mắt và ở góc**, có thể trong stroma giác mạc. **Confocal** phát hiện bất thường nội mô ở **tới 75%** mắt có dầu tiền phòng và **~40%** toàn bộ mắt bơm dầu **dù đèn khe bình thường** → phù giác mạc không giải thích được phải soi góc + AS-OCT.
+3. **[Cơ chế]** Vì sao giọt dầu **tăng phản xạ mạnh** trên OCT, và vì sao giọt **< 1 µm** vẫn vô hình trên đèn khe?
+   - **Đáp án:** Chiết suất dầu **n = 1,40** so với dịch kính **1,336** → chênh chiết suất lớn, **tán xạ mạnh**. Giọt < 1 µm **dưới giới hạn phân giải của đèn khe/gonioscopy** nhưng vẫn đủ tán xạ để hiện thành điểm sáng trên OCT (**90,9%** mắt bơm dầu có giọt trên OCT).
+4. **[Thực hành]** Mắt bong có **PVR ≤ B**, võng mạc ổn định 2 tháng: lấy dầu ở **2 tháng** hay **6 tháng**? Nêu số liệu RCT và nguy cơ phải cân nhắc.
+   - **Đáp án:** RCT 66 mắt: **gắn võng mạc tương đương (p = 0,237)**, thị lực tương đương (**p = 0,147**) nhưng **microperimetry tốt hơn** khi lấy ở 2 tháng → **lấy sớm hợp lý** khi đã ổn định. Nguy cơ: bong tái phát **14,9–22,4%**, **tiền sử mổ thất bại OR 4,8**; **không lấy** khi võng mạc chưa ổn định, PVR tiến triển hoặc mới mổ < 2 tháng.
+
 ## Bài liên quan chéo
 - [1402 – Bong võng mạc sau viêm nội nhãn: chọn dầu hay khí](../1402-bong-vong-mac-sau-viem-noi-nhan/lesson.md)
 - [445 – Bong võng mạc: rách, co kéo, tiết dịch](../445-bong-vong-mac/lesson.md)

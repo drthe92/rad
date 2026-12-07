@@ -146,6 +146,17 @@ flowchart TD
 - Nguồn ảnh: *Clin Ophthalmol* 2025 (PMC12764348) Fig. 1, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ Down 14 tuổi, loạn thị tăng dần, kính mới không cải thiện, không đau. Bản đồ cho thấy vùng dốc khu trú ở đâu? Ba chẩn đoán phân biệt và **một con số nào KHÔNG đủ để chốt** ở trẻ Down? (Ảnh: `images/1414_keratoconus-down_Topography_Wikimedia-Slim-CCBY40.jpg`)
+   - **Đáp án:** **Dốc khu trú dưới–mũi** với chóp lệch tâm, vùng dày mỏng nhất ở đỉnh chóp → **keratoconus**. Phân biệt: nền **mỏng–dốc đối xứng của nhóm Down**, **keratoglobus**, **pellucid marginal degeneration**/biến dạng do kính. **BAD-D và Kmax tuyệt đối không đủ** vì nền nhóm đã **Kmax 49,2 D, BAD-D trung bình 2,5** → chốt bằng **lệch khu trú + tiến triển theo thời gian trên cùng máy**.
+2. **[Hình ảnh]** Trẻ Down 13 tuổi đang theo dõi keratoconus, đau mắt đột ngột 2 ngày, nhìn mờ nhiều. Chẩn đoán? Hai việc **KHÔNG** được làm? Điều gì quyết định tiên lượng lâu dài? (Ảnh: `images/1414_keratoconus-down_SlitLamp-Hydrops_PMC12764348-Fig1.jpg`)
+   - **Đáp án:** **Tràn dịch giác mạc cấp (acute hydrops)** — phù nhu mô trung tâm, mờ đục, rách màng Descemet. **Không chọc/can thiệp xâm lấn** vào giác mạc đang phù, **không hứa "mổ là khỏi"**; hydrops kháng trị có thể cần **chỉ khâu nén + bơm khí tiền phòng**. Tiên lượng: **vị trí và độ lớn sẹo** sau khi lành, cộng **dụi mắt tiếp tục**.
+3. **[Cơ chế]** Vì sao **BAD-D trung bình 2,5** ở cả nhóm trẻ Down sàng lọc lại không có nghĩa là phần lớn trẻ bị keratoconus?
+   - **Đáp án:** BAD-D là **độ lệch chuẩn hóa so với cơ sở dữ liệu người bình thường**, mà cơ sở đó **không phải người Down**. Giác mạc Down **mỏng–dốc bẩm sinh** (CCT **479 µm**, Kmax **49,2 D**) sẽ lệch cao dù không ectasia → **dương tính giả hàng loạt** nếu dùng ngưỡng người lớn **1,6**.
+4. **[Thực hành]** Nêu **bộ 4 ngưỡng sàng lọc** đã dùng trong đoàn hệ Down và **quy tắc gọi keratoconus sớm**; chỉ định CXL ở trẻ Down khác gì về kỹ thuật?
+   - **Đáp án:** **Zonal Kmax > 48 D**, **IS > 1,4**, **BAD-D > 1,6**, **độ cao bề mặt sau > 10 µm tại điểm mỏng nhất**; gọi **keratoconus sớm khi ≥ 3/4 tham số bất thường**, rồi hội chẩn giác mạc. CXL khi **tiến triển, giai đoạn 1–2, CCT > 400 µm**, **epi-off Dresden**; ở trẻ Down phải **gây mê toàn thân** cho hai mắt tuần tự và **chặn dụi mắt** sau mổ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1412 – Đo khúc xạ lý liệt ở trẻ Down/bại não/tự kỷ](../1412-do-khuc-xa-ly-liet-tre-dac-biet/lesson.md) (khúc xạ, thuốc lý liệt, keratoconus 15% mắt)

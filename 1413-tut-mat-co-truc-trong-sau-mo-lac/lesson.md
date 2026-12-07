@@ -155,6 +155,17 @@ flowchart TD
 - Nguồn ảnh: Kaur S et al., *BMC Ophthalmol* 2025 (PMC11748875) Fig. 2, CC BY-NC-ND 4.0, nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 45 tuổi, mổ lác trong 4 ngày trước, nay lác ngoài 45 PD, không khép được quá đường giữa; CT trục không thấy dải cơ bám củng mạc mặt trong. Chẩn đoán? Có nên chờ 3 tháng? (Ảnh: `images/1413_mat-co-truc-trong_CT_PMC9800948-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Mất cơ trực trong (lost muscle)** — khác **tụt cơ** (còn màng mỏng bám) và **sẹo giãn** (lác tăng từ từ). **Không nên chờ**: mất cơ thật cần **lấy lại sớm** trước khi cơ co sâu/xơ hóa; ca gốc được mổ **ngay hôm sau**, đường **sub-Tenon ± orbitotomy thành trong**, khâu **hang-back**.
+2. **[Hình ảnh]** Nữ 22 tuổi, 4 năm sau mổ lác trong: lác ngoài 90 PD, hạn chế khép **nhẹ**; AS-OCT thấy nửa trên cơ bám ở 10,5 mm, nửa dưới mất lớp cơ; MRI không rõ chỗ bám. Vì sao lác lớn mà hạn chế nhẹ, và AS-OCT bổ sung gì cho MRI? (Ảnh: `images/1413_mat-co-truc-trong_AS-OCT-MRI_PMC10538837-Fig2-CCBYNCSA.jpg`)
+   - **Đáp án:** **Tụt cơ bán phần**: một nửa cơ còn bám → lực truyền **không đối xứng**, lác lớn nhưng hạn chế khép **nhẹ hơn kỳ vọng** so với mất cơ hoàn toàn. AS-OCT cho **vị trí và độ sâu lớp cơ tính bằng mm từ rìa** — chi tiết MRI **không thấy** (trong loạt này MRI thiếu chi tiết chỗ bám ở **4/6 ca**); **MRI âm không loại trừ tụt cơ**.
+3. **[Cơ chế]** Vì sao **cơ trực trong** là cơ dễ "mất" nhất trong chấn thương mi/hốc mắt và trong mổ lác?
+   - **Đáp án:** Bám **gần rìa giác mạc nhất** (**5,5 mm** so với 6,9 – 6,5 – 7,7 mm của các cơ thẳng khác) nên phản xạ Bell đưa nhãn cầu lên–ra ngoài, **để lộ cơ trực trong**. Đây cũng là **cơ thẳng duy nhất không có cơ chéo kề bên**, nên khi đứt không có "dây neo", đầu cơ co ngay vào **khoang dưới bao Tenon**.
+4. **[Thực hành]** Trong mổ lác cận thị nặng, kéo chỉ thì đầu cơ trực trong tuột vào hốc mắt, không tìm thấy sau 15 phút. Biến cố tên gì và phải làm gì **ngay lúc đó**, kế hoạch tiếp theo?
+   - **Đáp án:** **PITS (pulled-in-two syndrome)** — cực hiếm (y văn: **1 lần/10–30 năm thực hành**). **Ngừng thăm dò mù** (tránh chảy máu, mỡ tràn vào, xơ thêm) → **đóng lại, ghi hồ sơ**, hẹn mổ lại **sau 2–3 tháng** khi sẹo ổn định, định vị bằng **AS-OCT/MRI**, đường **sub-Tenon ± orbitotomy thành trong**.
+
 ## Bài liên quan chéo
 - [1405 – Lác ngoài thứ phát sau mổ lác trong: over-minus, sẹo giãn, khi nào mổ lại](../1405-lac-ngoai-thu-phat-sau-mo-lac-trong/lesson.md)
 - [420 – Võ sản học mắt: đo lác, duction và các nghiệm pháp](../420-vo-san-hoc-mat/lesson.md)

@@ -209,6 +209,17 @@ flowchart TD
 - Nguồn ảnh: *Indian J Ophthalmol* 2023, Figure 2 — PMC10155549, **CC BY-NC-SA 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 24 tuổi, u tuyến tùng đã xạ sọ–tủy, thị lực 20/150 phải và 20/40 trái. Mô tả dấu hiệu trên ảnh màu + OCT và nêu dấu hiệu chốt nguyên nhân do xạ. (Ảnh: `images/1409_benh-vong-mac-do-xa_Fundus-OCT_PMC12370669.jpg`)
+   - **Đáp án:** **Xuất huyết nội võng mạc + nốt bông ở hai mắt**, OCT mắt phải có **phù hoàng điểm dạng nang**; tổn thương **khớp vùng chiếu xạ**, không theo lãnh thổ mạch → **bệnh võng mạc do xạ thể tăng sinh**. Chốt nguyên nhân: bệnh sử xạ trị + **liều trung vị 40,7 Gy (30–50)** dù không ca nào đái tháo đường.
+2. **[Hình ảnh]** CT quy hoạch xạ cho thấy **hai nhãn cầu nằm trong trường chiếu**. Vì sao câu "dưới 50 Gy là an toàn" sai, và phải đọc gì thay vì chỉ nghe tổng liều? (Ảnh: `images/1409_benh-vong-mac-do-xa_CT-xa-tri_PMC12370669.jpg`)
+   - **Đáp án:** Khi globe nằm trong trường xạ toàn não/toàn trục thần kinh, **40,7 Gy trung vị vẫn gây bệnh võng mạc do xạ** (13 ca/25 mắt). Phải đọc **bản đồ liều + phân liều**: tổn thương mạch muộn có **α/β ≈ 2–3 Gy**, nên liều mỗi lần quan trọng hơn tổng liều.
+3. **[Cơ chế]** Tính BED₂ cho **20 Gy chia 2 lần × 10 Gy** và **50 Gy chia 25 lần × 2 Gy**. Phác đồ nào "nặng" hơn cho mạch máu, và vì sao?
+   - **Đáp án:** BED₂ = nd(1 + d/2): **20 × (1 + 5) = 120 Gy₂** so với **50 × (1 + 1) = 100 Gy₂** → **20 Gy chia 2 lần nặng hơn**. Đây chính là ca proton 20 Gy/2 lần vào hoàng điểm gây **RON + bệnh võng mạc do xạ sau 18 tháng**, dù tổng liều "dưới ngưỡng 50 Gy".
+4. **[Thực hành]** Mắt đã xạ trị melanoma màng mạch nay có phù hoàng điểm: làm gì **trước khi tiêm anti-VEGF** để không bỏ sót tái phát u?
+   - **Đáp án:** **Siêu âm A/B cùng người đo, so ảnh cũ**: u **dày lên ≥ 1–2 mm** và **dịch dưới võng mạc khu trú trên u** → tái phát/tiến triển u, điều trị u; phù do xạ thì **lan tỏa quanh hoàng điểm, không dày u**, đáp ứng anti-VEGF (CMT **484,4 → 326,5 µm** sau 52 tuần).
+
 ## Bài liên quan chéo
 
 - [493 – U lympho nguyên phát của hắc mạc](../493-u-lympho-nguyen-phat-hac-mac/lesson.md) — chẩn đoán phân biệt khối hắc mạc và theo dõi sau xạ.

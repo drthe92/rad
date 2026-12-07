@@ -160,6 +160,17 @@ flowchart TD
 - Nguồn ảnh: Zarranz-Ventura J et al. (PMC6319768) Fig. 2 — CC BY 4.0; Cho WJ et al. (PMC11315130) Fig. 1 — CC BY 4.0; ghép bằng `tools/make_composite.py`.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 68 tuổi, đã cắt dịch kính + IOL cố định củng mạc, tiêm DEX-I 6 tuần trước, nay đau nhẹ, nhìn mờ. Dấu hiệu chính, ba chẩn đoán phân biệt, và việc cần làm ngay? (Ảnh: `images/1411_sioht_implant-tien-phong_Slitlamp_PMC6537356-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Thanh implant hình que ở góc dưới tiền phòng, chạm nội mô**, kèm **phù giác mạc lan tỏa + nếp gấp Descemet** → **implant di lệch vào tiền phòng**. Phân biệt: tăng áp do corticoid đơn thuần, viêm bè (tế bào/KPs), pupillary block. Việc cần làm: **lấy implant sớm** trước khi nội mô mất bù, không chỉ tăng thuốc hạ áp.
+2. **[Cơ chế]** Vì sao corticoid làm tăng nhãn áp — "tăng tiết thủy dịch" hay "giảm khả năng thoát"? Nêu trục phân tử chính.
+   - **Đáp án:** **Giảm khả năng thoát (outflow facility)** do **tăng chất nền ngoại bào** ở vùng bè (fibronectin, laminin, collagen IV, versican), **giảm MMP/tăng TIMP**, tế bào bè co rút và tạo **CLANs**; trục **DEX → SP1 → ANGPTL7 → RhoA/ROCK → CLANs**. IOP = F/C + P_ev, nên C giảm là đủ tăng áp, không cần viêm.
+3. **[Hình ảnh]** Nữ 62 tuổi, tiêm DEX-I vì phù hoàng điểm ĐTĐ; IOP 16 → 34 mmHg ở tháng 2, tiền phòng trong, góc mở. Vì sao đỉnh lại ở tháng 2–3 và xử trí bậc 1? (Ảnh: `images/1411_sioht_IOP-sau-tiem_PMC11872671-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** **OHT do corticoid (steroid response)** — DEX làm dày ECM ở bè → giảm thoát. Đỉnh **tháng 2–3** vì polymer **PLGA giải phóng ~6 tháng**, nồng độ tác dụng cao nhất ở giai đoạn này rồi giảm khi implant tan. Bậc 1: **thuốc nhỏ hạ áp**; chuyển bậc khi **không đạt đích sau 2–3 thuốc** hoặc có tổn thương RNFL/thị trường (chỉ **0,9%** phải mổ glaucoma).
+4. **[Thực hành]** Nam 70 tuổi, implant **fluocinolone 0,19 mg**, IOP 26 mmHg ở tháng 9 dù đã 3 thuốc nhỏ. Vì sao tăng áp không tự hết như DEX-I, và hai lựa chọn tiếp theo có số liệu?
+   - **Đáp án:** FAc **không phân hủy**, tác dụng **18–36 tháng** → ECM ở bè không "tự giãn" khi hết đợt. Hai lựa chọn: **SLT** (15 mắt: giảm trung bình **14,2 mmHg**, theo dõi **32 ± 17,7 tháng**) hoặc **MIGS/PreserFlo** (IOP **27 → 13 mmHg** ở 12 tháng, thành công hoàn toàn **75%**, **75%** vẫn tiếp tục được implant).
+
 ## Bài liên quan chéo
 - [1404 – Biến chứng mạn của tiêm anti-VEGF nội dịch kính](../1404-bien-chung-man-anti-vegf/lesson.md)
 - [1410 – Lấy dầu silicone & biến chứng dầu tồn lưu (tăng nhãn áp, dầu tiền phòng)](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)

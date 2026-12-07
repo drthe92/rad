@@ -167,6 +167,17 @@ flowchart TD
 - Nguồn ảnh: Power B et al., *Diagnostics (Basel)* 2025 (PMC11941047) Fig. 1, CC BY 4.0, giữ nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ Down 14 tuổi, thị lực kém dù "đã đeo đúng số" (+2,50 −2,00 × 180 hai mắt), hay dụi mắt. Loại tật khúc xạ nào tăng mạnh nhất ở tuổi thiếu niên, và hai bước phải làm trước khi tăng độ kính? (Ảnh: `images/1412_khuc-xa-ly-liet_tan-suat-loi-khuc-xa-Down_PMC12094766-Fig1.jpg`)
+   - **Đáp án:** **Loạn thị có ý nghĩa thị lực 64,4% (nhỏ) → 90,0% (thiếu niên)** — tăng mạnh nhất; viễn thị **48,5% → 77,8%**, cận thị **17,8% → 30,0%**. Hai bước: (1) **đo lại khúc xạ lý liệt** và kiểm **trục loạn thị**; (2) **tomography giác mạc** — **15% mắt trẻ Down 9–18 tuổi** đã có keratoconus sớm (CCT 479 µm, Kmax 49,2 D).
+2. **[Hình ảnh]** Trẻ tự kỷ 6 tuổi không hợp tác soi bóng; Retinomax cho −1,50 D, Plusoptix cho +1,00 D (mắt phải). Tin máy nào, bias trung bình trước/sau lý liệt, kết luận thực hành? (Ảnh: `images/1412_khuc-xa-ly-liet_bland-altman-ASD_PMC13705275-Fig1.jpg`)
+   - **Đáp án:** **Không tin tuyệt đối máy nào**: bias (Retinomax − Plusoptix) **−2,12 D trước lý liệt, −1,37 D sau lý liệt** (mắt trái **−1,99 → −1,52 D**). Lý liệt chỉ **thu hẹp chứ không xóa chênh** → **soi bóng** (hoặc khám mê) khi hai máy lệch **> 1,00 D**, và **luôn ghi model máy**.
+3. **[Cơ chế]** Vì sao ở trẻ có nhu cầu đặc biệt, lý liệt là **điều kiện để có bất kỳ con số dùng được** chứ không phải bước tùy chọn?
+   - **Đáp án:** Trẻ 3–6 tuổi có **biên độ điều tiết 10–15 D**; đo khô thì trẻ tự điều tiết → **viễn thị đo thiếu, cận thị đo thừa**. Nhóm này còn **không hiểu yêu cầu "nhìn xa"** và **không phản hồi thử kính chủ quan**, nên chỉ còn **khúc xạ khách quan sau lý liệt** (đối kháng M3 → cơ thể mi giãn → dây zinn căng → thủy tinh thể dẹt).
+4. **[Thực hành]** Trẻ Down 4 tuổi cần đo khúc xạ: chọn thuốc nào và vì sao, khi nào thuốc đó **không đủ**, và biện pháp giảm hấp thu toàn thân quan trọng nhất?
+   - **Đáp án:** **Tropicamide 1%** (2 giọt, đọc sau **15–25 phút**) là lựa chọn thay thế hợp lý cho **Down/rối loạn TKTW/nhạy cảm thuốc**; **không đủ** khi **viễn thị cao hoặc lác** → cyclopentolate/atropine có theo dõi. Giảm hấp thu: **ấn điểm lệ 1–2 phút** + lau thuốc thừa; lưu ý **1 tuýp atropine 1% 3 g có thể gây tử vong** nếu trẻ nhỏ nuốt phải.
+
 ## Bài liên quan chéo
 - [485 – Khúc xạ lý liệt điều tiết ở trẻ mầm non](../485-khuc-xa-ly-liet-dieu-tiet-tre-mam-non/lesson.md) (chọn thuốc, quy tắc kê kính viễn thị)
 - [483 – Sàng lọc thị lực trẻ mầm non](../483-sang-loc-thi-luc-tre-mam-non/lesson.md) (phát hiện và chuyển tuyến)

@@ -163,6 +163,17 @@ flowchart TD
 - Nguồn ảnh: *Diagnostics* 2024;14:878, Figure 6 — PMC11083341, **CC BY 4.0** (Gómez-Benlloch A et al.).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 50 tuổi, nhìn mờ nhẹ hai mắt, không biến dạng, BCVA 20/25. Hình mẫu trên FAF là gì, OCT có dịch không, và có tiêm anti-VEGF ngay không? (Ảnh: `images/1407_cnv-loan-duong-hoa-van-prph2_FAF-OCT_diagnostics-f007.jpg`)
+   - **Đáp án:** **Tăng huỳnh quang hình cánh bướm** ở hoàng điểm; OCT có **bất thường RPE/EZ nhưng KHÔNG dịch**, độ dày võng mạc bảo tồn → **butterfly-shaped pattern dystrophy (PRPH2)**, chưa có tân mạch. **Không tiêm**; cần **OCTA + FFA** loại CNV ẩn rồi theo dõi 6–12 tháng, tư vấn di truyền trội và khám mắt còn lại.
+2. **[Hình ảnh]** Nam 66 tuổi, nhìn mờ + biến dạng mắt phải 8 tháng, BCVA 0,6. Ba dấu hiệu trên OCT, mạng mạch nằm ở lớp nào trên OCTA, và phác đồ đã dùng? (Ảnh: `images/1407_cnv-loan-duong-hoa-van-prph2_OCT-OCTA_rjo-f002.jpg`)
+   - **Đáp án:** **Gián đoạn RPE**, **vật liệu tăng phản xạ dưới võng mạc**, **dịch dưới võng mạc + nang nội bào**; OCTA cho **mạng mạch ở lớp võng mạc ngoài/choriocapillaris** (type 1/2). Phác đồ: **ranibizumab 0,5 mg × 3 mũi cách 6 tuần** → BCVA **0,7**, hết dịch, **ổn định 26 tháng**.
+3. **[Cơ chế]** Vì sao loạn dưỡng PRPH2 lại sinh tân mạch hắc mạc, và vì sao **PED "nằm thấp"** dễ che giấu CNV?
+   - **Đáp án:** Lipofuscin ứ → **tổn thương RPE–Bruch mạn + viêm**, kèm **thiếu máu hắc mạc ngoài** (mất choriocapillaris) → **tăng VEGF** → CNV type 1 (dưới RPE) hoặc type 2. PED **thấp, không exudate** có thể chỉ là CNV type 1; OCT thường chỉ thấy RPE dày nhẹ, **chỉ OCTA thấy dòng chảy** → phải theo dõi sát 4–6 tuần, không chờ đến khi có dịch.
+4. **[Thực hành]** Tiêu chí gọi **CNV hoạt động** là gì? Hai tình huống nào **không được tiêm** anti-VEGF?
+   - **Đáp án:** Hoạt động = **có mạng mạch trên OCTA/FFA** **VÀ** ≥ 1 dấu hiệu: dịch dưới võng mạc/nội bào mới, xuất huyết, lipid, tăng CMT, PED tăng kích thước. **Không tiêm** khi không có mạng mạch (chỉ vật liệu vitelliform) hoặc **foveal crack sign** đơn thuần — dấu này gặp **8/56 mắt**, chỉ **1** tiến triển lỗ hoàng điểm (**p = 0,1429**).
+
 ## Bài liên quan chéo
 - [489 – Loạn dưỡng hoa văn & teo võng mạc ngoài di truyền](../489-loan-duong-hoa-van-vs-doc-tinh-thuoc/lesson.md)
 - [482 – Tân mạch hắc mạc sau CSCR mạn (PNV)](../482-tan-mach-hac-mac-sau-cscr-man/lesson.md)

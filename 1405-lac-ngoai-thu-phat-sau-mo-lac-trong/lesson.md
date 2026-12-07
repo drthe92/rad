@@ -171,6 +171,17 @@ flowchart TD
 - Nguồn: PMC11866981, PMC13431220 (không kèm ảnh).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đường cong Kaplan–Meier sau lùi cơ trực trong hai bên ở lác trong sơ sinh: "thành công" của mổ lác là trạng thái tĩnh hay động? Đọc trung vị thành công và tỉ lệ quá chỉnh ở lần khám cuối. (Ảnh: `images/1405_lac-ngoai-thu-phat_KM-thanh-cong_PMC13524386-Fig1.jpg`)
+   - **Đáp án:** Là trạng thái **động**: thành công **95,9% ở 1 năm → 54,9% ở 10 năm**, trung vị **130 tháng**; ở lần khám cuối **33,1% còn lác trong, 14,0% quá chỉnh**, và quá chỉnh **tăng theo thời gian theo dõi (P = 0,001)** → phải hẹn khám dài hạn, không hứa "mổ một lần là xong".
+2. **[Hình ảnh]** Bé gái 5 tuổi chậm phát triển, lác ngoài ~45 PD, không tiền sử mổ. Trên 9 hướng nhìn, ba dấu hiệu nào loại **tụt/mất cơ** và **bệnh cơ hốc mắt**? Có cần MRI không? (Ảnh: `images/1405_lac-ngoai-thu-phat_chin-huong-nhin-XT_PMC12640464-Fig1.jpg`)
+   - **Đáp án:** Lác ngoài **đồng hành**, **ductions đầy đủ**, **không đau, không sụp mi**: khép đầy đủ loại tụt/mất cơ; ductions đầy đủ + không đau loại bệnh cơ hốc mắt. **Không cần MRI** — chỉ chụp khi không đồng nhất, đau, sụp mi hoặc nghi tụt cơ.
+3. **[Cơ chế]** Vì sao trẻ lác trong điều tiết đeo kính viễn thị "đủ độ" vẫn chuyển thành lác ngoài sau 6–8 năm?
+   - **Đáp án:** **Viễn thị giảm theo tuổi** (nhãn cầu dài ra) trong khi kính giữ độ cũ → **quy tụ do điều tiết giảm**; kèm **AC/A thấp hơn (P ≤ 0,001)** và **remote NPC xa (27,2% vs 0%, P = 0,03)**. Khoảng cách chuyển thể **7,53 ± 1,49 năm** hoặc **6,40 ± 3,50 năm**.
+4. **[Thực hành]** Trẻ 9 tuổi, 8 tháng sau lùi cơ trực trong hai bên, lác ngoài 18 PD, **khép đầy đủ**, còn dung hợp. Bước xử trí đầu tiên và ngưỡng chuyển mổ?
+   - **Đáp án:** Đo lại **khúc xạ lý liệt**, rồi **over-minus thử 8–12 tuần** (giảm +0,50 đến +1,00 D mỗi lần, không quá **−2,00 D** tương đối) + theo dõi cận thị; còn **> 10 PD sau 12 tuần** → mổ (**MR advancement ± lùi LR cùng bên**). Không over-minus khi khép đã hạn chế.
+
 ## Bài liên quan chéo
 - [486 – Lác trong điều tiết theo dõi sau kính](../486-lac-trong-dieu-tiet-theo-doi-sau-kinh/lesson.md) (P5 "quá chỉnh/tái phát", lăng kính, ngưỡng mổ phần còn lại)
 - [485 – Khúc xạ lý liệt điều tiết ở trẻ mầm non](../485-khuc-xa-ly-liet-dieu-tiet-tre-mam-non/lesson.md) (đo và kê kính viễn thị)
