@@ -174,6 +174,17 @@ flowchart TD
 - Nguồn: Brin TA et al., BMJ Open Ophthalmol 2021, PMC8043000 Fig. 4, CC BY-NC 4.0 (giữ nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ tỷ lệ lác theo nhóm sinh non/ROP: nhóm nào có tỷ lệ cao nhất, loại lác nào chiếm ưu thế? (Ảnh: `images/469_lac-nhuoc-thi_ty-le-lac-theo-nhom_BJO-2024-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** **ROP đã điều trị ~60%** (lác trong ~46%); lác trong chiếm ưu thế và tỷ lệ tăng dần khi tuổi thai giảm (2,1% ≥ 37 tuần → 27,1% ROP không điều trị).
+2. **[Hình ảnh]** Ảnh ghép bịt mắt kinh điển vs điều trị kỹ thuật số: kết luận về hiệu quả và biến số thực sự quyết định kết cục? (Ảnh: `images/composite_469_bit-mat-vs-dieu-tri-so.jpg`)
+   - **Đáp án:** Hiệu quả **tương đương** ngắn hạn (MD −0,03 logMAR, không có ý nghĩa lâm sàng); **tuân thủ** mới là biến số quyết định — Occlu-pad/phim nhị phân tăng tuân thủ nên là lựa chọn khi trẻ khó chịu với bịt mắt.
+3. **[Cơ chế]** Vì sao nhược thị ở trẻ sinh non thường nặng và kháng trị hơn trẻ đủ tháng?
+   - **Đáp án:** Nhiều yếu tố cảm giác **chồng lấp** (dị khúc xạ, lệch trục, mất ảnh do kéo võng mạc/đục môi trường) cộng thêm **thành phần não** (bệnh não trắng/CVI) không sửa được bằng kính; tất cả xảy ra trong cửa sổ nhạy cảm nên hậu quả khó hồi phục.
+4. **[Thực hành]** Trẻ 5 tuổi sinh 28 tuần: khúc xạ lý liệt phát hiện dị khúc xạ ≥ 1,5 D, thị lực một mắt giảm. Bậc thang xử trí và giới hạn liều bịt mắt?
+   - **Đáp án:** **Khúc xạ lý liệt** → kính chỉnh đúng, theo dõi **6–8 tuần** → không cải thiện: **bịt 2 giờ/ngày** hoặc **atropine cuối tuần** → không tiến triển: **6 giờ/ngày** hoặc đổi/pha phương thức. Bịt **≥ 12 giờ/ngày không chứng minh tốt hơn 2–5 giờ** và tăng nguy cơ nhược thị đảo mắt bịt.
+
 ## Bài liên quan chéo
 - [458 – Di chứng & theo dõi dài hạn sau ROP](../458-di-chung-theo-doi-dai-han-sau-rop/lesson.md)
 - [456 – Bệnh võng mạc trẻ sinh non (ROP)](../456-benh-vong-mac-tre-sinh-non/lesson.md)

@@ -196,6 +196,17 @@ flowchart TD
 - Nguồn ảnh: Kakawere, Wikimedia Commons, CC BY 4.0 (ảnh minh họa, không phải ca cụ thể).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt hai mắt của trẻ ROP đã thoái triển: hoàng điểm bị kéo về phía nào, và vì sao Hirschberg nói "lác ngoài" trong khi cover test nói "lác trong"? (Ảnh: `images/472_ROP-keo-hoang-diem_Day-mat_PMC7350496-Fig2-CCBYNCSA.jpg`)
+   - **Đáp án:** **Kéo hoàng điểm ra thái dương (temporal macular drag)** làm trục thị giác lệch khỏi trục giải phẫu → Hirschberg "ngoài"; nhưng **cover test** đo trục nhãn cầu thật và cho thấy **lác trong**. Đây là **giả lác ngoài** — mổ theo Hirschberg sẽ làm lác trong nặng thêm.
+2. **[Hình ảnh]** 9 hướng nhìn trước/sau mổ của ca giả lác ngoài: ca nguồn chọn mổ cơ nào, và vì sao cố ý **không** chỉnh lác trong? (Ảnh: `images/472_gia-lac-ngoai-truoc-mo_9-huong-nhin_PMC7350496-Fig1-CCBYNCSA.jpg`)
+   - **Đáp án:** **Làm yếu hai cơ chéo dưới** để xử lý **quá hoạt cơ chéo dưới + V-pattern**; **giữ nguyên lác trong** để tránh làm giả lác ngoài rõ hơn. Bài học: quyết định dựa trên cover test + đáy mắt, không dựa trên ảnh/Hirschberg.
+3. **[Cơ chế]** Vì sao quan niệm "phải chờ góc lác ổn định mới mổ" không có bằng chứng, và với trẻ sinh non/ROP thì lý do trì hoãn **đúng** là gì?
+   - **Đáp án:** Leuder (n = 30) thấy tỷ lệ thành công **11/15 như nhau** ở nhóm góc ổn định và nhóm dao động > 10 PD; chờ lâu chỉ **mất cơ hội lập thể**. Với ROP, trì hoãn hợp lý là **chờ võng mạc ổn định** (ROP ngưng hoạt động, không bong tiến triển) và **điều trị nhược thị tối ưu**, không phải chờ góc.
+4. **[Thực hành]** Bé gái 4 tuổi lác trong khi nhìn gần, nhìn xa thẳng, chưa đo khúc xạ lý liệt; mẹ xin mổ. Bước đầu tiên và ngưỡng mổ?
+   - **Đáp án:** **Khúc xạ lý liệt** (cyclopentolate 1% hoặc atropine 1%) rồi **chỉnh kính viễn đủ, đeo 6–8 tuần**. Thẳng hoàn toàn → **không mổ**; còn lác khi nhìn gần với kính → **lác điều tiết một phần**, mổ phần còn lại sau khi đã chỉnh kính + điều trị nhược thị.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [469 – Lác & nhược thị ở trẻ sinh non/ROP](../469-lac-nhuoc-thi-tre-sinh-non-rop/lesson.md)

@@ -181,6 +181,17 @@ flowchart TD
 - Nguồn ảnh: Das T et al. (PMC12516872) Fig. 5 (nội sinh) và Fig. 4 (ngoại sinh), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sơ đồ phác đồ xử trí viêm nội nhãn do nấm: nhánh nào là "chính thức" khi đáp ứng kém, và gồm những bước nào? (Ảnh: `images/474_khang-nam_phac-do_PMC12516872-CCBY.jpg`)
+   - **Đáp án:** Nhánh **"cấy lại + kháng sinh đồ lại + tiêm lại ± cắt dịch kính"** — không phải tùy chọn. Đây là điểm cốt tử: **kháng sinh đồ điều chỉnh thuốc**, không giữ "phác đồ mặc định".
+2. **[Hình ảnh]** Diễn tiến *Fusarium* sau chấn thương thực vật (4 ô A–D): dấu hiệu nào cho thấy nấm đã vào nội nhãn, và nhóm thuốc nào **không** dùng đơn thuần? (Ảnh: `images/474_Fusarium_dien-tien_PMC13284917-CCBYNCND.jpg`)
+   - **Đáp án:** **Hypopyon toàn bộ, mủ/fibrin tiền phòng, tổ chức đặc dính mống mắt trên UBM** = đã vào nội nhãn. **Echinocandin không có tác dụng với *Fusarium*** (rezafungin/ibrexafungerp cũng không) — cần **natamycin tại chỗ + voriconazole nội nhãn**, cân nhắc amphotericin B.
+3. **[Cơ chế]** Vì sao "MIC thấp = sẽ khỏi" là sai, và vì sao echinocandin không dùng cho nấm mốc?
+   - **Đáp án:** Hiệu quả tại mắt còn phụ thuộc **nồng độ đạt trong dịch kính, thời gian bán thải, gắn protein, biofilm và ổ hoại tử không tưới máu** — *F. solani* MIC natamycin 4–8 mg/L vẫn thất bại. Echinocandin ức chế **β-1,3-D-glucan synthase** nên **không có tác dụng với *Fusarium*/Mucorales**, với *Aspergillus* chỉ **kìm nấm**.
+4. **[Thực hành]** *Aspergillus* nội sinh ở bệnh nhân đái tháo đường: thuốc nội nhãn trụ cột, khi nào cắt dịch kính, và tiên lượng theo loạt gần đây?
+   - **Đáp án:** **Voriconazole 100 µg/0,1 mL** (± amphotericin B 5 µg); **cắt dịch kính sớm** khi viêm dịch kính/ổ hoại tử đặc hoặc không đáp ứng sau 1–2 mũi. Loạt 14 mắt: dù 100% tiêm, **86% cắt dịch kính**, 79% toàn thân, **chỉ 7% đạt ≥ 20/200** và **50% còn LP/NLP** → chọn thuốc đúng từ đầu là biến số còn can thiệp được.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [463 – Viêm nội nhãn nội sinh do nấm (Candida/Aspergillus)](../463-viem-noi-nhan-noi-sinh-nam/lesson.md) (nhận diện & sàng lọc)

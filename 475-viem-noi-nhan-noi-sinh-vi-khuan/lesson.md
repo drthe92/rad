@@ -182,6 +182,17 @@ flowchart TD
 - Nguồn ảnh: Lee JJ et al., J Clin Med 2022 (PMC9369040) Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ảnh của cùng một bệnh nhân (CT bụng, đèn khe, đáy mắt): dấu hiệu mũi tên trên CT là gì, và vì sao hypopyon chỉ 2 mm vẫn là cấp cứu? (Ảnh: `images/475_ap-xe-gan-hypopyon-day-mat_Fundus-CT_PMC9369040-Fig2-CCBY.jpg`)
+   - **Đáp án:** Mũi tên = **khuyết thuốc trong tĩnh mạch gan lân cận** do **viêm tắc tĩnh mạch** (xâm lấn trực tiếp) — dấu hiệu dự báo mạnh nhất, **OR 148,1**. Phản ứng tiền phòng **không tỉ lệ** với tổn thương hậu cực; mô hình thỏ cho thấy tế bào cảm thụ ánh sáng bị phá hủy **không hồi phục trong 48 giờ**.
+2. **[Hình ảnh]** Cùng bối cảnh áp-xe gan do *Klebsiella*: so sánh tiền phòng (B) và hậu cực (A) — sự "lệch pha" này dạy gì về thứ tự thăm khám? (Ảnh: `images/475_tien-phong-im-lang_Fundus_PMC10776529-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** Hậu cực **viêm dịch kính đặc + ổ mủ dưới hoàng điểm lớn + bao mạch**, trong khi tiền phòng **chỉ hypopyon nhẹ**. Bài học: **soi đáy mắt giãn đồng tử TRƯỚC khi kết luận**; "tiền phòng sạch" không hạ mức cấp cứu.
+3. **[Cơ chế]** Vì sao tổn thương sớm nhất luôn nằm ở hắc mạc/dưới võng mạc, và vì sao bắt buộc phải tiêm kháng sinh **nội nhãn** chứ không chỉ truyền tĩnh mạch?
+   - **Đáp án:** **Mao mạch hắc mạc có lỗ cửa sổ, lưu lượng máu rất cao** → vi khuẩn dễ lắng; RPE/Bruch còn hàng rào nên đầu tiên là viêm hắc mạc dẹt, vỡ hàng rào mới thành ổ mủ dưới võng mạc. Dịch kính là **gel vô mạch, miễn dịch tại chỗ kém**, kháng sinh toàn thân khó thấm qua hàng rào máu–dịch kính → phải tiêm nội nhãn.
+4. **[Thực hành]** Bệnh nhân đái tháo đường, CT có áp-xe gan **thùy trái + xâm lấn tĩnh mạch lân cận**, hiện chưa kêu mắt. Bạn làm gì trong hôm nay?
+   - **Đáp án:** **Soi đáy mắt giãn đồng tử ngay hôm nay** (khuyến cáo cho mọi áp-xe gan do vi khuẩn), kèm **2 bộ cấy máu trước kháng sinh**. Nếu thấy ổ mủ/viêm dịch kính: **tiêm nội nhãn ngay, không chờ cấy** — vancomycin 1 mg + ceftazidime 2,25 mg/0,1 mL; dẫn lưu ổ gan và kháng sinh toàn thân 2–4 tuần.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [463 – Viêm nội nhãn nội sinh do nấm (Candida/Aspergillus)](../463-viem-noi-nhan-noi-sinh-nam/lesson.md) (đối chiếu nhịp độ: tuần vs giờ)

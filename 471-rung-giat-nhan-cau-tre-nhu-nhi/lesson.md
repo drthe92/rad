@@ -169,6 +169,17 @@ flowchart TD
 - Nguồn: Suppiej A et al., Dev Med Child Neurol 2022, PMC9796881 Fig. 1, CC BY 4.0; Goldman E et al., Eye 2025, PMC11933425 (CC BY 4.0).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai biểu đồ chẩn đoán lúc khám đầu và chẩn đoán cuối: nhãn "vô căn" thay đổi bao nhiêu, và hai bệnh nào "nổi lên" sau khi làm đủ xét nghiệm? (Ảnh: `images/471_rung-giat-nhan-cau_nguyen-nhan-so-bo-vs-cuoi_PMC11933425-Fig1-CCBY.jpg`)
+   - **Đáp án:** "Vô căn" giảm **36,7% → 8,2%**; **bạch tạng** tăng lên **59,2%**, **bệnh võng mạc di truyền (IRD)** lên **19,5%**. Vì vậy "vô căn" chỉ là chẩn đoán loại trừ sau khám mắt + điện sinh lý + gen.
+2. **[Hình ảnh]** Ảnh đáy mắt chụp bằng fundus camera ở trẻ rung giật: các "bóng ma" cho biết gì, và vì sao vẫn đọc được võng mạc? (Ảnh: `images/471_rung-giat-nhan-cau_day-mat-ghost-image_PMC11854684-Fig2-CCBY.jpg`)
+   - **Đáp án:** Nhiều **ảnh "bóng ma" (ghost images)** xếp theo hướng rung = dấu hiệu rung giật biên độ trung bình–lớn; ảnh chuỗi vẫn đọc được chi tiết võng mạc và giúp định hướng/định lượng biên độ.
+3. **[Cơ chế]** Vì sao "khám mắt thấy bình thường" không đủ để gọi rung giật nhũ nhi là vô căn, và vì sao MRI không phải xét nghiệm đầu tay?
+   - **Đáp án:** Ở nhóm khám mắt không kết luận, **48% là khiếm khuyết cảm giác** (IRD, bạch tạng, giảm sản thị) và **~30% có nguyên nhân thần kinh** — chỉ lộ ra khi làm **OCT/ERG/gen**. MRI chỉ được làm ~19,7% và chỉ **6/29** ca tìm ra nguyên nhân, nên hiệu suất thấp hơn điện sinh lý.
+4. **[Thực hành]** Bé 8 tháng rung giật từ 3 tháng, ERG và OCT bình thường. Trước khi kết luận vô căn, cần làm những bước nào?
+   - **Đáp án:** **Khúc xạ lý liệt + chỉnh kính**, **OCT hoàng điểm** (tìm giảm sản hố hoàng điểm), **ERG/VEP**, **panel gen** (FRMD7/OCA/IRD), khám **da–tóc–mống mắt**; **MRI** khi có red flag (khởi phát > 6 tháng, rung giật dọc/bất đối xứng, dấu thần kinh, đầu to).
+
 ## Bài liên quan chéo
 - [469 – Lác & nhược thị ở trẻ sinh non/ROP](../469-lac-nhuoc-thi-tre-sinh-non-rop/lesson.md)
 - [456 – Bệnh võng mạc trẻ sinh non (ROP)](../456-benh-vong-mac-tre-sinh-non/lesson.md)

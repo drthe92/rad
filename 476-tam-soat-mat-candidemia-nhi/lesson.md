@@ -180,6 +180,17 @@ flowchart TD
 - Nguồn ảnh: Higashiyama H, Futatani T. Case Rep Pediatr 2026 (PMC13112072) Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sơ sinh 39 tuần: một ổ vàng–kem cạnh hoàng điểm, **không viêm dịch kính**. Vì sao "không viêm dịch kính" lại là tin tốt cho quyết định điều trị? (Ảnh: `images/476_viem-vong-mac-Candida_Fundus_PMC5488640-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** Đây là **chorioretinitis giai đoạn sớm** — điều trị được bằng **kháng nấm toàn thân đơn thuần**; chờ tới khi có viêm dịch kính là đã mất giai đoạn dễ nhất, có thể phải tiêm nội nhãn/cắt dịch kính trên mắt sơ sinh.
+2. **[Hình ảnh]** X-quang sau surfactant ở trẻ 30 tuần/1.349 g có ban đỏ–sẩn: mô tả phổi và vì sao vẫn phải soi đáy mắt dù chưa có dấu hiệu mắt? (Ảnh: `images/476_candida-bam-sinh_XR_PMC13112072-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Mờ đục lan tỏa hai phổi, thể tích phổi thấp, không cải thiện hoàn toàn sau surfactant** → nghi candida bẩm sinh. Phải soi đáy mắt vì nấm lan máu tới **mắt + màng não**, trẻ **không thể khai bệnh**; trong 223 sơ sinh nhiễm nấm xâm lấn có **2,7% tổn thương mắt**, **1,8% kèm viêm màng não**.
+3. **[Cơ chế]** Vì sao ở sơ sinh "không có triệu chứng" là lý do **để soi**, và vì sao soi đáy mắt với chọc dịch não tủy là một cặp chứ không phải hai quyết định rời?
+   - **Đáp án:** Trẻ **không thể than phiền**, khả năng khai bệnh bằng 0; hàng rào máu–não/máu–mắt chưa trưởng thành nên cùng mức nhiễm nấm cho tỉ lệ lan tới mắt và màng não cao hơn. Mắt và màng não đều là **khoang kín miễn dịch** kháng nấm khó thấm; **~2/3 ca có tổn thương mắt đi kèm viêm màng não**.
+4. **[Thực hành]** Sơ sinh cấy máu dương *Candida*: ai soi, soi bằng gì, và điều trị chorioretinitis **chưa** có viêm dịch kính trong bao lâu?
+   - **Đáp án:** **Mọi** sơ sinh/nhũ nhi cấy máu **hoặc** nước tiểu dương *Candida* → **soi đáy mắt giãn đồng tử ± RetCam/OCT cầm tay**, cùng lúc **chọc dịch não tủy** + siêu âm tim/thận. Chorioretinitis chưa viêm dịch kính: **kháng nấm toàn thân 4–6 tuần, kéo dài tới khi tổn thương hết hoạt tính**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [463 – Viêm nội nhãn nội sinh do nấm (Candida/Aspergillus)](../463-viem-noi-nhan-noi-sinh-nam/lesson.md) (người lớn — nền tảng so sánh)

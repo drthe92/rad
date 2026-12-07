@@ -183,6 +183,17 @@ flowchart TD
 - Nguồn ảnh: Ganbold B et al., Cureus 2026 (PMC13054440) Fig. 5 và Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt góc rộng mắt trái của bệnh nhân ENKTL: hai thành phần bất thường là gì, và vì sao tế bào học dịch kính dễ cho kết quả âm tính? (Ảnh: `images/473_lympho-T-NK-mat_Fig2_PMC12669774-CCBY.jpg`)
+   - **Đáp án:** **Đục dịch kính** + **các ổ thâm nhiễm vàng–trắng dọc mạch máu** lan tỏa (kèm giả hạt keratic). Tế bào học chỉ thấy **lympho rải rác không atypia rõ** → phải có **miễn dịch tế bào + EBER/EBV DNA** mới chốt.
+2. **[Hình ảnh]** UBM thể mi trước và sau 7 tháng điều trị: tổn thương nằm ở đâu, và vì sao siêu âm B-scan thường bỏ sót? (Ảnh: `images/473_lympho-T-NK-the-hang_UBM_PMC12686643-CCBYNCND.jpg`)
+   - **Đáp án:** **Dày thể mi** (kèm dịch dưới võng mạc ngoại vi), mỏng lại sau **5 chu kỳ MTX nội nhãn**. Thể mi nằm **sát chu biên**, đầu dò B-scan khó tiếp cận; **UBM tần số cao 35–50 MHz** mới đo được.
+3. **[Cơ chế]** Vì sao **IL-10/IL-6 không được dùng để loại trừ** u lympho T/NK, dù bài PVRL dạy "IL-10:IL-6 > 1"?
+   - **Đáp án:** **71% u lympho T nội nhãn có tỉ lệ < 1** (ca ENKTL thực tế có IL-10 39,4/IL-6 37,5 = **1,05**). IL-10 chỉ giúp **nghiêng về dòng B**; chốt dòng tế bào là **EBER/EBV DNA + kiểu hình CD56/CD3ε/TIA-1/GrB** (T/NK) so với **CD20/PAX5/MYD88** (B).
+4. **[Thực hành]** Bệnh nhân viêm màng bồ đào tái phát, đáp ứng corticoid một phần, có dày hắc mạc/thể mi. Thứ tự xử trí và điều **không được** làm?
+   - **Đáp án:** **OCT + B-scan + UBM + MRI hốc mắt (DWI/ADC)** → **PET-CT toàn thân + MRI não + khám TMH** → **lấy mẫu** (dịch kính/dịch tiền phòng và sinh thiết ổ ngoài mắt) gửi tế bào học, miễn dịch, EBER, IL-10/IL-6. **Không dùng corticoid trước khi lấy mẫu** vì làm ly giải tế bào → âm tính giả.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [462 – U lympho nội nhãn (PVRL) vs viêm màng bồ đào giả danh](../462-u-lympho-noi-nhan-PVRL/lesson.md)

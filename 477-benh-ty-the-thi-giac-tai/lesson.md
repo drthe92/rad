@@ -226,6 +226,17 @@ Hình OCT của cùng ca (bắt buộc xem cùng FAF — FAF một mình dễ đ
 - **Nguồn ảnh:** Chen BS et al., *Eye (Lond)* 2023, Fig. 2 (PMC10397317), **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chuỗi FLAIR–DWI–ADC ngày 1 và ngày 28: DWI sáng nhưng ADC có tối không, và điều đó loại trừ gì? (Ảnh: `images/477_benh-ty-the_MELAS_FLAIR-DWI-ADC-thai-duong_PMC7195751-Fig1-CCBY.jpg`)
+   - **Đáp án:** Tổn thương **vỏ thùy thích lan dọc vỏ**; **ADC KHÔNG giảm** (vùng tổn thương không tối) = **phù thấm (vasogenic)**, không phải hạn chế khuếch tán → loại **nhồi máu thiếu máu** (nhồi máu có ADC giảm rõ trong 0–72 giờ).
+2. **[Hình ảnh]** Đáy mắt màu + FAF ở bệnh nhân đái tháo đường, điếc, nhìn mờ, **không có vi phình mạch**: vì sao không phải bệnh võng mạc đái tháo đường? (Ảnh: `images/477_benh-ty-the_MIDD_day-mat-FAF_PMC10726563-Fig1-CCBY.jpg`)
+   - **Đáp án:** Tổn thương là **loạn dưỡng hoàng điểm dạng pattern**: teo RPE + **FAF nhiễu hạt lan rộng vượt vùng bất thường trên ảnh màu**, **không có vi phình mạch/xuất huyết/xuất tiết cứng**; OCT mỏng lớp ngoài + RPE. Đây là **MIDD** (m.3243A>G), không phải bệnh võng mạc ĐTĐ.
+3. **[Cơ chế]** Giải thích 4 bước vì sao cơn đột quỵ giả MELAS lại cho **DWI sáng mà ADC không giảm**.
+   - **Đáp án:** (1) chuỗi hô hấp giảm ATP → (2) **bơm Na⁺/K⁺-ATPase thất bại**, mất phân cực màng, tăng hưng phấn lan dọc vỏ; (3) **hàng rào máu–não mở + phù do thấm** → DWI sáng, **ADC không giảm**; (4) chuyển hóa yếm khí → **lactat 1,33 ppm** trên MRS.
+4. **[Thực hành]** Bệnh nhân đái tháo đường + điếc hai bên + nhìn mờ, đáy mắt không vi phình mạch. Bộ xét nghiệm tối thiểu và thuốc phải tránh khi nghi bệnh ty thể?
+   - **Đáp án:** **FAF + OCT + ERG (30 Hz flicker)**, **HbA1c/glucose**, **thính lực đồ + ABR**, và **gen mtDNA m.3243A>G**; tầm soát cả 3 hệ (mắt–tai–nội tiết). **Tránh valproat** ở mọi bệnh nhân nghi bệnh ty thể (nguy cơ suy gan), kiểm tra men gan và lactat.
+
 ## Bài liên quan chéo
 - [434 – Teo thị do độc–chuyển hóa & LHON](../434-teo-thi-than-kinh-thi-doc-va-LHON/lesson.md)
 - [437 – Teo thị kèm điếc: OPA1 & WFS1](../437-teo-thi-kem-diec/lesson.md)

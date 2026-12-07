@@ -161,6 +161,17 @@ flowchart TD
 - Vì sao không quy mọi triệu chứng: bệnh ty thể có **nhiều nguyên nhân** (mtDNA, gen nhân khác, bệnh mắc phải); một VUS **không giải thích được** các triệu chứng ngoài kiểu hình lõi, và gán sai sẽ **bỏ sót nguyên nhân điều trị được** (B12, thuốc, bệnh hệ thống).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ tần suất áp dụng tiêu chí ACMG: tiêu chí nào được dùng nhiều nhất và vì sao nó **không đủ** để gọi bệnh? (Ảnh: `images/479_vus-criteria-tan-suat_PMC9304357-Fig3-CCBY.jpg`)
+   - **Đáp án:** **PM2** (vắng mặt ở quần thể chứng) được áp nhiều nhất, và **PP3** cũng phổ biến. Hai tiêu chí này đều mức **hỗ trợ = 1 điểm**, cộng lại chỉ **2 điểm** — vẫn nằm trong **VUS (0–5)**, chưa đạt **LP (6–9)**.
+2. **[Hình ảnh]** Hệ thống phân độ nặng Wolfram theo kiểu gen: khi nào **được** phân độ, và điều gì **không** dự báo được kể cả khi đã phân độ? (Ảnh: `images/479_wfs1-phan-do-kieu-gen_PMC13412279-Fig1-CCBY.jpg`)
+   - **Đáp án:** Chỉ áp dụng khi có **2 biến thể WFS1 P/LP**; tuổi khởi phát ĐTĐ trung vị **9,0/6,5/4,6 tuổi**, teo thị **14,0/11,0/9,0 tuổi** theo tầng nhẹ/trung bình/nặng. **Không dự báo được điếc và đái tháo nhạt**. Một alen còn VUS → **chưa phân độ được**.
+3. **[Cơ chế]** Vì sao VUS tồn tại ngay cả ở lab tốt, và vì sao "14,45% VUS chuyển thành P/LP" buộc phải hẹn đánh giá lại thay vì đóng hồ sơ?
+   - **Đáp án:** Bệnh hiếm → ít quan sát; hiệu ứng **phụ thuộc domain** (OPA1 missense vùng GTPase mới gây DOA-plus/điếc); dữ liệu tần số không đại diện quần thể Việt; kiểu hình chồng lấp (OPA1/WFS1/OTOF/AIFM1). Vì **~1/7 VUS sẽ thành bệnh** khi có thêm dữ liệu, phải **gửi ClinVar + đánh giá lại sau 1–2 năm**.
+4. **[Thực hành]** Báo cáo ghi "OPA1 missense — VUS" ở trẻ 4 tuổi điếc tiếp âm. Ba thông tin phải thu thập trước khi trả lời gia đình, và VUS **không** được dùng để làm gì?
+   - **Đáp án:** (1) **tần số** trên gnomAD/ClinVar theo quần thể; (2) **giải trình tự bố mẹ/anh chị em** (phân ly PP1, de novo PS2); (3) **kiểu hình định lượng** — OCT RNFL/GCL, audiometry/ABR, ERG, khám thần kinh–cơ. **Không dùng VUS đơn độc để PGT hoặc chấm dứt thai kỳ**; trả lời "chưa kết luận", theo dõi 6–12 tháng, hẹn đánh giá lại.
+
 ## Bài liên quan chéo
 - [437 – Teo thị kèm điếc: DOA+/OPA1 & WFS1 trội](../437-teo-thi-kem-diec/lesson.md) (nhận diện, OCT, audiometry)
 - [478 – Điếc tiếp âm (ANSD) ở trẻ](../478-diec-tiep-am-ansd-tre/lesson.md) (ABR/CM/OAE, cấy ốc tai)

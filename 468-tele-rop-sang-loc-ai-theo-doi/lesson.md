@@ -181,6 +181,17 @@ flowchart TD
 - Nguồn: Wang J et al., JAMA Netw Open 2021, PMC8100867 Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép so sánh hai cách "đưa mắt ra khỏi phòng khám chuyên gia": bên trái là chụp đáy mắt bằng điện thoại (SBFI), bên phải là bản đồ nhiệt của AI. Phương thức nào hy sinh trường nhìn, hy sinh bao nhiêu, và hệ quả thực hành là gì? (Ảnh: `images/composite_468_tele-rop-vs-AI.jpg`)
+   - **Đáp án:** SBFI — trường nhìn chỉ bằng **~1/2,5** đường kính máy chuẩn (độ chi tiết tương đương, thời gian khám dài hơn). Vì vậy SBFI là công cụ cơ động/bổ trợ, dễ bỏ sót tổn thương zone II–III ngoại vi, không thay thế hoàn toàn WFDRI.
+2. **[Hình ảnh]** Forest plot gộp 9 nghiên cứu/15 bộ phân loại AI: ba con số cần nhớ là gì, và vì sao AUC cao vẫn phải đọc thêm đường precision–recall? (Ảnh: `images/468_tele-rop_AI-meta-forest_JOphthalmol-2021-Fig2-CCBY.jpg`)
+   - **Đáp án:** Độ nhạy gộp **0,953**; độ đặc hiệu gộp **0,975**; SROC AUC **0,984**. Bệnh hiếm (type 1 ROP chỉ vài %) làm ROC "đẹp" dễ gây ảo giác — precision–recall mới phản ánh đúng giá trị dự báo dương.
+3. **[Cơ chế]** Vì sao ảnh võng mạc trẻ sinh non khó đọc, và vì sao mọi pipeline AI phải có bộ phân loại chất lượng ảnh đứng trước?
+   - **Đáp án:** Vùng cần thấy nằm ở ngoại vi cực trước xích đạo → cần góc rộng thật; kèm đồng tử nhỏ, media đục nhẹ, trẻ cử động, lệch sáng/cháy ảnh. Ảnh kém làm AI "bình thường hóa" → **âm tính giả**; nguyên tắc: ảnh không đạt thì chụp lại, không xuất viện.
+4. **[Thực hành]** Trẻ 30 tuần, 1.200 g. Tiêu chí sàng lọc và bộ ảnh chuẩn là gì? Nếu AI trả "không nghi ROP" trên một ảnh mờ thì xử trí?
+   - **Đáp án:** Đủ tiêu chí (**≤ 30 tuần và/hoặc ≤ 1500 g**); chụp bộ **5–6 ảnh** (cực sau quanh đĩa thị + thái dương/mũi/trên/dưới + ngoài nhãn cầu). AI âm trên ảnh kém = **chưa kết luận** → chụp lại/chuyên gia đọc, không xuất viện.
+
 ## Bài liên quan chéo
 - [456 – Bệnh võng mạc trẻ sinh non (ROP): zone–stage–plus & AP-ROP](../456-benh-vong-mac-tre-sinh-non/lesson.md)
 - [457 – Bệnh "giả ROP" ở trẻ đủ tháng (FEVR, Norrie, IP, Coats)](../457-benh-gia-rop-tre-du-thang/lesson.md)
