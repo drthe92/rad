@@ -36575,7 +36575,32 @@
    "sha256": "bad574e6cd474d5e3ba476820f1d2f4134cc0333f4ecfcd7c806484bdb1d61ff",
    "size": 127549,
    "etag": "89a23160df62266672be502ccdd8afff"
+  },
+  "3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/images/3452_Eales-tan-mach-truoc-vong-mac_ERN-OCT_PMC9076790-F2.jpg": {
+   "sha256": "86951c0ca0a75a7b0b89f630a2ced4a720a397e6a7b3e3861a1921cae1418b78",
+   "size": 113480,
+   "etag": "f5374c4db106a57b71d83bf2fb620331"
+  },
+  "3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/images/3452_Eales-OCT-phu-hoang-diem_OCT_PMC8728940-F8.jpg": {
+   "sha256": "40e06423f2a251ee9dbcec5cff250bbaec42a31de1b167e0b2553191075bafef",
+   "size": 683780,
+   "etag": "7e821c81be82375bc1f996a9d96aa962"
+  },
+  "3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/images/3452_Eales-ngoai-vi-rong_FA-Fundus_PMC8728940-F4.jpg": {
+   "sha256": "d5e249fbc3ba5ea6ac941da740b5f978c924fe490c248f478dfeff64ddab607b",
+   "size": 674384,
+   "etag": "692af2720d318877ce140f96e2781276"
+  },
+  "3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/images/3452_Eales-ngoai-vi-rong_FA_PMC8728940-F3.jpg": {
+   "sha256": "ce94f68efef03d45f8ee1f9b93dd4a8684b6227b02e9b752f7b95d9dd482966d",
+   "size": 1227399,
+   "etag": "16223e5a7ffeed9cc25b2cc308153bfe"
+  },
+  "3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/images/3452_Eales-bao-giac-mac_Fundus_PMC8728940-F2.jpg": {
+   "sha256": "6f08ca046af71f526bbe656f9e8d465de3e18c529fac97ad6704e7328d6bf24f",
+   "size": 1548705,
+   "etag": "f2f041f192da92e67426750aa1c5ab0b"
   }
  },
- "generated_at": "2026-12-08T15:33:38Z"
+ "generated_at": "2026-12-08T17:26:41Z"
 }

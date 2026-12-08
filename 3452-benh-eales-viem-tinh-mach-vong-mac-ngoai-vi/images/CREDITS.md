@@ -1,0 +1,11 @@
+# Ảnh — 3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi
+
+| File | Nguồn | Giấy phép (license) | Link gốc |
+|---|---|---|---|
+| `3452_Eales-bao-giac-mac_Fundus_PMC8728940-F2.jpg` | Murillo López S, Medina Medina S, Murillo López F — *Eales' disease: epidemiology, diagnostic and therapeutic concepts*, Int J Retina Vitreous 2022;8:3, Fig. 2 — bốn ô (A–D) bao mạch tĩnh mạch ở các mức nhẹ → nặng | CC BY 4.0 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8728940/ |
+| `3452_Eales-ngoai-vi-rong_FA_PMC8728940-F3.jpg` | Murillo López S, Medina Medina S, Murillo López F — Int J Retina Vitreous 2022;8:3, Fig. 3 — (A) blocked fluorescence do xuất huyết dịch kính mắt phải; (B) FA ngoại vi: shunt động–tĩnh mạch (mũi tên đỏ), rò/tân mạch ngoại vi (đầu mũi tên vàng), vùng giảm huỳnh quang do thiếu máu (đầu mũi tên đỏ) | CC BY 4.0 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8728940/ |
+| `3452_Eales-ngoai-vi-rong_FA-Fundus_PMC8728940-F4.jpg` | Murillo López S, Medina Medina S, Murillo López F — Int J Retina Vitreous 2022;8:3, Fig. 4 — (A) ảnh màu góc rộng: bao mạch ngoại vi, xuất huyết, vùng mũi giảm tưới máu; (B) FA góc rộng cùng mắt: vùng không tưới máu mũi ngoại vi, mạch ngoằn ngoèo và bao mạch | CC BY 4.0 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8728940/ |
+| `3452_Eales-OCT-phu-hoang-diem_OCT_PMC8728940-F8.jpg` | Murillo López S, Medina Medina S, Murillo López F — Int J Retina Vitreous 2022;8:3, Fig. 8 — OCT hoàng điểm bệnh nhân 15 tuổi: (trái) phù dạng nang lúc đầu; (phải) sau corticoid quanh nhãn cầu | CC BY 4.0 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8728940/ |
+| `3452_Eales-tan-mach-truoc-vong-mac_ERN-OCT_PMC9076790-F2.jpg` | Alyousif NA, Alsalamah AK, Nowilaty SR, Al-Dhibi HA — *Optical coherence tomography angiography features of macular epiretinal neovascularization in Eales' disease: a case report*, J Ophthalmic Inflamm Infect 2022;12:16, Fig. 2 — (A) ảnh màu: chùm mạch nhỏ ở hoàng điểm (ERN); (B–D) OCT: tổn thương tăng phản xạ xuyên qua ILM nhô vào dịch kính | CC BY 4.0 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9076790/ |
+
+Quy tắc: chỉ tải khi giấy phép cho phép. Tất cả ảnh là **CC BY 4.0** — dùng **nguyên bản**, ghi nguồn đầy đủ, **không crop, không ghép, không kéo giãn**. Giấy phép từng bài đã đối chiếu thẻ `<license>` trong XML của PMC; tên tác giả đối chiếu `authorString` của PubMed/Europe PMC ngày 2026-12-08.
