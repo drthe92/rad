@@ -36650,7 +36650,22 @@
    "sha256": "fe8a5a8dadeebe4b678c702c05f78142acef6aa26c9b8f049b24f6ebc5ae8f08",
    "size": 868144,
    "etag": "6fd8cb5c7158986d804e778ae711d6f2"
+  },
+  "3405-vien-sac-to-vong-mac-va-loan-duong-que-non/images/3405_vien-sac-to-vong-mac_FAF-3mau_PMC12939175-F1-CCBY.jpg": {
+   "sha256": "c64547b6006f37491f7097a4b9f7dc25dffef491f85193af4abe9112de8638fb",
+   "size": 50900,
+   "etag": "de184bf7fbf64b04001903ecac779da3"
+  },
+  "3405-vien-sac-to-vong-mac-va-loan-duong-que-non/images/3405_vien-sac-to-vong-mac_FAF-tien-trien_PMC13108181-F1-CCBY.jpg": {
+   "sha256": "6285443388eb22a0650efa7057ff550d69ebf9fa365104ea48a52f9ed13d9ce4",
+   "size": 90294,
+   "etag": "007cb8221ad8793b8b7a1929733087d5"
+  },
+  "3405-vien-sac-to-vong-mac-va-loan-duong-que-non/images/3405_vien-sac-to-vong-mac_FAF-OCT_PMC13108181-F6-CCBY.jpg": {
+   "sha256": "cb1c766c69fc39492897b15a4a31c820d556913664fd23474396ed87d7728d86",
+   "size": 197148,
+   "etag": "614e75ceed82bc94f3e257c4267d87ba"
   }
  },
- "generated_at": "2026-12-08T21:24:03Z"
+ "generated_at": "2026-12-08T23:32:09Z"
 }
