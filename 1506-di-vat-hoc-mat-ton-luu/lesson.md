@@ -279,6 +279,17 @@ flowchart TD
    - **Hướng nghiên cứu:** phantom đa loại gỗ + đo HU theo thời gian, đối chiếu mô học; kiểm chứng **CT đa năng lượng** và **cửa sổ phổi** trong nghiên cứu lâm sàng.
    - **Nguồn:** DOI 10.1016/j.crad.2025.106859; DOI 10.1080/02713683.2021.1945108.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ổ bất thường trong hốc mắt: (trái) ổ giảm đậm độ hình chữ nhật dọc thành trong; (giữa) nhiều mảnh cản quang mạnh kèm gãy sàn; (phải) vật cản quang cực mạnh có dải sáng–tối dọc trục. Gọi tên vật liệu từng ô và cho biết ô nào tuyệt đối không được chụp MRI khi chưa loại trừ. (Ảnh: `images/composite_vat-lieu-CT.jpg`)
+   - **Đáp án:** Trái = gỗ khô (≈ 0 HU, dễ bị đọc thành khí); giữa = thủy tinh (+300…+600 HU, nhiều mảnh, không giả ảnh); phải = kim loại (> 1.000 HU + giả ảnh dải). Kim loại là nhóm chống chỉ định MRI vì từ trường có thể kéo lệch vật, gây mù hoặc xuất huyết.
+2. **[Hình ảnh]** CT hai lần đều ghi "khí và phù mô mềm", nhưng bệnh nhân có cành tre đập vào mắt; ngày sau thêm RAPD và nhãn áp 42 mmHg. Ổ bất thường nằm khoang nào, hình dạng gì, và thao tác đọc nào giúp nhận ra? (Ảnh: `images/1506_di-vat-hoc-mat_CT-4panel_PMC10902474.jpg`)
+   - **Đáp án:** Ổ giảm đậm độ hình chữ nhật, bờ phẳng, nằm dọc thành trong hốc mắt phải (ngoài nón) — hình dạng "vật thể", khác bóng khí tròn đồng nhất. Phải đọc lại trên cửa sổ phổi (W 1.500 / L −600) + MPR và đo HU mới thấy cấu trúc bên trong của miếng tre; đây là ca near miss điển hình của dị vật gỗ.
+3. **[Cơ chế]** Vì sao cùng một miếng gỗ có thể "âm tính" (bị đọc là khí) lúc cấp nhưng lại thành "bóng tăng đậm độ giả u" sau nhiều tháng?
+   - **Đáp án:** Gỗ khô có tỷ trọng < 1 g/cm³ nên ≈ 0 HU hoặc âm (giai đoạn cấp trung bình −252,77 HU), trùng đậm độ khí/mỡ. Gỗ hút dịch và gây viêm xơ quanh làm đậm độ tăng dần (ngày 15 cao hơn cơ 97,28 HU; mạn 79,08–212,95 HU) kèm viền mô hạt ngấm thuốc. Vì vậy thời điểm chụp là một biến số chẩn đoán, không chỉ vật liệu.
+4. **[Thực hành]** Vết thương mi nhỏ, CT ≤ 1 mm âm tính, nhưng cơ chế là cành cây và đau tăng sau 1 tuần. Làm gì tiếp và khi nào mổ?
+   - **Đáp án:** CT âm không loại trừ (chỉ thấy 42–72% dị vật gỗ; tới 42% dị vật không kim loại bị bỏ sót ở lần đọc đầu) → đọc lại cửa sổ phổi/MPR, siêu âm nông, MRI sau khi loại trừ kim loại, hoặc chụp lại sau 1–2 tuần. Dị vật hữu cơ luôn phải lấy; mổ trong 3–12 giờ nếu có tổn thương nội sọ/mạch hoặc chèn ép thị thần kinh, còn lại sớm trong 24–48 giờ.
+
 ## Bài liên quan chéo
 - [449 – Chấn thương mắt & dị vật nội nhãn: BETT, 5 dấu CT, chống chỉ định MRI](../449-chan-thuong-mat-dich-vat/lesson.md)
 - [1501 – Chấn thương thị thần kinh: CT ≤ 1 mm + MPR, MRI STIR/DWI](../1501-chan-thuong-thi-than-kinh-ton/lesson.md)

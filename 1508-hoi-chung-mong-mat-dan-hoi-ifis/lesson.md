@@ -247,6 +247,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ đa trung tâm, **tiền cứu**, kết hợp **PL ratio + DMR/SMR + tiền sử thuốc**, báo cáo **AUROC, độ hiệu chuẩn** và **quyết định lâm sàng** (dùng ring hay không).
    - **Nguồn:** PMC6317099 (2018); PMC11451146 (2024); PMC7039091 (2020).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT đo hai vùng mống mắt: nhóm dùng α1-antagonist có DMR **354,6 ± 83,7 µm** so với **446,9 ± 92,6 µm** ở chứng, còn SMR **473,2 vs 460,5 µm** (p = 0,53). Kết quả này nói gì về cơ chế IFIS, và vì sao nó bác bỏ ý "mống mắt teo đều"? (Ảnh: `images/1508_DMR-SMR-AS-OCT_Anh-mau_PMC11451146-Fig2.jpg`)
+   - **Đáp án:** Chỉ vùng cơ giãn (DMR) mỏng có ý nghĩa, còn vùng cơ thắt (SMR) không khác → teo **chọn lọc cơ giãn đồng tử**, đúng với cơ chế chẹn α1A. Nếu teo đều thì cả DMR và SMR đều giảm; đây là bằng chứng hình ảnh trực tiếp cho "mất trương lực cơ giãn", không phải "mống mắt yếu chung".
+2. **[Hình ảnh]** Forest plot cho thấy RR IFIS chung của tamsulosin là **13,85**, cao nhất nhóm; nhưng với thể **nặng**, alfuzosin **30,90** và terazosin **42,77**. Vì sao không được kết luận "alfuzosin an toàn hơn"? (Ảnh: `images/1508_forest-RR-alpha1_Do-thi_PMC9468244-Fig3.jpg`)
+   - **Đáp án:** Thứ hạng "an toàn" chỉ đúng cho IFIS chung; ở thể nặng số ca ít nên khoảng tin cậy rất rộng (alfuzosin 2,66–359,44; terazosin 4,19–436,58) và điểm ước lượng lại cao hơn tamsulosin. Kết luận thực hành: không thuốc nào "không gây IFIS", chỉ khác xác suất.
+3. **[Cơ chế]** Vì sao đồng tử co **dần** trong phaco ở mắt IFIS, và vì sao giảm áp lực tưới lại là biện pháp cơ học thật sự?
+   - **Đáp án:** Dòng tưới hút giải phóng prostaglandin tại chỗ làm cơ thắt co thêm, đồng thời áp lực đẩy mống mắt về vết mổ; mống mắt mất trương lực cơ giãn thì vòng cung bị sụp (buckle) chứ không giữ được. Mô hình phần tử hữu hạn: áp lực tới hạn gây vênh **23,86 mmHg** (floppy, giãn 7 mm) so với **28,00 mmHg** (bình thường), thấp hơn dải làm việc 20–30 mmHg — nên hạ áp lực tưới xuống dưới ngưỡng vênh là can thiệp vật lý, không phải mẹo.
+4. **[Thực hành]** Bệnh nhân đã ngừng tamsulosin 6 tháng, đồng tử giãn 7,2 mm, PL ratio 61%, không có vảy và không phacodonesis. Kế hoạch mổ và điều cần nói với bệnh nhân?
+   - **Đáp án:** Vẫn phải chuẩn bị phác đồ IFIS: atropine 1% nhỏ 40 và 20 phút trước mổ ± phenylephrine nội nhãn, OVD đặc, sẵn ring/móc, flow–vacuum thấp, ghi "IFIS risk" và báo gây mê. Đồng tử giãn tốt và PL ratio trên ngưỡng **không loại trừ** IFIS (đã có ca IFIS nặng sau ngừng tamsulosin 2 năm) — không hứa "ngừng thuốc là an toàn", và không tự ngừng thuốc vì có thể gây bí tiểu.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

@@ -258,6 +258,17 @@ flowchart TD
 
 > 2–3 mục; mỗi mục bắt buộc có **Nguồn** (PMCID/DOI). Không đặt ngân sách thời gian cứng; không bịa tranh cãi.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đèn khe sau giãn: vảy trắng như cám ở bờ đồng tử và rải trên bao trước, đồng tử giãn kém, bao mờ dày. Nêu chẩn đoán, ba phân biệt hàng đầu và vì sao không phải IFIS. (Ảnh: `images/1512_PEX-bong-vay-bao-truoc_Slit-lamp_PMC13429168-Fig1.jpg`)
+   - **Đáp án:** PEX (pseudoexfoliation) — vật liệu fibrillar lắng trên bao trước/mống mắt, hai bên không đối xứng. Ba phân biệt: IFIS (bờ đồng tử tròn đều, không vảy, không phacodonesis), dính sau (bờ méo, có dải dính), xơ cơ thắt do tuổi/đái tháo đường (giãn kém đối xứng, không vảy). PEX tổn thương **bao và dây chằng**, không phải mất trương lực cơ giãn như IFIS.
+2. **[Hình ảnh]** Forest plot RR sau hiệu chỉnh: dùng **CTR 38,8**, mở đồng tử 9,1, đứt dây chằng 6,7, PCR 2,3, rơi nhân 2,5, chuyển ECCE 2,6, nhưng **tổn thương mống mắt chỉ 0,9**. Bộ số này nói gì về nơi PEX làm mắt yếu? (Ảnh: `images/1512_RR-bien-chung_Do-thi_PMC12935656-Fig2.jpg`)
+   - **Đáp án:** PEX làm tăng mạnh nhu cầu can thiệp và biến chứng **bao/dây chằng** (CTR, đứt zonule, PCR, rơi nhân, chuyển ECCE) nhưng **không** làm mống mắt dễ rách (RR 0,9). Đây là RR sau hiệu chỉnh, không phải tỉ lệ tuyệt đối; các loạt nhỏ không thấy khác biệt không được đọc là "PEX an toàn".
+3. **[Cơ chế]** Vì sao dây chằng Zinn ở mắt PEX vẫn tiếp tục yếu **sau** khi đã mổ xong, và điều đó biểu hiện thế nào?
+   - **Đáp án:** Vật liệu fibrillar lắng trực tiếp lên zonule và biểu mô không sắc tố thể mi làm sợi dày, cứng, giòn; sau mổ bao trước xơ hóa co lại tạo lực hướng tâm lên các sợi còn lại, và phản ứng xơ hóa bao ở PEX mạnh hơn. Kết quả là **trật IOL trong bao muộn**: tần suất 0,5–3%, trung bình 6–12 năm sau mổ, PEX là yếu tố nền hay gặp nhất (66,7% một loạt trật muộn).
+4. **[Thực hành]** Mắt PEX, đồng tử giãn 5,5 mm, có phacodonesis. Lập kế hoạch dụng cụ, và có nên hứa "đặt CTR là an toàn"?
+   - **Đáp án:** Móc/Malyugin để mở đồng tử, OVD đặc, CCC 5,0–5,5 mm, hydrodissection chậm, flow–vacuum thấp, chia nhân tại trung tâm, **CTR** khi có rung/đứt (CTS/Cionni nếu > 3–6 giờ), chuẩn bị dịch kính–võng mạc. Không được hứa: CTR không sút chỉ **không ngăn** biến chứng bao/IOL (p = 0,64), trật IOL vẫn tăng **RR 7,3** dù dùng CTR nhiều gấp 38,8 lần, và phức hợp bao–CTR–IOL có thể trật ra trước gây glôcôm góc đóng.
+
 ## Bài liên quan chéo
 
 - [1508 – Hội chứng mống mắt đàn hồi (IFIS) khi phaco](../1508-hoi-chung-mong-mat-dan-hoi-ifis/lesson.md)

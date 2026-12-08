@@ -293,6 +293,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy** của OCTA so với FA ở mắt chưa triệu chứng, kèm phân tích chi phí–hiệu quả.
    - **Nguồn:** PMC9026537 (2022); PMC10976272 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một tổn thương nhìn bằng ảnh màu, FAF và FA: dải **giảm huỳnh quang** trên FAF nhưng **tăng huỳnh quang** đúng vị trí trên FA, kèm một vùng rò dạng lưới thì muộn. Giải thích hai chiều tín hiệu ngược nhau và cho biết vùng rò là gì. (Ảnh: `images/composite_pxe-faf-fa.jpg`)
+   - **Đáp án:** FAF lấy tín hiệu từ lipofuscin trong RPE; dọc dải RPE đã mất nên **giảm** huỳnh quang. FA tăng sớm vì **window defect** (thấy hắc mạch qua chỗ thiếu RPE) và nhuộm muộn ở bờ xơ/vôi; vùng rò dạng lưới thì muộn là **CNV type 2** mọc qua chỗ Bruch đứt.
+2. **[Hình ảnh]** Cùng một mắt: dải hiện rõ trên multicolor và hồng ngoại, mờ dần trên green reflectance, gần như mất trên blue; lát OCT cắt ngang dải cho thấy mất liên tục phức hợp RPE–Bruch. Vì sao dải "biến mất" trên blue, và mất liên tục đó nghĩa là gì? (Ảnh: `images/1509_angioid_Multicolor-IR-OCT_PMC11834907.jpg`)
+   - **Đáp án:** NIR/multicolor phản ánh hắc mạc và sắc tố tốt hơn ánh sáng xanh, nên dải (khe Bruch + sắc tố bờ) và peau d'orange nổi rõ; blue bị tán xạ/che bởi sắc tố nền nên dải mờ. Mất liên tục RPE–Bruch trên OCT là **chỗ đứt thật của màng đã vôi hóa**, không phải mạch máu.
+3. **[Cơ chế]** Vì sao CNV trong angioid streaks gần như luôn là **type 2** (trên RPE), trong khi AMD điển hình là **type 1** (dưới RPE)?
+   - **Đáp án:** Ở AMD, Bruch dày lên và có drusen nên mạch mới còn bị "che" dưới RPE = type 1. Ở angioid streaks, Bruch đã vôi hóa và **đứt thật**, hàng rào mất; mạch hắc mạc mọc xuyên qua chỗ đứt vào khoảng dưới võng mạc, nằm **trên** RPE = type 2. Vì vậy OCT thấy khối tăng phản xạ **trên dải RPE** với dải RPE vẫn liên tục bên dưới.
+4. **[Thực hành]** Nam 48 tuổi, thị lực tốt, đáy mắt hai bên có dải tỏa tia từ đĩa, chưa có triệu chứng. Cần hỏi/khám gì, theo dõi ra sao, và cạm bẫy nào khi dùng ICG?
+   - **Đáp án:** Khám da (cổ, nách, khoeo — sẩn vàng "da gà vặt lông"), mạch ngoại vi, hỏi chảy máu tiêu hóa/tiền sử gia đình; xét nghiệm Hb điện di, ALP + canxi/phosphate, creatinin, và ABCC6 nếu nghi PXE (hơn 50% ca có bệnh hệ thống). Theo dõi 3–6 tháng/lần trong 2 năm đầu rồi 6–12 tháng/lần suốt đời + Amsler hằng ngày, vì CNV gặp 42–86% và có thể tái hoạt hóa nhiều năm sau. Cạm bẫy: tới **20%** dải không hiện trên ICG-A nên **ICG không dùng để loại trừ** angioid streaks.
+
 ## Bài liên quan chéo
 
 - [1505 – Rách hắc mạc do chấn thương](../1505-rach-hac-mac-chan-thuong/lesson.md): **một bên, hình cung đồng tâm đĩa thị**, có chấn thương — đối cực của angioid streaks trong cùng gamut "dải quanh đĩa".

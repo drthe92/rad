@@ -220,6 +220,17 @@ flowchart TD
    - **Hướng nghiên cứu:** Khuyến cáo đồng thuận (Delphi) + đoàn hệ so **băng ép vs không** về tỷ lệ lan vào hốc mắt.
    - **Nguồn:** PMC10266201 (2023); PMC8558023 (2021); PMC12719712 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Một bệnh nhân trẻ, hai lát CT coronal cách nhau vài ngày: **A** chỉ có búi máu dưới gale + phù quanh hốc mắt, **B** thêm máu tụ dưới màng xương trần hốc mắt và lồi mắt. Vì sao CT sớm âm tính mà bệnh vẫn nặng lên, và khối ở B nằm ở đâu? (Ảnh: `images/1514_mau-tu-duoi-gale_CT_PMC12454389.jpg`)
+   - **Đáp án:** Máu từ khoang dưới gale còn **chảy tiếp** nhiều ngày, bóc **arcus marginalis** rồi luồn dưới màng xương lên trần hốc mắt; CT sớm chỉ thấy búi máu ngoài hốc mắt nên **không loại trừ**. Khối ở B là **máu tụ dưới màng xương trần hốc mắt** (hình thấu kính, áp trần), đẩy nhãn cầu xuống–ra.
+2. **[Hình ảnh]** CT sagittal/coronal cho khối hình thấu kính áp trần hốc mắt trên–trong, không ngấm thuốc; dựng hình 3D cho thấy **ổ mắt trên bên bệnh rộng hơn** bên lành. Hình dạng khối nói gì về mặt phẳng chứa máu, và dựng hình 3D gợi ý đường lan nào? (Ảnh: `images/1514_mau-tu-duoi-gale_CT_PMC8558023.jpg`)
+   - **Đáp án:** Hình thấu kính + không ngấm thuốc = máu nằm **giữa xương và màng xương** (dưới màng xương), vì màng xương là mặt phẳng giới hạn và khối không có mạch nuôi. Ổ mắt trên rộng hơn gợi ý máu đi theo **thần kinh trên ổ mắt** qua ổ mắt (3,8–3,9 mm, lớn hơn lỗ 2,3 mm) từ khoang dưới gale vào hốc mắt.
+3. **[Cơ chế]** Vì sao máu tụ dưới gale gây lồi mắt **hai bên** và xuất hiện **muộn** 4–7 ngày?
+   - **Đáp án:** Khoang dưới gale là lớp mô lỏng, galea chỉ bám ở cơ trán–cơ chẩm và cân thái dương nên máu lan khắp vòm sọ, **vượt đường giữa và đường khớp** — một búi máu có thể chạm cả hai hốc mắt. Vì máu còn chảy tiếp vào khoang có độ giãn thấp, áp lực leo thang theo ngày (khởi phát trung bình 5,4 ngày, khám sau 15,4 ngày, so với 1,9 và 2,3 ngày ở nhóm không có máu tụ ngoài hốc mắt).
+4. **[Thực hành]** Trẻ chấn thương đầu nhẹ, búi máu dưới gale, lồi mắt nhưng không RAPD, không giảm thị lực. Cần xét nghiệm gì, và vì sao chỉ chọc hút búi máu dưới gale là chưa đủ?
+   - **Đáp án:** Làm **CBC + PT/INR + aPTT** (nhóm dưới gale gắn với rối loạn đông máu: 11/126 trẻ; cân nhắc yếu tố VIII/IX/XI/XIII, vWF, điện di Hb), CT ≤ 1 mm để tìm máu tụ dưới màng xương trần hốc mắt. Chỉ xử lý gale thì **17/25 (68%)** phải can thiệp lần hai so với 3/80 ở nhóm không có máu tụ ngoài hốc mắt, vì gale là **nguồn chảy tiếp diễn** — phải xử lý đồng thời cả khoang hốc mắt. Giải ép ngay không chờ CT nếu có RAPD mới, thị lực giảm hoặc nhãn cầu cứng.
+
 ## Bài liên quan chéo
 - [1510 – Hội chứng khoang hốc mắt cấp (OCS): mù sau 90–120 phút, canthotomy, IOP không loại trừ](../1510-hoi-chung-khoang-hoc-mat/lesson.md)
 - [420 – Vỡ sàn hốc mắt: giọt lệ, trapdoor trẻ em](../420-vo-san-hoc-mat/lesson.md)

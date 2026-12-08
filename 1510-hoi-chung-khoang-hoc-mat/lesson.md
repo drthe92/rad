@@ -277,6 +277,17 @@ flowchart TD
    - **Hướng nghiên cứu:** Registry đa trung tâm (kể cả nước có nhiều chấn thương trẻ) ghi **thể tích máu tụ, thị lực, thời gian tới can thiệp**, theo mẫu **STROBE**.
    - **Nguồn:** PMC13511678 (2026); PMC3032247 (2011).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT trục ở bệnh nhân ngã, mù xuất hiện **sau** khi đi chụp: khối tăng đậm độ sau nhãn cầu, củng mạc sau bị kéo thành mỏm nhọn, IOP 50 mmHg so với 12 mmHg bên kia. Khối nằm khoang nào, dấu "mỏm nhọn" tên là gì, và có phải chờ đọc CT rồi mới xử trí? (Ảnh: `images/1510_hoi-chung-khoang-hoc-mat_CT_PMC6075486.jpg`)
+   - **Đáp án:** Máu tụ sau nhãn cầu (đậm độ ~50–90 HU, không ngấm thuốc), đẩy nhãn cầu ra trước; củng mạc sau kéo thành mỏm nhọn là dấu **"guitar pick"** (tenting), kèm chiều dài thần kinh thị tăng. Không chờ CT: đã có lồi mắt + đau + RAPD + nhãn cầu cứng là chẩn đoán lâm sàng, phải canthotomy–cantholysis tại giường trong cửa sổ 60–120 phút.
+2. **[Hình ảnh]** Sau blepharoplasty, bệnh nhân lồi mắt nhưng CT **không có ổ máu tụ** và IOP **không tăng**; vẫn được canthotomy và hồi phục thị lực. Bài học hình ảnh ở đây là gì? (Ảnh: `images/1510_hoi-chung-khoang-hoc-mat_CT-khong-mau_PMC12594235.jpg`)
+   - **Đáp án:** Phù/viêm lan tỏa làm tăng thể tích mô mà **không tạo khối**, nên "CT không có khối" không loại trừ OCS; IOP bình thường cũng không loại trừ. Chẩn đoán dựa vào bộ ba lâm sàng + nhãn cầu cứng, hình ảnh chỉ để tìm nguyên nhân.
+3. **[Cơ chế]** Vì sao nhãn áp (IOP) là dấu hiệu **tồi** để chẩn đoán hội chứng khoang hốc mắt?
+   - **Đáp án:** IOP là áp lực **trong nhãn cầu**, một khoang thứ hai ngăn cách với hốc mắt bằng củng mạc; hốc mắt căng chỉ làm IOP tăng nếu thành củng mạc bị ép đủ để biến dạng. Bằng chứng: **10/24 trẻ** OCS có IOP bình thường, nhóm bệnh lý chỉ trung bình **24 mmHg** (22–70); ngược lại vỡ nhãn cầu cho IOP thấp giả tạo và canthotomy không chữa được.
+4. **[Thực hành]** Đã canthotomy + cantholysis nhưng IOP vẫn cao. Nguyên nhân kỹ thuật hay gặp nhất là gì, và bước tiếp theo?
+   - **Đáp án:** Thường do **không cắt hết nhánh dưới dây chằng mi** — đây là bước hay bị bỏ và là nguyên nhân thất bại; lần canthotomy đầu thất bại **32%** (68% thành công ở bác sĩ cấp cứu, 79,2% ở bác sĩ mắt) và thất bại gắn với thị lực xấu hơn. Kiểm tra lại cantholysis dưới bằng kéo/đầu dò, đo lại IOP; nếu còn căng thì **vertical lid split** hoặc **giải ép xương** (trung vị 8,4 giờ trong loạt 28 ca).
+
 ## Bài liên quan chéo
 - [420 – Vỡ sàn hốc mắt & hội chứng khoang: giọt lệ, trapdoor trẻ em, canthotomy 2 giờ](../420-vo-san-hoc-mat/lesson.md)
 - [1506 – Dị vật hốc mắt tồn lưu: gỗ giả khí, thủy tinh, kim loại — và ca gây OCS](../1506-di-vat-hoc-mat-ton-luu/lesson.md)

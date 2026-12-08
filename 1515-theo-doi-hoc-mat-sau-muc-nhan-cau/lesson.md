@@ -217,6 +217,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu so PET/CT với mô học ở ca MRI không kết luận.
    - **Nguồn:** PMC13131131; PMC12664425.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hốc mắt đã múc nhãn cầu, khối làm bật kính giả: MRI T1 có ổ **tăng tín hiệu**, STIR **giảm mạnh** và không mất tín hiệu khi fat-sat. Tín hiệu này nói gì, và vì sao **không** gọi là "tái phát melanoma"? (Ảnh: `images/1515_theo-doi-hoc-mat_MRI-T1STIR_PMC6808609.jpg`)
+   - **Đáp án:** T1 tăng + T2/STIR giảm mạnh = **melanin**, không phải mỡ (không mất tín hiệu khi fat-sat). Nhưng bệnh nhân được múc mắt **vì đau thần kinh (tiêm cồn)**, không phải vì u, nên không có melanoma nội nhãn để "tái phát" — đây là **melanoma nguyên phát hốc mắt** (< 1% u hốc mắt nguyên phát), chẩn đoán bằng sinh thiết.
+2. **[Hình ảnh]** Sáu tháng sau múc nhãn cầu vì u T4b, đặt độn gốm sinh học: MRI có **vành mô ngoại vi trong độn ngấm thuốc đều** và một vùng **thâm nhiễm lan tỏa + phù cơ trực**. Phần nào là bình thường, phần nào buộc phải lấy mô? (Ảnh: `images/1515_theo-doi-hoc-mat_MRI-T1T2CE_PMC9552018.jpg`)
+   - **Đáp án:** Vành mỏng, đều, ôm sát mặt độn, đồng tín hiệu cơ trên T1 và trung gian trên T2 là **fibrovascular ingrowth bình thường** (mô học xác nhận). Thâm nhiễm **lan tỏa ra mỡ quanh độn + phù cơ** là bất thường, không phân biệt được viêm với tái phát lan tỏa trên hình ảnh (ADC trung tính, không phù rõ) → **sinh thiết**; ca này là viêm do độn, hết sau tháo độn.
+3. **[Cơ chế]** Vì sao tái phát melanoma trong hốc mắt có thể xuất hiện **9, 34, 40–42 năm** sau khi đã múc nhãn cầu, và điều đó thay đổi cách theo dõi thế nào?
+   - **Đáp án:** Múc nhãn cầu không lấy hết các đường thoát của u (ống xuyên củng mạc, vỏ quanh tĩnh mạch xoáy, mỡ sau củng mạc, mô quanh đoạn thần kinh thị), tế bào có thể **nằm im** nhờ giám sát miễn dịch (tumor dormancy) rồi tăng sinh khi mất nhận diện kháng nguyên/suy giảm miễn dịch. Vì **48%** ca bệnh hốc mắt xuất hiện ≥ 36 tháng và **74%** trong số đó > 6 năm, **thời gian không loại trừ** — phải khám hốc mắt lâu dài (6 tháng/lần trong 2–5 năm rồi hằng năm) và giáo dục bệnh nhân về tái phát muộn.
+4. **[Thực hành]** Sáu tháng sau múc nhãn cầu vì u T4b có lan ngoài củng mạc 7 mm, bệnh nhân đau và kính giả lệch; MRI có khối **đẩy độn**, T1 tăng/T2 giảm, ngấm không đều, ADC "trung tính". Bước tiếp theo và vì sao không thể dựa ADC?
+   - **Đáp án:** So với **MRI nền**, mô tả hình thái trước (khối **đẩy độn**, không ôm mặt độn) rồi mới đọc tín hiệu; khối mới + đẩy độn + T1↑/T2↓ + ngấm không đều đủ để **sinh thiết/FNA có kiểm soát** và staging gan/PET-CT nếu dương. ADC không quyết định: melanoma hắc mạc 1,16 ± 0,26 × 10⁻³ mm²/s, lymphoma 0,6–0,8, viêm 1,0–1,3 — ba dải **chồng nhau**, và ca viêm độn có ADC trung tính vẫn không loại trừ được u. Lưu ý nguy cơ tái phát tăng từ ~3% lên **18%** khi có ESE lúc mổ.
+
 ## Bài liên quan chéo
 - [448 – U hắc mạc: melanoma vs névus vs di căn — gamut + MRI + điều trị theo kích thước](../448-u-hac-mac/lesson.md)
 - [1511 – Lan ngoài củng mạc của melanoma hắc mạc: 5 mm chia đôi tiên lượng](../1511-lan-ngoai-cung-mac-melanoma-hac-mac/lesson.md)

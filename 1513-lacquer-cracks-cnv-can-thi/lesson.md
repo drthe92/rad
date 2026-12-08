@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu chụp OCTA **6–12 tháng** ở mắt có vết nứt, so sánh với FA khi có triệu chứng.
    - **Nguồn:** PMC3551908 (2013); PMC13675170 (2026); PMC10848438 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba mắt cận thị nặng, ICGA + OCT: hàng trên không có dải tối, hắc mạc dày nhất; hàng giữa dải tối ngắn phân nhánh; hàng dưới nhiều dải tối tỏa như sao, hắc mạc mỏng nhất. Xếp thứ tự mức độ và giải thích vì sao hắc mạc mỏng đi cùng vết nứt. (Ảnh: `images/1513_vet-nut-hac-mac_ICGA-OCT_PMC3551908-Fig1.jpg`)
+   - **Đáp án:** Trên = không vết nứt, giữa = dạng đường, dưới = dạng sao (nặng nhất về cấu trúc: hắc mạc 39,34 µm so với 57,41 µm ở dạng đường). Vết nứt là đứt thật phức hợp Bruch–RPE–choriocapillaris do nhãn cầu giãn dài, nên mất mao mạch tại chỗ và hắc mạc hậu cực mỏng (47,01 vs 105,88 µm); ngưỡng MCT ≤ 52,28 µm có AUC 0,926.
+2. **[Hình ảnh]** OCT có khối tăng phản xạ hình vòm **trên dải RPE** kèm ít dịch và SHRE; FA có tăng huỳnh quang sớm dạng lưới + rỉ thì muộn. Chẩn đoán, type CNV, và sau tiêm dấu hiệu nào có thể còn dù bệnh đã kiểm soát? (Ảnh: `images/1513_CNV-can-thi-type2_OCT-FA_PMC12637130-Fig3.jpg`)
+   - **Đáp án:** CNV cận thị **type 2** (mạch đi qua lỗ Bruch/RPE vào khoảng dưới võng mạc), chiếm 80,7%; FA classic 96%. Sau tiêm, dịch mất và khối xẹp nhưng **SHRE** có thể còn mờ bờ và tan dần ở 69,3% — SHRE là dịch tiết, không phải mô mạch, nên chỉ gọi còn hoạt động khi FA/OCTA có rỉ/mạng, không dựa OCT đơn thuần.
+3. **[Cơ chế]** Vì sao CNV cận thị lại chủ yếu là **type 2** (80,7%) trong khi CNV của AMD điển hình là **type 1**; hậu quả là gì khi đọc OCT?
+   - **Đáp án:** Bruch ở mắt cận thị nặng cực mỏng, không drusen và đã có lỗ rách, nên mạch mới đi qua lỗ vào khoảng dưới võng mạc nằm **trên** RPE = type 2; ở AMD Bruch dày + drusen còn che được mạch nên type 1. Hậu quả: nếu chỉ tìm "khối vòm trên RPE" sẽ bỏ sót 19,3% type 1 nằm **dưới RPE** (thể này có dịch trong võng mạc nhiều hơn, 72,7% vs 39,9%), dù cả hai thể đáp ứng anti-VEGF như nhau (+2,2 dòng).
+4. **[Thực hành]** Nam 42 tuổi, cận −12,50 D, trục 30,45 mm, nhìn mờ 1 tuần, OCT/FA xác nhận CNV hoạt động. Chọn phác đồ, con số theo dõi, và cạm bẫy thực hành hay gặp?
+   - **Đáp án:** Anti-VEGF **1 mũi nạp + PRN** (1+PRN dùng 1,8 mũi/12 tháng so với 3,2 mũi của 3+PRN mà thị lực không khác); theo dõi 4 tuần, tái phát 39,8% trong năm đầu, trung bình 2,42 mũi/năm. Cạm bẫy là điều trị thiếu: đoàn hệ 24 tháng không cải thiện thị lực dù tiêm 8,78 mũi năm đầu rồi tụt còn 3,45 mũi năm hai; đồng thời nhớ giá dài hạn — teo hoàng điểm 24,5% ở 3 năm và 37,3% ở 5 năm, nên tiêm đủ để kiểm soát hoạt tính chứ không tiêm "cho dày".
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1509 – Angioid streaks & CNV](../1509-angioid-streaks-pxe/lesson.md) (dải tỏa từ đĩa, hai bên)

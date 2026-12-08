@@ -210,6 +210,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry tiến cứu dài hạn, đối chiếu với múc nhãn cầu; nghiên cứu sinh học về đường xuyên củng mạc.
    - **Nguồn:** PMC10646849; PMC7151516.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một ca: B-scan gain 90 dB có hình nấm nhưng không thấy mô ngoài củng mạc; MRI T1 sau tiêm có vệt ngấm sát củng mạc sau; tiêu bản H&E cho củng mạc **nguyên vẹn**. Kết luận đúng là gì, và vì sao không được đổi giai đoạn? (Ảnh: `images/composite_lan-ngoai-cung-mac_gia-duong-tinh.jpg`)
+   - **Đáp án:** Đây là **giả dương của lan ngoài củng mạc**: vệt ngấm thuốc sát củng mạc có thể do viêm không đặc hiệu, mạch nuôi (feeder) hoặc giả ảnh chuyển động; mô bệnh xác nhận không có ESE. Chỉ một vệt ngấm thuốc **không đủ** để nâng lên T4 — phải có mô **cùng tín hiệu mọi chuỗi** và **liên tục qua chỗ khuyết củng mạc**, đo được bằng mm.
+2. **[Hình ảnh]** MRI T1, T1 fat-sat sau tiêm và T2 của u hắc mạc nhỏ: mũi tên trắng = u trong mắt, mũi tên đỏ = mô trong mỡ hốc mắt sau, mũi tên vàng = củng mạc bình thường giữa hai phần. Ba dấu hiệu này nói gì, và ngưỡng nào đổi giai đoạn? (Ảnh: `images/1511_lan-ngoai-cung-mac_MRI-Path_PMC8724164.jpg`)
+   - **Đáp án:** Mô ngoài củng mạc có **tín hiệu giống hệt** u trong trên **cả T1, T1 fat-sat sau tiêm và T2**, và củng mạc còn bình thường giữa hai phần chứng tỏ u đi qua **ống xuyên củng mạc** chứ không phá hủy toàn bộ củng mạc. Đo **đường kính lớn nhất của phần ngoài**: ≤ 5 mm = **T4a**, > 5 mm = **T4b**; ngưỡng 5 mm cũng là mốc chỉ định xạ hốc mắt bổ trợ.
+3. **[Cơ chế]** Vì sao siêu âm phát hiện lan ngoài củng mạc tới **100% (10/10)** trong khi MRI chỉ **29%** và CT **0%**; và vì sao một u nội nhãn rất nhỏ vẫn có thể có khối lớn sau củng mạc?
+   - **Đáp án:** Củng mạc là mặt phân cách trở kháng âm rất cao nên dội mạnh; khi tăng gain và đặt đầu dò vuông góc, mô u ngoài củng mạc cùng kiểu hồi âm với khối trong sẽ hiện ra, trong khi MRI bị hạn chế bởi độ phân giải/trường nhìn và CT có độ tương phản mô mềm kém. U nhỏ vẫn có ESE lớn vì tế bào đi theo **ống xuyên củng mạc có sẵn** (tĩnh mạch xoáy, mạch thể mi, ống củng mạc–thần kinh thị) rồi tích lũy thành khối sau củng mạc — ca 8 × 6 mm, dày 2,1 mm vẫn có ESE lớn.
+4. **[Thực hành]** Melanoma hắc mạc có lan ngoài củng mạc **4 mm**, đã múc nhãn cầu lấy trọn. Có chỉ định xạ hốc mắt bổ trợ không, dựa trên số liệu nào?
+   - **Đáp án:** ESMO 2026 chỉ khuyến cáo xạ hốc mắt bổ trợ khi lan **> 5 mm** hoặc nghi bệnh hốc mắt đại thể (mức II, B); lan ≤ 5 mm đã lấy trọn thì **theo dõi**. Đoàn hệ 43 ca ESE dùng 50–60 Gy không cải thiện sống còn, không ca nào tái phát hốc mắt ở cả hai nhóm, nhưng **61,5%** có tác dụng phụ xạ — nên chỉ định phải chọn lọc.
+
 ## Bài liên quan chéo
 - [448 – U hắc mạc: melanoma vs névus vs di căn — gamut + MRI + điều trị theo kích thước](../448-u-hac-mac/lesson.md)
 - [1486 – Khối hắc mạc trên siêu âm: hồi âm thấp = melanoma, hồi âm cao = hemangioma, MOLES](../1486-khoi-hac-mac-sieu-am/lesson.md)

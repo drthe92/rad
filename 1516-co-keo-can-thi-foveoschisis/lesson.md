@@ -210,6 +210,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT so FSIP với bóc toàn bộ, phân tầng theo VMT/O-LMH.
    - **Nguồn:** PMC10913604 (2024); PMC9017033 (2022).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sáu mức A–F của cùng một bệnh trên OCT: A khoang giảm phản xạ trong võng mạc có cột chạy dọc; B khoang dưới võng mạc ngoài trên nền A; D mất liên tục một phần đáy còn mô; E mất liên tục toàn bộ tới RPE; F thêm dịch lan ra ngoài hoàng điểm. Gọi tên A, B, E, F và cho biết mức nào là chỉ định mổ. (Ảnh: `images/1516_co-keo-can-thi_OCT_PMC7646438-Fig1.jpg`)
+   - **Đáp án:** A = tách lớp (foveoschisis) với cột Müller; B = bong hoàng điểm trên nền tách lớp; E = lỗ hoàng điểm toàn bộ (FTMH); F = bong võng mạc có lỗ hoàng điểm (MHRD). Chỉ định mổ khi có **bong hoàng điểm, lỗ toàn bộ, MHRD**, hoặc tách lớp tiến triển kèm giảm thị lực/EZ tổn thương; S0–S2 thị lực tốt thì theo dõi.
+2. **[Hình ảnh]** Ba mắt có bong hoàng điểm được theo dõi dọc; lần chụp sau xuất hiện lỗ hoàng điểm toàn bộ (mũi tên đỏ) ở cả ba, sau **23 ngày** ở bệnh nhân 1 và **3 tháng** ở hai người còn lại. Vì sao đây là "cấp cứu bán phần" chứ không phải hẹn 1 năm? (Ảnh: `images/1516_bong-hoang-diem_OCT_PMC8777019-Fig3.jpg`)
+   - **Đáp án:** Bong hoàng điểm trong MTM tiến triển tới **41,67%** và có thể chuyển thành lỗ hoàng điểm toàn bộ chỉ trong **23 ngày – 3 tháng**. Vì vậy bong hoàng điểm là chỉ định mổ và khoảng theo dõi phải **1–3 tháng**, không phải 6–12 tháng.
+3. **[Cơ chế]** Vì sao co kéo trên mắt cận thị nặng tạo ra **vách/cột** trong khoang dịch thay vì một khoang dịch trơn, và vì sao bong hoàng điểm nặng hơn tách lớp?
+   - **Đáp án:** Võng mạc là lưới tế bào Müller chạy xuyên từ ILM tới màng giới hạn ngoài; khi bị kéo, lớp lỏng nhất (OPL/INL) tách thành khoang dịch còn các cột Müller giãn dài đóng vai trò **vách ngăn** — vì thế OCT thấy khoang giảm phản xạ + cột tăng phản xạ, không phải dịch trơn dưới võng mạc. Khi dịch lọt **dưới** lớp quang thụ (bong hoàng điểm), khoảng khuếch tán từ hắc mạch tăng vọt, EZ dễ mất liên tục và tế bào quang thụ chết dần — EZ mất là yếu tố tiên lượng xấu nhất (p = 0,0130).
+4. **[Thực hành]** Mắt cận thị nặng, tách lớp hoàng điểm S2–S3, thị lực còn 20/32, chưa bong hoàng điểm. Theo dõi hay mổ, và nếu mổ thì chọn cách nào?
+   - **Đáp án:** S2 thị lực tốt, không bong hoàng điểm thì **theo dõi** là hợp lý (4,17% tự khỏi khi ILM/ERM rách hoặc PVD hoàn toàn, tiến triển chậm); S3 không mặc định phải mổ, nhưng phải theo dõi sát và mổ khi **bong hoàng điểm, lỗ toàn bộ, MHRD hoặc tách lớp tiến triển kèm giảm thị lực/EZ tổn thương** — tức quyết định dựa trên tiến triển và EZ, không chỉ mức S. Nếu mổ: tách lớp do lực **tiếp tuyến** → PPV + bóc ILM, ưu tiên **chừa hoàng điểm (FSIP)** vì lỗ sau mổ 4,25% so với 8,6% và thị lực tốt hơn (SMD −0,47); nếu staphyloma lồi rõ/trục dài và bong hoàng điểm → **đai hoàng điểm** tác động lực vuông góc, tránh dầu silicon vì dễ gây glôcôm thứ phát. Cảnh báo trước nguy cơ lỗ thứ phát 13,1% (nhất là khi có VMT hoặc lỗ bán phần ngoài).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1513 – Vết nứt hắc mạc & CNV cận thị](../1513-lacquer-cracks-cnv-can-thi/lesson.md) (mặt sinh mạch của cùng mắt cận thị)
