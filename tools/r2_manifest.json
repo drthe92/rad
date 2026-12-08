@@ -36600,7 +36600,32 @@
    "sha256": "6f08ca046af71f526bbe656f9e8d465de3e18c529fac97ad6704e7328d6bf24f",
    "size": 1548705,
    "etag": "f2f041f192da92e67426750aa1c5ab0b"
+  },
+  "3453-viem-mach-vong-mac-bang-gia/images/3453_FBA-CMV-PORN_Fundus_PMC11832258-F1.jpg": {
+   "sha256": "117112d24d63b16ecc19d61ba7cca74604acae42b596e0c139272e0ab38d1f03",
+   "size": 99425,
+   "etag": "80a2109ee22b53daafd7fb73b9e4e88a"
+  },
+  "3453-viem-mach-vong-mac-bang-gia/images/3453_FBA-bao-mach-toan-bo_UWF-FA_PMC11832258-F4.jpg": {
+   "sha256": "bc9353e78a89d18b263c6cc57db48f98df92b648e7efd0d5e2fb0a2bdc074cbf",
+   "size": 83541,
+   "etag": "d028ee3279ddea3e15c4322c06077e19"
+  },
+  "3453-viem-mach-vong-mac-bang-gia/images/3453_FBA-sau-CRVO_Fundus-FA-OCT_PMC10212895-F2.jpg": {
+   "sha256": "6661e3aa959e6d3a773ebe378fa774351d36ac38d2e4779a456441d896f566e2",
+   "size": 99261,
+   "etag": "b2cbe354699e1ab935ba51fc586242d2"
+  },
+  "3453-viem-mach-vong-mac-bang-gia/images/3453_FBA-phu-hoang-diem_OCT_PMC7431713-F2.jpg": {
+   "sha256": "4734e04c23bbda545e5ca1c2d98f0d2e4c75339df68fce20ad37a9743e04f1f7",
+   "size": 282010,
+   "etag": "35463960fac07c9022311d4c43c0264e"
+  },
+  "3453-viem-mach-vong-mac-bang-gia/images/3453_FBA-song-phuong-hai-mat_Fundus_PMC7431713-F1.jpg": {
+   "sha256": "319daf7754d1ed43cd6c8699779b57afec6b47131546e1ebde66c55c22dadf5c",
+   "size": 218431,
+   "etag": "fde7e28a3ad3b543164dc444beb78521"
   }
  },
- "generated_at": "2026-12-08T17:26:41Z"
+ "generated_at": "2026-12-08T19:21:05Z"
 }
