@@ -223,6 +223,17 @@ flowchart TD
 - Nguồn: Hirota A, Goseki T, Kunimi K, Kimijima M, Ichibe Y, *Cureus* 2025 (PMID 40895942, PMC12392025), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI quasi-coronal một mắt trước và sau loop myopexy bằng dải silicone: góc SR–LR **121,8° → 103,0°** (mắt phải) và **146,8° → 124,4°** (mắt trái). Ba dấu hiệu nào trên lát cắt chứng minh nhãn cầu đã **thoát nón cơ**, và vì sao không được so góc giữa hai mắt như hai số tuyệt đối? (Ảnh: `images/3212_di-lech-co_MRI_PMC8858879-Fig2.jpg`)
+   - **Đáp án:** Cực sau nhãn cầu nằm **giữa hai bụng cơ** thay vì trong nón, **LR bị đẩy xuống dưới – SR bị đẩy vào trong**, kèm **vách gian cơ dư thừa**; góc giảm sau mổ chứng minh góc phản ánh mức thoát nón cơ. Hai mắt trong ca này được cắt ở **hai mức khác nhau** để lấy đúng bụng cơ, nên chỉ so **trước–sau trên cùng một mắt**.
+2. **[Hình ảnh]** Trước mổ góc **181°** với trục nhãn cầu **33,97 mm**, sau Yokoyama + lùi cơ trực trong còn **104°**. Vì sao chỉ lùi cơ trực trong là không đủ, và điều gì trên ảnh chứng minh nhãn cầu đã trở lại nón cơ? (Ảnh: `images/composite_yokoyama-truoc-sau_MRI.jpg`)
+   - **Đáp án:** Lùi MR chỉ giải phóng lực kéo ngang, **không đưa nhãn cầu về nón cơ**, nên lực hạ và lực đưa vào trong vẫn còn → tái phát. Sau mổ, cực sau nhãn cầu nằm **giữa hai bụng cơ** và góc còn **104°** — gần vùng bình thường (**96°**).
+3. **[Thực hành]** Nam 58 tuổi, **−12 D**, lác trong **30 PD** kèm hạ nhãn cầu, hạn chế dạng và nâng, trục nhãn cầu **30 mm**. Cần đo gì trước khi mổ, ngưỡng chọn Yokoyama đơn thuần so với Yokoyama + lùi MR, và xử trí thế nào nếu ngày 1 sau mổ có **50 PD lác ngoài**?
+   - **Đáp án:** Chụp **MRI quasi-coronal 2–3 mm**, đo **góc SR–LR tại lát 8 mm trước chỗ nối nhãn cầu–thị thần kinh** và đo trục nhãn cầu. **Yokoyama đơn thuần** hiệu quả tới **40 PD**; **kèm lùi MR** cho **12–85 PD**. Quá chỉnh ngày 1 là hiện tượng đã biết (**50 PD XT → 10 PD Xp sau 1 tháng**) — **không mổ lại sớm**, theo dõi ít nhất 1 tháng.
+4. **[Cơ chế]** Vì sao góc SR–LR **tăng** khi nhãn cầu dài ra, và vì sao **107,5° không phải ngưỡng chẩn đoán HES**?
+   - **Đáp án:** Khi cực sau nhãn cầu chui vào khe giữa hai bụng cơ, mỗi bụng cơ bị **đẩy ra xa trọng tâm nhãn cầu theo hai hướng khác nhau** → góc mở rộng; góc càng lớn = thoát nón cơ càng nhiều. **107,5°** là **trung vị của mọi bệnh nhân cận thị có lác trong**, trong đó chỉ **2/68 (2,9%)** là HES; vùng HES là **≥ ~120° + nhãn cầu thoát nón cơ**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

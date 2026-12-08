@@ -279,6 +279,17 @@ flowchart TD
 - Nguồn: García-Risco R et al., *Turk J Ophthalmol* 2026 (PMC13294646), Fig. 3, **CC BY-NC-ND 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT bọng PreserFlo ở tuần 4: (a) lát tiếp tuyến đo **MLW** và **MLH**; (b) lát xuyên tâm đo **MLL**. Bộ ba này dự báo gì, thông số nào **không** dự báo thành công, và có nên chọc bọng chỉ vì "thành dày"? (Ảnh: `images/3213_preserflo-microshunt_AS-OCT_PMC13722969-Fig1.webp`)
+   - **Đáp án:** Hồ dài/rộng/cao khác biệt rõ giữa nhóm thành công và thất bại (**3,18 vs 1,09 mm**; **3,04 vs 0,98 mm**; **0,33 vs 0,15 mm**), hồ hiện diện cho **OR 9,76**. **Chiều cao, chiều rộng, độ hồi âm thành bọng không liên quan** thành công ở 51 mắt — **không chọc** vì "thành dày".
+2. **[Hình ảnh]** Bốn kiểu bọng sau PreserFlo mang mã **C2T2ES1**, **C2T2ES0**, **C2T1ES1**, **C2T3ES0**. Giải mã chữ **C/T/ES**, và **ES0** có đồng nghĩa thất bại không? (Ảnh: `images/3213_preserflo-microshunt_AS-OCT_PMC10377986-Fig2.jpg`)
+   - **Đáp án:** **C** = nang dưới biểu mô (0–2), **T** = thay đổi Tenon (0–3), **ES** = hồ thượng củng mạc (0/1). Đây là thang **mô tả**, không phải điểm tiên lượng: **ES0 vẫn có thể là bọng chức năng**, nên quyết định dựa trên **IOP so với mục tiêu**, không dựa vào mã.
+3. **[Thực hành]** Bọng dẹt, IOP **26 mmHg** ở tuần 6 sau PreserFlo. Ba câu hỏi phải trả lời theo thứ tự trước khi động kim, bốn tình huống **không** được needling, và làm gì nếu sau needling ống **đảo ngược, cứng, biến dạng**?
+   - **Đáp án:** (1) **Đầu trong có trong tiền phòng không** (soi góc) — không thấy → nghi rãnh thể mi/tắc lòng; (2) **có hồ thông với đầu ngoài không** (AS-OCT); (3) **có hồ mà IOP vẫn cao** → tìm corticoid/viscoelastic/bệnh tiến triển. **Không needling** khi **Seidel dương**, **lộ ống**, **nhiễm**, hoặc **đầu trong không ở tiền phòng**. Ống đảo ngược/biến dạng → **rút và đặt ống mới**, không tái định vị.
+4. **[Cơ chế]** Vì sao lòng **70 µm** vừa gây **tụt áp sớm** vừa **dễ bị bít**, và vì sao "chỉ stent" trên AS-OCT không phải xơ hóa?
+   - **Đáp án:** Theo **Poiseuille (R ∝ 1/r⁴)**, 70 µm có trở lực **~1/6** XEN45 và **~1/3** XEN63, lại **không có van** → dễ tụt áp (**17,5%** IOP ≤ 5 mmHg sớm). Nhưng lòng 70 µm vẫn bị bít bởi fibrin/máu/**sắc tố mống mắt** cùng bậc kích thước. Chỉ stent là **đường tăng hồi âm mảnh trong lòng ống** (nylon 10-0), khác với mô xơ — phải hỏi ngày mổ/kế hoạch rút stent.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3209 – Bọng dẹt sau ống XEN gel stent](../3209-bong-loc-sau-xen-gel-stent/lesson.md) (so sánh trực tiếp: XEN 45/63 µm, ab interno)

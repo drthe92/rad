@@ -199,6 +199,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu độ chính xác chẩn đoán + đánh giá chi phí–hiệu quả tại điểm chăm sóc.
    - **Nguồn:** PMC9666110 (2022); PMC11842368 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ô ảnh của một mắt đau đỏ sau chấn thương cành cây: (a) **áp-xe củng mạc khu trú bờ rõ + ổ loét ngay dưới**; (b) **sợi mảnh phân nhánh kháng acid** trên Kinyoun; (c) sau 3 tuần điều trị, **lộ hắc mạc**. Vì sao không được chỉ nhỏ kháng sinh rồi theo dõi? (Ảnh: `images/3214_PMC3303001-12348_2011_43_Fig1_HTML.jpg`)
+   - **Đáp án:** Vì ổ nhiễm nằm trong **củng mạc vô mạch**, kháng sinh khuếch tán kém và vi khuẩn tồn tại trong **lá collagen** (tổn thương "đường hầm") — cạo nông + kháng sinh đơn thuần dễ sót và tái phát. Cần **debridement tới bờ lành**, **amikacin 2,5% mỗi giờ + TMP-SMX**, và **ghép củng mạc ± màng ối** khi lộ hắc mạc.
+2. **[Hình ảnh]** Ca có khối củng mạc **6 × 6 mm**, **cấy vi khuẩn âm**: (a) AS-OCT thấy gồ cục bộ và mỏng nhu mô nông; (b) UBM thấy **echo củng mạc không liên tục, mất một số vùng**. Cấy âm có loại trừ nhiễm không, và xét nghiệm nào chốt tác nhân? (Ảnh: `images/3214_sieu-am-AS-OCT_PMC9666110-Fig1.jpg`)
+   - **Đáp án:** **Không loại trừ** — *Nocardia* mọc chậm, dễ bị vi khuẩn nền lấn át và mẫu có thể nông. Ca này chốt bằng **metagenomic sequencing (mNGS)** ra ***N. farcinica***; phải **mổ + ghép củng mạc** vì kháng sinh không tái tạo được thành củng mạc đã phá vỡ.
+3. **[Thực hành]** Bệnh nhân **3 tuần sau pterygium + MMC**, đau sâu về đêm, áp-xe củng mạc, đang nhỏ corticoid và **nặng lên**. Làm gì ngay, nhuộm/cấy những gì, và điều trị bao lâu?
+   - **Đáp án:** **Cạo sâu đáy ổ TRƯỚC khi nhỏ thêm kháng sinh**; nhuộm **Gram, ZN 1% HCl, KOH–calcofluor, Giemsa**; cấy **blood, chocolate, Sabouraud, Löwenstein–Jensen**; thêm **PCR 16S/mNGS** nếu cấy âm. Kháng sinh toàn thân **kéo dài ≥ 4 tuần đến 6 tháng sau khi hết dấu hiệu**, phối hợp debridement — ngừng khi "hết đau 2 tuần" là nguyên nhân tái phát.
+4. **[Cơ chế]** Vì sao *Nocardia* chỉ **kháng acid yếu (ZN 1%)**, vì sao **20% ca ZN âm** mà vẫn là *Nocardia*, và vì sao debridement "đến bờ lành" vẫn có thể sót?
+   - **Đáp án:** Thành tế bào có **acid mycolic chuỗi ngắn hơn Mycobacterium** nên chỉ giữ màu với **HCl 1% trong 20–60 giây**. Khoảng **20%** ca âm tính kháng acid dù cấy dương → một tiêu bản âm **không loại trừ**. Tổn thương **đường hầm** lan theo mặt phẳng sâu giữa các lá củng mạc trong khi bề mặt trông sạch, nên debridement nông vẫn **sót đường hầm** → tái phát.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3207 – Viêm củng mạc](../3207-viem-cung-mac-scleritis/lesson.md) (đỏ sâu, phenylephrine, AS-OCT MTST)

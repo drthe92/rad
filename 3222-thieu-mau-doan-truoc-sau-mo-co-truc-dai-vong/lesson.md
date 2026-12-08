@@ -221,6 +221,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT/đoàn hệ tiến cứu phân tầng theo **độ Olver–Lee**, so sánh **corticoid toàn thân sớm** với **tháo đai sớm**, đầu ra **thị lực 3 tháng + nhãn áp + rubeosis**.
    - **Nguồn:** PMC11620293 (2024); PMC5282541 (2017); PMID 27124792 (2017).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sơ đồ cấp máu đoạn trước: **7 động mạch mi trước (ACA)** đi trên thân cơ trực + **2 động mạch mi dài sau (LPCA)**. Vì sao **cơ trực ngoài chỉ có 1 ACA**, và cắt rời **một** cơ trực làm mất bao nhiêu phần dòng mi trước? (Ảnh: `images/3222_asi-doan-truoc_So-do-cap-mau_CC0.png`)
+   - **Đáp án:** Có **7 ACA**: trực trên, trực dưới, trực trong **mỗi cơ 2 nhánh**, **trực ngoài chỉ 1**; nguồn dự phòng là **2 LPCA** ở kinh tuyến 3 và 9 giờ. Cắt rời một cơ = mất **2/7** dòng mi trước (1/7 nếu là trực ngoài); cơ trực **dọc** ảnh hưởng tuần hoàn đoạn trước nhiều hơn cơ ngang.
+2. **[Hình ảnh]** Ngày 1 sau mổ **3 cơ trực** ở mắt đã có đai vòng: **phù giác mạc + đồng tử méo/giãn**, tế bào tiền phòng mạnh. Phân độ Olver–Lee và xử trí ngay? (Ảnh: `images/3222_asi-doan-truoc_SlitLamp_PMC5282541-Fig2.jpg`)
+   - **Đáp án:** Có **dấu hiệu đồng tử** trên nền giảm tưới máu mống mắt → **độ II**; nếu thêm viêm màng bồ đào là **độ III**, thêm bệnh giác mạc là **độ IV**. Xử trí: **corticoid tại chỗ mạnh + cycloplegic**, theo dõi mỗi ngày; độ III–IV thêm **corticoid toàn thân + kiểm soát nhãn áp**, và **hội chẩn võng mạc** nếu không cải thiện sau **48–72 giờ**.
+3. **[Thực hành]** Mắt **đã có đai vòng**, cần mổ **2 cơ trực dọc**. Bốn việc trong mổ để giảm nguy cơ thiếu máu đoạn trước, và ngưỡng phải chia thì?
+   - **Đáp án:** (1) **Plication thay resection**, tenotomy bán phần/chẻ thân cơ; (2) **tránh cryo/diathermy ở 3 và 9 giờ** (bảo vệ LPCA); (3) **kiểm soát nhãn áp** (dẫn lưu dịch dưới võng mạc, không siết đai quá tay, tránh adrenaline nội nhãn); (4) **đường rạch fornix, peritomy giới hạn**. Ngưỡng: **≥ 3 cơ trực trong một lần mổ** là **cảnh báo**; nếu cần **hơn 3 cơ** thì **chia thì ≥ 6 tháng**; mổ lại trong **6 tháng** cũng là nguy cơ cao.
+4. **[Cơ chế]** Vì sao **phù giác mạc** là dấu sớm nhất của ASI, và vì sao **không được dùng nhãn áp để loại trừ ASI**?
+   - **Đáp án:** Nội mô giác mạc sống nhờ **glucose/oxy từ thủy dịch**; khi thủy dịch giảm tưới máu, bơm **Na⁺/K⁺-ATPase** yếu đi → **phù, nếp Descemet, striate keratopathy**, có thể xuất hiện **trước cả tế bào tiền phòng**. Thể mi thiếu máu gây **hạ nhãn áp**, nhưng giai đoạn viêm có thể **tăng nhãn áp** (ca 1: **30 mmHg ngày 4**) do phản ứng viêm và mảnh vỡ tế bào — nên IOP bình thường hay cao đều **không loại trừ**.
+
 ## Bài liên quan chéo
 
 - [3218 — Lác trong do đai vòng quanh củng mạc: đai kéo cơ, đai di chuyển hay HES?](../3218-lac-trong-do-dai-vong-cung-mac/lesson.md)

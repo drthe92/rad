@@ -245,6 +245,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **MIC – kết cục lâm sàng** theo loài, đặc biệt *Scedosporium*/*Lomentospora*; đánh giá **chi phí–hiệu quả** của kháng nấm đồ ở nơi thuốc khan hiếm.
    - **Nguồn:** PMC6635299 (2019); PMC12507171 (2025); PMC11842368 (2025); PMC12290352 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mức của cùng bệnh cảnh sau pterygium: (A) **ổ vàng trên củng mạc trần (bare sclera)**; (B) khi chẩn đoán muộn, **thủng giác mạc–củng mạc**. Vì sao giường mổ pterygium lại là nơi nấm "trú" được, và điều gì trên ảnh cho thấy hậu quả của chẩn đoán muộn? (Ảnh: `images/3217_hoai-tu-sau-pterygium_Anh-mau_PMC11842368-Fig2.jpg`)
+   - **Đáp án:** **Pterygium + MMC/β-irradiation/đốt điện** tạo **vùng củng mạc thiếu mạch vĩnh viễn** và kết mạc phủ không hoàn chỉnh — nơi bào tử nấm bám vào mà không bị đào thải; nấm có thể **ngủ 1 tuần–36 năm**. Ảnh B cho thấy khi chẩn đoán muộn, tổn thương **thủng giác mạc–củng mạc**, không còn khả năng điều trị bảo tồn.
+2. **[Hình ảnh]** Nhuộm **GMS** trên mô cắt lọc: **vô số sợi nấm phân nhánh (đen) trong mô mủ**. Dấu hiệu này nói gì về độ sâu nhiễm, và vì sao chỉ **18%** viêm củng mạc nhiễm khỏi bằng thuốc đơn thuần? (Ảnh: `images/3217_soi-nam-GMS_PMC5151160-Fig2.jpg`)
+   - **Đáp án:** Sợi nấm **xâm nhập mô**, không chỉ bám bề mặt — tương ứng cơ chế nấm mọc giữa các bó collagen vô mạch. Kháng nấm chỉ **kìm nấm**, thuốc khuếch tán kém, nên phải **cắt bỏ mô nhiễm** để giảm tải và mở đường cho thuốc → chỉ **18%** khỏi bằng thuốc đơn thuần, cần **nhiều lần debridement**.
+3. **[Thực hành]** Nam **72 tuổi**, **6 tuần sau phaco**, hoại tử củng mạc đúng đường hầm, đã được chẩn đoán **SINS** và **nặng lên khi dùng corticoid toàn thân + tại chỗ**. Việc phải làm ngay và điều trị cụ thể?
+   - **Đáp án:** **Cạo/debridement ổ trước khi tăng ức chế miễn dịch**, nhuộm **KOH + calcofluor + GMS**, cấy nấm **3–4 tuần**. Điều trị **debridement tới bờ lành + natamycin 5% mỗi giờ** (hoặc voriconazole) ± **kháng nấm toàn thân**, **ngừng corticoid** (có thể thay **cyclosporine A**). Tăng corticoid vì "SINS" chính là yếu tố làm nấm bùng phát và **thủng**.
+4. **[Cơ chế]** Vì sao **MIC voriconazole 1 µg/mL** (thấp, "nhạy") mà mắt vẫn **thủng sau 3 tháng**, và vì sao phải giữ cấy **3–4 tuần ở hai nhiệt độ**?
+   - **Đáp án:** MIC đo **nấm tự do**, không tính **khuếch tán kém vào củng mạc vô mạch**, **mô hoại tử**, và **biofilm/ổ kín**; *S. aurantiacum* vẫn tiến triển dù MIC thấp. Phải giữ cấy **3–4 tuần** vì *Scedosporium* cần **21 ngày** mới đủ đặc điểm, và **smear ban đầu có thể chỉ thấy bào tử, không thấy sợi**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3215 – Viêm củng mạc do NTM sau pterygium](../3215-ntm-viem-cung-mac-sau-pterygium/lesson.md) (cấy chậm, kháng acid mạnh, amikacin/macrolide)

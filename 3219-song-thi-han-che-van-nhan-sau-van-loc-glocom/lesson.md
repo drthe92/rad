@@ -183,6 +183,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT/đoàn hệ tiến cứu theo **thời điểm mổ cơ** và **tuổi**, đầu ra gồm **góc lác, thị lực hai mắt, IOP, số thuốc**.
    - **Nguồn:** PMC10763056 (2024); PMID 30885808 (2019); PMC12398833 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hess chart **ngày 14** sau đặt van Ahmed: song thị **đứng**, lệch **8,4 PD ngang / 7,1 PD dọc**. Theo dõi tiếp hay can thiệp ngay, và vì sao hướng lệch lại là **đứng**? (Ảnh: `images/3219_song-thi-han-che-van-nhan_Hess_PMC7931660-Fig1.jpg`)
+   - **Đáp án:** **Theo dõi + lăng kính** — loạt Ahmed có **62,5%** (Molteno) và phần lớn ca Ahmed **tự hết sau 5,1–6,1 tháng**; không can thiệp trong **3 tháng đầu**. Lệch đứng vì bản nằm **trên–thái dương**, ngay dưới **cơ trực trên** và cạnh **cơ trực ngoài**, nên **vỏ xơ co kéo hai cơ này trước tiên**.
+2. **[Hình ảnh]** CT hốc mắt (axial, sagittal, coronal): **bản van Ahmed nằm sau xích đạo/cực sau nhãn cầu**, kèm phù mô mềm và **lồi mắt**. Chẩn đoán và xử trí? (Ảnh: `images/3219_song-thi-han-che-van-nhan_CT_PMC13182783-Fig1.jpg`)
+   - **Đáp án:** **Bản van di lệch ra sau** — biến chứng cơ học, không phải bao xơ đơn thuần. Cần **hội chẩn glôcôm–mắt**, **tháo/tái định vị bản ± kháng sinh** nếu có nhiễm, và chuẩn bị phương án kiểm soát IOP vì tháo bản có thể **mất kiểm soát nhãn áp**.
+3. **[Thực hành]** Song thị đứng còn sau **4 tháng**, **forced duction (+)**, MRI thấy **vỏ xơ dày quanh bản** chèn cơ. Lựa chọn điều trị, kết quả kỳ vọng, và khác biệt ở trẻ?
+   - **Đáp án:** **Bóc vỏ xơ ± giảm kích thước bản** — hết song thị **5/9**, cải thiện rõ **3/9**, IOP không tăng sau mổ. Ở trẻ, **bóc vỏ xơ quanh van 82%** và góc lác giảm **41%** nhưng **0/11 đạt tiêu chuẩn thành công chặt** — kỳ vọng phải đặt đúng, và cần **phối hợp bác sĩ glôcôm** vì nguy cơ mất kiểm soát IOP.
+4. **[Cơ chế]** Vì sao bản van hiện **tăng đậm độ** trên CT nhưng **tín hiệu trống** trên MRI, và vì sao không được đo HU để kết luận vị trí bản?
+   - **Đáp án:** Bản silicon/polypropylene **đậm hơn mô mềm** và thường có **vỏ xơ + cặn canxi** → dải tăng đậm độ trên CT; nhưng silicon **không có proton di động** → **trống tín hiệu** trên mọi chuỗi MRI, kèm giả ảnh. **Không có ngưỡng HU chuẩn hóa** cho bản van, nên chỉ đọc **hình dạng – vị trí – hai mặt phẳng trực giao**, không đo HU.
+
 ## Bài liên quan chéo
 
 - [3218 — Lác trong do đai vòng quanh củng mạc: đai kéo cơ, đai di chuyển hay HES?](../3218-lac-trong-do-dai-vong-cung-mac/lesson.md)

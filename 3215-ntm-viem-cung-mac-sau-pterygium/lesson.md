@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** cohort tiến cứu so sánh **mổ sớm vs nội khoa trước**, với outcome **giữ nhãn cầu – thị lực – số lần mổ**.
    - **Nguồn:** PMC4461732 (2015); PMC10042929 (2023); PMC3345049 (2012).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép hai kiểu trình bày của NTM củng mạc: trái **lan tỏa nhiều nốt mủ** ở người suy giảm miễn dịch, phải **nốt khu trú 2 × 2 mm + viêm thần kinh hướng tâm**. Nguyên tắc điều trị chung của hai kiểu là gì, và vì sao kháng sinh đơn thuần không đủ? (Ảnh: `images/composite_ntm-cung-mac.jpg`)
+   - **Đáp án:** Cả hai đều cần **debridement tới bờ củng mạc lành** (mở thông đường hầm) + kháng sinh — **88,2%** mắt NTM scleritis phải **mổ kèm thuốc**. Củng mạc vô mạch + vi khuẩn nằm trong lá collagen khiến thuốc không tới đủ; bỏ sót đường hầm là nguồn tái phát.
+2. **[Hình ảnh]** Nốt củng mạc **2 × 2 mm** sát rìa kèm **viêm thần kinh hướng tâm** trên giác mạc ở một mắt không tiền sử mổ, ban đầu bị điều trị như **herpes**. Cần nhuộm gì, cấy ở điều kiện nào, và giữ môi trường bao lâu? (Ảnh: `images/3215_not-cung-mac_Anh-mau_PMC7513486-Fig2.jpg`)
+   - **Đáp án:** Nhuộm **ZN 3%/Kinyoun và Fite-Faraco** (NTM kháng acid mạnh), KOH, Gram; cấy **blood/chocolate/LJ/MGIT 35 °C**, và nếu nghi ***M. haemophilum*** thì thêm **30–32 °C + hemin/ferric ammonium citrate**. Giữ môi trường **≥ 8 tuần** — ca này chỉ mọc nhờ **máu trong mẫu sinh thiết cung cấp sắt**.
+3. **[Thực hành]** Bệnh nhân **4 tuần sau pterygium + MMC**, nốt củng mạc ít mủ, cấy **âm sau 7 ngày**. Bước tiếp theo và thời gian kháng sinh?
+   - **Đáp án:** **Không kết luận vô khuẩn**: giữ cấy **8 tuần**, thêm **30 °C + hemin** nếu nghi *M. haemophilum*, làm **PCR *hsp65*/16S** hoặc MALDI-TOF; cạo/sinh thiết **đáy ổ sâu**. Trụ cột là **amikacin + macrolide** (không dùng TMP-SMX như *Nocardia*), kéo dài **≥ 4 tuần đến 6 tháng sau khi hết dấu hiệu**.
+4. **[Cơ chế]** Ba điểm nào tách NTM khỏi *Nocardia*, và vì sao **"ZN 3% dương" không được dùng để kết luận lao**?
+   - **Đáp án:** NTM **kháng acid mạnh (HCl 3%, Kinyoun/Fite-Faraco)**, **không đáp ứng TMP-SMX** (trụ cột amikacin + macrolide), và **tốc độ mọc không tách được** vì nhóm IV mọc nhanh cũng 3–7 ngày. NTM dương với **cùng quy trình ZN 3%** như *M. tuberculosis*, nên phải **định danh phân tử** (PCR/sequencing) mới phân biệt lao với NTM.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3214 – Nhiễm củng mạc do *Nocardia*](../3214-nocardia-viem-cung-mac/lesson.md) (ZN 1%, tunnel lesion, TMP-SMX)

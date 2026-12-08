@@ -246,6 +246,17 @@ flowchart TD
    - **Hướng nghiên cứu:** khảo sát thực hành đa trung tâm + đoàn hệ **mắt độc nhất**, outcome **giữ nhãn cầu/thị lực/bong võng mạc**.
    - **Nguồn:** PMC4738662; PMC13326349; PMC12209405.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mắt lộ đai cạnh nhau: **trái — không nhiễm** (kết mạc quanh đai còn trong); **phải — có nhiễm** (kết mạc đỏ tím, mủ và hoại tử quanh đai). Phân biệt bằng dấu hiệu nào, và "đai lộ" có đồng nghĩa nhiễm không? (Ảnh: `images/composite_buckle-lo-nhiem.jpg`)
+   - **Đáp án:** Phân biệt bằng **mức viêm quanh vật liệu** (mủ, hoại tử, kết mạc đỏ tím), **không** bằng "đai có lộ hay không". Lộ đai là **điều kiện cần, không đủ** — **57,5%** ca tháo đai vì **lộ đơn thuần**, chỉ **17,5%** lộ đai kèm nhiễm.
+2. **[Hình ảnh]** Bốn ảnh đèn khe ca *Curvularia*: (a) sung huyết kết mạc; (b) **mủ/hoại tử ĐEN** phủ trên đai lộ; (c) kết mạc sạch sau **tháo đai**; (d) củng mạc mỏng còn lại. Màu mủ gợi tác nhân nào, và vì sao phải **tháo vật liệu**? (Ảnh: `images/3221_curvularia-buckle_Lam-sang_PMC5807820.jpg`)
+   - **Đáp án:** **Mủ nâu–đen** gợi **nấm tối màu (dematiaceous)** như *Curvularia*/*Alternaria* — melanin trong vách nấm. Kháng nấm **không phá được biofilm** trên đai và củng mạc vô mạch không cho thuốc thấm, nên **tháo đai + cắt lọc tới củng mạc lành** là bước quyết định.
+3. **[Thực hành]** Bệnh nhân **2 năm sau đặt đai**, đỏ–cộm–chảy mủ tái diễn, nhiều đợt kháng sinh không khỏi, **B-scan sạch**, không mủ tiền phòng. Trình tự xử trí và ngưỡng quyết định tháo đai?
+   - **Đáp án:** **Đèn khe** (đai lộ? màu mủ? diện tích hoại tử?), **B-scan** loại nội nhãn, **AS-OCT/UBM** đo độ dày củng mạc còn lại, rồi **deroofing/cắt lọc + cạo bờ ổ TRƯỚC khi nhỏ thêm thuốc**; cấy **blood/chocolate/Sabouraud 22–25 °C/BHI**, **cấy chính đai** (dương **88,2%**), nhuộm **GMS/PAS**. **Tháo đai** khi **hoại tử ≥ 3 mm**, mủ tiền phòng, đau tăng dù điều trị, hoặc doạ thủng — nhưng nhớ **3/4 ca bong võng mạc tái phát xảy ra khi tháo trong tháng đầu**.
+4. **[Cơ chế]** Vì sao kháng nấm toàn thân **không bao giờ khỏi** khi còn đai, và vì sao **corticoid** là bẫy chết người trong bệnh cảnh này?
+   - **Đáp án:** Vật liệu ngoại lai tạo **biofilm**: vi sinh vật ở sâu chuyển sang **ngủ/dung nạp thuốc**, nên **MIC trong phòng xét nghiệm không dự báo đáp ứng tại chỗ**; cộng thêm **củng mạc vô mạch** và **khoang chết** quanh đai. Corticoid **giảm miễn dịch bề mặt, che dấu viêm** rồi làm **bùng phát** — ca *Aspergillus* ở Moorfields được methylprednisolone IV + ciclosporin một tháng vì "SINS" trước khi nhận ra nấm.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

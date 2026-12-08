@@ -191,6 +191,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry theo dõi dọc, phân tầng theo **thời điểm can thiệp** và **mức độ hạn chế**.
    - **Nguồn:** PMID 37531997 (2024); PMID 17978674 (2007); PMC6611860 (2019).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Một tháng sau đặt đai vòng: **hạ nhãn 40 PD**, hạn chế nâng; (C, D) CT hốc mắt cho thấy đai silicon **di chuyển ra trước**, kéo cơ dưới–trong–ngoài tới rìa dưới. Cơ chế nào, vì sao đây là ca cấp cứu cơ học, và cần đọc CT ở những mặt phẳng nào? (Ảnh: `images/3218_PMC9750093-Fig1.jpg`)
+   - **Đáp án:** **Đai trượt ra trước** (đường hầm bục/khâu bung/nhiễm) tạo **dây neo kéo nhiều cơ** về rìa → **đau + song thị cấp + hạn chế mọi hướng**. Đọc **axial + coronal** vì **partial volume** ở cực trên/dưới có thể làm đai trông "đứt" hoặc "dày"; cần thăm dò thì đầu để xử lý.
+2. **[Hình ảnh]** Lưới 9 hướng nhìn trước và sau điều trị ở một ca lác sau đặt đai. Vì sao phần lớn ca **không cần mổ ngay**, và trước khi kết luận "song thị do lác" phải làm gì? (Ảnh: `images/3218_PMC6611860-Fig1.jpg`)
+   - **Đáp án:** Lác sau đai **thoáng qua** gặp tới **50%** trong 1–6 tháng, và song thị dai dẳng sau PPV + đai thường chỉ **3–5 PD**, xử lý bằng lăng kính. Đai làm khúc xạ **cận thị hơn ~ −2,0 D** và gây **anisometropia/aniseikonia**, nên phải **chỉnh kính đầy đủ** trước khi can thiệp cơ hoặc đai.
+3. **[Thực hành]** Bệnh nhân còn **lác trong sau 6 tháng**, **forced duction (+)**, CT thấy đai **nằm đúng xích đạo**. Ba lựa chọn can thiệp và đánh đổi chính của từng lựa chọn?
+   - **Đáp án:** (1) **Mổ cơ không tháo đai** — thành công vận động **74%**, **94%** cải thiện song thị, giữ được đai; (2) **cắt một đoạn đai tại chỗ mổ cơ** — **92%**, không tái bong trong loạt nhỏ; (3) **tháo toàn bộ đai vòng** — tái bong **25% (4/16)** so với **0% (0/24)** với đai đoạn, p = 0,020. Vì vậy tháo đai là **đánh đổi lấy nguy cơ tái bong**, chỉ làm khi đai là nguyên nhân cơ học chứng minh.
+4. **[Cơ chế]** Vì sao cùng một đai vòng có thể gây **lác trong** ở mắt này nhưng **hạ nhãn** ở mắt khác, và vì sao CT thấy đai còn MRI chỉ thấy **tín hiệu trống**?
+   - **Đáp án:** Hướng lệch phản ánh **cơ nào bị neo** vào đai/xơ: hạn chế dạng → lác trong; độn/đai dưới cơ trực dưới → hạ nhãn; đai ra trước → hạn chế mọi hướng. Silicon đặc **cản tia** nên CT hiện dải đậm, nhưng **không có proton di động** nên MRI **trống tín hiệu** trên mọi chuỗi — MRI dùng để đo **đường đi cơ/góc SR–LR**, không để đo đai.
+
 ## Bài liên quan chéo
 
 - [1499 — Song thị và lác sau mổ bong võng mạc KHÔNG do đai](../1499-song-thi-lac-sau-mo-bong-vong-mac/lesson.md)

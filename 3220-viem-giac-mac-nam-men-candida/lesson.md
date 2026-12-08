@@ -238,6 +238,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy** mù người đọc, đối chiếu IVCM với **PCR giải trình tự** trên cùng mẫu cạo, tính **Se/Sp** theo từng loài.
    - **Nguồn:** PMC11760754; PMC10476318; PMC12106856.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chín dấu lâm sàng của *Candida* keratitis: khuyết biểu mô, thâm nhiễm **đa ổ**, lắng đọng dạng bột/mảng, thâm nhiễm **màu kem**, dạng mây, **bờ mờ**, **tân mạch**, **mủ tiền phòng**. Năm dấu nào là yếu tố dự báo **kết cục xấu**? (Ảnh: `images/3220_viem-giac-mac-nam-men-candida_Lam-sang_PMC11760754.jpg`)
+   - **Đáp án:** **Màu kem, bờ mờ, mủ tiền phòng, mật độ tế bào viêm > 1.000/mm², độ sâu > 200 µm** (P < 0,05). Đây là lý do phải **đo độ sâu bằng IVCM/AS-OCT** và **phân tầng sớm**, không chỉ nhìn kích thước ổ.
+2. **[Hình ảnh]** Mô học nhuộm PAS/Grocott sau ghép xuyên cấp cứu: ***Candida*** **chỉ nằm quanh đúng cửa vào**, không lan toả toàn bề dày; *Fusarium* trong cùng bài **lan toả toàn bề dày**. Điều này giải thích vì sao ghép điều trị ở *Candida* hay thành công hơn, nhưng vì sao bệnh vẫn nguy hiểm? (Ảnh: `images/3220_viem-giac-mac-nam-men-candida_Mo-hoc-khu-tru_PMC12471080.jpg`)
+   - **Đáp án:** Vì *Candida* **khu trú**, lấy trọn ổ là lấy trọn nhiễm — nhưng **45%** ca vẫn phải **ghép xuyên điều trị** và chỉ **20%** đạt thị lực **≥ 20/200** lúc cuối. Nguy hiểm vì giác mạc **vô mạch** (thuốc kém thấm, nhất là ổ **> 200 µm** hoặc ở **interface**), *Candida* tạo **biofilm** trên chỉ/mảnh ghép/ống silicon, và **75%** bệnh nhân có **≥ 2 yếu tố nguy cơ**.
+3. **[Thực hành]** Một năm sau **DSEK**, ổ đặc tại **mặt phân cách**, **cấy âm sau 5 ngày**, đang dùng corticoid. Bước tiếp theo và điều trị theo tầng?
+   - **Đáp án:** **Không tăng corticoid**; làm **AS-OCT** (vị trí interface, độ sâu, nhu mô còn lại), **IVCM** (bào tử 2–5 µm), **PCR pan-fungal ITS + giải trình tự** khi cấy âm, **B-scan** loại nội nhãn. Ổ ở interface là **tầng 3**: nhập viện, kháng nấm tại chỗ + toàn thân, **tiêm nội nhu mô/interface voriconazole 0,05 mg/0,1 mL nhắc ngày 1–7–14**, chuẩn bị ghép/tháo mảnh ghép nếu bong.
+4. **[Cơ chế]** Vì sao *Candida* **cấy hay âm** và **IVCM dễ bỏ sót**, và xét nghiệm nào bù vào chỗ trống đó?
+   - **Đáp án:** *Candida* **khu trú, ít vi sinh vật**, lại nằm sâu trong nhu mô/interface nên cạo bề mặt dễ âm; IVCM chỉ thấy **bào tử 4,2 ± 1,7 µm²** và ở nhu mô sâu đám bào tử mất nét thành **"mây mờ"** — **17,5%** chỉ thấy sau khi **quét lại**. **PCR nấm + giải trình tự** là bước bù: 8 ca cấy âm đều **PCR dương** (*C. albicans* 7 ca).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
