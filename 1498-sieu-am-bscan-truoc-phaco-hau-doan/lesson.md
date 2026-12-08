@@ -195,6 +195,17 @@ flowchart TD
 - Nguồn: *Indian J Ophthalmol* 2024, PMC11338405, Fig. 1, CC BY-NC-SA 4.0 (nguyên bản, phi thương mại).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mắt đục thể thủy tinh sậm màu không soi được đáy. B-scan: (A) màng hồi âm cao gấp nếp, dính đĩa thị; (B) màng căng, phẳng kiểu "mặt bàn" trên nền đái tháo đường. Chẩn đoán và kế hoạch mổ khác nhau thế nào? (Ảnh: `images/1498_bscan-bong-vong-mac_Hau-doa_PMC13672910-Fig6.jpg`)
+   - **Đáp án:** (A) Bong võng mạc do rách → mổ 24–48 giờ nếu hoàng điểm còn áp, cân nhắc phaco cùng thì. (B) Bong võng mạc co kéo → cắt dịch kính ± bóc màng. Lưu ý độ nhạy B-scan với TRD chỉ 72,4%.
+2. **[Hình ảnh]** Nữ 65 tuổi đục thể thủy tinh sậm màu; B-scan một vòm mỏng, nhẵn, không gấp nếp, không xẹp khi ấn củng mạc. Chẩn đoán và xử trí? (Ảnh: `images/1498_bscan-gia-bong-retinoschisis_Hau-doa_PMC13672910-Fig10.jpg`)
+   - **Đáp án:** Retinoschisis (giả bong võng mạc), không phải bong thật. Tiếp tục phaco theo kế hoạch, không mổ võng mạc; soi đáy lại sau mổ vì schisis có thể tiến triển. UBM giúp: tách lớp 72%, trụ nội võng mạc 64%, nang 36%.
+3. **[Thực hành]** Mắt đục thể thủy tinh chín không soi được đáy: có phải B-scan mọi ca? Nêu chỉ định và "mẹo" rẻ nhất để hạ ngưỡng.
+   - **Đáp án:** Bắt buộc khi không thấy đĩa thị/hoàng điểm (ESCRS 2024, GRADE +). Chỉ định theo nguy cơ: chấn thương (55% có tổn thương hậu đoạn), cận thị cao, đái tháo đường có bệnh võng mạc, tiền sử cắt dịch kính/bơm dầu, đục cực sau. Bỏ qua khi còn soi rõ đáy và không có yếu tố nguy cơ. Luôn soi mắt bên kia: bệnh hậu đoạn mắt đối diện cho OR 47,72.
+4. **[Cơ chế]** Vì sao "B-scan 10 MHz bình thường" không loại trừ rách nhỏ hay rách bao sau, và vì sao cần 25 MHz cho bao sau?
+   - **Đáp án:** Ở 10 MHz bước sóng trong mô ~0,15 mm, phân giải trục ~0,2 mm — lớn hơn lỗ teo 0,2–0,5 mm, lại thêm bóng lưng của nhân đục. Ở 25 MHz bước sóng ~62 µm, vẫn lớn hơn khuyết bao 10–20 µm nên chỉ thấy hở lớn; loạt 21 mắt bỏ sót 2/4 PCR.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu: bong võng mạc vs xuất huyết dịch kính](../411-sieu-am-nhan-cau/lesson.md) (đọc ảnh B-scan cơ bản)

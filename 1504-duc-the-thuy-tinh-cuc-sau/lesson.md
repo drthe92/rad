@@ -210,6 +210,17 @@ flowchart TD
 - Nguồn ảnh: Indian J Ophthalmol 2017, PMC5742963, CC BY-NC-SA 3.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn mắt đục cực sau: (a) đục cực sau kèm đục dưới bao; (b) vòng đồng tâm kiểu củ hành; (c) đám trắng đặc bờ rõ + chấm trắng ở rìa; (d) phối hợp + đục nhân. Phân độ theo Daljit Singh và mắt nào nguy cơ rách bao sau cao nhất? (Ảnh: `images/1504_ppc-type1-4_Den-khe_PMC9426121-Fig1.jpg`)
+   - **Đáp án:** Lần lượt type 1–4. Type 3 nguy cơ cao nhất — PCR 75% (6/8) vì bao sau mỏng/khuyết ngay dưới mảng đặc. Hai yếu tố đo được làm tăng nguy cơ: đường kính đục > 4 mm và tuổi < 40.
+2. **[Hình ảnh]** AS-OCT trước mổ: (a) bao sau liên tục dưới mảng đục; (b) bao sau mất liên tục, mép cụt. Mắt nào được phép hydrodissection, và hiệu năng AS-OCT? (Ảnh: `images/1504_bao-sau-AS-OCT_PMC10391387-Fig1.jpg`)
+   - **Đáp án:** (a) bao liên tục → hydrodissection nhẹ + xoay nhân được phép (PCR 1,9%); (b) bao hở → không bơm vào khoang bao, chỉ hydrodelineation/không xoay nhân, cân nhắc FLACS hoặc đường pars plana. AS-OCT nhạy 92,3%, đặc hiệu 97,7%, NPV 98,8%; nhưng "liền" trên AS-OCT không phải giấy miễn trách.
+3. **[Cơ chế]** Vì sao 25 MHz B-scan bỏ sót 2/4 ca rách bao sau, trong khi AS-OCT thấy được?
+   - **Đáp án:** Ở 25 MHz bước sóng ~62 µm, lớn hơn khuyết bao 10–20 µm nên chỉ thấy hở lớn hoặc bờ lật vào dịch kính. AS-OCT dùng ánh sáng ~1.300 nm, phân giải cỡ µm, vẽ được đường bao dày 5–20 µm; nhưng đục quá dày có thể cản sáng gây không thấy hoặc giả hở.
+4. **[Thực hành]** Trong mổ PPC, sau bóc vỏ thấy "một lỗ" ở cực sau nhưng không có dịch kính trào lên. Đây là giả hở hay hở thật, và bước tiếp theo?
+   - **Đáp án:** Giả hở (pseudohole) — khuyết ở vỏ sau nhưng bao sau còn phủ bên dưới. Hở thật có "fish-mouthing": dịch kính nhìn thấy qua mảng đục. Tiếp tục viscodissection lấy epinucleus, không đánh bóng bao sau, đặt IOL trong bao, hẹn YAG sau ≥ 4–6 tuần nếu còn màng xơ.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

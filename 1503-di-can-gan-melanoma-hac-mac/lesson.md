@@ -207,6 +207,17 @@ flowchart TD
 - Nguồn: *J Ultrasound* 2024, **PMC11496420**, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 53 tuổi, 3 năm sau xạ bản mạch melanoma hắc mạc, MRI gan tầm soát: nhiều nốt T1 sáng rải hai thùy, ngấm mạnh thì động mạch; pha gan mật chỉ còn 3 ổ rõ. Vì sao pha gan mật bỏ sót và kết luận là gì? (Ảnh: `images/1503_di-can-gan-melanoma-hac-mac_MRI-gadoxetat_PMC11534211.jpg`)
+   - **Đáp án:** Melanin rút ngắn T1 nên nốt T1 sáng; pha gan mật cũng là chuỗi T1 nên nốt nhỏ hòa vào nhu mô gan sáng. HBP chỉ phát hiện 76,0% so với 98,8% bằng hình thái; 98,4% ổ bị bỏ sót là melanoma hắc mạc, 90,2% ≤ 1 cm. Kết luận: di căn gan đa ổ; không dùng HBP để loại trừ.
+2. **[Hình ảnh]** Ca melanoma niêm mạc: nốt T1 tối, DWI sáng, ngấm thì động mạch, pha gan mật giảm tín hiệu mạnh. Khác gì melanoma hắc mạc, và khi nào cần sinh thiết? (Ảnh: `images/composite_melanin-vs-khong-sac-to.jpg`)
+   - **Đáp án:** Melanoma hắc mạc thường T1 sáng (72,1%); melanoma không sắc tố/niêm mạc T1 tối, hạn chế khuếch tán 91,4%, HBP giảm 82,9%. Sinh thiết lõi 18G dưới siêu âm khi tổn thương đơn độc, không điển hình hoặc cần mô học cho thử nghiệm; lấy phần viền sống vì trung tâm dễ hoại tử.
+3. **[Cơ chế]** Vì sao di căn melanoma hắc mạc lại T1-sáng, phá vỡ quy tắc "di căn gan giảm tín hiệu T1"?
+   - **Đáp án:** Melanin là chất thuận từ, các gốc tự do bền trong melanin rút ngắn T1; máu bán cấp (methemoglobin) trong u cũng rút ngắn T1. T2 thay đổi hai chiều nên không chốt được. Trong 254 di căn, 68,9% T1 cao; riêng nguồn mắt là 72,1%.
+4. **[Thực hành]** Trên MRI tầm soát thấy nốt gan 8 mm mới ở bệnh nhân melanoma hắc mạc. Làm gì, và theo dõi định kỳ ra sao?
+   - **Đáp án:** Nốt 5–10 mm → MRI động học + DWI (± HBP); nếu đặc hiệu di căn thì chẩn đoán và phân giai đoạn ngoài gan; nếu đơn độc/không điển hình thì sinh thiết hoặc MRI lặp 3–4 tháng. Nguy cơ thấp: siêu âm gan 6–12 tháng/lần ≥ 5 năm (bất thường → MRI); nguy cơ cao: MRI 4–6 tháng/lần ≥ 10 năm. Siêu âm nhạy 96% nhưng PPV chỉ 45%, không dùng để loại trừ.
+
 ## Bài liên quan chéo
 - [1497 – Tái phát bờ sau xạ bản mạch melanoma hắc mạc: đọc đáp ứng, tái phát và thay đổi do xạ](../1497-tai-phat-bo-sau-xa-ban-mach-melanoma-hac-mac/lesson.md)
 - [1486 – Khối hắc mạc trên siêu âm: melanoma – hemangioma – di căn – osteoma](../1486-khoi-hac-mac-sieu-am/lesson.md)

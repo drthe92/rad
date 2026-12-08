@@ -201,6 +201,17 @@ flowchart TD
 - Nguồn: *J Contemp Brachytherapy* 2026, **PMC13662462**, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 70 tuổi, 13 năm sau xạ I-125, khối không sắc tố nằm sát bờ sẹo hắc mạc teo; B-scan cho khối dome hồi âm nội bộ thấp, 9,5 × 7,0 mm, dày 2,4 mm. Chẩn đoán và dấu nào chốt? (Ảnh: `images/1497_melanoma-hac-mac_tai-phat-bo_Fundus-Bscan-OCT_PMC13254904.jpg`)
+   - **Đáp án:** Tái phát bờ sau xạ. Chốt bằng hồi âm thấp + sát bờ sẹo + tăng chiều dày theo thời gian; ca này sinh thiết xuyên võng mạc xác nhận melanoma (SOX-10 dương). Không loại trừ chỉ vì đã quá 5 năm hay khối khác màu u cũ.
+2. **[Hình ảnh]** Ca xạ Ru-106: chiều dày 4,65 → 2,6 mm (1 năm) → 2,1 mm (3 năm), hồi âm tăng dần; thị lực 20/20 → 20/32 → 20/100. Đây là tái phát hay thoái triển, và vì sao thị lực giảm? (Ảnh: `images/1497_melanoma-hac-mac_thoai-trien_Fundus-Bscan-FA-OCT_PMC8867240.jpg`)
+   - **Đáp án:** Thoái triển — giảm 44% rồi 55% (D theo Abramson), hồi âm tăng do mô u thay bằng xơ–teo. Thị lực giảm do bệnh hoàng điểm do xạ (phù nang/dịch, sau đó teo), không phải tái phát.
+3. **[Cơ chế]** Vì sao tái phát sau xạ bản mạch lại hay nằm ở bờ u (58% các ca thất bại tại chỗ)?
+   - **Đáp án:** Liều được kê tại đỉnh u nên gradient rất dốc (củng mạc 260–604 Gy trong khi đỉnh 85–100 Gy); vành hắc mạc ngoài bờ u rơi vào vùng "nửa tối" của bản đồ liều. Với Ru-106 tia beta có quãng chạy hữu hạn, chỉ cần plaque lệch hoặc không phủ quá bờ 1–2 mm là vành bờ thiếu liều thật.
+4. **[Thực hành]** Theo dõi sau xạ: đo chiều dày thế nào để tránh "tái phát giả", ngưỡng Abramson ra sao và khi nào can thiệp cứu?
+   - **Đáp án:** Đo đúng kinh tuyến và cùng gain với phim trước, tại điểm dày nhất, ghi mm và % thay đổi. Giảm ≥ 15% = D, thay đổi < 15% = S, tăng ≥ 15% = I. I kèm thân đặc hồi âm thấp/mạch trong u/dịch mới → xác nhận tái phát; cân nhắc xạ lại proton (kiểm soát 92,1% sau 10 năm), xạ bản mạch lặp, TTT, cắt u hoặc múc nhãn cầu.
+
 ## Bài liên quan chéo
 - [1503 – Di căn gan của melanoma hắc mạc: theo dõi bằng siêu âm hay MRI, nốt ≤ 1 cm và điểm mù của pha gan mật](../1503-di-can-gan-melanoma-hac-mac/lesson.md)
 - [1486 – Khối hắc mạc trên siêu âm: hồi âm thấp = melanoma, hồi âm cao = hemangioma, MOLES](../1486-khoi-hac-mac-sieu-am/lesson.md)

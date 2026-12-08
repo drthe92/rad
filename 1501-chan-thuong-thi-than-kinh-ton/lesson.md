@@ -226,6 +226,17 @@ flowchart TD
 - Nguồn: Naik SN, Nayak DV — *Cureus* 2024;16(12):e75546, PMC11722660, Fig. 5, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 32 tuổi mất thị lực hoàn toàn mắt phải ngay sau chấn thương đầu–mặt, RAPD (+), IOP 18 mmHg. CT: gãy thành trong ống thị giác phải, mảnh xương 5 mm chèn dây thị. Đây là TON trực tiếp hay gián tiếp, và có chỉ định mổ không? (Ảnh: `images/1501_ton-gay-ong-thi_CT_PMC11722660-Fig1.jpg`)
+   - **Đáp án:** TON trực tiếp do mảnh xương chèn. Còn nhận ánh sáng và không có đứt dây thị → giải ép nội soi trong cửa sổ 24–48 giờ, kèm corticoid; ca này cải thiện lên 6/60.
+2. **[Hình ảnh]** Nam 55 tuổi giảm thị lực mắt trái sau chấn thương; CT có gãy sàn và thành trong ổ mắt nhưng ống thị giác nguyên; MRI DWI thấy dây thị trái tăng tín hiệu. Cơ chế và điều trị có bằng chứng? (Ảnh: `images/1501_ton-khong-gay-ong-thi_CT_PMC11722660-Fig4.jpg`)
+   - **Đáp án:** TON gián tiếp do lực truyền, không có chèn ép cơ học để giải ép; MRI hạn chế khuếch tán xác nhận tổn thương. Bằng chứng gộp không cho thấy corticoid trội hơn theo dõi (56,2% so với 47,8%, I² 89,9%), 3 RCT âm tính và liều cao ở TBI tăng tử vong → không dùng corticoid liều cao như phác đồ mặc định.
+3. **[Cơ chế]** Vì sao CT (chuẩn để xem xương) không thấy tổn thương dây thị, còn MRI STIR lại thấy?
+   - **Đáp án:** Xương 1.000–2.000 HU, mô mềm hốc mắt 30–40 HU, mỡ sau nhãn cầu −60 đến −100 HU; trên cửa sổ xương dây thị biến mất trong mỡ. STIR với TI ~150 ms ở 1,5 T xóa mỡ nên dây thị nổi rõ; phù làm tăng nước tự do → tăng tín hiệu và phì đại. DWI chỉ đọc khi khớp STIR vì artifact ở đỉnh hốc mắt.
+4. **[Thực hành]** Bệnh nhân chấn thương đầu–mặt, lồi mắt căng, IOP 45 mmHg, RAPD (+). Làm gì trước khi chụp CT?
+   - **Đáp án:** Canthotomy/cantholysis mở góc mắt ngoài trong 2 giờ (hội chứng khoang), không chờ CT. Sau đó CT hốc mắt lát ≤ 1 mm + MPR trục/tránh/đứng dọc tìm gãy ống thị giác và mảnh xương; nếu MRI cho thấy đứt dây thị thì không mổ.
+
 ## Bài liên quan chéo
 - [449 – Chấn thương mắt & dị vật nội nhãn](../449-chan-thuong-mat-dich-vat/lesson.md) — vỡ nhãn cầu, chống chỉ định MRI/ấn nhãn cầu
 - [420 – Vỡ sàn hốc mắt, kẹt cơ và hội chứng khoang](../420-vo-san-hoc-mat/lesson.md) — IOP > 40 mmHg, canthotomy trong 2 giờ

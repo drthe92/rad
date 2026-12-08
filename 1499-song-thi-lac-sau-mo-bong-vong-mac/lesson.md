@@ -220,6 +220,17 @@ flowchart TD
 - **Nguồn ảnh:** *Cureus* 2023, **PMC10369194**, Fig. 1, **CC BY 4.0** (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân hôn mê sau tai nạn, CT sọ–mắt: nhãn cầu trái tăng đậm độ toàn bộ, kèm dải giảm đậm độ chạy dọc củng mạc. Đây là gì, và vì sao không phải xuất huyết? (Ảnh: `images/1499_dau-silicone_CT-hoc-mat_PMC8238605.jpg`)
+   - **Đáp án:** Dầu silicone nội nhãn (106–139 HU, chồng lấp với máu tụ 50–90 HU) + đai silicone vòng (giảm đậm độ). Cần hỏi tiền sử mổ bong võng mạc; không phải máu tụ, không phải khí.
+2. **[Hình ảnh]** Nữ 67 tuổi, 6 tháng sau cắt dịch kính + khí vì bong hoàng điểm; trục mắt thẳng, góc 2Δ dọc, NAT 6%, lăng kính không đỡ; OCT enface mất hõm hoàng điểm, B-scan võng mạc áp nhưng bề mặt không đều. Chẩn đoán và vì sao không mổ cơ? (Ảnh: `images/1499_song-thi_Retina-displacement-OCT_PMC7209121.jpg`)
+   - **Đáp án:** Macular diplopia/DFDS do bất tương ứng võng mạc + aniseikonia, không phải lác thật. Lăng kính chỉ dịch ảnh, không đổi kích thước ảnh; mổ cơ tạo lệch trục thật trên mắt đã có bất tương ứng nên không giúp, có thể làm nặng hơn. Xử trí: che một phần/kính iseikonic, điều trị ERM/phù nếu có.
+3. **[Cơ chế]** Vì sao di lệch võng mạc (16,3% mắt sau mổ) thường không gây song thị?
+   - **Đáp án:** Di lệch là điều kiện cần, không đủ: não bù trừ được nhờ hợp thị ngoại vi (0/98 bệnh nhân than song thị). Chỉ thành triệu chứng khi aniseikonia/bất tương ứng trung tâm vượt ngưỡng dung nạp (NAT ≥ 5%).
+4. **[Thực hành]** Bệnh nhân song thị sau mổ bong võng mạc, trục mắt lệch thật. Forced duction dùng để làm gì, và khi nào mổ cơ / tháo đai?
+   - **Đáp án:** Forced duction dương = hạn chế cơ học (sẹo, dầu silicone, đai) → CT/MRI hốc mắt; âm = lác do cơ/thần kinh. Mổ cơ khi góc ổn định ≥ 6 tháng. Chỉ tháo đai vì lý do riêng (lộ, nhiễm, đau, đai di chuyển) vì tái bong 10% (25% với đai vòng) và tháo đai không cải thiện kết quả mổ cơ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1493 – Biến chứng đai hoàng điểm: song thị, lộ đai, khi nào tháo](../1493-bien-chung-dai-hoang-diem-khi-nao-thao/lesson.md)

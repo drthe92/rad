@@ -178,6 +178,17 @@ flowchart TD
 - Nguồn ảnh: Korean J Radiol 2011, **PMC3150674**, Hình 4 — CC BY-NC 3.0 (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 3,5 tuổi sinh non, bại não, nhìn kém, đáy mắt bình thường. Trên T2 ngang não thất: giảm thể tích và tăng tín hiệu chất trắng quanh não thất, não thất giãn nhẹ với bờ lượn sóng. Chẩn đoán là gì và dấu nào loại giãn não thất đơn thuần? (Ảnh: `images/1494_PVL-cuoi_T2_PMC5036328-F5.jpg`)
+   - **Đáp án:** PVL giai đoạn cuối — bờ não thất lượn sóng + mất thể tích chất trắng đối xứng (+ thể chai mỏng). Giãn não thất do shunt thì não thất căng tròn, phù quanh não thất do dòng xuyên màng nội tủy và giảm sau dẫn lưu.
+2. **[Hình ảnh]** Trẻ 4 tuổi sinh non, chậm phát triển; T2/FLAIR tăng tín hiệu quanh sừng chẩm lan tới màng nội tủy. Vì sao đây không phải vùng myelin tận bình thường? (Ảnh: `images/1494_PVL-peritrigonal_T2-FLAIR_PMC5036328-F7.jpg`)
+   - **Đáp án:** Vùng myelin tận có dải tối myelin ngăn ổ sáng với màng nội tủy và ổ sáng hình tam giác đỉnh hướng lên; ở đây không có dải tối ngăn cách và tín hiệu chạm màng nội tủy → PVL.
+3. **[Cơ chế]** Vì sao tổn thương quanh não thất ở trẻ sinh non lại đánh đúng vào đường thị giác?
+   - **Đáp án:** Tia thị chạy sát sừng chẩm và sừng thái dương não thất — đúng vùng phân thủy của não non tháng. Thiếu máu chọn lọc tế bào tiền thân ít nhánh → hoại tử, tạo nang rồi gliosis; tổn thương còn lan theo bó sợi (giảm thể tích ILF, IFOF, VOF, SLF).
+4. **[Thực hành]** Trẻ 2 tuổi sinh non nhìn kém, khám mắt (khúc xạ, đáy mắt, OCT) bình thường. Bước tiếp theo là gì, và khi nào không cần chụp lại?
+   - **Đáp án:** MRI não 3T gồm T1 3D, T2, FLAIR, DWI, SWI (FLAIR dễ âm giả trước 2 tuổi). Khi CVI đã kết luận, không có dấu thần kinh mới và không có shunt thì không lặp MRI; theo dõi bằng CVI Range và thị lực chức năng.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [430 – Đường thị giác: viêm vs thiếu máu vs chèn ép](../430-duong-thi-giac/lesson.md)

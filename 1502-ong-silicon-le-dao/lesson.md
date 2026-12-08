@@ -251,6 +251,17 @@ flowchart TD
 - **Nguồn ảnh:** *Front Med* 2022, **PMC9367212**, Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân đặt ống lệ đạo vài tuần trước, đến khám vì vướng và chảy nước mắt; mắt không đỏ, vòng ống silicon lòi ở góc mắt trong, điểm lệ còn tròn. Chẩn đoán và nên đẩy lại hay tháo? (Ảnh: `images/1502_ong-silicon_le-dao_Clinical_PMC11063663-Fig1.jpg`)
+   - **Đáp án:** Sa ống (prolapse) bậc 1. Điểm lệ còn tròn, ống mới sa và chưa đứt → đẩy lại (9/11 ca = 81,8% thành công). Nếu điểm lệ đã thành rãnh, có lỗ rò hoặc sa tái phát nhiều lần thì tháo ống.
+2. **[Hình ảnh]** Trẻ 10 tuổi chảy nước mắt tái phát 5 năm sau DCR + đặt ống; có lỗ rò ở mí to hơn điểm lệ, ấn góc mắt trong trào dịch. Cơ chế và xử trí? (Ảnh: `images/1502_ong-silicon_le-dao_Clinical_PMC12448500-Fig1.jpg`)
+   - **Đáp án:** Rò lệ quản do "cheese-wiring": ống căng giữa điểm lệ và mũi, bị cọ/cắt dần qua thành lệ quản mỗi lần chớp hoặc dụi mắt. Tháo ống, đánh giá lệ quản còn nối với túi lệ; nếu mất liên tục → tạo hình lệ quản hoặc DCR + ống mới, nặng có thể phải CDCR.
+3. **[Cơ chế]** Vì sao ống silicon "trơ sinh học" lại gây tiết nhầy mạn, và vì sao CT không dùng để xác nhận ống còn đúng vị trí?
+   - **Đáp án:** Silicon kỵ nước → protein nước mắt phủ thành màng → vi khuẩn bám tạo biofilm (cấy dương 96,2%, S. aureus chiếm 66,6% chủng Gram dương); lưu ≥ 12 tuần làm tăng số loài (p = 0,04). Silicon không cản quang, gần trùng đậm độ niêm mạc nên CT không nói được ống còn, đứt hay đúng chỗ; nội soi mũi là chuẩn để nhìn ống.
+4. **[Thực hành]** Sau DCR có đặt ống, hẹn tháo khi nào và vì sao không "càng lâu càng tốt"?
+   - **Đáp án:** Đa số 1–3 tháng (4–8 tuần với ống đẩy không buộc; trẻ sau Crawford mốc 4 tháng, không quá 6 tháng). Lưu ~1 tháng không kém ~4 tháng (100/87/87% so với 95/91/82%); lưu lâu tăng số loài vi khuẩn và 90% ống đã có biofilm ở tuần 8. Tháo ngay nếu cọ xước giác mạc, rãnh điểm lệ, rò lệ quản hoặc nhiễm khuẩn có triệu chứng.
+
 ## Bài liên quan chéo
 - [1496 – Tắc lệ đạo mắc phải sau chấn thương và sau mổ xoang](../1496-tac-le-dao-sau-chan-thuong-va-mo-xoang/lesson.md)
 - [1485 – Viêm túi lệ cấp và áp-xe túi lệ](../1485-viem-tui-le-cap-va-ap-xe-tui-le/lesson.md)

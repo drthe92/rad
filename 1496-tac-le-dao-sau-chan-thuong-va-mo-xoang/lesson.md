@@ -176,6 +176,17 @@ flowchart TD
 - Nguồn ảnh: *Am J Rhinol Allergy* 2026, PMC12831806, Fig. 1, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 33 tuổi chấn thương ổ mắt phải, chảy nước mắt và mủ 1 năm. CT-DCG-MPR: túi lệ chứa cản quang bị đẩy ra ngoài, gãy mỏm trán xương hàm trên di lệch 8 mm, đường gãy ống lệ đạo thấy trên cả 3 mặt phẳng. Tầng tắc ở đâu và vì sao CT thường không đủ? (Ảnh: `images/1496_tac-le-dao_CT-DCG_ClinOphthalmol2025-F1.jpg`)
+   - **Đáp án:** Tắc ở chỗ nối túi lệ–ống lệ đạo, kèm di lệch túi lệ. CT thường chỉ thấy xương, không thấy lòng ống; CT-DCG-MPR nhạy phát hiện di lệch túi lệ 100% so với 58,3%, tương quan với mổ 94,7%.
+2. **[Hình ảnh]** Bệnh nhân gãy trán–mũi–ổ mắt–sàng, đã cố định xương, không chảy nước mắt; CT thấy bờ ống lệ đạo xương lún và một đoạn gián đoạn 1,01 cm. Có mổ lệ đạo không? (Ảnh: `images/composite_ong-le-dao-xuong-chan-thuong.jpg`)
+   - **Đáp án:** Không. 37,6% phim chấn thương giữa mặt có tổn thương xương bộ máy lệ đạo nhưng biến chứng lệ đạo có triệu chứng chỉ 0,4%. Theo dõi, hỏi triệu chứng, làm FDDT; chỉ chụp CT-DCG khi có triệu chứng.
+3. **[Cơ chế]** Vì sao CT cửa sổ xương thấy ống lệ đạo gãy mà vẫn không biết lòng ống còn thông?
+   - **Đáp án:** Xương đặc chặn tia, còn lòng ống là niêm mạc, máu cục và mô mềm cùng đậm độ nên không phân biệt được. Phải bơm cản quang có iod (CT-DCG): cột thuốc dừng ở đâu là tắc ở đó.
+4. **[Thực hành]** Bệnh nhân chảy nước mắt một bên 2 tuần sau mổ xoang, không mủ, không đau. Xử trí thế nào?
+   - **Đáp án:** Theo dõi, rửa lệ đạo và làm FDDT, đánh giá lại sau khi hết phù: chảy nước mắt giảm 46,1% ở tuần 1 → 24,6% tháng 1 → 7,7% tháng 3. Không đặt ống hay mổ trong vài tuần đầu; nếu đau + mủ thì điều trị viêm túi lệ cấp trước.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu học mắt](../410-giai-phau-hoc-mat/lesson.md)

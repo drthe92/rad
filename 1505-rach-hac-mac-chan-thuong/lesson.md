@@ -256,6 +256,17 @@ flowchart TD
 - Nguồn ảnh: *Taiwan J Ophthalmol* 2021 (PMC8493985), CC BY-NC-SA.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân đa chấn thương sau tai nạn xe, đáy mắt trái có vệt sáng chéo qua hoàng điểm; OCT cho thấy mất liên tục dải RPE–Bruch kèm tổ chức thoát ra. Chẩn đoán và vì sao CT hốc mắt đã chụp mà âm tính? (Ảnh: `images/1505_rach-hac-mac_Fundus-OCT_PMC9983613.jpg`)
+   - **Đáp án:** Rách hắc mạc do chấn thương (gián tiếp): màng Bruch rách, RPE và choriocapillaris rách theo. Bruch chỉ dày 2–4 µm, dưới ngưỡng phân giải của CT/MRI; CT chỉ trả lời câu hỏi xương, máu xoang và dị vật.
+2. **[Hình ảnh]** Hai kiểu rách trên SD-OCT: trái — RPE–choriocapillaris lồi ra trước hình chóp, khe hở nhỏ; phải — mất liên tục rộng, bờ lõm xuống, mô trượt vào ổ rách. Đây là type nào và nghĩa lâm sàng? (Ảnh: `images/composite_type1-vs-type2.jpg`)
+   - **Đáp án:** Trái = type 1, phải = type 2. Type 2 mất mô thật nên nặng hơn về giải phẫu (CNV 2/8 so với 1/10, nhưng số nhỏ chưa chốt tiên lượng); type 1 hay kèm nhiều máu dưới võng mạc do RPE–choriocapillaris bị đẩy lên.
+3. **[Cơ chế]** Vì sao rách hắc mạc gián tiếp có dạng cung đồng tâm đĩa thị, và vì sao máu nằm dưới võng mạc chứ không dưới RPE?
+   - **Đáp án:** Chấn thương kín ép nhãn cầu theo trục trước–sau → phình ở xích đạo → lực cắt lan tỏa đồng tâm từ dây thị; màng Bruch cứng và giòn nhất nên rách trước. RPE và choriocapillaris rách theo Bruch nên mao mạch hắc mạc vỡ đổ máu vào khoang dưới võng mạc (khác CNV của AMD mọc dưới RPE).
+4. **[Thực hành]** Rách hắc mạc mới, chưa có CNV: theo dõi thế nào và khi nào điều trị?
+   - **Đáp án:** OCT/AF lúc đầu, lặp sau 1–2 tuần nếu máu che đường rách; lịch 1 tuần – 1 – 3 – 6 – 12 tháng rồi hằng năm (82% CNV trong năm đầu, trung vị 230 ngày). Theo dõi sát 3 tháng/lần nếu rách < 1.500 µm từ hoàng điểm hoặc dài > 4.000 µm. CNV → anti-VEGF nạp rồi PRN (trung bình 4,2 mũi, 100% thoái triển trong loạt nhỏ); bản thân đường rách không có điều trị phục hồi.
+
 ## Bài liên quan chéo
 
 - [1501 – Chấn thương thị thần kinh](../1501-chan-thuong-thi-than-kinh-ton/lesson.md): cùng cơ chế chấn thương đầu–mặt, nhưng tổn thương ở **dây thị** — **RAPD dương**, CT tìm gãy ống thị giác, MRI STIR/DWI.
