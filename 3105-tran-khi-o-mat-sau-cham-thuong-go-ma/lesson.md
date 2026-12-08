@@ -128,6 +128,17 @@ flowchart TD
 - Nguồn ảnh: *BMC Pediatr* 2025;25:160 (PMC11874850), Fig. 2, CC BY 4.0 (Bassiouny A và cs).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT axial hốc mắt ca 47 tuổi chấn thương má, IOP 48 mmHg. Khí nằm khoang nào, dấu hiệu nào cho thấy thần kinh thị bị chèn ép, và xử trí ngay? (Ảnh: `images/3105_tran-khi-o-mat_CT_PMC12718517-f3.jpg`)
+   - **Đáp án:** Khí ở khoang ngoài nón + trong nón, nhãn cầu lồi ra trước, thần kinh thị căng thẳng ("globe tenting"). Đây là tràn khí căng gây hội chứng khoang — mở góc mắt ngoài ± cắt dây chằng mi ngay, không chờ CT.
+2. **[Cơ chế]** Vì sao tràn khí ổ mắt có thể thành "tràn khí căng", và vì sao khí lên nội sọ mà không cần gãy xương sọ?
+   - **Đáp án:** Hốc mắt là khoang kín ~30 mL với vách ngăn kém đàn hồi; mô mềm/niêm mạc sa vào lỗ vỡ như van một chiều — khí vào được mà không ra → tích lũy, áp lực tăng nhanh. Từ hốc mắt, khí theo khe ổ mắt trên quanh xoang hang vào nội sọ, là đường giải phẫu.
+3. **[Thực hành]** Ngưỡng và thao tác giải áp trong hội chứng khoang do khí; điều gì tuyệt đối tránh?
+   - **Đáp án:** IOP > 40 mmHg hoặc tăng nhanh kèm lồi mắt/nhãn cầu cứng/RAPD/liệt vận nhãn/giảm thị lực → canthotomy ± cantholysis; nếu khí là thành phần chính có thể chọc giảm áp. Tránh xì mũi, Valsalva, ho mạnh và N₂O khi gây mê.
+4. **[Hình ảnh]** CT trẻ 12 tuổi sau súng khí nén, không gãy xương trên CT. Khí ở đâu, vì sao có khí nội sọ, và điều trị? (Ảnh: `images/3105_tran-khi-o-mat_CT_PMC11874850-f2.jpg`)
+   - **Đáp án:** (A) khí dưới da + ổ mắt hai bên + dọc khe ổ mắt trên trái; (B) khí nội sọ thùy thái dương; (C) khí dọc xoang hang/cạnh hố yên. Khí áp lực cao đi theo khe ổ mắt trên vào nội sọ; điều trị bảo tồn — đầu cao, không Valsalva/xì mũi, theo dõi tri giác.
+
 ## Bài liên quan chéo
 - [420 – Vỡ sàn hốc mắt & hội chứng khoang](../420-vo-san-hoc-mat/lesson.md) — ngưỡng IOP > 40 mmHg, canthotomy/cantholysis.
 - [1716 – Gãy phức hợp gò má–hàm trên ở trẻ](../1716-gay-phuc-hop-go-ma-ham-tren-o-tre/lesson.md) — trapdoor, bốn trụ đỡ, chỉ định mổ.

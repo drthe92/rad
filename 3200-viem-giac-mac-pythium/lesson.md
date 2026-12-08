@@ -216,6 +216,17 @@ flowchart TD
    - **Nguồn:** PMC12722410 (2025).
 
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh so sánh trực tiếp: cột trái Pythium, cột phải nấm sợi. Gọi tên 5 dấu hiệu, dấu nào đặc hiệu nhất? (Ảnh: `images/3200_pythium_DauHieu_PMC9789832.jpg`)
+   - **Đáp án:** tua (a), chấm nội nhu mô (c), vòng thâm nhiễm (e), hình lưới (g), rãnh ngoại vi (i). Rãnh ngoại vi (OR 60,6) và tua (OR 24,1) đặc hiệu nhất; ≥ 2 dấu cho AUC 0,896, dương tính giả 1,4%.
+2. **[Cơ chế]** Vì sao toàn bộ nhóm azole/polyene vô hiệu với Pythium, và vì sao tua/rãnh ngoại vi không mất khi dùng corticoid?
+   - **Đáp án:** Pythium là oomycete có vách cellulose + β-glucan và không có ergosterol — azole ức chế 14α-demethylase và polyene bám ergosterol đều không có đích (MIC kháng nấm > 128 µg/mL). Tua/rãnh phản ánh hướng sợi mọc men theo bó collagen/dây thần kinh, không phải phản ứng viêm, nên không mất khi dùng corticoid (khác vòng Wessely).
+3. **[Thực hành]** Nghi Pythium trên đèn khe: lấy bệnh phẩm và khởi trị thế nào?
+   - **Đáp án:** Cạo bờ ổ loét (nơi có tua/rãnh) chia 3–4 lam: KOH, Gram, calcofluor, Giemsa; cấy song song thạch máu và Sabouraud (không chỉ Sabouraud) + PCR ITS/18S; khởi trị linezolid 0,2% mỗi giờ + azithromycin 1% mỗi giờ, không corticoid.
+4. **[Hình ảnh]** Diễn tiến A→D của một ổ loét Pythium đã dùng natamycin 5%. Mô tả (A) và (D), và vì sao diễn tiến này là manh mối? (Ảnh: `images/3200_pythium_DienTien_PMC11921247.jpg`)
+   - **Đáp án:** (A) vòng thâm nhiễm xám-trắng 7 × 7 mm ở trung tâm; (D) thâm nhiễm toàn giác mạc + lan củng mạc sau 1 tháng, ghép thất bại → múc nội nhãn. Nặng lên dù đang "điều trị nấm" là manh mối kháng nấm không có đích.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1460 – Viêm giác mạc do nấm](../1460-viem-giac-mac-do-nam/lesson.md) (bờ lông vũ, vệ tinh, natamycin)

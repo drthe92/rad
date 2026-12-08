@@ -162,6 +162,17 @@ flowchart TD
 - Nguồn ảnh: Balas M, Mathew DJ, *Vision (Basel)* 2023 (PMC10443347), CC BY 4.0 — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh gonioscopy cùng một mắt trước và sau phaco + GSL (A, B). Mô tả góc ở (A) và (B); với PAS 300°, vì sao phaco đơn thuần không đủ? (Ảnh: `images/1985_migs-goc-dong_gonioscopy-GSL_PMC6399882-Fig.1.jpg`)
+   - **Đáp án:** (A) góc đóng dính thật — dải xơ bắc qua bè, không mở khi ấn; (B) sau phaco + GSL góc mở lại, thấy được bè. PAS 300° là dính thật và bè/ống Schlemm đã thoái hóa nên lấy thể thủy tinh chỉ mở góc mà không sửa được bè.
+2. **[Cơ chế]** Vì sao IOP vẫn cao sau khi góc đã mở ở PACG mạn, và điều đó biện luận gì cho việc thêm MIGS?
+   - **Đáp án:** Tiếp xúc mống mắt–bè kéo dài gây lắng sắc tố, thoái hóa không viêm và mất tế bào nội mô ống Schlemm, kể cả ở vùng không có PAS → bè đã hỏng. MIGS cắt bè/stent bắc cầu qua phần bè hỏng nên chỉ cộng thêm khiêm tốn.
+3. **[Thực hành]** PACG mạn, còn thể thủy tinh, PAS 200°, IOP 26 mmHg với 3 thuốc: kế hoạch mổ và mốc theo dõi?
+   - **Đáp án:** Phaco + IOL + GSL ± AIT/GATT (cắt bè rộng). Soi góc lại trong 7 ngày đầu vì tái dính tới 83,3% ở thể mạn và hình thành ngay tuần đầu, rồi IOP 1–3–6–12 tháng.
+4. **[Thực hành]** PACG đã phaco, IOP 17 mmHg với 3 thuốc, thị trường còn tốt, góc dính 120°: thêm MIGS đem lại gì?
+   - **Đáp án:** Rất ít: phaco-MIGS chỉ hơn phaco 1,22 mmHg (CI −0,96 đến 3,39) và 0,59 thuốc (CI sát 0); lợi ích tăng theo IOP nền nên mắt IOP 17 là nhóm ít lợi nhất — cân nhắc phaco đơn thuần hoặc tiếp tục thuốc.
+
 ## Bài liên quan chéo
 - [1452 – Glôcôm do thể thủy tinh chưa mổ](../1452-glaucom-do-the-thuy-tinh-chua-mo/lesson.md) (cơ chế lens-driven và các thể tăng áp do thể thủy tinh)
 - [1935 – Đục thể thủy tinh sau MIGS](../1935-duc-the-thuy-tinh-sau-migs/lesson.md) (phaco trên mắt đã có MIGS)

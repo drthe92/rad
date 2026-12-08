@@ -156,6 +156,17 @@ flowchart TD
 - Nguồn: *Int J Surg Case Rep* 2026 (PMC13652411), CC BY-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh mặt nhũ nhi 18 tuần vào viện vì "phù quanh ổ mắt phải". Dấu hiệu ở mắt phải, vì sao "phù" là ảo giác, và cần chụp gì tới đâu? (Ảnh: `images/3131_horner-tre_Anh-sang_PMC12175629-fig1.jpg`)
+   - **Đáp án:** Sụp mi phải nhẹ + đồng tử phải nhỏ hơn + giả lồi mắt do khe mi hẹp — không có phù/mi đỏ thật. Đây là Horner phải mới xuất hiện → MRI sọ–cổ–ngực tới T4 (không phải MRI sọ), kèm catecholamine nước tiểu.
+2. **[Thực hành]** Vì sao phải chụp tới T4 và xét nghiệm gì để xác nhận u nguyên bào thần kinh?
+   - **Đáp án:** Neuron 2 chạy từ T1 qua chuỗi giao cảm cổ tới hạch cổ trên; khối trong ca ở ngang T1/T2 cạnh khí quản nên MRI sọ đơn thuần sẽ âm tính giả. Xác nhận bằng panel 8 catecholamine nước tiểu (nhạy 95%) + MIBG; u < 5 cm nguy cơ thấp có thể theo dõi không sinh thiết.
+3. **[Cơ chế]** Vì sao lệch đồng tử trong Horner rõ hơn trong tối, và vì sao sụp mi chỉ nhẹ?
+   - **Đáp án:** Đồng tử bình thường giãn trong tối nhờ cơ giãn đồng tử (giao cảm); đồng tử Horner không giãn được nên hiệu số anisocoria tăng khi tắt đèn. Sụp mi do liệt cơ Müller (chỉ 1–2 mm), không phải cơ nâng mi chính.
+4. **[Hình ảnh]** MRI T2 sagittal (A) và coronal (B) của cùng bệnh nhi. Khối ở đâu, tín hiệu gì, và chẩn đoán đứng đầu? (Ảnh: `images/3131_horner-tre_MRI_PMC12175629-fig3.jpg`)
+   - **Đáp án:** Khối mô mềm trước thân đốt T1/T2, cạnh khí quản trong trung thất trên, T2 rất thấp bên trong với viền tín hiệu trung gian. U nguyên bào thần kinh cổ–trung thất chèn neuron 2; xác nhận bằng catecholamine + MIBG.
+
 > Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.
 
 ## Bài liên quan chéo

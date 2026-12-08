@@ -228,6 +228,17 @@ flowchart TD
 - **Nguồn ảnh:** Lambat SP et al., *Indian J Ophthalmol* 2025 (PMC12507186), Fig. 1, **CC BY-NC-SA 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe bọng lọc 6 năm sau trab + MMC, IOP 5 mmHg: mô tả (a)–(c) và vì sao băng ép không đủ? (Ảnh: `images/1991_ro-bong-loc_Slitlamp_PMC8544101-Fig1.jpg`)
+   - **Đáp án:** (a) bọng treo lệch, thành cực mỏng, điểm thủng tí xíu; (b) Seidel dương — dòng xanh từ một điểm; (c) "ring of steel" quanh vùng xám lõm = củng mạc đã tiêu. Không còn củng mạc tựa nên biểu mô không bám được — cần ghép củng mạc + đưa kết mạc ra rìa (thành công 83,3%).
+2. **[Cơ chế]** Vì sao một lỗ rò 0,1 mm làm IOP sụp xuống 0–6 mmHg, và vì sao IOP 12–14 mmHg không loại trừ rò?
+   - **Đáp án:** Lỗ rò là "van mở" cố định có sức cản gần 0, lớn hơn nhiều lần đường thoát sinh lý đang bị bít → nước thoát theo chênh áp, IOP chỉ còn đủ thắng sức căng bề mặt. Rò rất nhỏ thoát chậm và trở lực phần bọng còn cao nên IOP có thể 12–14 mmHg mà Seidel vẫn dương.
+3. **[Thực hành]** Bọng trắng đục + mủ tiền phòng + không thấy chi tiết đáy mắt: blebitis hay BRE, và ba việc trong giờ đầu?
+   - **Đáp án:** BRE vì đã có viêm dịch kính (mất ánh đỏ). (1) Chọc tiền phòng + dịch kính gửi cấy trước khi tiêm; (2) vancomycin 1 mg + ceftazidime 2,25 mg (± dexamethasone 0,4 mg) nội nhãn; (3) đánh giá cắt dịch kính nếu viêm đặc hoặc không cải thiện sau 24–48 giờ.
+4. **[Thực hành]** Rò điểm chậm, IOP 8 mmHg, tiền phòng nông nhẹ, chưa nhiễm: bậc điều trị đầu và khi nào bỏ BCL để mổ?
+   - **Đáp án:** Giảm tiết thủy dịch + kháng sinh + ngưng corticoid + băng ép, rồi BCL 17–20,5 mm trong 7–15 ngày (kèm doxycycline nếu rò sớm). Bỏ BCL để mổ khi tiền phòng nông kéo dài/dẹt, rò thành dòng, IOP ≤ 3 mmHg kéo dài hoặc nghi nhiễm.
+
 ## Bài liên quan chéo
 
 - [1983 — Đục thể thủy tinh sau trabeculectomy & phaco trên mắt có bọng](../1983-duc-the-thuy-tinh-sau-trabeculectomy/lesson.md) — bọng **mất chức năng** (hướng ngược với bài này: bọng **quá thoát**).

@@ -155,6 +155,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI của nữ 27 tuổi dùng isotretinoin, phù gai + áp lực mở 28 cm H₂O. Kể 4 dấu hiệu (a)–(d), cơ chế mỗi dấu, và dấu nào không được dùng để quyết định stent ngay? (Ảnh: `images/3021_dau-hieu-mri_MRI-PMC10641047-F2.jpg`)
+   - **Đáp án:** (a) sella dẹt/treo rỗng do xung CSF ép tuyến yên; (b) bao thị giãn do CSF dồn quanh thị; (c) hẹp xoang ngang do chênh áp + thành xoang mềm; (d) túi màng nhện quanh xoang. (c) thường hồi phục sau hạ áp lực → không stent ngay.
+2. **[Cơ chế]** Vì sao thiếu máu và OSA gây tăng áp lực nội sọ, và vì sao hình ảnh không phân biệt được nguyên nhân?
+   - **Đáp án:** Thiếu máu → giãn mạch não bù trừ, tăng thể tích máu não và áp lực tĩnh mạch; OSA → tăng CO₂ từng đợt + tăng áp lực lồng ngực làm giảm dòng tĩnh mạch về tim. Mọi nguyên nhân gặp nhau ở giảm hấp thu CSF nên MRI/OCT gần như giống nhau — phân biệt bằng bệnh sử và xét nghiệm.
+3. **[Thực hành]** Nêu 5 nhóm nguyên nhân thứ phát (T–M–V–N–H) và bộ xét nghiệm tối thiểu.
+   - **Đáp án:** Thuốc; Máu (thiếu máu/thiếu sắt, đa hồng cầu); Venous (huyết khối xoang...); Nội tiết; Hệ thống (thận, OSA...). Xét nghiệm: CBC + ferritin/sắt, TSH, creatinine, canxi + PTH, cortisol 8 giờ sáng nếu nghi, đường huyết, bệnh sử thuốc 6–12 tháng, sàng lọc OSA.
+4. **[Hình ảnh]** OCT gai thị lúc nhập viện (a) và sau 1 tháng ngừng isotretinoin (b). Mô tả thay đổi và cho biết có cần chụp lại MRI không. (Ảnh: `images/3021_oct-giam-phu_OCT-PMC10641047-F1.jpg`)
+   - **Đáp án:** (a) gai lồi cao, RNFL dày, ranh giới lớp sợi mờ; (b) độ lồi và RNFL giảm rõ sau 1 tháng. Không cần lặp MRI nếu lâm sàng ổn định, không nghi huyết khối — theo dõi bằng OCT + thị trường, chụp lại MRV khi cân nhắc can thiệp.
+
 ## Bài liên quan chéo
 - [3018 – Tăng áp lực nội sọ tự phát (IIH) ở người lớn](../3018-tang-ap-luc-noi-so-tu-phat-nguoi-lon/lesson.md) (chẩn đoán – điều trị IIH thực sự)
 - [3016 – Hạ áp lực nội sọ tự phát](../3016-ha-ap-luc-noi-so-tu-phat/lesson.md) (đối cực: áp lực thấp)

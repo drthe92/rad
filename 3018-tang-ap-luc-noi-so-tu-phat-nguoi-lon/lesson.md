@@ -173,6 +173,17 @@ flowchart TD
 - Nguồn ảnh: BMJ Open 2026;16:e111013 (PMC13436069), Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt hai bên của bệnh nhi nghi IIH. Xếp độ Frisén, vì sao dễ bị đọc là "gai bình thường", và bước tiếp để phân biệt phù thật với giả phù? (Ảnh: `images/3018_phu-gai_Fundus-PMC13692888-F1.jpg`)
+   - **Đáp án:** Frisén độ 1: bờ gai mờ nhẹ, quầng quanh gai, mạch bị che một phần. Mức sớm rất dễ đọc là bình thường nếu không so hai bên; cần OCT đĩa thị (RNFL/TRT/PHOMS) + B-scan tìm drusen + MRI/MRV + chọc dò đo áp lực mở.
+2. **[Thực hành]** Nêu trình tự chẩn đoán IIH và ngưỡng áp lực mở.
+   - **Đáp án:** Soi đáy mắt + thị trường + OCT đĩa thị → MRI + MRV loại u/giãn não thất/huyết khối → chọc dò đo áp lực mở > 25 cm CSF (250 mmH₂O) với CSF bình thường. Đo một lần không đủ, phải đặt trong bối cảnh lâm sàng – hình ảnh – thị trường.
+3. **[Cơ chế]** Vì sao ICP cao gây phù gai, và vì sao thấy hẹp xoang ngang trên MRV không đủ để đặt stent?
+   - **Đáp án:** Bao màng nhện quanh thị thông với khoang dưới nhện → ICP cao đẩy dịch vào, gây ứ trệ vận chuyển sợi trục và phù gai hai bên. Hẹp xoang gặp tới ~90% IIH nhưng có thể là hậu quả của tăng ICP và hồi phục khi hạ áp lực — chỉ can thiệp khi hẹp thật + chênh áp + thất bại nội khoa.
+4. **[Hình ảnh]** OCT và thị trường trước, ngày 1 và ngày 10 sau can thiệp giảm áp. TRT và MD thay đổi bao nhiêu, và vì sao OCT quan trọng hơn "nhìn gai bằng mắt"? (Ảnh: `images/3018_oct-sau-dieu-tri_OCT-PMC13018796-F1.jpg`)
+   - **Đáp án:** TRT 949 → 789 → 542 µm, MD −11,64 → −5,21 dB (mắt kia 841 → 636 → 506 µm, −8,99 → −5,70 dB). OCT đo định lượng mức phù (µm) và phát hiện teo sợi thần kinh sớm, trong khi mắt người chỉ thấy thay đổi khi đã rõ.
+
 ## Bài liên quan chéo
 - [3016 – Hạ áp lực nội sọ tự phát (SIH)](../3016-ha-ap-luc-noi-so-tu-phat/lesson.md) — đối cực: đau đầu thế đứng, không phù gai
 - [234 – Theo dõi đa phương thức tăng áp lực nội sọ ở trẻ](../234-tang-ap-luc-noi-so-theo-doi-da-phuong-thuc-nhi/lesson.md) — khác ngưỡng áp lực và nguyên nhân

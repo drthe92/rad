@@ -195,6 +195,17 @@ flowchart TD
 - **Nguồn ảnh:** Hwang SH et al., *Medicine (Baltimore)* 2017 (PMC5815717), Fig. 1, **CC BY 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba thì của một mắt glôcôm tân mạch, van Ahmed đặt ngày 1, IOP 44 mmHg. Mô tả (A), cơ chế bít, và thủ thuật ở (B) giữ miệng ống mở thế nào? (Ảnh: `images/1996_bit-ong-mau-cuc_Anh-mau_PMC5815717-Fig1.jpg`)
+   - **Đáp án:** (A) cục máu bít đầu ống trong tiền phòng đầy máu; (B) sau lấy cục máu + bơm khí tiền phòng, miệng ống mở. Lòng ống 0,30 mm + lưu lượng thấp + thủy dịch giàu protein sau vỡ hàng rào máu–thủy dịch → clot trong vài giờ; bơm khí đẩy máu ra khỏi miệng ống.
+2. **[Cơ chế]** Vì sao "thấy ống trên đèn khe" không đồng nghĩa "ống thông"?
+   - **Đáp án:** Theo Poiseuille, trở lực R ∝ 1/r⁴; bán kính giảm 50% làm trở lực tăng 16 lần, nên một màng fibrin 0,1 mm ở đầu ống đủ nâng IOP 10–20 mmHg dù ống vẫn nằm đó. Phải đo/định vị bằng AS-OCT/UBM để biết cản ở đâu.
+3. **[Thực hành]** IOP tăng lại sau van, van và bọng còn đó, không đau/mủ: trình tự định vị và xử trí?
+   - **Đáp án:** Loại rò/nhiễm/tiền phòng dẹt → đèn khe + soi góc + AS-OCT (UBM nếu ống ở rãnh hoặc giác mạc đục). Đầu ống ngoài tiền phòng = tụt ống (tube extender/tái định vị); còn trong tiền phòng thì xử theo vật cản: máu/fibrin → bơm rửa + khí, mống mắt → Nd:YAG, dịch kính → cắt dịch kính, màng xơ → tái định vị/thay ống.
+4. **[Hình ảnh]** Trẻ 11 tuổi, van trong rãnh thể mi, IOP 36 mmHg: vì sao cần UBM, cái gì bít ống, và can thiệp nào hiệu quả? (Ảnh: `images/1996_bit-ong-mong-mat_Anh-mau-UBM_PMC13543376-Fig1.jpg`)
+   - **Đáp án:** UBM (35–50 MHz) xác nhận ống nằm trong rãnh thể mi — vị trí AS-OCT thường quy không tới. Mống mắt trùm đầu ống (bít muộn, cơ học); Nd:YAG iridotomy đưa IOP 36 → 12 mmHg, báo trước máu/viêm tiền phòng thoáng qua tự hết trong ~3 ngày.
+
 ## Bài liên quan chéo
 
 - [1993 — Thất bại needling: repeat trabeculectomy hay van dẫn lưu (Ahmed vs Baerveldt)](../1993-that-bai-needling-van-dan-luu/lesson.md) — **bước trước**: chọn van nào, diện tích bản, đường kính lòng ống **0,30/0,305 mm**, mất nội mô theo **TCD**.

@@ -210,6 +210,17 @@ flowchart TD
 - **Nguồn ảnh:** Chaku M et al., *Clin Ophthalmol* 2016 (PMC4820194), Fig. 1, **CC BY-NC 3.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI 3T hốc mắt ở mắt đã đặt van Baerveldt. Cấu trúc giảm tín hiệu ở cực sau nhãn cầu là gì, dịch tăng tín hiệu quanh nó nói gì, và vì sao không gọi là "khối"? (Ảnh: `images/1993_van-dan-luu_MRI_PMC4671622-Fig2.jpg`)
+   - **Đáp án:** Đó là bản van (endplate) — "dị vật có chủ đích"; dịch bọng tăng tín hiệu quanh bản nghĩa là van còn thông. Bọng to không đồng nghĩa IOP đạt mục tiêu; thể tích bọng Baerveldt 478,8 mm³ so với Ahmed 161,1 mm³.
+2. **[Cơ chế]** Vì sao Baerveldt hạ IOP sâu hơn Ahmed (cơ chế và số)?
+   - **Đáp án:** Diện tích bản quyết định lưu lượng: Baerveldt 350 mm² so với Ahmed 184 mm² → thể tích bọng lớn hơn, IOP tương quan nghịch với thể tích bọng. Baerveldt không van (thắt ống ~6 tuần) nên hạ sâu hơn nhưng hạ áp quá mức 4,5% so với 0,4%.
+3. **[Thực hành]** Mắt đã trab + phaco, IOP ≥ 18 mmHg, needling thất bại: số của TVT nói gì, và khi nào vẫn chọn mổ lại trabeculectomy?
+   - **Đáp án:** TVT 5 năm: van thất bại 29,8% so với trab lại 46,9% (HR 2,15); mổ lại vì glôcôm 9% so với 29%. Vẫn chọn repeat trab khi kết mạc còn di động ở góc phần tư khác, nguy cơ hạ áp thấp và bệnh nhân theo dõi được.
+4. **[Thực hành]** Bệnh nhân một mắt, đã từng hạ áp, theo dõi khó nhưng cần IOP ≤ 15 mmHg: chọn van nào và vì sao?
+   - **Đáp án:** Ahmed (có van, mở ở 8 mmHg) hoặc Baerveldt thắt ống chặt ± stent nhỏ — ưu tiên an toàn sớm vì gộp ABC + AVB cho thấy Baerveldt thất bại do hạ áp 4,5% so với Ahmed 0,4%. Theo dõi khó thì càng tránh van không van thả tự do, vì hạ áp muộn dễ bị bỏ sót.
+
 ## Bài liên quan chéo
 
 - [1992 — Needling bọng lọc + 5-FU/MMC sau trabeculectomy](../1992-needling-bong-loc-sau-trabeculectomy/lesson.md) — **bước trước** của bài này: khi nào chọc, chọc bao nhiêu lần, khi nào dừng.

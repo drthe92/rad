@@ -172,6 +172,17 @@ flowchart TD
 - **Nguồn ảnh:** Das N et al., *Indian J Ophthalmol* 2022 (PMC9940510), Fig. 1, **CC BY-NC-SA 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ảnh bọng cùng một mắt: trước needling, 1 giờ và 5 ngày sau. Đây là bao xơ Tenon hay bọng xơ mờ, và ảnh nào chứng minh thủ thuật thành công? (Ảnh: `images/1992_bong-xo-tenon_Slitlamp_PMC12740067-Fig1.jpg`)
+   - **Đáp án:** Bọng xơ mờ (dẹt, không vòm, không microcyst), không phải bao xơ Tenon. Ảnh 1 giờ và 5 ngày sau cho thấy bọng nâng lên/lan tỏa do thủy dịch thoát ra; xuất huyết dưới kết mạc kèm theo là bình thường.
+2. **[Cơ chế]** Vì sao needling chỉ có ích khi lỗ củng mạc còn thông, và vì sao "hạ áp quá tốt" sau chọc lại là dấu hiệu cảnh báo?
+   - **Đáp án:** Needling không tạo đường thoát mới, chỉ giải phóng dính dưới kết mạc/quanh vạt để mở lại đường thoát đã có từ sclerostomy. Nếu lỗ bị mống mắt/dịch kính bít thì chọc ngoài chỉ tạo bọng giả; IOP xuống dưới sàn Pᵥ (~8 mmHg) nghĩa là quá thoát, nguy cơ hạ áp.
+3. **[Thực hành]** Bọng xẹp, IOP 26 mmHg sau trab 6 tháng: bốn bước bắt buộc trước khi chọc kim?
+   - **Đáp án:** Soi góc chứng minh lỗ củng mạc thông; test Seidel âm (nếu dương → xử rò, không chọc); loại trừ nhiễm (đau, mủ tiền phòng, bọng trắng); đo AS-OCT làm mốc và ngừng prostaglandin/alpha-agonist.
+4. **[Thực hành]** Nêu thông số kỹ thuật và ngưỡng bỏ cuộc của needling.
+   - **Đáp án:** Kim 26G, vào 5–8 mm cách bờ bọng theo đường Z tự bịt, 5-FU 5 mg hoặc MMC 20–60 µg. IOP giảm ≥ 10 mmHg ngày 1 là dấu hiệu tốt; nhắc lại sau 4–6 tuần, quá 2 lần là yếu tố dự báo thất bại → mổ lại hoặc đặt van.
+
 ## Bài liên quan chéo
 
 - [1991 — Rò bọng lọc muộn & viêm nội nhãn liên quan bọng](../1991-ro-bong-loc-muon-viem-noi-nhan/lesson.md) — mặt **ngược lại** của cùng bọng: rò và nhiễm; **chống chỉ định needling**.
