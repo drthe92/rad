@@ -3068,3 +3068,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-08: viết mới **1521** (u xương hắc mạc) ngoài hàng chờ (hàng chờ hết mục mắt) — 3 ảnh + 1 composite CC BY/CC BY-NC, verify 9/9.
 - 2026-12-08: append gap **1522** (FCE) — check_duplicates OK; hàng chờ còn 101 mục, toàn bộ không phải mắt.
 - 2026-12-08 — viết **3400 PCV** (APOIS, EVEREST II/PLANET, 3 ảnh CC BY 4.0); flip #9462; append gap 3449 (RPE tear sau anti-VEGF).
+- 2026-12-08 — viết **3401 lỗ hoàng điểm vô căn + VMT/LMH** (IVTS, MLD 2,09/100 µm, vạt ILM 82,0% vs 44,9%, ≤400 µm 99,4% vs 96,2%, 3 ảnh CC BY 4.0); flip #9463.
+- 2026-12-08 — append gap **3450** (lỗ dai dẳng/tái phát sau mổ) — check_duplicates OK.
