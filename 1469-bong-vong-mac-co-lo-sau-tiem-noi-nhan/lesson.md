@@ -172,6 +172,17 @@ flowchart TD
 - Nguồn ảnh: *Med Hypothesis Discov Innov Ophthalmol* 2026, **PMC13135659**, Fig. 5, **CC BY-NC** (nguyên bản, không chỉnh sửa).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh tiếp xúc rộng trước và sau mổ: vì sao võng mạc bong trông **trắng đục và mất hình ảnh mạch hắc mạc**, và ảnh này có cho biết lỗ rách nằm ở đâu không? (Ảnh: `images/1469_rrd_FundusWide_PMC13256988-f3.jpg`)
+   - **Đáp án:** Võng mạc bong **mất nguồn nuôi từ hắc mạc** → tế bào thần kinh phù nội bào, mất trong suốt, trắng xám và **gấp nếp**; lỗ rách hiện **vùng đỏ** vì nhìn thấy hắc mạc qua lỗ, bờ cuộn tròn. Wide-field cho biết **mức lan**, nhưng lỗ sau tiêm thường ở **vùng tiêm 3,5–4,0 mm sát ora** nên vẫn phải **soi 360° + ấn sclera**.
+2. **[Hình ảnh]** OCT hoàng điểm trong bong võng mạc: nêu ba dấu trong ảnh và chúng nói gì về tiên lượng; OCT này trả lời được và không trả lời được điều gì? (Ảnh: `images/1469_rrd_OCT_PMC13256988-f1.jpg`)
+   - **Đáp án:** **Nếp gấp võng mạc ngoài (ORC)**, **bong lớp thanh mạch (BALAD)** và **nang trong võng mạc** — cả ba **dự báo phục hồi thị lực kém hơn** dù mổ dính. OCT trả lời **macula-on hay macula-off** (quyết định thời điểm mổ), nhưng **không cho biết vị trí lỗ** vì chỉ chụp cực sau.
+3. **[Thực hành]** Nữ 72 tuổi, 4 ngày sau mũi anti-VEGF thứ 9 thấy "màng che" phía trên, không đau, nhãn áp 14 mmHg. Khám gì trước, và vì sao OCT hoàng điểm bình thường không loại trừ bong?
+   - **Đáp án:** **Soi đáy mắt giãn đồng tử + ấn sclera 360° + wide-field**, rồi OCT để phân loại **macula-on (mổ 24–72 giờ)** hay **macula-off (mổ trong vài ngày)**; B-scan nếu môi trường đục. OCT chỉ tới cực sau, lỗ ở **vùng tiêm sát ora** vẫn có thể bị bỏ sót, và **63,5%** ca IVARD đã bong hoàng điểm khi đến viện (triệu chứng trung bình **6,5 ± 7,8 ngày**).
+4. **[Cơ chế]** Vì sao implant dexamethasone gây bong võng mạc có lỗ cao gấp ~6,7 lần anti-VEGF, và vì sao nhóm này hay bị PVR?
+   - **Đáp án:** Implant dùng **kim 22 G** (lớn hơn hẳn 30 G) và đưa **dụng cụ cứng xuyên pars plana** → dễ rách/giam giữ dịch kính; tỉ lệ **0,134%** so với **0,02%/mũi** anti-VEGF. Corticoid tại chỗ **ức chế lành vết thương và thúc đẩy PVR** — **8/9 mắt** nhận DEX có PVR, nên khi bong ở mắt có implant DEX phải chuẩn bị **PPV + dầu silicone** và khả năng **mổ lặp**.
+
 ## Bài liên quan chéo
 - [1465 – Tăng nhãn áp cấp sau tiêm nội nhãn](../1465-tang-nhan-ap-sau-tiem-noi-nhan/lesson.md) (biến chứng **ngay** trong 30 phút; phân biệt với bong muộn vài ngày)
 - [1425 – Viêm nội nhãn sau tiêm nội nhãn](../1425-viem-noi-nhan-sau-tiem-noi-nhan/lesson.md) (đau + mủ tiền phòng; B-scan trước khi kết luận)

@@ -200,6 +200,17 @@ flowchart TD
 - Nguồn ảnh: *J Clin Med* 2023 (PMC9918243), Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt + OCT: khối tăng phản xạ dày dưới võng mạc, sắc tố vàng cam trên đĩa thị, kèm dịch dưới võng mạc hoàng điểm. Vì sao tổn thương này **không** được theo dõi như CSC? (Ảnh: `images/1479_bong-vong-mac-thanh-dich_Fundus-OCT_PMC13630659.jpg`)
+   - **Đáp án:** Đây là **u xương hắc mạc (choroidal osteoma)** — một "giả u" tạo dịch do tổn thương RPE/hắc mạc, không phải bơm RPE suy của CSC. Phải **B-scan/A-scan** đánh giá khối, tìm **CNV thứ phát** (OCTA) và điều trị theo u: ranibizumab ×3 giảm dịch nhưng **tái phát ~40 tuần**, faricimab 6 mg hết dịch; theo dõi như CSC sẽ bỏ sót khối.
+2. **[Hình ảnh]** Bệnh nhân ung thư đang dùng ức chế BRAF/MEK: nhiều ổ dịch/bong RPE nhỏ hai bên, **FA không rò** vùng hoàng điểm, OCTA không có CNV. Chẩn đoán và có phải ngừng thuốc ung thư? (Ảnh: `images/1479_bong-vong-mac-thanh-dich_OCT_PMC9918243.jpg`)
+   - **Đáp án:** **MEKAR** (bệnh võng mạc do ức chế MEK) — ức chế MEK làm **giảm chức năng bơm RPE** (giảm tỉ lệ Arden) nên dịch ứ dù không rò; gặp **tới 90%** người lớn dùng MEK inhibitor, thường **không triệu chứng** và **tự hết không cần giảm liều**. **Không tự ngừng thuốc**: phối hợp ung thư – theo dõi, chỉ can thiệp khi dịch đe dọa hõm hoàng điểm kéo dài.
+3. **[Thực hành]** Nam 72 tuổi, dịch dưới võng mạc **hai bên** nhiều tháng không tự hết, có xuất tiết cứng, sụt cân. Ngoài khám mắt, bước nào **bắt buộc**?
+   - **Đáp án:** **B-scan 10 MHz** tìm khối + **CT ngực–bụng** (và FAF): đây là bẫy "CSC mạn" — ca nguyên văn là **di căn hắc mạc hai bên** từ **ung thư phổi** (u **3,0 × 2,4 × 1,7 cm**, T2aN1M1), FAF hình **da báo**. Quy tắc: **hai bên + lớn tuổi + xuất tiết cứng + sụt cân/ho → B-scan + CT ngực**.
+4. **[Cơ chế]** Vì sao dịch đứng được dưới võng mạc mà **không có lỗ rách**, và ba cách cân bằng đó bị phá vỡ?
+   - **Đáp án:** RPE là **bơm một chiều**: Na⁺/K⁺-ATPase đẩy Na⁺ về hắc mạc, nước theo áp suất thẩm thấu, nên khoang dưới võng mạc **được hút khô liên tục**. Ba hướng vỡ: **(1) bơm RPE bị ức chế** (corticoid, MEK/BRAF inhibitor, viêm — CSC/MEKAR), **(2) áp lực thủy tĩnh hắc mạc tăng** (pachychoroid, tắc tĩnh mạch, tăng huyết áp), **(3) tính thấm mao mạch tăng** (CNV, VKH, u hắc mạc).
+
 ## Bài liên quan chéo
 
 - [1469 – Bong võng mạc có lỗ sau tiêm nội nhãn (IVARD): **0,02%/mũi** anti-VEGF vs **0,134%/mũi** DEX; chốt bằng soi 360° + ấn sclera](../1469-bong-vong-mac-co-lo-sau-tiem-noi-nhan/lesson.md)

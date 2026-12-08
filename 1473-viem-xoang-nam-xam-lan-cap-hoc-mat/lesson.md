@@ -214,6 +214,17 @@ flowchart TD
 - Nguồn ảnh: *World J Radiol* 2024, **PMC11718521**, Fig. 5; **CC BY-NC 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT có cản quang: đặc xoang sàng/hàm trái, mòn lamina papyracea, mô mềm lan hốc mắt và chóp, mô mềm trong xoang hang. Kể **ba đường lan** và cho biết bệnh nhân thuộc nhóm CTSI nào. (Ảnh: `images/1473_aifs-nang_CT_PMC11718521.jpg`)
+   - **Đáp án:** Ba "cửa" lan là **lamina papyracea → hốc mắt**, **hố bướm–khẩu cái → PPF → ITF**, và **trần/bưới xoang → xoang hang/nội sọ** (LPS). Ca này **CTSI 18 = nặng (≥ 17)**, vượt xa ngưỡng **11** dự báo không đáp ứng (Se **78,26%**, Sp **95,35%**) → cần **cắt lọc rộng sớm** + hội chẩn mắt/thần kinh.
+2. **[Hình ảnh]** MRI T1 sau tiêm có bão hòa mỡ: cuốn mũi tối, không ngấm thuốc. Vì sao có dấu này, và có đủ để chẩn đoán AIFS không? (Ảnh: `images/1473_aifs-mri-xoanang_MRI_PMC10451586.jpg`)
+   - **Đáp án:** Nấm **xâm lấn mạch** → huyết khối → **hoại tử niêm mạc cuốn mũi**, mô mất nước nên **T2 tối** và mất tưới máu nên **không ngấm thuốc** ("black turbinate"). **Không đủ**: **30%** MRI ở người không bệnh cũng có vùng cuốn mũi không ngấm thuốc (thường phần sau cuốn dưới); dấu chỉ có giá trị khi **kèm bệnh cảnh giảm miễn dịch + lan ngoài xoang**, chẩn đoán xác định vẫn là **sinh thiết/mô học**.
+3. **[Thực hành]** Bệnh nhân đái tháo đường HbA1c 12,2, đau mặt 5 ngày, nội soi thấy mô đen, mắt đỏ đau. Có được chờ kết quả cấy rồi mới mổ không?
+   - **Đáp án:** **Không**. Đây là **AIFS** — cấp cứu: **nội soi + sinh thiết/sinh thiết tức thì song song với CT**, **cắt lọc rộng sớm** tới mô còn chảy máu và **amphotericin B liposomal 5–10 mg/kg/ngày**, kiểm soát đường huyết/nhiễm toan ceton, giảm ức chế miễn dịch. Khi đã có biến chứng hốc mắt/nội sọ, tử vong **50–80%**; "thử kháng sinh rồi chụp lại" là sai lầm chết người.
+4. **[Cơ chế]** Vì sao AIFS làm xoang **đặc hoàn toàn mà không có mức khí–dịch**, và vì sao xoang trông "đầy" nhưng **ít ngấm thuốc** trên MRI?
+   - **Đáp án:** Mô **hoại tử + khối nấm** lấp đầy xoang nên không tạo mức ngang như mủ lỏng của vi khuẩn. Nấm gây **huyết khối mạch nuôi** → vùng hoại tử **không có tưới máu để ngấm thuốc**, dù trên T1 trông đặc; đây cũng là lý do hình ảnh khác hẳn áp-xe vi khuẩn.
+
 ## Bài liên quan chéo
 - [1461 – Áp-xe dưới màng xương hốc mắt ở trẻ](../1461-ap-xe-duoi-mang-xuong-hoc-mat-o-tre/lesson.md) (hàng phân biệt vi khuẩn)
 - [422 – Viêm giả u hốc mắt](../422-viem-gia-u/lesson.md) (dày cơ/cân hốc mắt)

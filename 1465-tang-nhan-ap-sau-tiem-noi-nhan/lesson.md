@@ -171,6 +171,17 @@ flowchart TD
 - Nguồn: *Clin Ophthalmol* 2026, **PMC12967582**, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đường cong IOP của 118 mắt: IOP trước tiêm 14 mmHg, đỉnh ngay sau tiêm, về gần nền ở phút 30. Đọc ba mốc và cho biết đỉnh này có phải biến chứng không. (Ảnh: `images/1465_duong-cong-IOP_Bang_PMC12295815-Fig1.jpg`)
+   - **Đáp án:** **13,9 ± 3,3 → 39,2 ± 12,4 mmHg** trong 1 phút đầu, **79,7%** mắt vượt **25 mmHg**, rồi **17,7 ± 6,5 mmHg** ở phút 30. Đây là **đỉnh thể tích sinh lý** của một mũi tiêm 0,05 mL, không phải biến chứng; biến chứng là **mất thị lực do thiếu tưới máu** hoặc **IOP không giảm ở phút 30**.
+2. **[Hình ảnh]** Hình thể tích thực bơm ra của các loại bơm tiêm: bơm tiêm đóng sẵn aflibercept 2 mg bơm ra bao nhiêu, và vì sao mắt viễn thị trục ngắn lại nguy hiểm hơn? (Ảnh: `images/1465_the-tich-bom-tiem_Bang_PMC12967582-Fig3.jpg`)
+   - **Đáp án:** Bơm ra **~0,076 mL** thay vì 0,05 mL (**1,5×**), và nhóm này có IOP phút 1 cao nhất **52,8 mmHg**. Mắt trục ngắn/giác mạc cứng kém đàn hồi nên cùng thể tích làm **IOP tăng nhiều hơn**; tương quan IOP phút 1 với trục nhãn cầu **r = −0,23** (p = 0,001) — mắt cận thị dài tăng ít hơn nhưng **không miễn nhiễm**.
+3. **[Thực hành]** Ngay sau tiêm, IOP 62 mmHg và bệnh nhân chỉ đếm được ngón tay. Làm gì trước, và vì sao không chờ 30 phút để "xem có tự hết"?
+   - **Đáp án:** **Hạ áp ngay**: chọc tiền phòng **0,05–0,1 mL** qua rìa 30G hoặc **giải áp bằng thước kẹp vô khuẩn** (IOP sau can thiệp **23,52 ± 5,98** vs chứng **44,08 ± 8,48 mmHg**, **0** mắt > 25 mmHg). Với MAP 75 và IOP 60, **OPP chỉ còn 15 mmHg** — dưới ngưỡng tự điều hòa; chờ 30 phút ở mắt sáng tối là **mất cửa sổ tưới máu**.
+4. **[Cơ chế]** Vì sao IOP đạt đỉnh ở 30 giây và tự về bình thường trong 30 phút, và vì sao "79,7% ≥ 25 mmHg" không đồng nghĩa "79,7% biến chứng"?
+   - **Đáp án:** 0,05 mL bơm vào nhãn cầu **kín, đàn hồi thấp** (~4,5 mL) chuyển gần như toàn bộ thành **áp lực tức thì**, không có thời gian "thấm". Thoát qua **bè củng mạc** với C ≈ 0,2–0,3 µL/phút/mmHg cho lưu lượng **6–12 µL/phút**, đủ hạ 50 µL trong **5–10 phút** (khớp phút 30). Vì vậy tỉ lệ cao đó là **sinh lý của thủ thuật**; chỉ phần **không tự hồi phục** mới là bệnh.
+
 ## Bài liên quan chéo
 - [1425 – Viêm nội nhãn sau tiêm nội nhãn](../1425-viem-noi-nhan-sau-tiem-noi-nhan/lesson.md) (đau + viêm tiền phòng, khác spike)
 - [1427 – Tiêm anti-VEGF hai mắt cùng ngày](../1427-tiem-anti-vegf-hai-mat-cung-ngay/lesson.md) (đo IOP cả hai mắt trước khi về)

@@ -180,6 +180,17 @@ flowchart TD
 - Nguồn: *Int J Retina Vitreous* 2024, PMC11624595, Fig. 1, CC BY 4.0 (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ sai số dự báo khúc xạ (MPE) của ba nhóm: phaco đơn thuần **−0,08 D**, phacovitrectomy ERM **−0,26 D**, phacovitrectomy + khí SF₆ **−0,59 D**. Nhóm nào lệch nhiều nhất, vì sao, và đổi công thức IOL có sửa được không? (Ảnh: `images/1480_myopic-shift_Bieu-do_PMC11246384-Fig1.jpg`)
+   - **Đáp án:** Nhóm **có khí SF₆** lệch nhiều nhất: IOL **ra trước 1,07 mm** (khí) so với **0,94 mm** (ERM) và **0,95 mm** (phaco), vì khí **đẩy IOL ra trước** và co bao sớm; AL **không khác** giữa nhóm 1 và 2. **Đổi công thức không sửa được**: 4 công thức (SRK/T, Hill-RBF, Kane, BUII) **không khác nhau** (P = 0,531) ở nhóm có khí → phải **IOLdown 0,5–1 D**.
+2. **[Hình ảnh]** OCT hoàng điểm mờ ở mắt đục thể thủy tinh: được phép kết luận gì và **không** được kết luận gì? (Ảnh: `images/1480_oct-duc-ttt_OCT_PMC11624595-Fig1.jpg`)
+   - **Đáp án:** **Không** được kết luận "ERM tái phát" hay "ERM ổn định": ở **183 mắt**, chỉ số chất lượng ảnh OCT **không phân độ được độ đục thể thủy tinh** và **không dùng để chọn đường mổ**. Đục TTT làm mất tín hiệu **lớp trong trước**, máy dễ **vẽ sai/"bịa" lớp**; khi tín hiệu kém phải ghi **"không đánh giá được ERM"**, và phân độ đục bằng **đèn khe + LOCS III**.
+3. **[Thực hành]** Nam 72 tuổi, bóc màng 8 tháng trước (không mổ thể thủy tinh); thị lực 6/10 → 6/20, chói khi đi đêm, OCT hôm nay mờ, "không thấy màng". Chẩn đoán phổ biến nhất và có chỉ định bóc màng lại không?
+   - **Đáp án:** **Đục thể thủy tinh tiến triển (NS/PSC)** — **~80%** mắt sau PPV phải mổ trong 2 năm, còn **ERM tái phát chỉ 2,0%** khi bóc ILM. Việc cần làm: **đèn khe phân độ LOCS III** (tìm PSC đúng trục gây chói), **phaco + IOL**, rồi **OCT lại sau mổ**; chỉ **bóc màng lại** nếu OCT sau phaco cho thấy **màng mới + CMT tăng** so với mốc 1–3 tháng.
+4. **[Cơ chế]** Vì sao "trục nhãn cầu không trôi" mà mắt vẫn cận thị **−0,3 đến −0,4 D** sau phacovitrectomy?
+   - **Đáp án:** AL **ổn định gần tuyệt đối** (ICC **0,997**, CV **0,24%**, TRTSD **0,056 mm** sau 2 năm), nên không phải "mắt dài ra" hay "máy đo sai". Hai nguồn thật là **ELP ngắn lại** (IOL ra trước **0,94–1,07 mm** → công suất hiệu dụng tăng) và **CMT giảm sau bóc màng** (tới **66 µm** ≈ **0,07 mm AL** ≈ **0,2 D**); cộng thêm sai số dự báo ELP của công thức ở mắt đã PPV (rõ hơn khi tiền phòng nông, p = 0,008).
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1467 – Màng trước võng mạc (ERM) và 4 giai đoạn Govetto](../1467-mang-truoc-vong-mac-erm/lesson.md) (bóc hay không, bóc lúc nào)

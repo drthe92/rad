@@ -193,6 +193,17 @@ flowchart TD
 - Nguồn ảnh: Ashena Z et al., *J Curr Ophthalmol* 2021 (PMC8772489), CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai biểu đồ thể tích hoàng điểm 5 tuần sau phaco, nhóm **không** và **có** yếu tố nguy cơ. NSAID có lợi ở nhóm nào, với p bằng bao nhiêu? (Ảnh: `images/composite_the-tich-hoang-diem-theo-nguy-co.jpg`)
+   - **Đáp án:** Ở nhóm **không nguy cơ** (n = 692): NSAID +0,16 vs placebo +0,22 mm³, **p = 0,86** — không khác. Ở nhóm **có nguy cơ** (n = 308): NSAID +0,32 vs placebo **+0,94 mm³**, **p = 0,031** — khác rõ. Vì vậy phải **phân tầng nguy cơ** trước khi kê, không "dự phòng cho mọi ca"; yếu tố mạnh nhất là phù mắt đối bên (OR **19,5**) và bệnh võng mạc đái tháo đường (OR **13,1**).
+2. **[Hình ảnh]** Sáu lát OCT A–F: ô nào là **phù chắc chắn**, ô nào chỉ **tăng CST đơn thuần**, và ngưỡng định nghĩa "phù có thể" là bao nhiêu? (Ảnh: `images/1478_du-phong-CME_OCT_PMC5636715-Fig2-CCBYNC.jpg`)
+   - **Đáp án:** **A/B = phù chắc chắn** (đổi đường viền võng mạc + nang rõ ở INL/OPL); **C/D = phù có thể**; **E/F = chỉ tăng CST**. "Phù có thể xảy ra" định nghĩa bằng **CST tăng > 3 SD = ≥ 90,17 µm**. Điều trị theo **triệu chứng + CST**, không điều trị con số trên máy: FA thấy phù **9,1–25,5%** nhưng phù có ý nghĩa thị lực chỉ **0,6–3,6%**.
+3. **[Thực hành]** Nữ 84 tuổi, đái tháo đường 20 năm, khô mắt mạn; ngày thứ 5 sau phaco đang dùng NSAID dự phòng thì đau, chảy nước mắt, thị lực giảm mạnh. Làm gì ngay?
+   - **Đáp án:** **Ngừng NSAID ngay**, xử trí như **tan/thủng giác mạc**: keo sinh học/màng ối/kính tiếp xúc băng, kháng sinh, hội chẩn giác mạc, ghép xuyên nếu cần. Bài học: **khám bề mặt nhãn cầu trước khi kê NSAID**; ở giác mạc nhạy cảm (khô mắt, ĐTĐ, tuổi cao) chọn **corticoid tại chỗ + theo dõi OCT**, không dùng NSAID.
+4. **[Cơ chế]** Vì sao NSAID tại chỗ **không thay được corticoid**, và vì sao ở bệnh nhân đái tháo đường "mũi thứ hai" là corticoid chứ không phải tăng NSAID?
+   - **Đáp án:** NSAID ức chế **COX** (giảm prostaglandin), corticoid ức chế **phospholipase A2 và các yếu tố phiên mã viêm** — hai cơ chế **bổ sung**, không thay thế. PREMED 1: phù có ý nghĩa lâm sàng **1,5%** khi phối hợp so với **3,6%** (NSAID đơn trị) và **5,1%** (corticoid đơn trị). Ở ĐTĐ, PREMED 2 cho thấy thêm **triamcinolone 40 mg dưới kết mạc** giảm CST **12,3 µm** lúc 6 tuần, **không ca nào phù**, trong khi **bevacizumab nội nhãn không có tác dụng**.
+
 ## Bài liên quan chéo
 - [1882 – Phù hoàng điểm do prostaglandin sau phaco](../1882-phu-hoang-diem-prostaglandin-sau-phaco/lesson.md) (cùng hình thái OCT, khác cơ chế; prostaglandin **không** phải yếu tố nguy cơ lớn)
 - [1875 – Phù hoàng điểm dai dẳng ở mắt bơm dầu](../1875-phu-hoang-diem-dang-nang-mat-bom-dau/lesson.md) (điều trị CME khi có dầu nội nhãn)

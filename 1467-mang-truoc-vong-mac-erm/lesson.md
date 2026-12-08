@@ -140,6 +140,17 @@ flowchart TD
 - Nguồn: PMC12077978 Fig. 1, CC BY 4.0; tiêu chuẩn MPH: PMC11607056.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT có màng dày trên bề mặt, mất lõm hoàng điểm, EIFL liên tục vắt qua hõm và đường ellipsoid bị phá vỡ. Đây là giai đoạn Govetto nào, và nên theo dõi hay mổ? (Ảnh: `images/1467_erm-govetto_OCT_PMC12077978-Fig1.jpg`)
+   - **Đáp án:** **Giai đoạn 4** (màng dày + EIFL + phá vỡ lớp/EZ), ứng với hình (c) "Stage 4". **Nên mổ**, nhất là khi màng xuất hiện sau bong võng mạc: bóc **< 6 tháng** cho thị lực cuối **0,31 logMAR** so với **0,63** khi bóc muộn (P = 0,005). GĐ 4 có **mức lời lớn nhất (Δ −0,588 logMAR)** nhưng **trần thị lực cuối thấp nhất**.
+2. **[Hình ảnh]** Vì sao màng trước võng mạc chỉ hiện thành **một dải tăng phản xạ** sát bề mặt, và dấu nào trên OCT en face chứng minh co kéo? (Ảnh: `images/1467_erm-duong-tang-phan-xa_OCT_PMC11607056-Fig1.jpg`)
+   - **Đáp án:** Màng là **collagen đặc + tế bào + sợi cơ**, chiết suất cao hơn dịch kính nên tán xạ ngược mạnh, nhưng **mỏng hàng chục µm** nên chỉ thành một dải sáng sát ILM — khác dịch dưới võng mạc (vùng tối) hay mảng xơ dưới RPE (dải sáng nằm dưới). **OCT en face cắt 30 µm dưới ILM** thấy **đường giảm phản xạ dạng tuyến** = nếp võng mạc do co kéo tiếp tuyến.
+3. **[Thực hành]** Nam 68 tuổi, méo 6 tháng, thị lực 20/40, không đục thể thủy tinh đáng kể, OCT là ERM giai đoạn 2. Dựa vào đâu để quyết định mổ?
+   - **Đáp án:** Dựa vào **triệu chứng định lượng bằng M-CHARTS**, không dựa thị lực: mổ khi **M-CHARTS > 0,5** hoặc **MDRF 69–118 µm**; nếu < 0,5 thì theo dõi 6–12 tháng. Bóc **ERM + ILM** vì tái phát **2,0%** so với **11,0%** khi chỉ bóc ERM; đổi lại nguy cơ viêm nội nhãn **0,36%** (RR 2,60).
+4. **[Cơ chế]** Vì sao bệnh nhân méo nhiều mà thị lực vẫn 20/40, và vì sao "màng teo nhỏ lại" không có nghĩa là đang tốt lên?
+   - **Đáp án:** Méo do **kéo giãn tế bào quang thụ**, **tổn thương INL** và **tế bào Müller di lệch** làm ánh sáng vào "sai địa chỉ" — xảy ra **trước** khi thị lực giảm, nên thị lực là thước đo tồi. Màng teo nhỏ có thể là dấu **xấu**: nhóm mất ≥ 2 dòng thị lực có diện tích màng **giảm 34,2%** so với 11,7% ở nhóm ổn định; **giảm 7,66% tại 6 tháng** dự báo mất thị lực với **Se 81,8%, Sp 82,6%**.
+
 ## Bài liên quan chéo
 - [1455 – Vì sao mắt đã cắt dịch kính còn dịch (đáp ứng anti-VEGF)](../1455-anti-vegf-mat-da-cat-dich-kinh/lesson.md)
 - [1865 – Bong võng mạc tái phát sau tháo dầu](../1865-bong-vong-mac-tai-phat-sau-thao-dau/lesson.md)

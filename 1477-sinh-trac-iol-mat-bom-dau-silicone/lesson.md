@@ -177,6 +177,17 @@ flowchart TD
 - **Nguồn ảnh:** Auffarth GU et al., Diagnostics 2022;12:163 (PMC8775324), **CC BY 4.0** — dùng nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai máy quang học đo trên cùng 29 mắt bơm dầu lệch **0,80 mm**, và Bland–Altman cho thấy lệch không phụ thuộc AL. Đây có phải "máy A tốt hơn máy B" không, và 0,80 mm đổi ra bao nhiêu D? (Ảnh: `images/composite_1477_AL-hai-may.jpg`)
+   - **Đáp án:** **Không** — đó là **hằng số quang học** do **chiết suất dầu 1,403 vs dịch kính 1,336** (tỉ lệ **1,050**, tức +5% trên đoạn dầu ≈ 0,80 mm với đoạn dầu ~16 mm), không phải sai số ngẫu nhiên. Quy đổi: **0,80 mm × 0,28 D/0,1 mm ≈ 2,2 D**; vì vậy **không lấy trung bình hai máy**, mà phải bật đúng **chế độ mắt bơm dầu/hiệu chỉnh AL**.
+2. **[Hình ảnh]** Màn hình hiện "Sound Vel 1,5 mm/µs" và buồng dịch kính có "bão tuyết" hồi âm mạnh. Vì sao A-scan ở mắt này **không** dùng để lấy AL? (Ảnh: `images/1477_sinh-trac-dau_US_Bscan-Ascan-IJO2022_PMC9672780-IJO-70-2851-g001.jpg`)
+   - **Đáp án:** Máy đang giả định **1532 m/s** (dịch kính), trong khi dầu 1000 cSt có vận tốc **987 m/s** → xung đi lâu **1532/987 = 1,55 lần**, đoạn dầu bị đọc **dài thêm ~55%** (có mắt đọc **31,76 mm** so với trục thật **24,70 mm**). Ngoài ra chuỗi đỉnh dày của dầu/nhũ tương làm **chọn sai đỉnh võng mạc**.
+3. **[Thực hành]** Cùng mắt bơm dầu nhưng hai bệnh cảnh: (A) dầu sẽ lấy, (B) dầu giữ vĩnh viễn. Chọn AL và công thức khác nhau thế nào?
+   - **Đáp án:** (A) **Chuẩn vàng là đo lại sau khi lấy dầu**; nếu buộc tính trước, dùng **AL của chính mắt bơm dầu** (đã hiệu chỉnh) + **Barrett Universal II**: MedAE **0,42 D**, **57% trong ± 0,50 D**. (B) Dùng **công thức chiết suất** với **n = 1,403** (MAE **1,66 D**), **không** "cộng mò +3…+5 D" vì cách đó sai **3,79 ± 2,48 D**, cá biệt 8 D.
+4. **[Cơ chế]** Vì sao siêu âm đọc **dài ~55%** còn sinh trắc quang chỉ **+5%**, và vì sao lấy trung bình hai con số không làm nó đúng hơn?
+   - **Đáp án:** Siêu âm sai theo **tỉ lệ vận tốc 1532/987 = 1,55**; sinh trắc quang sai theo **tỉ lệ chiết suất 1,403/1,336 = 1,05** — hai cơ chế khác nhau, cùng chiều "dài giả" nhưng khác độ lớn. Cả hai đều là **sai số hệ thống một chiều**, nên trung bình cộng chỉ tạo ra một số **sai "đẹp" hơn**, không phải giá trị đúng; phải hiệu chỉnh về **AL tương đương mắt chứa dịch**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [411 – Siêu âm nhãn cầu: bong võng mạc vs xuất huyết dịch kính](../411-sieu-am-nhan-cau/lesson.md) (đọc B-scan cơ bản)

@@ -164,6 +164,17 @@ flowchart TD
 - **Nguồn ảnh:** Cancers 2022, PMC8909862 Fig. 2 — CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đường cong liều–độc tính khô mắt theo liều trung bình tuyến lệ: ở mức liều nào xác suất khô mắt vượt **20%** và **50%**? (Ảnh: `images/1470_duong-cong-lieu-tuyen-le_Bang_PMC13330630-Fig2B.jpg`)
+   - **Đáp án:** Đường **20%** cắt trục liều ở **~10 GyEQD2**, đường **50%** ở **~32–33 GyEQD2**. Đối chiếu ngưỡng cùng kế hoạch: **thể thủy tinh 6 Gy**, **hốc mắt/võng mạc 40 Gy**, **thần kinh thị 53 Gy** — tuyến lệ là OAR nhạy nhất trong trường xạ sọ–mặt ở trẻ.
+2. **[Hình ảnh]** Ba bậc thang điều trị khô mắt do xạ: **bậc 1** gồm gì và khi nào phải chuyển **bậc 3**? (Ảnh: `images/1470_bac-dieu-tri-kho-mat_Bang_PMC8909862-Fig2.jpg`)
+   - **Đáp án:** **Bậc 1**: nước mắt nhân tạo + chống viêm, **bịt điểm lệ**, kính tiếp xúc băng, xử lý tuyến Meibomius. **Bậc 2**: huyết thanh tự thân, NGF, sửa mi, kính củng mạc. **Bậc 3** khi **loét giác mạc đe dọa**: màng ối/vạt kết mạc, thần kinh hóa giác mạc, kích thích thần kinh lệ qua mũi, ghép tuyến nước bọt.
+3. **[Thực hành]** Bé trai 5 tuổi sau xạ hốc mắt: Schirmer 3 mm, TBUT 4 giây, nhuộm fluorescein dương tính 1/3 dưới, **không mủ tiền phòng**. Xử trí thế nào, và dấu nào buộc nghĩ **loét nhiễm khuẩn**?
+   - **Đáp án:** Đây là **khô mắt do xạ** → **bậc 1**: nước mắt nhân tạo không chất bảo quản, bịt điểm lệ, xử lý bờ mi, theo dõi 4–8 tuần; **không** chỉ tăng kháng sinh cho loét vô khuẩn và **không** dùng corticoid kéo dài khi chưa loại trừ nhiễm. Nghĩ nhiễm khi **thâm nhiễm đặc, mủ tiền phòng, đau tăng nhanh, tiến triển 24–48 giờ** — khi đó **cạo giác mạc nhuộm/cấy trước** khi dùng kháng sinh.
+4. **[Cơ chế]** Vì sao trẻ **chảy nước mắt** mà vẫn khô mắt, và vì sao trẻ chịu hậu quả nặng hơn người lớn ở **cùng liều xạ**?
+   - **Đáp án:** Đó là **chảy nước mắt phản xạ** do bề mặt viêm, còn lượng nước mắt **cơ bản** vẫn thiếu (Schirmer thấp) — nên "mắt ướt" không loại trừ khô. Ở trẻ, **tế bào nang tuyến lệ không tái sinh** nên tổn thương **vĩnh viễn và tiến triển**, thời gian sống còn dài để biến chứng muộn xuất hiện, hốc mắt nhỏ làm tuyến gần u hơn, và trẻ **không tự báo triệu chứng**.
+
 ## Bài liên quan chéo
 - [1458 – Bệnh thần kinh thị do xạ ở trẻ (RION)](../1458-benh-than-kinh-thi-do-xa-o-tre/lesson.md)
 - [1459 – Đục thể thủy tinh do xạ](../1459-duc-the-thuy-tinh-do-xa-sau-retinoblastoma/lesson.md)

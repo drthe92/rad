@@ -148,6 +148,17 @@ flowchart TD
 - Nguồn: Ahn SJ et al., PMC4055477 Fig. 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên trái là u hạt trắng–xám một bên ở cực sau, bên phải là SD-OCT qua tổn thương. Ba chẩn đoán phân biệt hàng đầu, và dấu nào (trên B-scan/MRI) giúp loại melanoma hắc mạc? (Ảnh: `images/composite_toxo_day-mat-vs-OCT.jpg`)
+   - **Đáp án:** OT (u hạt viêm–xơ), toxoplasmosis (phải có sẹo sắc tố cũ kề bên — ảnh này không có), melanoma hắc mạc. Melanoma có **hollowness (giảm phản xạ trong lòng) trên B-scan** và **T1 tăng**; u hạt OT **tăng phản xạ đều**, không vôi hóa, và bóng lưng trên OCT là do tế bào viêm + xơ + sắc tố tán xạ/hấp thụ ánh sáng.
+2. **[Hình ảnh]** Bốn kiểu kết cục A–D của u hạt qua thời gian: kiểu nào ứng với nhóm mất thị lực không hồi phục, và tỉ lệ tương ứng trong bài? (Ảnh: `images/1464_toxo_PMC4055477-F4.jpg`)
+   - **Đáp án:** Kiểu **D — co kéo/bong võng mạc**; tương ứng **bong võng mạc co kéo 12,9%** và **ERM 26,7%**. Đây là nhóm cần **cắt dịch kính sớm** vì tổn thương tế bào do kéo không hồi phục.
+3. **[Thực hành]** Nam 52 tuổi, một u hạt < 1 DD một bên; bạch cầu ái toan bình thường và Goldmann–Witmer âm. Có được loại trừ OT không, và làm xét nghiệm theo thứ tự nào?
+   - **Đáp án:** **Không loại trừ**: eosinophilia chỉ tăng ở **11,6%**, GWC có **AUC 0,527** và IgE dịch chỉ **Se 66,7% ở người lớn**. Làm **ELISA IgG Toxocara huyết thanh** (dương khi **≥ 0,250**), rồi **IgE toàn phần > 100 UI/mL**, sau đó **IgE dịch ≥ 10,65 ng/mL** hoặc **tỉ lệ IgE dịch/huyết ≥ 0,48**; luôn hỏi **ăn gan bò sống (80,8%)/thịt tái (71,2%)**.
+4. **[Cơ chế]** Vì sao ở người lớn OT thường là một u hạt đơn độc ở cực sau, và vì sao "u hạt di chuyển" lại là dấu chốt vào mạnh nhất?
+   - **Đáp án:** Ấu trùng dừng ở **mao mạch võng mạc/hắc mạc** (mắt là "ngõ cụt" miễn dịch), không thành giun trưởng thành mà bị bao bọc thành **u hạt viêm–xơ** — nên **92,1%** người lớn đến với u hạt đơn độc, không phải viêm nội nhãn như trẻ. U hạt **đổi vị trí ở 16,1%** ca (15/93) khi ấu trùng **còn sống**; không tổn thương nào khác trong mắt "tự đi", nên ảnh so sánh cùng góc là bằng chứng gần như đặc hiệu.
+
 ## Bài liên quan chéo
 
 - [466 – Toxocariasis nội nhãn ở trẻ](../466-toxocariasis-noi-nhan/lesson.md) (thể trẻ: leukocoria/viêm nội nhãn)
