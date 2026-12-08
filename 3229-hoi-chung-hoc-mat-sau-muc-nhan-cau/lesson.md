@@ -226,6 +226,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT hoặc registry tiến cứu theo **thể tích thiếu trên CT**, outcome **giữ kính giả, hài lòng, biến chứng, số thì mổ**.
    - **Nguồn:** PMC10795969 (2024); PMID 30208137 (2018); PMC8354770 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 51 tuổi, múc nhãn cầu trái 8 năm: **rãnh trên sâu**, kính giả **tụt và nghiêng ra sau**, liếc lên, mi dưới bị tì. Chẩn đoán và ba bước đánh giá rẻ nhất trước khi chụp? (Ảnh: `images/3229_pess-lam-sang_Anh-mau_PMC9325822-Fig1.jpg`)
+   - **Đáp án:** **PESS** (thiếu thể tích + di lệch xoay vòng). **Ảnh chuẩn hóa** 3 tư thế, **Hertel** đo đỉnh kính giả (chênh **> 2 mm** là đáng kể), đo **độ sâu cùng đồ** trên/dưới + đánh giá mi; chỉ chụp **CT ≤ 1 mm** khi cần con số thể tích.
+2. **[Hình ảnh]** Ảnh A trước mổ, B sau **ghép mỡ–bì 3 tháng**: hốc mắt đầy hơn, kính giả cân xứng. Vì sao chọn DFG thay vì độn thì hai, và vì sao phải **quá cỡ 10–20%**? (Ảnh: `images/3229_dfg-truoc-sau_Anh-mau_PMC11984438-Fig3.jpg`)
+   - **Đáp án:** Không có độn → DFG vừa **tăng thể tích** vừa **tạo lớp đệm cho niêm mạc**, tránh nguy cơ lộ/tiêu của vật liệu nhân tạo và **có thể lớn theo trẻ**. Phải quá cỡ vì mảnh ghép **teo một phần**; biến chứng cần tư vấn: hoại tử **2,9–4,5%**, nang **tới 11%**, hẹp cùng đồ muộn **20%**.
+3. **[Cơ chế]** Vì sao PESS tiến triển dù **không có biến cố mới**, và vì sao định nghĩa 2022 không còn gọi là "teo mỡ" đơn thuần?
+   - **Đáp án:** Sau khi mất nhãn cầu, **phức hợp cơ trên sa/co rút ra sau**, mỡ **tái phân bố xuống dưới–ra trước**, cơ ngoại nhãn co về đỉnh; **HA có thể bị tiêu theo năm** nên độn "20 mm" không còn 20 mm. Nghiên cứu CT/MRI phân giải cao + mô bệnh thấy **mất vị trí/hình dạng mỡ** nhiều hơn mất thể tích mỡ.
+4. **[Thực hành]** CT hốc mắt để đo thể tích ở người đeo kính giả: vì sao phải **tách kính giả và độn** khỏi mô mềm, và ngưỡng nào trên lâm sàng đủ gọi PESS?
+   - **Đáp án:** Kính giả **cản quang mạnh**, độn HA/PP cũng cản quang; nếu đo cả hốc mắt sẽ làm thể tích **"giả bình thường"**. Phải **segment riêng** kính giả, độn, mỡ, cơ. Lâm sàng: **Hertel chênh > 2 mm**, kính giả **tụt khi nói/cười** hoặc **không giữ được kính**; trẻ còn phải theo dõi vì hốc mắt tăng **1–2%/năm**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan hệ Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

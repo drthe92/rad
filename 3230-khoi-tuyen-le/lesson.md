@@ -237,6 +237,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ **tiền cứu** có **sinh thiết toàn bộ**, so **ADC + DCE + hình thái dây dưới ổ mắt** với mô học và **IgG4/IgG**, xây **nomogram** và kiểm định ngoài; đặc biệt ở nhóm **một bên, không điển hình**.
    - **Nguồn:** PMC12819838; PMC11573044; PMC12120461.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép PA vs ACC cùng chuỗi: bên trái khối lớn **lobulated**, **T2FS sáng**, **ADC không hạn chế**; bên phải bờ không đều, **hoại tử trung tâm**, **wedge sign**, **ADC hạn chế**. Bên nào là PA, và cặp T2–ADC nói gì? (Ảnh: `images/composite_PA-vs-ACC.jpg`)
+   - **Đáp án:** **Trái = PA** (nhiều chất nền myxoid → T2 sáng, **ADC 1,37**), **phải = ACC** (tế bào dày đặc/hoại tử → **T2 trung gian, ADC 1,03**; wedge **66,7%**). Ngưỡng **ADC < 1,14** tách lành/ác chỉ **Se 80%/Sp 100%** nên **20% u ác vẫn "rớt"** trên ngưỡng.
+2. **[Hình ảnh]** Nữ 71 tuổi, khối **tròn bờ rõ ngấm đều** ở tuyến lệ, không đau; chỉ có T1FS+C. Ba đặc điểm gợi ý lành? Vì sao **không được chọc hở**, và chẩn đoán thật? (Ảnh: `images/3230_khoi-tuyen-le_MRI-ACC-giong-PA-PMC13604454.jpg`)
+   - **Đáp án:** **Tròn, bờ rõ, ngấm đồng nhất** — nhưng **thiếu T2/ADC** nên không đủ chốt lành. Không chọc hở vì còn **vỏ giả**: rách vỏ **gieo tế bào**, PA tái phát **8,83%** (**47,09%** ca tái phát có vỏ rách), ACC gieo mầm dọc đường chọc. Chẩn đoán thật là **ACC thể tròn**; cắt trọn + xạ bổ trợ.
+3. **[Cơ chế]** Vì sao "ADC thấp" **không đồng nghĩa ung thư**, và vì sao "T2 tối" một mình không phân biệt được xơ với u?
+   - **Đáp án:** ADC phản ánh **mật độ tế bào/khoang nước ngoài bào**, không phản ánh ác tính: **lymphoma 0,55** còn thấp hơn **ACC 1,03**. **T2 tối** gặp ở cả **xơ hóa (IgG4)** và **u tế bào dày đặc (ACC, lymphoma)**; phải đọc cặp **T2 ↔ ADC ↔ bờ ↔ xương**, không dùng một chuỗi.
+4. **[Thực hành]** Hai bên, **cả hai thùy** tuyến lệ, **ADC rất thấp**, **ôm khuôn nhãn cầu**, không phá xương. Bước tiếp theo và điều tuyệt đối tránh?
+   - **Đáp án:** Nghĩ **lymphoma/tăng sản lympho** → **sinh thiết core + hóa mô miễn dịch + PET/CT giai đoạn**. Tuyệt đối **không cắt tuyến mù/múc nội nhãn** vì "khối to" (điều trị lymphoma **không phải phẫu thuật cắt tuyến**); nếu **dây dưới ổ mắt dày, xoang/tuyến nước bọt/hạch cùng lúc + IgG4 ≥ 135 mg/dL** → nghĩ **IgG4-ROD**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

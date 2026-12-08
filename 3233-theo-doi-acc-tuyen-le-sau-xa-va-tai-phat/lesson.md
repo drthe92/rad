@@ -254,6 +254,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **registry tiền cứu** ghi **thời điểm tái phát, phương thức phát hiện (triệu chứng vs hình ảnh), can thiệp và kết cục**, so sánh **theo dõi 5 năm vs 10 năm**, và **chi phí–hiệu quả** của PET toàn thân định kỳ.
    - **Nguồn:** PMC13270494 (2026); PMC13756941 (2026); PMC13696240 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép 2 bệnh nhân sau xạ: bên trái **T2FS trung gian, ADC thấp, FDG dương, mất mặt phẳng**; bên phải T1FS+C dày nhẹ, **ADC không hạn chế, FDG âm**, mô co nhỏ. Bên nào tái phát và ba dấu chốt? (Ảnh: `images/composite_tai-phat-vs-seo.jpg`)
+   - **Đáp án:** **Trái = tái phát**; **phải = sẹo xơ**. Ba dấu chốt: **T2FS trung gian + ADC thấp + FDG dương**, kèm xâm lấn/mất mặt phẳng; một mình T1FS+C **không phân biệt** được sẹo và u.
+2. **[Hình ảnh]** Sau xạ proton, MRI **3 tháng** thấy vùng ngấm thuốc mới, rồi 9–18–24 tháng. 3 tháng là gì, 18 tháng là gì, và khi nào **không được sinh thiết**? (Ảnh: `images/3233_theo-doi-acc-tuyen-le_MRI_RICE-pseudoprogression_PMC13115542.jpg`)
+   - **Đáp án:** 3 tháng = **pseudoprogression** (20–30% sau photon; **RICE** sau proton 15–17,3%, trung vị **11,8 tháng**); 18 tháng = **hoại tử xạ** (viền ngấm dày + trung tâm không ngấm, điển hình **12–36 tháng**). **Không sinh thiết** khi còn trong cửa sổ pseudoprogression/RICE, **không nốt đặc**, **ADC không thấp**, không triệu chứng — chụp lại 3 tháng.
+3. **[Cơ chế]** Vì sao **không được "xuất viện"** ACC tuyến lệ ở mốc 5 năm?
+   - **Đáp án:** Tái phát tại chỗ **31,1%**, trung bình 35,2 tháng nhưng dao động **4–168 tháng**; **29%** di căn xa của ACC tuyến nước bọt xuất hiện **sau 5 năm**; di căn phổi có thời gian nhân đôi **86–1.064 ngày** (trung bình 393) nên tiến triển rất chậm. Bỏ theo dõi là bỏ **cửa sổ can thiệp**.
+4. **[Thực hành]** MRI **3 tháng sau xạ** hốc mắt có mô ngấm thuốc mới, **không nốt đặc**, bệnh nhân không triệu chứng. Làm gì? Khi nào mới sinh thiết, và vùng nào tránh?
+   - **Đáp án:** **Chụp lại MRI 6–8 tuần** (3 tháng), **không sinh thiết ngay**; theo dõi T2/ADC/kích thước, PET nếu còn nghi. Sinh thiết khi **nốt đặc mới/to dần, ADC thấp, xâm lấn cơ/xương/màng não** hoặc thay đổi chiến lược. **Tránh sinh thiết sâu vùng hoại tử xạ cạnh động mạch cảnh** (nguy cơ chảy máu không cầm).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

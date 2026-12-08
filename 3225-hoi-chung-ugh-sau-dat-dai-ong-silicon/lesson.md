@@ -234,6 +234,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT/đoàn hệ so sánh **sửa IOL đơn thuần** với **sửa IOL + phẫu thuật glôcôm cùng thì**, đầu ra **IOP 12 tháng, số thuốc, thị trường, biến chứng**.
    - **Nguồn:** PMID 42595287 (2026); PMID 32511897 (2021); PMC13241279 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: đèn khe chỉ thấy IOL lệch nhẹ về mũi, AS-OCT cùng mắt cho thấy haptic làm biến dạng mặt sau mống mắt. Vì sao "IOL trông cân" không loại trừ UGH, và vì sao thiếu TID cũng không loại trừ? (Ảnh: `images/composite_ugh_den-khe_AS-OCT.jpg`)
+   - **Đáp án:** UGH do **cọ xát cơ học**; đèn khe chỉ thấy lệch nhẹ, chẩn đoán nhờ AS-OCT/UBM thấy **tiếp xúc haptic–mống mắt**. Trong **232 mắt** chỉ **50,0%** có TID và **< 10%** có đủ bộ ba viêm–glôcôm–máu, nên thiếu một dấu **không loại trừ**.
+2. **[Hình ảnh]** UBM 4 panel: khối tròn ở rìa bao sau đẩy mặt sau mống mắt ra trước; sau lấy khối + đổi IOL ba mảnh thì hết tiếp xúc. Chẩn đoán và vì sao thể này có thể không có TID? (Ảnh: `images/3225_ugh_UBM_PMC10715750-Fig2.jpg`)
+   - **Đáp án:** **UGH do vòng Soemmering (SR-UGH)**: IOL vẫn trong bao nhưng vòng xơ đẩy bao–IOL ra trước, cọ mống mắt; xử trí **lấy vòng + đổi IOL ba mảnh**. Vòng đẩy cả mặt sau mống mắt ra trước nên có thể không tạo khuyết khu trú → không có TID.
+3. **[Cơ chế]** Vì sao UGH gây tăng nhãn áp kéo dài dù đã hết viêm và hết máu tiền phòng?
+   - **Đáp án:** Hai tầng: **(a) cấp** — hồng cầu/sắc tố/protein bít lỗ bè, hồi phục một phần; **(b) mạn** — sắc tố + viêm tái diễn gây **xơ hóa bè, mất tế bào nội mô bè, dính góc**. Vì vậy **59,3%** còn tăng nhãn áp và **51%** người không có glôcôm trước đó vẫn cần thuốc.
+4. **[Thực hành]** Nữ 77 tuổi PEX, phaco 10 năm, đau, IOP 50 mmHg, tiền phòng nông, máu tiền phòng độ II, cục máu bít đồng tử. Cơ chế cơn cấp và hai bước xử trí?
+   - **Đáp án:** **Sa bao–IOL muộn trên nền PEX** gây UGH + **pupillary block do cục máu** (thể không điển hình — UGH thường góc mở). Bước 1: **laser iridotomy** giải quyết cơn cấp; bước 2: **lấy bao–IOL sa + cố định IOL bằng Yamane**; cảnh báo **reverse pupillary block** sau cố định củng mạc, lại xử trí bằng iridotomy.
+
 ## Bài liên quan chéo
 
 - [3222 — Thiếu máu đoạn trước sau mổ cơ trực trên mắt có đai vòng](../3222-thieu-mau-doan-truoc-sau-mo-co-truc-dai-vong/lesson.md)

@@ -241,6 +241,17 @@ flowchart TD
    - **Hướng nghiên cứu:** khảo sát thực hành (Delphi) + đoàn hệ ghi lại **thời điểm giảm thuốc, IOP sau mỗi bậc, tỷ lệ mổ bổ sung**.
    - **Nguồn:** PMC7270258 (2020); PMID 36749924 (2024); PMID 32511897 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** RNFL cùng một mắt: **121 µm** (A) rồi **93 µm** (B) sau 8 tháng; A chụp khi còn tế bào tiền phòng, B sau 6 tuần corticoid. Có phải mất 28 µm sợi thần kinh? Vì sao? (Ảnh: `images/3227_ugh-theo-doi_OCT-RNFL_PMC10931771-Fig3.jpg`)
+   - **Đáp án:** **Không.** Viêm hoạt động làm RNFL **dày giả** (**140,5 µm** vs **95,3 µm** bình thường); biên độ **28 µm** ở cùng mắt là **nhiễu đo**, lớn hơn tốc độ mất do tuổi (**~−0,24 µm/năm**) hàng chục lần. Phải lấy **baseline khi mắt lắng**, cùng máy, **≥ 3 lần đo**.
+2. **[Hình ảnh]** Ảnh ghép TID trước điều trị và 7 tháng sau laser iridoplasty: UGH đã hết triệu chứng nhưng **TID vẫn còn**. TID còn lại có nghĩa thất bại? Dấu nào mới là tái phát? (Ảnh: `images/composite_ugh_theo-doi_TID-truoc-sau.jpg`)
+   - **Đáp án:** **Không** — TID là **sẹo mống mắt vĩnh viễn**, không phải bệnh đang hoạt động. Tái phát khi có **TID mới**, **sắc tố mới** đúng kinh tuyến haptic, tế bào tiền phòng, hoặc IOP dao động; soi ngược sáng **toàn chu vi** và so bản đồ từng lần.
+3. **[Cơ chế]** Vì sao IOP trung bình **15 mmHg** vẫn có thể là thất bại điều trị ở mắt glôcôm do viêm?
+   - **Đáp án:** Vì **dao động** quan trọng hơn một con số: trong PTVT, nhóm IOP trung bình **14–17,5 mmHg** mất thị trường nhanh hơn nhóm **< 14 mmHg** (**−0,59 vs −0,27 dB/năm**); chỉ đạt **< 18 mmHg ở 50–75%** số lần khám mất **−0,90 dB/năm**. Đích phải ghi bằng **số + % số lần đạt**, và đo nhiều thời điểm.
+4. **[Thực hành]** Mắt UGH đã hết viêm, IOP 24 mmHg trên 3 thuốc, RNFL dưới mỏng dần, thị trường mất **1,5 dB/năm**. Khi nào mổ và chọn gì?
+   - **Đáp án:** Chỉ định mổ khi **tiến triển cấu trúc/chức năng** dù thuốc tối đa, **IOP không đạt đích ≥ 2 lần liên tiếp**, không dung nạp, hoặc nguy cơ cao. **Không chờ** khi MD mất **≥ 1,5 dB/năm**; đích **≤ 12–15 mmHg**. Van dẫn lưu hạ **44,9%** IOP, thành công 1 năm **95,1%** nếu kiểm soát viêm tốt vs **81,6%** nếu không.
+
 ## Bài liên quan chéo
 
 - [3225 — Hội chứng UGH sau đặt IOL/vật liệu ngoại lai: viêm – glôcôm – máu tiền phòng](../3225-hoi-chung-ugh-sau-dat-dai-ong-silicon/lesson.md)

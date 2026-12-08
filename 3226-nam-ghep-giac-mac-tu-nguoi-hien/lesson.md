@@ -241,6 +241,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm in vitro chuẩn hóa + RCT đa trung tâm.
    - **Nguồn:** DOI 10.1001/jamaophthalmol.2017.3797; DOI 10.1136/bjophthalmol-2019-314664; DOI 10.1080/08820538.2022.2095873.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT sau DMEK: vật liệu **tăng phản xạ** nằm ngay trước màng Descemet trong vùng mảnh ghép. Ba câu hỏi phải trả lời trên AS-OCT, và vì sao "tăng phản xạ" đổi hướng xử trí so với "giảm phản xạ"? (Ảnh: `images/3226_nam-ghep-giac-mac_AS-OCT-interface_PMC6579547.jpg`)
+   - **Đáp án:** (1) tăng hay giảm phản xạ; (2) ở đâu so với **màng Descemet** (interface/nhu mô/tiền phòng); (3) mảnh ghép còn áp hay bong. **Tăng phản xạ** = tế bào/nấm/mảnh vụn → nhiễm, **không rebubble đơn thuần**; **giảm phản xạ** = dịch interface → có thể rebubble. Bong kèm đám tăng phản xạ càng gợi nhiễm.
+2. **[Hình ảnh]** Ca PK 2 tuần: áp-xe chỉ khâu, mủ tiền phòng; **vành ghép và môi trường bảo quản đều âm**; B-scan cho áp-xe dịch kính, võng mạc áp. Vành ghép âm có loại trừ nấm? B-scan để làm gì? (Ảnh: `images/3226_nam-ghep-giac-mac_Cay-am-tinh-mam_PMC2891680.jpg`)
+   - **Đáp án:** **Không** — ca *C. glabrata* chứng minh âm vành ghép/môi trường không loại trừ (mầm nấm có thể ở trung tâm mảnh ghép, dưới ngưỡng cấy, hoặc bị ức chế). B-scan xác định **mức lan vào dịch kính**, loại trừ bong võng mạc và hướng dẫn cắt dịch kính/tiêm nội nhãn.
+3. **[Cơ chế]** Vì sao nấm lây từ người hiến có thể bùng phát **1–3 năm** sau ghép nội mô, dù mảnh ghép đã được bảo quản lạnh?
+   - **Đáp án:** Lạnh **chỉ làm chậm, không diệt nấm**; interface là **khoang kín vô mạch**, ít tế bào miễn dịch và kháng nấm thấm kém; nấm bị **biofilm** bao quanh, nhân đôi chậm. Khi đủ số lượng hoặc giảm miễn dịch thì lan — đã có ca **1, 2, 3 năm**.
+4. **[Thực hành]** Vành ghép cấy nấm dương ở mắt ghép nội mô, người nhận chưa có tổn thương. Làm gì ngay, và có chỉ định mổ/dự phòng toàn thân cho mọi ca không?
+   - **Đáp án:** **Báo ngân hàng mắt + truy vết mắt bạn cùng người hiến**, theo dõi sát đèn khe + AS-OCT. **Không mổ và không dự phòng toàn thân cho mọi ca**: **0/145** và **0/16** nhiễm dù đa số không dự phòng; cấy dương là **tín hiệu nguy cơ** (NNT dự phòng ~15). Khi có đám trắng interface/mủ → chọc cấy/PCR, **bóc mảnh ghép + bơm rửa + kháng nấm**.
+
 ## Bài liên quan chéo
 - [3220 – Viêm giác mạc do nấm men *Candida*](../3220-viem-giac-mac-nam-men-candida/lesson.md) (nhận diện *Candida* trên đèn khe/IVCM; điều trị)
 - [3216 – Viêm giác mạc do nấm sợi](../3216-viem-giac-mac-nam-soi/lesson.md) (phân biệt nấm sợi – nấm men)

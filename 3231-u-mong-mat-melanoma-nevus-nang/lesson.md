@@ -198,6 +198,17 @@ flowchart TD
    - **Hướng nghiên cứu:** Registry quốc tế ghi **phương thức lấy mẫu + kết quả gen + can thiệp**, so sánh hai chiến lược.
    - **Nguồn:** PMC13131131 (2026); PMC11232867 (2024); PMID 11150284 (2001).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một tổn thương sau mống mắt: AS-OCT **trước giãn đồng tử** dày **1.440 µm**, UBM **sau giãn** chỉ **300 µm**, trống hồi âm, vách mỏng. Vì sao hai số khác nhau và kết luận? (Ảnh: `images/3231_u-mong-mat_AS-OCT_PMC5991049.jpg`)
+   - **Đáp án:** **Nang thay đổi kích thước theo đồng tử**; hai số khác cả **phương tiện** lẫn **độ giãn** nên không so trực tiếp. **Trống hồi âm hoàn toàn + vách mỏng + đổi theo đồng tử** = nang IPE, không phải u đặc; phải chụp **trước và sau giãn trên cùng phương tiện**.
+2. **[Hình ảnh]** UBM trước điều trị: đáy **6,31 mm**; sau điều trị đo **5,24 mm** và dày **1,41 mm**, khối đặc không có khoang trống. Tổn thương đặc hay nang, và vì sao "theo dõi 7 năm" không loại trừ melanoma? (Ảnh: `images/3231_u-mong-mat_Melanoma-lam-sang_PMC7952409.jpg`)
+   - **Đáp án:** **Khối đặc**; đáy **6,31 mm** và dày **> 1 mm** nằm đúng vùng melanoma (đáy trung bình **6 mm**, dày **2 mm** trong 169 ca có mô bệnh). "Theo dõi dài" **không loại trừ** — dấu được chấp nhận là **tăng kích thước có ghi nhận**; nevus chỉ chuyển melanoma **2%** trong 68 tháng nhưng vẫn phải đo lại.
+3. **[Cơ chế]** Vì sao AS-OCT **"đo hụt"** melanoma sắc tố dày, và khi nào **bắt buộc** dùng UBM?
+   - **Đáp án:** **Melanin hấp thụ/tán xạ** ánh sáng gần hồng ngoại → **tăng phản xạ mặt trước + bóng tối phía sau**, không đo hết độ dày. AS-OCT chỉ tương đương UBM khi **dày < 2 mm và đáy < 2,5 mm**; vượt ngưỡng, sắc tố đậm, nghi **xâm lấn thể mi**, xuất huyết tiền phòng → **UBM 35–50 MHz là chuẩn**.
+4. **[Thực hành]** Bệnh nhân "glôcôm một mắt" nhiều tháng, không thấy khối mống mắt rõ; khi nào nghĩ **ring melanoma** và làm gì?
+   - **Đáp án:** Khi **dày mống mắt lan tỏa/không giải thích được** + nhãn áp một mắt cao + C/D bất đối xứng → **ring melanoma**. Làm **UBM 35–50 MHz toàn chu vi** để thấy dày 360° và bờ sau/xâm lấn thể mi; **sinh thiết không thường quy** vì nguy cơ gieo hạt, chỉ khi đổi điều trị.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [412 – U trong nhãn cầu: retinoblastoma vs melanoma](../412-u-trong-nhan-cau/lesson.md)

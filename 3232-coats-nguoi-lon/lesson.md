@@ -222,6 +222,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đồng thuận Delphi về thuật ngữ + bộ tiêu chuẩn hình ảnh tối thiểu (UWF-FA, OCT, OCTA), tiến tới phân loại riêng cho người lớn.
    - **Nguồn:** PMC13651921 (2026); PMC8072906 (2021); DOI 10.1016/j.survophthal.2023.03.002 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt màu: mạch giãn/phình **"xúc xích"** ở **thái dương dưới ngoại vi**, bao quanh là **bong tiết dịch khu trú**; FA cùng mắt có **vùng không tưới máu + rò rỉ**. Chẩn đoán và vì sao phải **soi 360° + ấn củng mạc**? (Ảnh: `images/3232_coats-nguoi-lon_Fundus_BMCO-2025-f2.jpg`)
+   - **Đáp án:** **Coats người lớn** (một bên, telangiectasia ngoại vi, **không khối**); tổn thương sinh bệnh ở **ngoại vi**, hoàng điểm chỉ là "nạn nhân" nên chỉ chụp OCT hoàng điểm sẽ **bỏ sót**. **FA góc siêu rộng** là chuẩn chẩn đoán; **B-scan** khi môi trường mờ để loại trừ khối.
+2. **[Hình ảnh]** OCT 11 tháng sau điều trị: **mất liên tục võng mạc từ lớp trong tới RPE**, bờ lỗ dày, còn nang. Chẩn đoán, vì sao vẫn tiến triển, và xử trí? (Ảnh: `images/3232_coats-nguoi-lon_OCT-FTMH_Cureus-2026-f4.jpg`)
+   - **Đáp án:** **Lỗ hoàng điểm toàn bộ chiều dày** — biến chứng của Coats tiến triển (không phải MacTel type 1 vì có telangiectasia ngoại vi + xuất tiết lan). Do **tổn thương mạch không đóng hoàn toàn** sau laser/cryo, phù/xuất tiết kéo dài làm mỏng rồi rách. Xử trí **PPV + bóc màng + đốt laser vùng mạch bệnh**.
+3. **[Cơ chế]** Vì sao **anti-VEGF đơn thuần** có tỉ lệ tái phát **66,7%** trong khi **laser đơn thuần 10,4%**, dù anti-VEGF làm phù giảm nhanh?
+   - **Đáp án:** Anti-VEGF chỉ **giảm tính thấm**, **không đóng telangiectasia/phình mạch** — nguồn rò vẫn còn. Muốn giảm tái phát phải **đốt laser/cryo** vào tổn thương mạch và vùng không tưới máu; số liệu có **thiên lệch chọn lựa** (nhóm anti-VEGF nhận ca nặng hơn) nhưng thông điệp cơ chế đúng.
+4. **[Thực hành]** Người lớn bong tiết dịch một bên, xuất tiết nhiều: trước khi laser/anti-VEGF phải **loại trừ gì** và bằng gì? Vì sao **không sinh thiết nội nhãn**?
+   - **Đáp án:** Loại trừ **melanoma hắc mạc** (khối, T1 cao–T2 thấp, hồi âm nội khối thấp), **VPT** (khối đặc + mạch nuôi), **hemangioblastoma** (đỏ–cam, hai bên), **CNV/hố đĩa thị/bong hắc mạc**. **B-scan ± MRI hốc mắt**; không sinh thiết nội nhãn vì nguy cơ gieo hạt và có thể dẫn tới **múc nhãn cầu oan** nếu chẩn đoán sai.
+
 ## Bài liên quan chéo
 
 - [412 – U trong nhãn cầu: retinoblastoma vs melanoma / Coats / PHPV](../412-u-trong-nhan-cau/lesson.md) (tuổi + vôi hóa; Coats trẻ)

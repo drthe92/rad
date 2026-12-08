@@ -214,6 +214,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **độ chính xác chẩn đoán** với ngưỡng ứng viên (150/200/250 µm), kết cục là **lộ ống trong 12 tháng**, có mù và cùng một giao thức AS-OCT.
    - **Nguồn:** PMC13616009 (2026); PMC12095395 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT cắt dọc ống tại chỗ vào củng mạc: **(a)** ống vào tiền phòng có mô phủ **0,455 mm**, **(b)** ống qua pars plana có mô phủ **0,789 mm**. Vị trí nào có nguy cơ lộ ống cao hơn, và con số nào trong bài giải thích điều đó? (Ảnh: `images/3224_lo-ong-van_AS-OCT_JJO2026-PMC13616009.jpg`)
+   - **Đáp án:** Ống vào **tiền phòng** — "mái nhà" mỏng hơn (**0,455 vs 0,789 mm**), tương ứng **OR 6,07** cho lộ ống khi đặt ống vào tiền phòng so với rãnh thể mi/pars plana; bề dày mô phủ trên ống ở mắt nguy cơ cao chỉ **trung vị 190 µm (54–552)**.
+2. **[Hình ảnh]** Ảnh đèn khe theo thời gian một mắt Ahmed: mảnh ghép **đục, khô, tiêu dần** rồi lộ ống silicon, sau hai lần vá vẫn tiêu tiếp. Chẩn đoán và hai dấu hiệu nào loại "nhiễm quanh van" ở thời điểm này? (Ảnh: `images/3224_lo-ong-van_Slitlamp_Medicine2024-PMC11688080.jpg`)
+   - **Đáp án:** **Lộ ống do tiêu mảnh ghép** (màng ngoài tim mỏng **42,1 µm/tháng**). Không mủ, không đau, không tế bào dịch kính, **Seidel (−)** → lộ khô, chưa nhiễm; vẫn phải AS-OCT đo bề dày và theo dõi vì viêm nội nhãn sau van có **trung vị 4 năm (6 tuần–11 năm)**.
+3. **[Cơ chế]** Vì sao lộ ống silicon nguy hiểm hơn rò bọng lọc sau trabeculectomy, dù cả hai đều là "cửa vào" nhãn cầu?
+   - **Đáp án:** Bọng lọc là khoang dưới kết mạc; ống silicon là **vật liệu ngoại lai xuyên thẳng vào nội nhãn**, vi khuẩn đi **theo mặt ngoài ống** vào tiền phòng mà không cần thủng củng mạc. Bằng chứng: **91%** viêm nội nhãn sau van có lộ vật liệu hoặc vừa vá, so với **0,39%/5 năm** sau đai củng mạc (không thông vào nội nhãn).
+4. **[Thực hành]** Mắt đặt van 4 năm, đau + mủ tiền phòng + viêm dịch kính, thấy ống lộ. Nên hứa "giữ được van" không, và thứ tự xử trí?
+   - **Đáp án:** **Không hứa giữ van** — trong **45 mắt** viêm nội nhãn sau van, **100%** cuối cùng phải tháo van và chỉ **22%** đạt ≥ 20/200. Chọc dịch kính **trước** kháng sinh, tiêm nội nhãn ± cắt dịch kính, cấy cả **mycobacteria/nấm**; chuẩn bị tháo van khi không đáp ứng.
+
 ## Bài liên quan chéo
 
 - [3219 – Song thị & hạn chế vận nhãn sau van dẫn lưu glôcôm](../3219-song-thi-han-che-van-nhan-sau-van-loc-glocom/lesson.md) *(bản van di lệch/nhiễm — mặt cơ học)*

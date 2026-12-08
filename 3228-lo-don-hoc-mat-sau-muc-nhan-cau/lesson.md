@@ -235,6 +235,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm ngẫu nhiên/registry đa trung tâm với **cùng quy trình mổ** và **theo dõi ≥ 5 năm**, báo cáo riêng trẻ em.
    - **Nguồn:** PMC5516469; PMC8354770; PMC12020655.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai tháng sau evisceration: kết mạc–củng mạc **mòn thành vệt**, bề mặt **độn silicon lộ**, cùng đồ nông; độn **16 mm**. Vì sao độn 16 mm là yếu tố nguy cơ và xử trí? (Ảnh: `images/3228_lo-don-hoc-mat_Clinical_PMC7442098.jpg`)
+   - **Đáp án:** Độn **nhỏ hơn thể tích hốc mắt** sau keratectomy → **rãnh trên sâu**, mô phủ thiếu căng, độn **di lệch ra trước** (độn quá to cũng căng mô). Xử trí: **tháo độn silicon + dermis-fat graft quá cỡ**, khâu từng lớp, conformer + tarsorrhaphy; độn không xốp đã lộ thì **đổi DFG/độn xốp** tốt hơn vá mỏng.
+2. **[Hình ảnh]** Thuật toán lộ độn: ngưỡng **3 mm**, nhánh theo vật liệu và tình trạng nhiễm/vị trí. Đọc ba nhánh chính và vì sao "vá trực tiếp" thường hỏng? (Ảnh: `images/3228_lo-don-hoc-mat_Algorithm_PMC3783467.jpg`)
+   - **Đáp án:** **< 3 mm** → bảo tồn (bôi trơn, kháng sinh, chỉnh kính giả); **≥ 3 mm** → mổ: **di lệch** → đặt lại/đổi độn, **nhiễm** → tháo + DFG, **vị trí tốt không nhiễm** → tạo giường mạch (vạt cơ/cân mạc) + niêm mạc miệng; **độn không xốp** → đổi độn xốp. Vá trực tiếp hỏng nếu **chưa xử lý di lệch** vì còn điểm tì/căng mô.
+3. **[Cơ chế]** Vì sao **mặt trước** là điểm yếu nhất của độn xốp, và "cold zone" trên MRI tương ứng điều gì?
+   - **Đáp án:** Mô xơ–mạch mọc vào độn theo hướng **tâm (từ chu vi/kênh khoan vào trung tâm)**; mặt trước đến **sau cùng**, Tenon mỏng nhất và chịu **áp lực kính giả** trực tiếp → loét → lộ. **Cold zone** = vùng **không ngấm gadolinium phía trước**, khớp chỗ lộ = **thiếu xơ–mạch hóa tại chỗ**, không phải áp-xe (áp-xe có viền ngấm + dịch/khí).
+4. **[Thực hành]** MRI có gadolinium ở hốc mắt đã múc: vùng **không ngấm thuốc phía trước**, khớp bề mặt độn, không viền ngấm, không dịch. Có phải áp-xe/viêm? Chẩn đoán lộ độn dựa vào gì?
+   - **Đáp án:** **Không phải áp-xe** — đó là **cold zone** của thiếu xơ–mạch hóa. Chẩn đoán lộ độn là **lâm sàng** (khuyết niêm mạc nhìn thấy độn); MRI chỉ đánh giá mức xơ–mạch/thời điểm peg và loại trừ nhiễm/u; **đừng tháo độn chỉ vì "cold zone"**.
+
 ## Bài liên quan chéo
 - [1515 – Theo dõi hốc mắt sau múc nhãn cầu vì melanoma hắc mạc: sẹo, độn hay tái phát](../1515-theo-doi-hoc-mat-sau-muc-nhan-cau/lesson.md)
 - [3224 – Lộ ống/bản van dẫn lưu glôcôm muộn & nhiễm quanh van](../3224-lo-ong-van-dan-luu-glaucoma/lesson.md)
