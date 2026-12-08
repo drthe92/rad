@@ -36625,7 +36625,32 @@
    "sha256": "319daf7754d1ed43cd6c8699779b57afec6b47131546e1ebde66c55c22dadf5c",
    "size": 218431,
    "etag": "fde7e28a3ad3b543164dc444beb78521"
+  },
+  "3404-phinh-cung-mac-sau-va-hoang-diem-hinh-vom/images/3404_phinh-cung-mac-sau_DSM-vs-RSM-khai-niem_So-do_PMC8535137-F1-CCBY.jpg": {
+   "sha256": "d9792e00c2b537cb039581e7d2f823386e20d629cb16f44de4ff352c267bec3e",
+   "size": 28257,
+   "etag": "350d3e426adc7bf9fa17138dfa907e07"
+  },
+  "3404-phinh-cung-mac-sau-va-hoang-diem-hinh-vom/images/3404_phinh-cung-mac-sau_DSM-vs-staphyloma-duoi-do-cao_OCT_PMC12373529-F1-CCBY.jpg": {
+   "sha256": "013b7330242e336dd00b6d1faec821ce03a042dd234eef837a7511c7a4a54994",
+   "size": 65058,
+   "etag": "ba0a5335a2a1a7c8f13e4cc3c3b45645"
+  },
+  "3404-phinh-cung-mac-sau-va-hoang-diem-hinh-vom/images/3404_phinh-cung-mac-sau_do-cao-duong-kinh-vom_OCT_PMC7247247-F1-CCBY.jpg": {
+   "sha256": "745e6ebf62ef6f1005735b6a7d8f7cb637c3797423ec390af0bcfdc73169b1ae",
+   "size": 75808,
+   "etag": "3e78a82be60a10b025fd23c9d5b3fe6f"
+  },
+  "3404-phinh-cung-mac-sau-va-hoang-diem-hinh-vom/images/3404_phinh-cung-mac-sau_DSM-12tia-radial_OCT_PMC8535137-F2-CCBY.jpg": {
+   "sha256": "19450fed09664fea6f2d0feb760395c24f3d81ffba6b6211fd3a56524322b825",
+   "size": 84305,
+   "etag": "d85e7ecf93ac3bf419cd98b10517cb42"
+  },
+  "3404-phinh-cung-mac-sau-va-hoang-diem-hinh-vom/images/3404_phinh-cung-mac-sau_SRD-sau-laser_OCT_PMC10474725-F3-CCBY.jpg": {
+   "sha256": "fe8a5a8dadeebe4b678c702c05f78142acef6aa26c9b8f049b24f6ebc5ae8f08",
+   "size": 868144,
+   "etag": "6fd8cb5c7158986d804e778ae711d6f2"
   }
  },
- "generated_at": "2026-12-08T19:21:05Z"
+ "generated_at": "2026-12-08T21:24:03Z"
 }
