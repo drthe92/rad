@@ -198,6 +198,17 @@ flowchart TD
 - Nguồn ảnh: *PLoS One* 2017, **PMC5626037**, Fig. 4 (**CC BY 4.0**); chỉ **đổi định dạng PNG→JPG và thu nhỏ**, không crop/ghép.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé gái 5 tuổi sốt 4 ngày, sưng mi trái, mắt lồi ra ngoài, hạn chế liếc vào trong; CT có cản quang: ổ dịch thấu kính sát thành trong, kèm khuyết xương thành trong. Ổ dịch ở khoang nào, dấu hiệu xương nào giải thích đường lan, và 3 yếu tố quyết định mổ ngay? (Ảnh: `images/1461_ap-xe_CT_PMC12712113-Fig1.png`)
+   - **Đáp án:** Ổ **ngoài nón, sát thành trong, dưới màng xương** = **Chandler III**; mủ nằm giữa xương và màng xương nên bờ trong phẳng, bờ ngoài cong đẩy mỡ hốc mắt. Đường lan: **khuyết lamina papyracea** (dày 0,2–0,4 mm, nhiều lỗ mạch) từ **xoang sàng**. Mổ khi **thể tích > 0,5 mL (> 5% thể tích hốc mắt)**, **lồi mắt > 4 mm/thị lực giảm**, hoặc **thất bại nội khoa 24–48 giờ** — cộng thêm ổ thành trên/kết hợp hoặc có dấu hiệu nội sọ.
+2. **[Hình ảnh]** Sáu ô ảnh CT/MRI của bốn bệnh nhi viêm xoang. Gọi tên giai đoạn Chandler; ô nào chứng minh lan nội sọ; vì sao ô có bọng khí không thể là giai đoạn III? (Ảnh: `images/1461_phan-do-chandler_CT-MRI_PMC5626037-Fig4.jpg`)
+   - **Đáp án:** (A) dày mô mềm **trước vách** = **I**; (B) dày mỡ hốc mắt, không ổ dịch = **II**; (C) ổ **thấu kính sát thành** = **III**; (D) ổ **trong mỡ hốc mắt + bọng khí** = **IV**; (E–F) **khuyết thuốc xoang hang** và **ổ viêm não** = **V**. (D) không thể là III vì ổ nằm **trong mỡ**, không sát xương và không có bờ cong theo màng xương; khí chỉ nói lên **hoại tử/kỵ khí**, không nói vị trí.
+3. **[Cơ chế]** Vì sao mủ lại tạo hình **thấu kính**, và vì sao chỉ vài mL mủ đã đe dọa mù nhanh?
+   - **Đáp án:** **Màng xương bám chắc vào bờ hốc mắt và đường khớp**, chỉ lỏng ở trung tâm thành → mủ bị giới hạn thành ổ **bờ trong phẳng, bờ ngoài cong**. Hốc mắt là **nón xương kín, không giãn** → quan hệ **áp lực–thể tích dốc**: lồi mắt → hạn chế vận nhãn → tăng IOP → **thiếu máu thần kinh thị/động mạch trung tâm võng mạc** → mù (6,0% chung, **41,7%** ở giai đoạn V).
+4. **[Thực hành]** CT không cản quang thấy ổ dịch thành trong; HU không phân biệt được mủ với máu. Phân biệt **tụ máu dưới màng xương** với **áp-xe** thế nào, và khi nào cần MRI?
+   - **Đáp án:** **Tụ máu**: HU cao **50–90**, **tiền sử chấn thương**, **không viêm xoang, không sốt**. **Áp-xe**: dịch **0–20 HU**, **viền ngấm thuốc**, **viêm xoang sàng cùng bên**, sốt. MRI (DWI **hạn chế khuếch tán**, T1 fat-sat sau tiêm) khi **thị lực giảm**, **nghi lan nội sọ**, ổ **< 0,5 mL mà lâm sàng nặng**, hoặc **nghi u**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [422 – Viêm giả u hốc mắt (idiopathic orbital inflammation)](../422-viem-gia-u/lesson.md)

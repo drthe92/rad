@@ -183,6 +183,17 @@ flowchart TD
 - Nguồn ảnh: Zhang M, Jia J, Tan J, Gao X. *Am J Ophthalmol Case Rep* 2026;44:102686 (**PMC13734763**), Fig. 1; **CC BY-NC-ND 4.0** — chỉ đổi định dạng webp→jpg, **không crop/không ghép**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân 45 tháng sau goniotomy, IOP 45,1 mmHg, B-scan không thấy máu dịch kính. Ảnh góc tiền phòng: (A) dải máu ở vị trí mổ cũ, (B) máu trào ngược khi giải áp, (C) máu lắng 6 giờ, (D) H&E tế bào ma. Vì sao ghost cell xuất hiện muộn dù không có xuất huyết dịch kính, và xử trí? (Ảnh: `images/1457_goc-tien-phong_Gonioscopy_PMC13734763-Fig1.jpg`)
+   - **Đáp án:** Đường lọc bè đã mở **vẫn là đường cho máu trào ngược** khi **áp lực tĩnh mạch củng mạc > IOP**; hồng cầu thoái hóa ngay tại **góc/tiền phòng** rồi bít bè — không cần kho dịch kính lớn. Dấu hiệu đường vào: **dải máu tại vị trí goniotomy** và **máu trào khi giải áp**. Rửa tiền phòng/giải áp không bền → **trabeculectomy + MMC** (ca gốc IOP 10 mmHg sau 11 tháng).
+2. **[Cơ chế]** Vì sao tế bào ma gây tăng nhãn áp kiểu **góc mở** mà **không có flare**?
+   - **Đáp án:** Hồng cầu mất hemoglobin, màng co thành hình cầu, **mất khả năng biến dạng** → **kẹt ở khe bè** rất hẹp, tăng sức cản thoát lưu. Tế bào ma **không tiết cytokin** nên **không flare, không KP, không dính đồng tử** — đây là **chốt loại viêm** quan trọng nhất trên đèn khe.
+3. **[Cơ chế]** Vì sao máu tiền phòng đơn thuần (hyphema) hầu như không sinh tế bào ma, trong khi xuất huyết dịch kính thì có?
+   - **Đáp án:** Tiền phòng có **dòng thủy dịch lưu thông nhanh và oxy cao** → hồng cầu bị rửa trôi/ly giải trước khi kịp thoái hóa. Dịch kính là **kho lưu lượng thấp**, không dòng chảy, ít oxy → hồng cầu **tồn tại 1–3 tuần** để mất hemoglobin và thành tế bào ma; cần thêm **màng hyaloid trước hở** để tế bào vào tiền phòng.
+4. **[Thực hành]** IOP 42 mmHg, tế bào nhỏ kaki, không flare, góc mở. Chọn thuốc nào, thuốc nào không dùng và vì sao; ngưỡng rửa tiền phòng và PPV?
+   - **Đáp án:** Dùng **ức chế thủy dịch**: chẹn beta tại chỗ, **alpha-2 agonist**, **ức chế carbonic anhydrase** tại chỗ/uống. **Không dùng pilocarpine** — co đồng tử không mở được bè đã bị bít và có thể tăng viêm/đau; **không cho corticoid** vì nghĩ viêm sẽ làm tăng IOP. **Rửa tiền phòng** khi IOP **> 40 mmHg** hoặc phù giác mạc; **PPV** khi còn kho tế bào trong dịch kính hoặc tái phát **≥ 2 lần** sau rửa.
+
 ## Bài liên quan chéo
 - [1444 – Viêm màng bồ đào sau chấn thương](../1444-viem-mang-bo-dao-sau-chan-thuong/lesson.md)
 - [449 – Chấn thương mắt & dị vật nội nhãn](../449-chan-thuong-mat-dich-vat/lesson.md)

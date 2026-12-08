@@ -168,6 +168,17 @@ flowchart TD
 - Nguồn ảnh: Jia et al. 2024 (PMC10958276), CC BY-NC.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé gái 36 tháng, RB nhóm E, IOP 30 mmHg, 5 chu kỳ IAC; 9 tháng sau đồng tử trắng. Chẩn đoán là gì, do xạ hay do thuốc, và việc bắt buộc trước khi mổ? (Ảnh: `images/1459_duc-thuy-tinh_Slitlamp_PMC10958276-Fig1.jpg`)
+   - **Đáp án:** **Đục thể thủy tinh sau điều trị RB** — ở ca này do **melphalan IAC** (5 chu kỳ, xuất hiện 9 tháng sau), **không phải đục do xạ**. Bắt buộc **B-scan** để loại **khối/canxi/seeds/bong võng mạc**, đo **IOP/soi góc** (IOP 30 mmHg → loại glôcôm) và **A-scan** để tính công suất IOL.
+2. **[Hình ảnh]** Đồ thị nguy cơ tích lũy đục theo kiểu u, số chu kỳ IAC, liều melphalan và số mũi tiêm nội nhãn. Yếu tố nào làm đường cong dốc nhất, và ngưỡng liều xạ vào thể thủy tinh cần nhớ? (Ảnh: `images/1459_duc-thuy-tinh_Chart_PMC10958276-Fig2.jpg`)
+   - **Đáp án:** Nguy cơ tăng rõ khi **> 4 chu kỳ IAC**, **liều melphalan > 5–7,5 mg/kg** mỗi chu kỳ và **> 2 mũi tiêm nội nhãn** — trong kỷ nguyên bảo tồn, **thuốc quan trọng ngang xạ**. Với xạ: **0,5 Gy** là ngưỡng phát hiện đục (ICRP), **9 Gy trung bình → 50%** (PENTEC), trẻ u cơ vân **> 6 GyEQD2 → > 20%**.
+3. **[Cơ chế]** Vì sao đục do xạ lại điển hình ở **dưới bao sau (PSC)** và tiến triển dù đã ngừng xạ?
+   - **Đáp án:** Tế bào biểu mô ở **vùng sinh sản xích đạo** bị đứt DNA → **di chuyển sai ra sau**, biệt hóa thành sợi trục bất thường + kết đạm ở **cực sau** (nơi ít sợi lành che chắn). Thể thủy tinh **không mạch, không tái sinh** nên tổn thương **tích lũy**, không sửa chữa và tiếp tục tiến triển.
+4. **[Thực hành]** Trẻ RB đồng tử trắng, đục đủ nặng. Nêu 4 điều kiện trước khi mổ, vì sao không mổ sớm, và xử trí khi sau mổ thấy "đục tái phát".
+   - **Đáp án:** Chỉ mổ khi (1) **u thoái triển/ổn định**, không seeds hoạt động; (2) **B-scan sạch**; (3) đục **đủ nặng để giải thích mất thị lực**; (4) **còn tiềm năng thị giác** (hoàng điểm chưa bị u). Trong các loạt, mổ **67–96 tháng** sau điều trị/chẩn đoán; mổ sớm khi u còn hoạt động = mổ vào mắt còn u. "Đục tái phát" sau mổ thực chất là **PCO** (gần 100%) → **Nd:YAG**, không mổ lại.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1458 – Bệnh thần kinh thị do xạ ở trẻ (RION)](../1458-benh-than-kinh-thi-do-xa-o-tre/lesson.md)

@@ -171,6 +171,17 @@ flowchart TD
 - Nguồn ảnh: Kinaci-Tas et al. 2023 (PMC10093581), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI sọ: giao thoa và đoạn trước giao thoa dày, T2/STIR tăng tín hiệu, T1 sau tiêm ngấm thuốc đối xứng hai bên, không khối. Bệnh nhân 73 tuổi xạ 66 Gy, mù lần lượt hai mắt, không đau. Nêu 3 chẩn đoán phân biệt và dấu hiệu loại u tái phát. (Ảnh: `images/1458_optic-nerve_MRI_PMC13453118-Fig2.jpg`)
+   - **Đáp án:** **RION**, **tái phát u tại giao thoa** (craniopharyngioma/glioma), **viêm thị do ICI** (thêm NAION/AION nếu lớn tuổi). Loại u tái phát vì ngấm thuốc **đối xứng**, **không có khối**, **không hiệu ứng khối** và dừng ở **ranh giới trường chiếu** — nhưng phải đối chiếu **bản đồ liều** và **phim trước xạ**.
+2. **[Hình ảnh]** Biểu đồ bong bóng: tỷ lệ RION theo **liều u được chỉ định**. Vì sao không dùng trục này để trả lời "xạ bao nhiêu thì mù", và ngưỡng thật là gì? (Ảnh: `images/1458_dose-response_Chart_PMC10093581-Fig3.jpg`)
+   - **Đáp án:** Trục hoành là **liều u**, không phải liều dây thị: cùng liều u, dây thị có thể nhận **5 Gy hay 60 Gy** tùy khoảng cách và kỹ thuật. Ngưỡng thật là **liều EQD2 vào dây thị/giao thoa**: PENTEC **57 Gy → 5%**, **64 Gy → 50%**; mục tiêu **Dmax ≤ 54 Gy EQD2**, ưu tiên **≤ 50 Gy**; khối sát đường thị → **proton** để cắt liều.
+3. **[Cơ chế]** Vì sao RION là tổn thương **mạch–thiếu máu** chứ không phải viêm, và vì sao thị lực mất **trước** khi MRI thấy teo?
+   - **Đáp án:** Xạ làm tổn thương **tế bào nội mô** → viêm mạch tắc nghẽn + gốc tự do → thiếu máu cục bộ sợi trục (bộ ba **giảm mạch – giảm tế bào đệm – thiếu oxy**). Thực nghiệm cho thấy **hỏng vận chuyển sợi trục** (dynein-1, kinesin giảm) là bước sớm trong khi khung tubulin còn nguyên → **tổn thương chức năng đứng trước tổn thương cấu trúc**, nên MRI có thể chưa ngấm thuốc/teo dù bệnh nhân đã mù.
+4. **[Thực hành]** Bé 8 tuổi sau xạ proton 14 tháng, kém nhìn một mắt, RAPD (+), OCT RNFL mỏng ưu thế vùng dưới. OCT có chẩn đoán được nguyên nhân không, và bước tiếp theo?
+   - **Đáp án:** **Không** — OCT chỉ cho thấy **mất sợi trục/tế bào hạch**, là **hậu quả**, không phân biệt RION với glôcôm/viêm thị/chèn ép. Bước tiếp: **MRI có bản đồ liều** + **thị trường 30-2** + **VEP**, đo **IOP/soi góc** để loại glôcôm, so **phim trước xạ**; trong đoàn hệ trẻ u cơ vân, RION chỉ xuất hiện khi **Dmax > 53 GyEQD2** vào dây thị.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1450 – Glôcôm sau xạ trị ở trẻ](../1450-glaucom-sau-xa-tri-o-tre/lesson.md) (teo thị do glôcôm sau xạ — phải loại trước)

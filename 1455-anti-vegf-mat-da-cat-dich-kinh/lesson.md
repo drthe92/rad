@@ -171,6 +171,17 @@ flowchart TD
 - Nguồn ảnh: *J Ophthalmol* 2020 (PMC7428899), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mắt PPV bị nAMD, OCT 4 lát cắt: (A) 5 tuần sau aflibercept 2 mg còn IRF + SRF, thị lực 20/32; (B–D) sau chuyển 8 mg thì khô, 20/25. Đây là kháng thuốc hay thiếu liều, và vì sao không rút ngắn khoảng ngay? (Ảnh: `images/1455_tai-tiet-dich-kinh_OCT_PMC12577147.jpg`)
+   - **Đáp án:** **Chưa đủ tiêu chuẩn kháng thuốc** — mới **một** mũi ở khoảng 5 tuần, còn hoạt động do **chưa đủ nồng độ/độ bền**. Trong loạt ca, chuyển **aflibercept 8 mg** → khô. Không rút ngắn ngay vì tổng số mũi 24 tháng **không khác** giữa mắt PPV và không PPV (6,3 vs 6,1); tăng liều giải quyết độ bền mà không tăng số lần tiêm.
+2. **[Hình ảnh]** Biểu đồ số mũi tiêm ranibizumab theo thời gian (PPV vs không PPV). Sáu tháng đầu nhóm nào tiêm nhiều hơn, và dữ liệu này có ủng hộ "PPV phải tiêm dày"? (Ảnh: `images/1455_so-mui-tiem_Bar_PMC7428899.jpg`)
+   - **Đáp án:** 6 tháng đầu **không PPV 3,2 mũi vs PPV 1,3 mũi** (p = 0,04) — mắt PPV **ít hơn**; tổng 24 tháng **6,3 vs 6,1** (p > 0,05), các mốc 12–24 tháng PPV nhiều hơn nhẹ nhưng không có ý nghĩa. Dữ liệu người **không ủng hộ** rút ngắn khoảng hàng loạt; quyết định theo đáp ứng OCT từng mắt.
+3. **[Cơ chế]** Vì sao PPV làm thuốc thải nhanh hơn nhưng mắt PPV không nhất thiết "tệ hơn"?
+   - **Đáp án:** Mất **gel hyaluronan–collagen** giữ thuốc → thuốc khuếch tán nhanh ra tiền phòng và thải qua bè, nồng độ đỉnh giảm nhanh (thực nghiệm khỉ: ức chế VEGF của ranibizumab **~1 tuần vs ~3 tuần**). Ngược lại, PPV **loại bỏ môi trường giàu VEGF**, cải thiện oxy hóa và cho thuốc tiếp xúc võng mạc trực tiếp — hai hiệu ứng ngược chiều; kết quả động vật **không được** chuyển thẳng thành quy tắc giảm khoảng ở người.
+4. **[Thực hành]** Mắt PPV + dầu silicon, OCT vẫn "còn dịch"; IOP sau tiêm 16 → 49 (1 phút) → 38 (30 phút) → 18 mmHg (180 phút), bệnh nhân còn cảm giác sáng. Có chọc tiền phòng không, và đọc OCT thế nào trước khi kết luận?
+   - **Đáp án:** **Không chọc tiền phòng**: còn cảm giác sáng và IOP ≤ 50 mmHg ở phút 30 → đường cong tự về baseline trong 180 phút; chỉ can thiệp khi **NLP** hoặc **IOP > 50 mmHg ở phút 30**. Tăng IOP là **hiệu ứng thể tích 0,05 mL**, không khác giữa PPV/không PPV/dầu (49,18 / 48,95 / 47,95 mmHg). OCT qua dầu **biến dạng** (chiết suất 1,40 vs 1,33) → phải đọc **vùng không dầu** hoặc siêu âm B, và loại trừ nhiễm trùng trước khi tiêm.
+
 ## Bài liên quan chéo
 - [1427 – Tiêm anti-VEGF hai mắt cùng ngày: T&E & an toàn](../1427-tiem-anti-vegf-hai-mat-cung-ngay/lesson.md)
 - [1410 – Lấy dầu silicone và dầu tồn lưu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)

@@ -144,6 +144,17 @@ flowchart TD
 - Nguồn ảnh: Eslani M et al., J Ophthalmol 2014, Fig. 2 — **CC BY** (PMC4106115).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: trái là vùng rìa trắng, mất mạch ngày 8 sau bỏng kiềm; phải là bỏng độ IV với thiếu máu lan rộng và giác mạc đục. Vùng trắng đó là gì, phân độ nào, và vì sao phải can thiệp sớm? (Ảnh: `images/composite_bong-hoa-chat.jpg`)
+   - **Đáp án:** **Thiếu máu rìa (limbal ischemia)** — mất mạch nuôi và **tế bào gốc biểu mô giác mạc**. Tổn thương **< 1/3 chu vi** = **Roper–Hall II** (III nếu đục che chi tiết mống mắt); **> 1/2** = **IV**. Can thiệp sớm (AMT **trong 2 tuần**, tenonplasty ở độ IV) để **tái lập tưới máu** trước khi kết mạc hóa; tiên lượng do **số giờ rìa thiếu máu**, không do độ đục.
+2. **[Cơ chế]** Vì sao bỏng kiềm ăn sâu và tiếp tục tiến triển, còn bỏng acid thường tự giới hạn?
+   - **Đáp án:** Kiềm **xà phòng hóa acid béo màng tế bào** → **hoại tử hóa lỏng**, không tạo hàng rào, ngấm vào nhu mô, tiền phòng, bè và thể mi (pH **> 11,5**; amoniac vào tiền phòng **vài giây**; vôi sống pH 12,4). Acid **đông vón protein** tạo hàng rào → tự giới hạn độ sâu; ngoại lệ là **acid flohydric** đi qua màng nhanh như kiềm.
+3. **[Thực hành]** Bỏng kiềm đã rửa đến pH ≈ 7,0, nhưng 30 phút sau pH lại tăng. Nguyên nhân và xử trí?
+   - **Đáp án:** Còn **hạt vôi/hóa chất dạng bột** nằm trong cùng đồ → tiếp tục nhả kiềm. Phải **lật mi đôi, lau cùng đồ**, rửa tiếp đến pH ≈ 7,0 và **đo lại pH tới 1 giờ**; **rửa trước, tê sau** vì thuốc tê có thể làm tăng ngấm hóa chất (nhất là amoniac).
+4. **[Thực hành]** Bỏng độ IV: giác mạc đục, rìa thiếu máu > 1/2 chu vi. Nêu 3 bước ngoại khoa theo thứ tự và giới hạn dùng corticoid.
+   - **Đáp án:** (1) **Tenonplasty + AMT** sớm để tái lập tưới máu và che bề mặt; (2) kiểm soát viêm/nhãn áp, chờ bề mặt ổn; (3) **ghép tế bào gốc rìa** (CLAU/CLET/KLAL) khi hết viêm, sau đó mới **ghép giác mạc** nếu cần. Corticoid tại chỗ **7–10 ngày** rồi đánh giá lại — kéo dài khi khuyết biểu mô chưa lành sẽ ức chế tạo collagen → **mỏng/thủng**.
+
 ## Bài liên quan chéo
 
 - [400 — Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

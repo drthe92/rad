@@ -191,6 +191,17 @@ flowchart TD
 - Nguồn ảnh: **PMC13335033**, CC BY-NC-ND 4.0 (dùng nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nông dân 45 tuổi, 5 ngày sau lá cây quệt vào mắt: ổ thâm nhiễm 7 × 7 mm bờ lông vũ; ngày 12 thâm nhiễm sâu hơn, phù lan, mủ tiền phòng. Vì sao bờ "lông vũ", và 3 chẩn đoán phân biệt + xét nghiệm chốt? (Ảnh: `images/1460_vgm-feathery1_PMC11729674.jpg`)
+   - **Đáp án:** Bờ lông vũ vì **sợi nấm mọc giữa các bó collagen** theo đường ít đề kháng → rìa không đều, toả tua, trong khi **phản ứng bạch cầu** tạo vùng đậm ở giữa. Phân biệt **nấm sợi**, **Pseudomonas** (bờ rõ, tiến triển theo giờ, mủ đặc), **herpes** (đuôi gai có bóng tận cùng), **Acanthamoeba** (đau nhiều hơn tổn thương, vòng). Chốt: **soi KOH + cấy nấm + IVCM**.
+2. **[Hình ảnh]** Ảnh ghép cùng một ca Aspergillus: trái loét 4,0 × 4,0 mm bờ khô, có mảng nội mô + mủ + fibrin; phải trước mổ đã lan 7,5 × 7,5 mm. Vì sao bờ "khô" gợi ý nấm, dấu hiệu nào cho biết đã xuyên hết bề dày, và khi nào mổ? (Ảnh: `images/composite_nam-giac-mac-tien-trien.jpg`)
+   - **Đáp án:** Bờ **khô, xù xì, không rõ** phản ánh **sợi nấm trong nhu mô** với ít phản ứng tế bào ở rìa (khác bờ **phù nề, ướt** của vi khuẩn). **Mảng nội mô + mủ tiền phòng + fibrin** = đã **xuyên hết bề dày** → nguy cơ thủng cao. Mổ (**TPK**, ghép lớn hơn ổ 1–2 mm mỗi bên) khi lan rộng dù đã điều trị, **dọa thủng (còn < 100 µm)**, mảng nội mô lan hoặc thâm nhiễm **> 50%** bề dày không đáp ứng.
+3. **[Cơ chế]** Vì sao cấy âm không loại trừ nấm, và IVCM thấy được gì mà đèn khe không thấy?
+   - **Đáp án:** Cấy nấm **chậm 3–7 ngày** và **không nhạy**; tổn thương dưới biểu mô dễ lấy quá ít nấm khi cạo bề mặt. Đèn khe **không thấy sợi nấm** (đường kính 2–6 µm, dưới độ phân giải). IVCM phân giải ngang **~1 µm**, thu **phản xạ từ chitin** → sợi nấm hiện **phản xạ mạnh, mảnh, phân nhánh**, khác **dây thần kinh giác mạc** (dày hơn, có hạt/beading, phân nhánh chữ Y).
+4. **[Thực hành]** Loét giác mạc nghi nấm sợi điển hình sau chấn thương thực vật. Nêu phác đồ đầu tay, mốc đánh giá/đổi điều trị, và thái độ với corticoid.
+   - **Đáp án:** **Natamycin 5%** nhỏ **mỗi giờ khi thức** đến khi biểu mô liền, rồi **4 lần/ngày tối thiểu 3 tuần** (MUTT I: thị lực tốt hơn voriconazole **0,18 logMAR**; thủng/TPK **OR 0,42** — **voriconazole không đơn trị nấm sợi**). Đánh giá lại **24–48 giờ** trong tuần đầu, sau **3–7 ngày/lần**; **không cải thiện sau 7–14 ngày** → đổi/thêm thuốc + chuẩn bị mổ. **Không dùng corticoid** trước khi loại trừ nấm (làm tăng sinh sợi và nguy cơ thủng).
+
 ## Bài liên quan chéo
 - [6132 – Viêm giác mạc do kính tiếp xúc](../6132-viem-giac-mac-kinh-tiep-xuc/lesson.md) — bối cảnh kính tiếp xúc, Pseudomonas/Acanthamoeba
 - [463 – Viêm nội nhãn nội sinh do nấm](../463-viem-noi-nhan-noi-sinh-nam/lesson.md) — khi nấm đã vào nội nhãn

@@ -153,6 +153,17 @@ flowchart TD
 - Nguồn: Sahutoglu E et al., BMC Ophthalmol 2026;26:658 (PMC13673811), CC BY-NC-ND.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Pentacam sau PK ở mắt pseudophakic: (a) công suất khúc xạ toàn giác mạc lệch tâm, (c) trục trước dốc không đối xứng, (d) trục sau **không cùng hướng** trục trước. Vì sao K quy ước sai ở mắt này? (Ảnh: `images/1462_sinh-trac-iol_Pentacam-post-PKP_CaseRep2023-F2.jpg`)
+   - **Đáp án:** Máy đo giác mạc chỉ đo **bán kính mặt trước** rồi quy đổi bằng chiết suất **1,3375**, ngầm giả định **tỷ lệ mặt trước/mặt sau = 1,21** và bề dày–chiết suất đồng nhất. Ở mắt ghép, **mặt sau đổi cong độc lập** và không "đi kèm" mặt trước (ảnh d) → giả định bị phá; khác giác mạc nguyên vẹn, **sai số mặt sau không còn bù trừ**.
+2. **[Hình ảnh]** 149 mắt phaco + DMEK cùng thì: panel D là phân bố sai số dự báo của 4 phương pháp. Trong ± 0,5 D và ± 1,0 D phương pháp nào tốt nhất, và vì sao "tốt nhất" vẫn chưa đủ để hứa chính thị? (Ảnh: `images/1462_sinh-trac-iol_PE-formulas-DMEK_ClinExpOph2026-F2.jpg`)
+   - **Đáp án:** Trong **± 0,5 D**: **Olsen 40%**, **BUII 36%**, OKULIX 2,5 mm 30%, paraxial 21%; trong **± 1,0 D**: **Olsen 70%**, **BUII 67%**, 58%, 54%. BUII có **MAE 0,74 D**, **72% trong ± 1,00 D** → **1/3 mắt vẫn lệch > 1 D**; Olsen lệch **dương (viễn thị)** hệ thống. Vì vậy phải tư vấn trước mổ và **nhắm cận thị nhẹ −0,75 đến −1,0 D**, không hứa chính thị.
+3. **[Cơ chế]** Vì sao chỉ cần **cắt chỉ ghép** mà công suất IOL tính lại đã giảm trung bình **4,67 D** ở PK?
+   - **Đáp án:** Chỉ ghép giữ mảnh ghép ở tư thế **dẹt/căng**; cắt hết chỉ, mô ghép **bung về hình dạng nội tại** → mặt trước **dốc lên** (Km **41,99 → 46,37 D**), **ACD tăng** (3,31 → 3,53 mm), trong khi **AL không đổi** (23,51 mm) → **ELP thay đổi** → công suất cần **giảm** (22,40 → 17,73 D). DALK chỉ giảm **−2,49 D** vì **mặt sau được giữ nguyên**.
+4. **[Thực hành]** Bệnh nhân PK còn 4 mũi chỉ, đang chờ phaco. Đo sinh trắc khi nào, bằng gì, và nếu vẫn dùng số đo cũ thì sai theo hướng nào?
+   - **Đáp án:** **Cắt chỉ hết → chờ ≥ 1 tháng** rồi đo (lý tưởng 2 lần cách nhau 1 tháng khi Km/khúc xạ ổn định; PK nhiều chỉ có thể cần **3–12 tháng**). Dùng **2 thiết bị, 2 nguyên lý**: SS-OCT biometer (IOLMaster 700/Argos/Anterion) + Scheimpflug (Pentacam AXL), lấy **total keratometry**; công thức **Barrett True K TK**/ray tracing. Dùng số đo trước cắt chỉ → đặt công suất **cao hơn cần** → **cận thị nặng** (lệch gần 5 D ở PK).
+
 ## Bài liên quan chéo
 
 - [1454 – Đặt IOL ở mắt đã phacolytic: chọn vị trí IOL theo tình trạng bao–zonule](../1454-dat-iol-mat-phacolytic/lesson.md)

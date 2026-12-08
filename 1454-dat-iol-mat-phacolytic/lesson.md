@@ -147,6 +147,17 @@ flowchart TD
 - Nguồn: Fernández-Vigo JI et al., Diagnostics 2025 (PMC12468152), CC BY 4.0 (Fig. 2).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mắt aphakic không còn bao thể thủy tinh, AS-OCT mặt cắt ngang qua IOL. IOL đang tựa vào đâu, vì sao không đặt trong bao/rãnh, và hai lựa chọn nếu mống mắt không đủ mô? (Ảnh: `images/composite_iol-vi-tri.jpg`)
+   - **Đáp án:** **IOL cố định mống mắt**: optic nằm **sau mống mắt**, haptic kẹp mống mắt — không tựa bao. Đặt trong bao/rãnh không được vì **mất bao–zonule** hoặc vành bao không đủ tựa → IOL **lệch/tilt**. Nếu mống mắt không đủ mô: **IOL cố định củng mạc (Yamane)** hoặc **aphakia** + kính/contact lens rồi đặt IOL thì hai.
+2. **[Cơ chế]** Vì sao IOL 1 mảnh acrylic bị coi là chống chỉ định tuyệt đối ở rãnh thể mi, trong khi IOL 3 mảnh lại là lựa chọn chuẩn?
+   - **Đáp án:** IOL 1 mảnh có **haptic 0° gắn liền optic**, thiết kế cho **trong bao**; đặt rãnh thì haptic **cọ mống mắt và thể mi** → phân tán sắc tố, viêm, tăng nhãn áp, **hội chứng UGH**. IOL 3 mảnh có **haptic nghiêng 10°** tựa vào rãnh mà không ép optic vào mống mắt.
+3. **[Thực hành]** Mổ phacolytic: sau khi lấy nhân, bao sau trông còn liên tục nhưng vành bao không chắc. Chọn vị trí IOL thế nào, và khi nào chấp nhận không đặt IOL?
+   - **Đáp án:** Mặc định **IOL 3 mảnh ở rãnh thể mi** (± **optic capture** để giảm tilt); **CTR** chỉ khi zonule yếu nhưng bao còn, không thay thế cố định củng mạc khi mất vành bao. **Không đặt IOL thì đầu** khi viêm nặng, bao–zonule mất hoàn toàn, không thấy đáy mắt — trong 279 mắt phacolytic có **5,1%** phải chấp nhận aphakia tạm.
+4. **[Cơ chế]** Vì sao đặt IOL đúng vị trí vẫn có bệnh nhân chỉ còn 6/120?
+   - **Đáp án:** Tăng nhãn áp **40–65 mmHg** kéo dài nhiều ngày đã gây **teo thị thần kinh không hồi phục**; IOL chỉ thay thấu kính. Ca nguyên văn: IOP 65 mmHg, thị lực sáng tối; sau ECCE + IOL, giác mạc trong, IOP 11 mmHg nhưng 1 tháng vẫn **6/120** vì **đĩa thị nhợt** — vị trí IOL tốt không bù được thời gian chờ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1452 – Glôcôm do thể thủy tinh chưa mổ: phacolytic & viêm do protein thể thủy tinh](../1452-glaucom-do-the-thuy-tinh-chua-mo/lesson.md)

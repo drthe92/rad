@@ -190,6 +190,17 @@ flowchart TD
 - Nguồn ảnh: PLoS One 2024, PMC11239031, Fig. 3, **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 6 tuổi NF1, thị lực 20/25 hai mắt, GC-IPL 68 µm mắt phải và 72 µm mắt trái; MRI có dày giao thoa thị. So với ảnh GC-IPL bình thường (sector 91–96 µm) bên trái của composite: các con số này có bất thường không, dựa ngưỡng nào, và có điều trị ngay không? (Ảnh: `images/composite_gcipl-binh-thuong-vs-opg.jpg`)
+   - **Đáp án:** **Bất thường**: 68–72 µm thấp hơn **P5 = 76,0 µm** (Cirrus, trẻ 6,5 tuổi) và thấp hơn **85 µm** của NF1 không OPG, kèm **bất đối xứng 4 µm**. **Chưa điều trị ngay** vì thị lực bình thường, không triệu chứng — nhưng MRI đã có OPG nên phải lặp OCT 3 tháng + thị trường + khám thần kinh nhãn khoa; chỉ hội chẩn điều trị khi giảm thêm **≥ 10% ở ≥ 2 vùng** hoặc thị lực giảm.
+2. **[Hình ảnh]** Ảnh 5 ca OPG cho thấy GC-IPL 48–75 µm mất theo hình thái khớp thị trường và MRI. Một bệnh nhi mất GC-IPL kiểu homonymous một mắt — tổn thương định vị ở đâu, và vì sao không được chỉ dựa vào thị lực? (Ảnh: `images/1453_OPG-GCIPL_PMC8774215-F6.jpg`)
+   - **Đáp án:** Mất **homonymous** (nửa võng mạc cùng phía) = teo ngược theo **đường thị (optic tract)**; mất **một phần tư/nửa** gợi ý **trước giao thoa**; **vành hoàng điểm** gợi ý bệnh thần kinh thị/glôcôm. Thị lực chỉ đo **trung tâm** — mất **40–50% tế bào hạch** mới lộ khuyết thị trường, nên mắt có thể còn 20/25 dù đã mất nửa thị trường.
+3. **[Cơ chế]** Vì sao GC-IPL thường mỏng và lấy được sớm hơn pRNFL ở trẻ NF1?
+   - **Đáp án:** GC-IPL là **thân tế bào hạch**, pRNFL là **sợi trục** của chúng — chèn ép đường thị làm sợi trục thoái hóa ngược dòng, nên thân tế bào phản ánh **sớm hơn**. Trong đoàn hệ 77 trẻ, GC-IPL lấy được **88%** (so với pRNFL **49%**) và sớm hơn **1,2 năm tuổi**, vì vậy ưu tiên GC-IPL khi trẻ chưa hợp tác.
+4. **[Thực hành]** Trẻ 4 tuổi NF1 không hợp tác đo thị lực, OCT bàn không lấy được pRNFL. Nêu trình tự làm và ngưỡng "cờ đỏ" khi theo dõi dọc.
+   - **Đáp án:** Ưu tiên **GC-IPL** (macular cube 512 × 128, vòng 3,0 mm) hoặc **OCT cầm tay dưới mê** cùng lúc MRI/EUA; **cùng một máy**, signal **≥ 7**, không lệch tâm. Cờ đỏ: **< P5** theo tuổi/máy, **bất đối xứng > 2 µm** giữa hai bán cầu, hoặc **giảm ≥ 10% RNFL ở ≥ 2 vùng** (PPV 100% / NPV 94%) — nhưng thay đổi **< 5%** có thể chỉ là nhiễu (CV 1,6–5,2%), phải lặp lại trước khi kết luận.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1758 – U thần kinh đệm đường thị trong NF1](../1758-glioma-duong-thi-nf1/lesson.md) (sàng lọc, điều trị, guideline)
