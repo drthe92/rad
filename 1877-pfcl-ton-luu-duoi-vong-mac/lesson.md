@@ -184,6 +184,17 @@ flowchart TD
 - **Nguồn:** Case Reports in Ophthalmology 2019, **PMC6760353**, CC BY-NC 4.0 (nguyên bản, không chỉnh sửa).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đáy mắt có chấm vàng–trắng đúng hõm; OCT có vòm tăng phản xạ dưới hõm với **bóng che hoàn toàn** phía sau và võng mạc phủ rất mỏng. Gọi tên dấu hiệu, nêu 3 chẩn đoán phân biệt và dấu chốt. (Ảnh: `images/1877_pfcl_OCT-PMC9529480-Fig1.jpg`)
+   - **Đáp án:** **Dấu Ω** của giọt PFCL dưới hoàng điểm. Phân biệt: bọt khí C₃F₈ (**bờ cầu vồng**, nằm **trước** võng mạc, tự tiêu), dầu silicone dưới võng mạc (giọt ở vị trí **cao**, có tán xạ), xuất huyết dưới võng mạc (đổi cấu trúc theo thời gian, **không che hoàn toàn**). Dấu chốt: giọt **tròn đều + che hoàn toàn + tiền sử có dùng PFCL**.
+2. **[Hình ảnh]** Ảnh hồng ngoại + OCT ở hõm: có "chấm tối + bóng che" nhưng tổn thương nằm **trước** võng mạc, bờ nhiều màu. Vì sao không được can thiệp ngay? (Ảnh: `images/1877_pfcl_OCT-PMC6760353-Fig2.jpg`)
+   - **Đáp án:** Đây là **bọt khí C₃F₈ giả PFCL**, không phải giọt dưới võng mạc. Xử trí: **chụp lại sau 1–2 tuần** — bọt khí hấp thu, hình ảnh thay đổi; can thiệp "lấy giọt" trong trường hợp này là **mổ oan**.
+3. **[Cơ chế]** Vì sao giọt PFCL luôn đi xuống và có thể "đi về" hoàng điểm, và vì sao chính giọt ấy lại tạo ra màng đứt toàn bộ hoàng điểm?
+   - **Đáp án:** PFCL **1,7–2,3 g/cm³** nên chìm và lắng ở điểm thấp nhất; giọt nhỏ (< 1 mm) chui qua lỗ rách/retinotomy rồi di chuyển dần về hoàng điểm theo dòng dịch dưới võng mạc + trọng lực. Giọt cứng đẩy võng mạc thành vòm và **chặn trao đổi chất với RPE** (teo RPE, mất EZ) → võng mạc phủ mỏng, căng; khi sức căng vượt ngưỡng (nhất là mắt **đã bóc ILM**) thì rách hõm.
+4. **[Thực hành]** Có 250 µL PFCL dưới võng mạc cần hút: chọn kim dựa trên số liệu nào, và sau hút nên kỳ vọng gì về thị lực?
+   - **Đáp án:** Ở áp 200 mmHg: **30 G = 0,22 phút**, **41 G = 0,33**, **43 G = 0,78**; **49 G** cần chân không tới **650 mmHg** và **3,34 phút** — chậm nhất nhưng **ít chấn thương võng mạc nhất**. Trong 10 mắt hút bằng kim vi mô: **100% thành công** nhưng thị lực chỉ cải thiện **−0,08 ± 0,12 logMAR** — mục tiêu là **ngăn teo RPE và màng đứt tiến triển**, không phải hồi phục thị lực.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1410 – Lấy dầu silicone & biến chứng dầu tồn lưu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md) (chất **nổi**, giọt ở tiền phòng; so sánh trực tiếp)

@@ -158,6 +158,17 @@ flowchart TD
 - Suy luận: nếu IOP tăng sau phaco, **đừng kết luận ngay "stent hỏng"** — kiểm tra nguyên nhân khác trước.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ngày 1 sau Tanito microhook giữ thể thủy tinh: đèn khe có nhiều chấm tròn lấp lánh trong vùng đồng tử giãn; AS-OCT thấy chấm/túi tăng phản xạ **ngay dưới bao trước**, bao còn liên tục. Chẩn đoán và có nên phaco ngay? (Ảnh: `images/1935_duc-the-thuy-tinh-sau-MIGS_Slitlamp-ASOCT_PMC11134623-Fig1.jpg`)
+   - **Đáp án:** **Đục dưới bao trước dạng không bào thoáng qua** — tổn thương bề mặt bao/vỏ, **không phải đục thể thủy tinh thật**. **Không phaco**: tổn thương giảm dần và **mất hoàn toàn trong 21 tháng**, thị lực không giảm; phaco sớm là mổ oan.
+2. **[Hình ảnh]** Năm bệnh nhân khác, cùng phẫu thuật viên, đều có tổn thương **ngày 1**, thị lực giữ nguyên. Vì sao không gọi là "đục thể thủy tinh do mổ", và theo dõi bao lâu? (Ảnh: `images/1935_dubao-truoc-khong-bao_Slitlamp-ASOCT_PMC11134623-Fig2.jpg`)
+   - **Đáp án:** Vì tổn thương nằm **dưới bao trước, bao còn liên tục**, xuất hiện ngay ngày 1 và rải trong vùng đồng tử giãn — tức tổn thương **bề mặt bao/vỏ** do OVD phân tán + dòng tưới mạnh + IOP cuối mổ cao, không phải đục nhân/PSC và không phải rách bao. Theo dõi đèn khe + AS-OCT **3–6 tháng/lần**, không can thiệp.
+3. **[Cơ chế]** Vì sao OVD **phân tán** và dòng tưới mạnh lại tạo "không bào" dưới bao trước, và vì sao tổn thương ấy tự mất còn rách bao thì không?
+   - **Đáp án:** OVD phân tán bám chặt bao trước; khi bơm–hút kéo OVD ra trước, **lớp bao tách khỏi vỏ** → không bào tròn; dòng tưới mạnh đập vào mặt trước thể thủy tinh (cùng cơ chế đã gặp sau đặt ICL) và IOP cao cuối mổ làm tăng dòng qua tiền phòng. Không bào chỉ là **tách lớp bao–vỏ** nên dịch được tái hấp thu; rách bao là **mất liên tục** nên vỏ trương nước, phòi và tiến triển.
+4. **[Thực hành]** Bệnh nhân đặt 2 iStent inject đứng riêng 2 năm, nay đục nhân BCVA 20/60, hỏi: "đục này do stent không, mổ phaco thì stent mất tác dụng không?" Trả lời bằng số.
+   - **Đáp án:** Đục tiến triển ở iStent đứng riêng chỉ **6/121 = 5,0%** ở 24 tháng — phần lớn là **tiến triển tự nhiên theo tuổi** (tuổi trung bình các loạt MIGS 69–75), không phải "do stent". Stent không mất tác dụng chỉ vì phaco (nhóm đứng riêng vẫn giảm IOP **39,5–43,5%** trong 7 năm) nhưng **chưa có RCT trực tiếp**; phaco tự nó hạ IOP **16,5–28%**, MIGS chỉ cộng thêm **1,8–1,9 mmHg**, nên phải đánh giá lại IOP sau khi ngừng thuốc và soi góc tìm **bít stent/PAS** trước khi kết luận "stent hỏng". Chỉ định phaco khi **BCVA ≤ 20/40** hoặc chói/mờ ảnh hưởng sinh hoạt, hoặc đục cản trở theo dõi đáy mắt/thị trường.
+
 ## Bài liên quan chéo
 - [1447 – Rách thể mi sau MIGS/Yamane: CCD thoáng qua, khe thật, xử trí](../1447-rach-the-mi-sau-migs-va-yamane/lesson.md)
 - [1863 – Đục thể thủy tinh ở mắt bơm dầu silicone: một thì hay hai thì, sinh trắc học và khúc xạ](../1863-duc-the-thuy-tinh-mat-bom-dau-silicone/lesson.md)

@@ -293,6 +293,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** (a) fundus cận thị nặng có **lõm hắc mạc** cực sau; (b) OCT trước mổ: lỗ toàn bộ + bong + màng trước võng mạc nhưng **không lấy được hết đáy hốc**; (d) 3 ngày sau đai không khâu: võng mạc áp, hõm được độn. Vì sao OCT bị "cụt đáy" và vì sao võng mạc áp chỉ sau 3 ngày? (Ảnh: `images/1878_mhrd-truoc-sau_FundusOCT-PMC5376471-Fig4.jpg`)
+   - **Đáp án:** Đáy lõm nằm ngoài **độ sâu hiển thị** của SD-OCT (~840 nm) → phải dùng **EDI/SS-OCT** hoặc **B-scan 10 MHz** để thấy toàn bộ lõm. Đai ép củng mạc từ ngoài vào, **làm phẳng lõm** nên lực **trước–sau** mất chỗ bám — đúng lực mà bóc màng từ bên trong không chạm tới; đó cũng là nền của con số thất bại 4% (đai) so với 25% (PPV).
+2. **[Hình ảnh]** Hai chuỗi ảnh 2 năm: nhánh **đai** hõm ổn định; nhánh **cắt dịch kính** xuất hiện mảng teo lan rộng trên ảnh hồng ngoại. Điều này có nghĩa "đai tốt hơn ở mọi mặt" không? (Ảnh: `images/1878_buckle-vs-ppv_OCT-PMC8961764-Fig3.jpg`)
+   - **Đáp án:** **Không.** RCT 49 mắt: áp võng mạc **4,00% vs 25,00%** thất bại (p = 0,04) nhưng **đóng lỗ 64,00% vs 58,33%** (p = 0,45) và **thị lực không khác** (p = 0,653); đai lại là mổ ngoài nhãn cầu với nguy cơ riêng (song thị, lệch trục, chèn ép). Chọn đai khi cơ chế chính là **lõm hắc mạc**; chọn vạt ILM khi cơ chế chính là **lỗ**.
+3. **[Cơ chế]** Nêu 4 lực gây MHRD và giải thích vì sao "ab interno" (bóc ILM, vạt ILM) không thể giải quyết lực quan trọng nhất.
+   - **Đáp án:** (1) lực **trước–sau** do lõm hắc mạc, (2) lực **tiếp tuyến** của ERM/ILM, (3) võng mạc mỏng + RPE–hắc mạc thoái hóa, (4) **maculoschisis** quanh hoàng điểm. Lực (1) **vuông góc mặt phẳng võng mạc** và phát sinh từ thành sau nhãn cầu, nên thao tác trong mắt chỉ cắt được lực (2): bóc ILM tăng đóng lỗ **RR 1,71** và áp võng mạc **RR 1,19** nhưng **thị lực không khác** (p = 0,738).
+4. **[Thực hành]** Mắt AL 29 mm, lỗ toàn bộ + bong hoàng điểm trong lõm hắc mạc, chưa mổ lần nào: mổ ngay hay chờ, và chọn đường vào nào?
+   - **Đáp án:** **Mổ, không chờ** — hệ MSS cho thấy giai đoạn **3 → 4 chỉ 3 tháng** (1 → 2 là 20 tháng, 2 → 3 là 12 tháng). Với lõm sâu/AL ≥ 28 mm hoặc đã thất bại PPV: **đai hoàng điểm**; nếu mục tiêu là đóng lỗ và ILM còn: **vạt ILM đảo** (đóng 95,24%) hoặc **đai + vạt cùng thì** (tới 95%). Phải nói trước: mục tiêu là **cứu mắt**, không phải "nhìn như cũ", vì mắt cận thị nặng đã thoái hóa lớp ngoài.
+
 ## Bài liên quan chéo
 
 - [1879 — Màng đứt hoàng điểm sau mổ bong võng mạc: theo dõi hay mổ](../1879-mang-dut-hoang-diem-sau-mo-bong-vong-mac/lesson.md)

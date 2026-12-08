@@ -165,6 +165,17 @@ flowchart TD
 - Nguồn: Lachota M et al., Int Ophthalmol 2026 (PMC12979282), Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên trái mảng trắng trong diện đồng tử nhưng **bờ haptic sạch**, đục dừng ở mặt phẳng IOL; bên phải vòng xơ co bao trước có nếp, từ nhẹ–trung bình (A, B) tới nặng (C, D). Hai hình này **không phải** PCO — chẩn đoán là gì và YAG có ích không? (Ảnh: `images/composite_hai-kieu-bat-chuoc-pco.jpg`)
+   - **Đáp án:** Trái = **đục/calcification mặt trước IOL** (đục dừng ở bờ haptic, hay gặp **20,5 ± 18,6 tháng** sau PPV, ưu thế IOL acrylic ưa nước); phải = **xơ co bao trước (phimosis)**. Cả hai **không đáp ứng YAG** — bắn vào chỉ gây pitting IOL; phimosis phải mở bao bằng phẫu thuật hoặc đánh bóng bao từ thì đầu (điểm xơ 6 vs 24/36).
+2. **[Hình ảnh]** Forest plot 197 mắt phacovitrectomy: nhóm bệnh nền nào và loại IOL nào có aOR cao nhất? Điều đó đổi cách chọn IOL thế nào? (Ảnh: `images/1873_yeu-to-nguy-co_ForestPlot_PMC12979282-Fig2-CCBY.jpg`)
+   - **Đáp án:** Bệnh nền: **lấy dầu silicone aOR 22,44** và **bong võng mạc aOR 25,44** (tham chiếu mổ lỗ hoàng điểm 1,00); IOL: **Asphina 409M aOR 79,39**, MI60 29,0, PCB00 5,85 — chênh tới **13 lần** giữa các IOL cùng dùng. Với mắt sắp phacovitrectomy + dầu: chọn IOL ít gây PCO và cân nhắc **cắt bao sau trong mổ (PPSC)** vì không tăng CME (5,7% vs 3,2%).
+3. **[Cơ chế]** Vì sao mở bao sau bằng YAG khi **còn dầu** lại đẩy dầu ra tiền phòng, và vì sao lỗ mở 3,5–4,5 mm đã đủ để điều đó xảy ra?
+   - **Đáp án:** Bao sau là **hàng rào cuối** giữa khoang dầu và tiền phòng; dầu nhẹ hơn nước (0,97) nên nổi lên, dầu ở 12 giờ đi qua lỗ mở rồi vòng ra trước IOL. Đường kính quang học IOL chỉ **6 mm** còn túi bao **10–11 mm**, nên phần chu vi quanh IOL vẫn thông với khoang sau — lỗ 3,5–4,5 mm là đủ. Hậu quả nặng nhất là **pupillary block do dầu** (ca điển hình IOP 67 mmHg).
+4. **[Thực hành]** Mắt phacovitrectomy + dầu, PCO màng xơ, thị lực 20/80, võng mạc áp, kế hoạch lấy dầu sau **4 tháng**. YAG ngay hay chờ? Nếu YAG thì theo dõi gì và vì sao?
+   - **Đáp án:** **Chờ và mở bao sau ngay trong mổ lấy dầu** (một lần vào mắt) là lựa chọn ít nguy cơ nhất; chỉ YAG trước nếu cần nhìn đáy mắt khi võng mạc chưa ổn định. Nếu YAG: lỗ **3,5–4,5 mm**, năng lượng khởi đầu thấp nhất, khám **ngày 1–3–7** đo IOP + tiền phòng (tìm dầu ra trước), tháng 1 và 3 OCT + soi đáy mắt — rách võng mạc **0,21%** và bong **0,60%** trong 90 ngày, cộng dồn **1,39% ở 12 tháng**, tập trung 5 tháng đầu.
+
 ## Bài liên quan chéo
 - [1863 – Đục thể thủy tinh ở mắt bơm dầu: một thì hay hai thì](../1863-duc-the-thuy-tinh-mat-bom-dau-silicone/lesson.md)
 - [1837 – Dầu silicone trong tiền phòng & tổn thương nội mô giác mạc](../1837-dau-silicone-tien-phong-ton-thuong-noi-mo/lesson.md)

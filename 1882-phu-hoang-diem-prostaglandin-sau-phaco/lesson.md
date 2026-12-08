@@ -153,6 +153,17 @@ flowchart TD
 - Nguồn ảnh: Sacchi M et al., *Clin Ophthalmol* 2014 (PMC4086850), CC BY-NC 3.0 — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba thì OCT cùng một mắt: (a) bình thường trước latanoprost; (b) nang INL/OPL + dịch dưới võng mạc sau 7 tháng dùng thuốc; (c) hết nang 2 tháng sau ngừng thuốc. Chẩn đoán, và vì sao **không** phải Irvine–Gass? (Ảnh: `images/1882_phu-hoang-diem-PG_OCT_PMC5360021-Fig1-CCBY.jpg`)
+   - **Đáp án:** **PGA-CME**. Loại Irvine–Gass vì phaco đã **19 tháng** (quá muộn cho thể điển hình), bao sau nguyên, không viêm tiền phòng, và phù xuất hiện **sau khi bắt đầu latanoprost** rồi hết khi ngừng — "phép thử điều trị" tự nhiên.
+2. **[Hình ảnh]** FA thì muộn: rò **dạng cánh hoa** quanh hố trung tâm, **không nhuộm đĩa thị**; mắt đối diện bình thường. Bệnh nhân đổi từ latanoprost sang bimatoprost vẫn mờ lại — vì sao, và kế hoạch hạ nhãn áp? (Ảnh: `images/1882_phu-hoang-diem-PG_FA_PMC5360021-Fig2-CCBY.jpg`)
+   - **Đáp án:** Đây là **rò hoạt động** của hàng rào máu–võng mạc trong; tái phát khi đổi sang PGA khác nghĩa là **hiệu ứng theo nhóm** (thụ thể FP), không phải dị ứng một phân tử. Kế hoạch: **tránh cả nhóm PGA** (chẹn beta, brimonidine, CAI — theo dõi CME), điều trị đợt cấp bằng NSAID ± corticoid.
+3. **[Cơ chế]** PGA hạ nhãn áp bằng con đường nào, và vì sao cùng cơ chế ấy lại gây rò huyết tương vào hoàng điểm? Vì sao mắt giả thủy tinh thể dễ hơn?
+   - **Đáp án:** PGF2α gắn thụ thể **FP** ở cơ thể mi → hoạt hóa **MMP** phá chất nền → tăng thoát **màng bồ đào–củng mạc**. Thụ thể FP còn ở **nội mô mạch võng mạc và tế bào Müller**: kích hoạt làm tăng calci nội bào, mở junction, tăng tính thấm → vỡ **hàng rào máu–võng mạc trong**; omidenepag (EP2) cũng gây phù nên đây là **hiệu ứng nhóm**. Sau phaco, màng hyaloid trước mất và hàng rào máu–thủy dịch bị phá tạm thời nên PGA thành **"đòn thứ hai"** trên võng mạc đang nhạy cảm.
+4. **[Thực hành]** Bệnh nhân glôcôm đang dùng latanoprost, sắp phaco không biến chứng, không có yếu tố nguy cơ. Có phải ngừng PGA trước mổ 2–4 tuần? Dẫn số liệu.
+   - **Đáp án:** **Không bắt buộc.** Tổng quan 4 RCT không thấy PGA làm tăng phù hoàng điểm; trong 39.948 người mới dùng thuốc glôcôm, CME ở nhóm **PGA 0,13%** — thấp hơn chẹn beta **0,65%**, alpha-agonist **0,55%**, CAI **1,76%** (nghiên cứu quan sát, không phải nhân quả). Chỉ ngừng khi có yếu tố nguy cơ (tiền sử CME, viêm, ERM, đái tháo đường) — và khi đó **phải có phương án hạ IOP**, vì để IOP 30 mmHg là đánh đổi sai.
+
 ## Bài liên quan chéo
 - [1875 – Phù hoàng điểm dai dẳng ở mắt bơm dầu](../1875-phu-hoang-diem-dang-nang-mat-bom-dau/lesson.md) (cùng hình thái OCT, khác cơ chế)
 - [1873 – Bao sau đục thứ phát: YAG trên mắt bơm dầu](../1873-bao-sau-duc-thu-phat-mat-bom-dau-yag/lesson.md) (biến chứng muộn sau phaco)

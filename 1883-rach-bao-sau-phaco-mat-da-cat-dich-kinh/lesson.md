@@ -172,6 +172,17 @@ flowchart TD
 - Nguồn ảnh: *Int J Surg Case Rep* 2026;138(5):1679–1682 (PMC13166750), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: trên — bờ rách **nhọn, căng**, rung theo xung dòng tưới, không có dịch kính; dưới — bờ **lởm chởm, tĩnh**, có "keo" dịch kính bắt triamcinolone. Hai bờ khác nhau vì đâu, và mỗi bên xử trí thế nào? (Ảnh: `images/composite_flutter_vs_scalloped_PT.jpg`)
+   - **Đáp án:** Bờ rung = **màng hyaloid trước còn nguyên**, sức căng mặt phân cách giữ bờ rách căng → có thể **không cần cắt dịch kính trước**, đặt IOL trong bao nếu rách nhỏ/ngoại vi (5/11 mắt trong loạt nguồn). Bờ lởm chởm + dịch kính sa = hyaloid trước **đã rách** → **bắt buộc cắt dịch kính trước "khô"** + **IOL 3 mảnh rãnh thể mi** (9/9 mắt).
+2. **[Hình ảnh]** Rách bao sau **khu trú**, vành bao ngoại vi còn liên tục, không thấy dịch kính (phát hiện sau khi lấy nhân, trước khi đặt IOL). Đặt IOL trong bao có được không, với điều kiện nào? (Ảnh: `images/1883_rach-bao-sau_PT-PMC13166750-f1.jpg`)
+   - **Đáp án:** Được, nếu **rách nhỏ, ngoại vi, không dịch kính, vành bao còn** — ca nguồn đặt IOL 1 mảnh EDOF trong bao, tháng 6 logMAR **0,0**, nhãn áp **10–15 mmHg**. Không đủ vành bao thì chuyển **rãnh thể mi (IOL 3 mảnh, không dùng IOL 1 mảnh)**; mất > 1/2 chu vi → **cố định củng mạc/iris-claw**.
+3. **[Cơ chế]** Vì sao mắt đã cắt dịch kính lại rách bao sau "không báo trước" và mảnh nhân rơi **nhanh, xa** hơn? LIDRS liên quan thế nào?
+   - **Đáp án:** Mất màng hyaloid trước và "đệm" dịch kính phía sau nên áp lực tưới tác động trực tiếp lên bao sau, không có mô đỡ khi đầu tip tạo áp lực; bao rách là **không còn hàng rào** giữ mảnh nhân → rơi ngay vào buồng dịch kính. LIDRS: tiền phòng sâu bất thường khi bơm rồi **sụp đột ngột** khi ngừng → tip hút vào bao/zonule; xử lý là **giảm lưu lượng + thêm OVD**, không tăng lưu lượng để "mở" tiền phòng.
+4. **[Thực hành]** Mảnh nhân đã rơi vào buồng dịch kính, bệnh nhân ổn định, không viêm/tăng nhãn áp nặng, không có ekip võng mạc trực. Mổ ngay đêm nay hay đặt lịch? Dẫn số liệu.
+   - **Đáp án:** **Đặt lịch 3–14 ngày** là hợp lý. 246 mắt: PPV cùng ngày 57%, trong tuần 13%, sau 1 tuần 30% — **không khác thị lực cuối** và **không khác tỉ lệ bong võng mạc**; phân tích gộp 23 nghiên cứu cho thấy cùng ngày tốt hơn "mọi nhóm muộn" nhưng **không khác PPV 3–14 ngày** → "sớm" quan trọng hơn "ngay lập tức".
+
 ## Bài liên quan chéo
 
 - [1882 – Phù hoàng điểm do prostaglandin sau phaco](../1882-phu-hoang-diem-prostaglandin-sau-phaco/lesson.md)

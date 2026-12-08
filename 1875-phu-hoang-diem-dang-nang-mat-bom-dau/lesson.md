@@ -162,6 +162,17 @@ flowchart TD
 - Nguồn: Safadi K et al., Clin Ophthalmol 2024 (PMC11590676), Fig. 3, CC BY-NC 3.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép OCT: bên trái khoang giảm hồi âm ưu thế lớp trong kèm **tăng hồi âm lớp sâu**; bên phải nang giảm hồi âm trong võng mạc với bờ Müller căng. Bệnh nhân nào nên điều trị, bệnh nhân nào nên ngừng tiêm? (Ảnh: `images/composite_cme_va_khoang-gia.jpg`)
+   - **Đáp án:** Phải = **CME thật** (nang trống đều ở INL/Henle), đáp ứng NSAID/steroid hoặc lấy dầu (**411 → 267 µm trong 3 ngày**). Trái = **dầu trong võng mạc** (giả CME: có **đốm tăng hồi âm** trong khoang + tăng hồi âm lớp sâu, hay gặp dầu 5.000 cSt đã bóc ILM) → **không tiêm lặp**, vì không phải phù do rò.
+2. **[Hình ảnh]** Chuỗi OCT: (A) ngày 3 sau bơm dầu, (B) ngày 24, (C) sau 3 tháng còn dầu, (D) 3 ngày sau lấy dầu, (E–F) chi tiết EZ/ELM. Vì sao OCT ngày 3 bình thường mà vẫn phải theo dõi, và vì sao nang mất mà thị lực không hồi phục? (Ảnh: `images/1875_cme-truoc-sau-lay-dau_OCT_PMC11951619-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** CME sau bơm dầu khởi phát **28,83 ± 9,22 ngày**, nên OCT ngày 3 có thể sạch hoàn toàn — "chụp một lần rồi kết luận" là bẫy. Sau lấy dầu nang mất nhanh (**4/6 hết trong 3 ngày**, p = 0,028) nhưng thị lực chỉ **0,82 → 0,75 logMAR** (p = 0,285) vì **EZ/ELM đã gián đoạn**.
+3. **[Cơ chế]** Vì sao phù hoàng điểm ở mắt đã cắt dịch kính lại dai dẳng, và vì sao mổ **hai thì** lại nhân đôi nguy cơ?
+   - **Đáp án:** Mất "kho dự trữ" dịch kính làm thuốc và cytokine không được giữ tại chỗ, oxy khuếch tán tự do vào hoàng điểm; màng dầu sát hoàng điểm tạo **viêm mạn mức thấp + kích thích cơ học** (loạt tiêm trong dầu cần tới **8,25 ± 7,24 mũi**). Hai thì = hai lần phá hàng rào máu–võng mạc: CME **23% vs 3%**, tăng nhãn áp **23% vs 7%** (p = 0,013).
+4. **[Thực hành]** Mắt còn dầu, võng mạc áp, CST 520 µm, chưa thể lấy dầu trong 6 tháng. Bậc thang xử trí và điều phải nói trước với bệnh nhân?
+   - **Đáp án:** NSAID ± corticoid tại chỗ (khởi đầu **< 4 tuần** sau phacovitrectomy giúp CSMT giảm thêm ~14–15 µm) → **triamcinolone dưới Tenon** → **tiêm trong dầu**. Tiêm trong dầu là giải pháp tạm: CSMT **488 → 396 µm** (p = 0,11), thị lực **1,7 → 1,4 logMAR** (p = 0,45), cần nhiều mũi và **không thay thế việc lấy dầu** — tư vấn trước để bệnh nhân không kỳ vọng quá; theo dõi IOP sau mỗi mũi corticoid.
+
 ## Bài liên quan chéo
 - [1863 – Đục thể thủy tinh ở mắt bơm dầu: một thì hay hai thì](../1863-duc-the-thuy-tinh-mat-bom-dau-silicone/lesson.md)
 - [1873 – Bao sau đục sau phaco trên mắt bơm dầu & thời điểm Nd:YAG](../1873-bao-sau-duc-thu-phat-mat-bom-dau-yag/lesson.md)

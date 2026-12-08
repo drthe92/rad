@@ -169,6 +169,17 @@ flowchart TD
 - **Nguồn**: số liệu và dấu hiệu từ PMC10532958 (tổng quan + ca).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Soi góc mắt phải: (A) góc phía trên, (B) góc phía dưới với **dải thể mi lộ rộng** (mũi tên). Chẩn đoán, dấu hiệu nào phân biệt với iridodialysis, và việc tiếp theo phải làm? (Ảnh: `images/1962_goc-re_Gonioscopy_PMC10532958.jpg`)
+   - **Đáp án:** **Góc rẽ (angle recession) khu trú** — chân mống mắt lùi ra sau, dải thể mi lộ rộng, góc sâu hơn mắt bên nhưng **mống mắt vẫn liên tục**; iridodialysis có **khuyết mống mắt hình chữ D + méo đồng tử**. Tiếp theo: **soi góc mắt trái đủ 4 góc phần tư** (góc rẽ hai bên tới **2,1%**) và đo bằng AS-OCT/UBM.
+2. **[Hình ảnh]** AS-OCT tiền phòng hai mắt; mũi tên chỉ chỗ góc mở rộng bất thường ở mắt phải. Khoảng cách nào đo góc rẽ, giá trị bình thường/bệnh lý, và vì sao nhãn áp có thể bình thường nhiều năm? (Ảnh: `images/1962_goc-re_ASOCT_PMC10532958.jpg`)
+   - **Đáp án:** **Chân mống mắt–gai củng mạc ≈ 0,4 mm** ở mắt góc rẽ so với **0,15 mm** bình thường (mống mắt–Schwalbe **0,7 vs 0,25 mm**; 276 mắt cắt bỏ sau chấn thương). Nhãn áp bình thường vì thể mi **giảm tiết** sau chấn thương che lấp tăng trở lực thoát; khi thể mi hồi phục tiết mới tăng — đỉnh muộn nhiều năm sau, liên quan **độ rộng vòng** góc rẽ.
+3. **[Cơ chế]** Vì sao rách xảy ra đúng mặt phẳng giữa bó dọc và bó vòng cơ thể mi, và vì sao có **hai đỉnh** tăng nhãn áp với ý nghĩa khác nhau?
+   - **Đáp án:** Vùng **sợi chéo** giữa hai bó là **mỏng nhất**, là mặt phẳng tách tự nhiên khi lực cắt lớn lúc nhãn cầu biến dạng rồi "nảy" ngược sau đụng dập; tổn thương ở **thể mi**, không ở mống mắt. Đỉnh **sớm (< 1 năm)** do giảm tiết che lấp rồi hồi phục — có thể tạm thời, **không tương quan** độ rộng góc rẽ; đỉnh **muộn** do **xơ hóa vùng bè tiến triển**, tương quan với **độ rộng vòng và độ sâu vết rách** → phải theo dõi IOP suốt đời.
+4. **[Thực hành]** Nam 30 tuổi, IOP 30 mmHg một mắt, mắt kia 15 mmHg, tiền phòng sâu, **đồng tử giãn không đều từng vùng**, không nhớ chấn thương. Hai việc làm ngay, và thứ tự điều trị nếu xác nhận glôcôm góc rẽ?
+   - **Đáp án:** (1) **Soi góc cả hai mắt, đủ 4 góc phần tư**; (2) **AS-OCT/UBM** đo góc + ghi hình để theo dõi — giãn đồng tử từng vùng là "gợi ý ngoài góc" rất giá trị. Điều trị: thuốc (chẹn beta, CAI, alpha-agonist; **tránh PGA giai đoạn sớm** vì tác dụng tiền viêm) → **SLT** (thành công 55,5%; 20 → 16,83 mmHg) → phẫu thuật (trabeculectomy + MMC chỉ **43%** so với 74% ở POAG; hoặc Trabectome/GATT khi muốn tránh bọng lọc). Nguyên tắc: điều trị **glôcôm**, không điều trị "góc rẽ".
+
 ## Bài liên quan chéo
 
 - [1447 – Rách thể mi sau MIGS/Yamane](../1447-rach-the-mi-sau-migs-va-yamane/lesson.md)

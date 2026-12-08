@@ -253,6 +253,17 @@ Mổ khi **bất kỳ** tiêu chí sau xuất hiện trong giai đoạn theo dõ
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chuỗi OCT 5 thì trên mắt đã cắt dịch kính + tháo dầu: EP → nang quanh hoàng điểm + đứt ONL/IZ → màng đứt toàn bộ có **cuff** + hạt tăng phản xạ đáy lỗ → tự đóng → hõm phục hồi. Vì sao lỗ này tự đóng, và đâu là "tiền triệu" trên ảnh? (Ảnh: `images/1879_sftmh_OCT-PMC13464826-Fig1.jpg`)
+   - **Đáp án:** Lỗ **rất nhỏ (MLD ~90–99 µm)**, nằm trong dải **128–162 µm** của nhóm tự đóng, lại có **EP làm giá đỡ** cho cầu glial. Tiền triệu: **EP/ERM** (panel A) rồi **nang + đứt ONL/IZ** (panel B).
+2. **[Hình ảnh]** OCT một mắt đã PPV vì đái tháo đường: ERM dày dần phía thái dương và **đường tăng phản xạ thẳng đứng xuyên hõm**. Đây có phải lỗ đã thủng? Xử trí? (Ảnh: `images/1879_foveal-crack_OCT-PMC9173914-Fig4.jpg`)
+   - **Đáp án:** Đó là **dấu nứt hoàng điểm (foveal crack sign)** — tiền triệu của FTMH do **co kéo tiếp tuyến**, **chưa thủng**. Xử trí: theo dõi OCT sát (mỗi 4 tuần), bóc ERM khi có triệu chứng; FCS chỉ dùng để **tăng tần suất theo dõi**, chưa có ngưỡng định lượng tiền cứu để một mình chỉ định mổ.
+3. **[Cơ chế]** Vì sao lỗ nhỏ tự đóng còn lỗ lớn thì không, và vì sao CME sau mổ là yếu tố nguy cơ mạnh nhất cho lỗ thứ phát?
+   - **Đáp án:** Tế bào Müller/glial phải **bắc cầu** qua khuyết; khoảng cần bắc tỉ lệ với MLD — ~130 µm thì cầu ngắn, ~500 µm thì tế bào không với tới (dải tự đóng **128–162 µm** so với **387–589 µm**). CME gặp ở **75,9%** ca có lỗ so với **9,1%** ca không lỗ (p < 0,001): nang hợp nhất rồi vỡ vào hõm, nên điều trị CME chính là **dự phòng** lỗ.
+4. **[Thực hành]** Lỗ MLD 600 µm trên mắt **đã bóc ILM** từ lần mổ bong võng mạc trước: 4 tiêu chí "dừng theo dõi" là gì và chọn kỹ thuật nào?
+   - **Đáp án:** Mổ khi (1) **MLD tăng** trên 2 lần chụp liên tiếp, (2) **thị lực giảm ≥ 2 dòng** hoặc ám điểm trung tâm mới, (3) xuất hiện **dấu nứt hoàng điểm**, (4) quá **2–3 tháng** không đóng. MLD 600 µm thuộc **X-Large (550–800 µm)** → **vạt ILM** (đóng 99,0%); nhưng ILM **đã bóc** thì không còn vật liệu → cân nhắc **màng ối hoặc ART** (bài 1429), và giải thích **EZ chỉ hồi 33–60%** nên thị lực có thể không cải thiện tương xứng.
+
 ## Bài liên quan chéo
 
 - [1429 — Lỗ hoàng điểm thứ phát sau mổ ROP/bong võng mạc: màng ối & vật liệu sinh học](../1429-lo-hoang-diem-thu-phat-manh-oi/lesson.md)

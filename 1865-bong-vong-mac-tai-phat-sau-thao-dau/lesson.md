@@ -157,6 +157,17 @@ flowchart TD
 - Nguồn ảnh: Agarwal A và cs., *Indian J Ophthalmol* 2024 (PMC11727936) Fig. 1, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đáy mắt: mắt phải có **vành đai củng mạc**, bong võng mạc tái phát với **bờ bong ngang** ở phía dưới, co kéo quanh đai; ngày 1 sau mổ võng mạc áp dưới dầu. Chọn tamponade nào và dấu hiệu nào quyết định lựa chọn đó? (Ảnh: `images/1865_bong-tai-phat_Fundus_PMC13056140-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** Bờ bong ngang + co kéo vùng dưới = bong do **PVR dưới** (75% ca bong lại sau tháo dầu) → cần **dầu nặng/PFCL/retinotomy dưới**, không dùng dầu nhẹ đơn thuần vì dầu 0,97 g/cm³ **nổi**, vùng 6 giờ không được đè. Khí cũng không phù hợp: tan 1–2 tuần, ngắn hơn cửa sổ PVR (~2 tháng) và không phủ vùng dưới khi bệnh nhân ngồi.
+2. **[Hình ảnh]** Ảnh trong mổ: (a) võng mạc co cứng có đường cắt và retinotomy thư giãn; (b) chất lỏng nặng đè võng mạc; (c) trao đổi với dầu. Vì sao phải cắt võng mạc thay vì chỉ bóc màng, và PFCL phải xử lý thế nào? (Ảnh: `images/1865_bong-tai-phat_Retinectomy-PFCL_PMC11727936-Fig1-CCBYNCSA.jpg`)
+   - **Đáp án:** Khi màng PVR làm võng mạc **co cứng không trải được** bằng bóc màng thì cắt dải co là cách duy nhất để áp lại, đánh đổi bằng mất vùng võng mạc đó (thị trường). PFCL (1,7–1,9 g/cm³) đè vùng dưới trong lúc bóc màng hai tay và phải **lấy hết** (thì hai ~2 tuần) vì tồn lưu gây viêm/co kéo.
+3. **[Cơ chế]** Vì sao bơm khí lúc tháo dầu và laser 360° — hai biện pháp "che chắn" hay được dùng — đều **không** làm giảm bong tái phát?
+   - **Đáp án:** Laser chỉ tạo dính **tại chỗ**, không chặn màng PVR co kéo ở vùng khác; khí tan trong 1–2 tuần, ngắn hơn cửa sổ PVR. Trong 161 mắt, laser 360° (46% số mắt) và bơm khí/không khí lúc tháo dầu (8,1%) đều không giảm tỉ lệ bong tái phát.
+4. **[Thực hành]** Bong tái phát gặp 14,9%, trung vị 4,3 tuần sau tháo dầu. Yếu tố nguy cơ duy nhất có ý nghĩa ở phân tích đa biến là gì, và lịch theo dõi nên đặt thế nào?
+   - **Đáp án:** **Tiền sử mổ bong võng mạc thất bại** (OR 4,8; 95% CI 1,5–19,0); PVR grade và thời gian giữ dầu chỉ có ý nghĩa ở phân tích hai biến. Vì cửa sổ bong là 2–6 tuần sau tháo dầu, phải hẹn khám đúng giai đoạn này — "dính dưới dầu" không đồng nghĩa "áp sau tháo".
+
 ## Bài liên quan chéo
 - [445 – Bong võng mạc: tổng quan chẩn đoán và nguyên tắc mổ](../445-bong-vong-mac/lesson.md)
 - [1410 – Lấy dầu silicone & dầu tồn lưu: khi nào lấy, nhũ tương hóa, bong tái phát](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)
