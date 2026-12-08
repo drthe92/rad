@@ -220,6 +220,17 @@ flowchart TD
 - **Nguồn ảnh:** *Diagnostics (Basel)* 2026, Fig. 3, **PMC13114379** — CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba mắt trong ảnh: (A) đảo biểu mô khô, giác mạc còn trong, mắt gần như không viêm; (B) khuyết biểu mô bờ cuộn, phù nhu mô; (C) loét thủng có mống mắt dính. Gọi tên giai đoạn Mackie và việc cần làm ở (A). (Ảnh: `images/3204_loet-giac-mac-than-kinh_SlitLamp-Mackie_PMC12535708.jpg`)
+   - **Đáp án:** **(A) Mackie 1** — chấm Gaule, chưa có khuyết; **(B) stage 2** — khuyết biểu mô dai dẳng bờ cuộn; **(C) stage 3** — loét nhu mô đã thủng. Stage 1 chỉ cần **bỏ thuốc có BAK, nước mắt không chất bảo quản, điều trị bệnh nền**, và đây là giai đoạn rẻ nhất để chặn bệnh.
+2. **[Hình ảnh]** Cùng một mắt, AS-OCT: lúc vào **165 µm**, ngày 6 **~310 µm**, 1 tháng **~438 µm**. Con số nào cho biết đã qua cơn nguy hiểm, và vì sao không phải "hết đỏ"? (Ảnh: `images/3204_loet-giac-mac-than-kinh_AS-OCT-Serial_PMC13114379.jpg`)
+   - **Đáp án:** **Bề dày nhu mô tăng 165 → 310 → 438 µm** cùng biểu mô liền lại là bằng chứng đáp ứng; thị lực đếm ngón tay → **0,2 Snellen**. "Hết đỏ" không đo được mô còn mỏng bao nhiêu, nên phải theo dõi bằng **µm trên AS-OCT**.
+3. **[Thực hành]** Cách đo cảm giác giác mạc đúng, ngưỡng "giảm", và phác đồ cenegermin đúng liều?
+   - **Đáp án:** **Cochet–Bonnet từ 60 mm, giảm 5 mm mỗi bước, đo 4 góc hai mắt**; **≤ 40 mm** = giảm cảm giác. Bông chỉ sàng lọc (**độ đặc hiệu 30,8%**, dương tính không loại trừ). Cenegermin **20 µg/mL, 1 giọt × 6 lần/ngày cách 2 giờ × 8 tuần**, trong 8 tuần **chỉ dùng thuốc này**, không phối corticoid/kháng sinh.
+4. **[Cơ chế]** Vì sao mất cảm giác dẫn tới thủng giác mạc dù nước mắt vẫn bình thường, và vì sao bệnh nhân thường đến muộn?
+   - **Đáp án:** Mất **vòng dinh dưỡng hai chiều**: đầu tận thần kinh không còn tiết substance P/CGRP/BDNF → biểu mô không tăng sinh/di chuyển → khuyết dai dẳng; nhu mô lộ → MMP/collagenase tăng → tan chảy. Mất nociceptor nên **không đau, mắt không đỏ**, bệnh nhân không đi khám: **94% vào viện đã stage 2–3**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3203 – Đe dọa thủng & thủng giác mạc: keo, màng ối, nút Tenon hay ghép xuyên](../3203-de-doa-thung-giac-mac/lesson.md) (bước tiếp theo khi NK đã thủng)

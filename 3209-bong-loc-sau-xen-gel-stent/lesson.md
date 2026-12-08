@@ -227,6 +227,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai bọng cùng 1 năm sau XEN45: (A) có khoang nội bọng rõ, chiều cao bọng 1,28 mm; (B) bọng "đồng nhất", không khoang, cao 0,70 mm. Bọng nào IOP thấp hơn và vì sao? (Ảnh: `images/3209_xen-stent-gel_AS-OCT_PMC10648008-Fig2.jpg`)
+   - **Đáp án:** **(A)** — IOP **15,0 mmHg** (giảm 39,1%) so với **19,2 mmHg** (giảm 21,9%) ở (B). **Chiều cao bọng (r = −0,518)** và **chiều cao khoang (r = −0,453)** tương quan nghịch với IOP; **độ dày thành không tương quan (p = 0,844)** nên "thành dày" một mình không phải lý do chọc.
+2. **[Hình ảnh]** Bốn panel AS-OCT sau XEN: (A) ống dưới kết mạc, nhiều nang nhỏ; (B) một khoang đen lớn, thành dày, không microcyst; (C) ống nằm trong lớp Tenon, ít khoang; (D) đang đo khoảng cách 0,483 mm. Gọi tên (B) và nêu ý nghĩa (D). (Ảnh: `images/3209_xen-stent-gel_AS-OCT_PMC12901802-Fig4.jpg`)
+   - **Đáp án:** (B) là **nang Tenon** — dịch bị nhốt trong vỏ xơ, needling dễ thất bại, cân nhắc **mổ mở sửa bọng**. (D) đo **khoảng cách ống–nội mô (0,483 mm)**; khoảng cách giảm dần = **nguy cơ mất nội mô**, phải theo dõi và cân nhắc tái định vị.
+3. **[Thực hành]** Bọng dẹt, IOP 26 mmHg, 6 tuần sau XEN. Thứ tự ba câu hỏi trước khi động kim, và bốn tình huống **không** được needling?
+   - **Đáp án:** (1) **Seidel + đèn khe** (có rò/mủ?); (2) **soi góc**: ống còn trong tiền phòng, đủ 6 mm, đầu trong có bị che?; (3) **AS-OCT**: có khoang dịch thông với đầu ngoài? **Không needling** khi **Seidel dương**, **ống tụt/gãy**, **bọng dẹt do dính kết mạc lan tỏa**, hoặc **IOP cao nhưng bọng có khoang đẹp** (tìm corticoid/OVD/tiến triển bệnh).
+4. **[Cơ chế]** Vì sao lòng **45 µm** vừa giúp chống hạ áp quá mức vừa dễ bị bít, và vì sao needling không thông được ống bị bít từ bên trong?
+   - **Đáp án:** Theo **Poiseuille (R ∝ 1/r⁴)**, giảm từ 63 xuống 45 µm (bán kính ×1/1,4) làm trở lực tăng **1,4⁴ ≈ 3,8 lần** → tự hạn chế lưu lượng, nhưng một cục fibrin/máu bít được hoàn toàn lòng 45 µm. Needling từ ngoài chỉ cắt được **bao xơ đầu ngoài (tầng 3)**; nếu tắc ở **đầu trong hoặc lòng ống** thì chọc chỉ tạo khoang giả, IOP không giảm.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1992 – Needling bọng lọc + 5-FU/MMC sau trabeculectomy](../1992-needling-bong-loc-sau-trabeculectomy/lesson.md) (kỹ thuật kim, liều thuốc, chỉ định/ chống chỉ định)

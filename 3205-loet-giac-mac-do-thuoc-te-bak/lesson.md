@@ -202,6 +202,17 @@ flowchart TD
 - **Nguồn ảnh:** *Clin Ophthalmol* 2012, Fig. 1, **PMC3484722** — CC BY-NC.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh A: giác mạc mờ đục lan tỏa, vòng thâm nhiễm nhu mô, tân mạch; ảnh B: vòng thâm nhiễm trắng ở nhu mô giữa, **trung tâm tương đối trong**. Vì sao trung tâm lại trong? (Ảnh: `images/3205_loet-giac-mac-thuoc-te-bak_SlitLamp-RingInfiltrate_PMC12801944.jpg`)
+   - **Đáp án:** Thuốc tê phá phức hợp **vinculin–actin**, antigen giải phóng bị nhận diện miễn dịch → phản ứng **hình vòng ở nhu mô**. Vùng trung tâm **đã mất biểu mô nên không còn nguồn antigen**, vì vậy trong hơn vành — đây là chân dung thể nhu mô, không phải nhiễm khuẩn.
+2. **[Hình ảnh]** Bốn kiểu hình: chấm nông, giả đuôi gai, loét, hình vòng. Kiểu nào **hồi phục hoàn toàn** chỉ bằng cách bỏ thuốc có BAK? (Ảnh: `images/3205_loet-giac-mac-thuoc-te-bak_SlitLamp-4KieuHinh_PMC8431974.jpg`)
+   - **Đáp án:** **Chấm nông (SPK)** — tổn thương mới ở biểu mô, giác mạc còn trong; đổi sang công thức **không chất bảo quản** là đủ. Các thể loét/vòng đã có tổn thương nhu mô, cần ngừng thuốc tê + điều trị tích cực, có thể phải màng ối.
+3. **[Thực hành]** Thợ hàn đau tăng sau 1 tuần tự nhỏ thuốc "giảm đau", có vòng thâm nhiễm. Ba việc phải làm ngay, và vì sao không được tăng kháng sinh rồi chờ?
+   - **Đáp án:** (1) **Ngừng và thu hồi thuốc tê**; (2) **cạo bờ ổ cấy + nhuộm trước kháng sinh** (cấy dương ~50% nên vẫn cấy); (3) **CT hốc mắt loại trừ dị vật** ở thợ hàn + AS-OCT đo nhu mô mỏng nhất. Đau do **độc chất**, không do vi khuẩn — tăng nhỏ thuốc là tăng độc; nghiệm pháp **ngừng 48–72 giờ** mới là chốt chẩn đoán.
+4. **[Cơ chế]** Vì sao loét do thuốc tê **không lành dù bề mặt ẩm**, và vì sao nó **đau dữ dội** trong khi loét thần kinh (bài 3204) không đau?
+   - **Đáp án:** Thuốc tê **phá actin cytoskeleton và tách vinculin–actin** → tế bào biểu mô còn sống nhưng **không di chuyển/bám được**, nên đây là lỗi cơ học chứ không phải thiếu nước mắt. Ở đây **nociceptor còn và bị kích thích** nên đau nhiều; ở loét thần kinh nociceptor **đã mất** nên không đau.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3204 – Loét giác mạc do thần kinh](../3204-loet-giac-mac-than-kinh/lesson.md) (cùng mất cảm giác, **ngược triệu chứng**: không đau)

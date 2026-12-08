@@ -199,6 +199,17 @@ flowchart TD
 - Nguồn ảnh: *Emerging Infectious Diseases* 2025, **PMC12309766**, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên trái tổn thương nông rải rác nhuộm fluorescein dương ở rìa, bên phải nhiều ổ xám-trắng nhu mô bờ mềm. Hai thể nào, thể nào phải ghép giác mạc? (Ảnh: `images/composite_mkc-vs-msk.jpg`)
+   - **Đáp án:** Trái là **MKC** (viêm kết–giác mạc, biểu mô/dưới biểu mô, tự giới hạn, đáp ứng thuốc nhỏ); phải là **MSK** (viêm giác mạc nhu mô, nhiều tháng) — MSK **phải ghép**: 18/21 ca ghép xuyên, lành **76,2%** sau mổ 1 và **95,2%** sau mổ 2.
+2. **[Hình ảnh]** IVCM cho cụm cấu trúc dạng nang **vỏ kép**, phản xạ mạnh dọc lá nhu mô. Đó là gì, và vì sao IVCM hữu ích hơn cấy ở đây? (Ảnh: `images/3202_viem-giac-mac_IVCM_PMC12852027-Fig3-CCBY.jpg`)
+   - **Đáp án:** Đó là **bào tử microsporidia** (1–4 µm, vỏ kép dày). Sinh vật **nội bào bắt buộc** nên cấy thường quy âm; IVCM thấy cấu trúc thật ngay tại giường, không xâm lấn, làm lại được.
+3. **[Thực hành]** Bệnh nhân chấm/thâm nhiễm dai dẳng, cấy âm. Lấy bệnh phẩm thế nào và làm những nhuộm nào trước khi nhỏ thuốc?
+   - **Đáp án:** **Cạo ở bờ tổn thương** (không cạo đáy mỏng), chia lam: **Gram, Giemsa, modified trichrome, Ziehl–Neelsen, calcofluor white** + **PCR/mNGS**; **lấy trước khi nhỏ thuốc**. Nhuộm cho tỷ lệ phát hiện **trichrome 78,6%**, **ZN trên mô 89,5%**; **cấy âm không loại trừ**.
+4. **[Cơ chế]** Vì sao microsporidia gây tổn thương **đốm rời rạc, cùng lứa tuổi** thay vì một ổ loét lan, và vì sao corticoid đơn thuần làm bệnh nặng hơn?
+   - **Đáp án:** Bào tử **bắn ống cực** xuyên màng tế bào chủ, nhân lên **trong bào tương** rồi phá từng tế bào và lan sang tế bào cạnh — nên tổn thương nhiều ổ rời rạc, không lan từ một điểm như vi khuẩn. Corticoid **che mất dấu hiệu biểu mô** và **đẩy bệnh vào nhu mô** (53% ca Thái Lan đã nhỏ corticoid trước đó).
+
 ## Bài liên quan chéo
 - [1460 – Viêm giác mạc do nấm](../1460-viem-giac-mac-do-nam/lesson.md) (bờ tua, vệ tinh — phân biệt chính)
 - [1472 – Viêm giác mạc do Acanthamoeba](../1472-viem-giac-mac-acanthamoeba/lesson.md) (vòng, đau không tương xứng)

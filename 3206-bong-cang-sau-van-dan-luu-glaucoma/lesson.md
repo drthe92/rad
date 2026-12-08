@@ -212,6 +212,17 @@ flowchart TD
 - **Nguồn ảnh:** Bae K, Suh W, Kee C, *Korean J Ophthalmol* 2012 (PMC3408531), Fig. 5, **CC BY-NC 3.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mặt cắt AS-OCT, cùng IOP 26–29 mmHg: bên trái thành dày liên tục, phản âm cao, **một khoang dịch lớn**; bên phải thành mỏng, ngậm nước, **nhiều nang nhỏ**. Mắt nào cần chọc bọng? (Ảnh: `images/composite_AS-OCT_bong-cang-vs-bong-chuc-nang.jpg`)
+   - **Đáp án:** Bên **trái = bọng căng (encapsulated)** → **chọc bọng ± 5-FU**; bên phải = bọng chức năng đang trong pha tăng áp → thuốc + theo dõi. Không dựa vào độ dày: bọng căng có thành **375 µm nhưng phản âm 132**, bọng chức năng **580 µm nhưng phản âm 103** — **mật độ collagen (phản âm)** mới quyết định độ thấm.
+2. **[Hình ảnh]** Tiêu bản vỏ xơ quanh bản: lớp trong thoái hóa xơ, lớp ngoài xơ–mạch. Tỉ lệ chiều dày và vì sao tăng corticoid ở giai đoạn này ít hiệu quả? (Ảnh: `images/3206_hai-lop_Mo_PMC3408531-Fig5.jpg`)
+   - **Đáp án:** Hai lớp tỉ lệ **≈ 3 : 1**; vỏ Ahmed dày **2,48 ± 0,42 mm** so với trabeculectomy **1,62 ± 0,37 mm**. Mô học cho thấy **phản ứng viêm gần như không còn** — đây là collagen trưởng thành thoái hóa dạng elastin, nên corticoid không làm mỏng được; phải **giải phóng cơ học** (bóc vỏ xơ đưa IOP **31,2 → 11,8 mmHg**).
+3. **[Thực hành]** Sau đặt van Ahmed 1 tháng, IOP 28 mmHg, đang tra dorzolamide/timolol và **prednisolone 1% 4 lần/ngày**, bọng căng nhẹ. Hai việc phải làm trước khi nghĩ can thiệp?
+   - **Đáp án:** (1) **Soi góc/AS-OCT đầu ống** loại trừ **bít hoặc tụt ống**; (2) **giảm/đổi corticoid rồi đo lại 1–2 tuần** vì đang có nguyên nhân tăng IOP do thuốc. Đây là **pha tăng áp** (gặp **52,8%**, không khác kết cục — không phải chỉ định thay van); chỉ can thiệp khi IOP vượt mục tiêu kéo dài **sau tháng 3**.
+4. **[Cơ chế]** Vì sao "van vẫn mở" mà IOP 28 mmHg? Giải thích bằng định luật áp dụng cho bao xơ, không phải cho lòng ống.
+   - **Đáp án:** Trở lực nằm ở **thành bao xơ — môi trường xốp**, theo **Darcy: Q = k·A·ΔP/(µ·Δx)**. Thành dày gấp 1,53 lần đã làm Q giảm ~35%, nhưng lớp trong là **collagen đặc thoái hóa** nên **k giảm thêm nhiều bậc** → lưu lượng sụt mạnh dù ống thông. Khác bài 1996, nơi trở lực ở lòng 0,30 mm theo **Poiseuille (R ∝ 1/r⁴)**.
+
 ## Bài liên quan chéo
 
 - [1996 — Tắc & tụt ống van dẫn lưu glôcôm](../1996-tac-tut-ong-van-dan-luu-glaucoma/lesson.md) — **bước 1 luôn phải loại trừ**: đầu ống bít hay tụt; AS-OCT/UBM định vị, lòng ống **0,30 mm**, **R ∝ 1/r⁴**.

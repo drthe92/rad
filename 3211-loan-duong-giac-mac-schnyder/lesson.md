@@ -207,6 +207,17 @@ flowchart TD
 - Nguồn ảnh: Chen CA, Tung HF, Liu YL, Lin CP, *Taiwan J Ophthalmol* 2023 (PMC10361439), **CC BY-NC-SA 4.0** (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 17 tuổi, hai mắt, không đau không đỏ: đục **trung tâm** lấp lánh, rìa trong, **không arcus**. Giai đoạn nào và cần đo gì trước khi bàn mổ? (Ảnh: `images/3211_schnyder_Anh-den-khe-17-tuoi_PMC12421702-Fig1.jpg`)
+   - **Đáp án:** **SCD giai đoạn 1 (≤ 23 tuổi)**: đục trung tâm ± tinh thể, chưa có arcus. Cần **AS-OCT đo độ sâu tổn thương (100–140 µm ở tuổi này)**, độ dày biểu mô, nhu mô còn lại, CCT (**565/584 µm**) và **IVCM** (tinh thể phản xạ mạnh, mất nhân keratocyte); kèm **UBIAD1 + lipid panel**.
+2. **[Hình ảnh]** AS-OCT trước/sau PTK sâu ở nam 33 tuổi: tổn thương **120 µm (P)** và **133 µm (T)**. Vì sao chọn PTK sâu mà không DALK, và ngưỡng an toàn là gì? (Ảnh: `images/3211_schnyder_PTK-truoc-sau_PMC10361439-Fig1.jpg`)
+   - **Đáp án:** Tổn thương **khu trú nhu mô trước 100–140 µm**, nội mô tốt → **PTK transepithelial đa vùng** bào tới đáy tổn thương, vẫn chừa nhu mô an toàn (nguyên tắc chung **≥ 250 µm**). **DALK** khi tổn thương lan giữa–sâu mà nội mô còn tốt; **PK** khi nội mô/Descemet hỏng. Kết quả ca này: BCVA **0,5 → 0,9** và **0,3 → 0,9** sau 22 tháng, tư vấn **hyperopic shift ~+3 D**.
+3. **[Thực hành]** Nữ 55 tuổi, chói, lắng đọng nhu mô kiểu "bông tuyết", không tân mạch. Vì sao không phải band keratopathy và không phải lipid keratopathy thứ phát? Có phải chờ "đủ tinh thể" mới chẩn đoán?
+   - **Đáp án:** Không phải **band** vì **không phải dải ngang đúng khe mi**, không bờ trên lõm theo mi, không lỗ Swiss cheese. Không phải **lipid thứ phát** vì **không có tân mạch + sẹo**. **Không chờ tinh thể**: chỉ **54%** bệnh nhân có tinh thể; chẩn đoán dựa **vị trí trung tâm + tiến triển theo tuổi + arcus sớm + gia đình/gen**.
+4. **[Cơ chế]** Vì sao lipid lắng ở **trung tâm**, và vì sao AS-OCT có thể cho **"khe sáng"** thay vì tăng phản xạ ở đúng chỗ tinh thể?
+   - **Đáp án:** Cholesterol được **tổng hợp tại chỗ** (UBIAD1 kẹt ở lưới nội chất → tranh chấp Insig-1 → HMGCR không bị thoái hóa), tập trung ở nhu mô trước; trung tâm **xa mạch rìa nhất** nên thanh thải chậm nhất — phần "vì sao đúng hình đĩa" là **suy luận**, y văn chưa định lượng. Tinh thể cholesterol có thể **truyền sáng theo hướng cắt** nên một số lát AS-OCT hiện **lucency**; vì vậy không lấy "tăng phản xạ" làm tiêu chuẩn duy nhất, và **tiêu bản paraffin** làm tan lipid chỉ còn ổ trống.
+
 ## Bài liên quan chéo
 
 - [3208 – Bệnh giác mạc dạng dải: **dải NGANG đúng khe mi**, "lỗ phô-mai", AS-OCT **tăng phản xạ + bóng mờ**, EDTA vs PTK](../3208-benh-giac-mac-dang-dai/lesson.md)

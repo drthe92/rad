@@ -212,6 +212,17 @@ flowchart TD
 
 ![Mũi khoan kim cương không dùng EDTA ở mắt tiềm năng thị lực kém: (A) trước, (B) sau — dùng khi không có EDTA](images/3208_diamond-burr_Anh-mau_PMC6171751-Fig1.jpg)
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Dải xám–trắng **ngang** đúng vùng khe mi, bờ trên **lõm theo bờ mi**, chừa 1–2 mm sát rìa, có **lỗ nhỏ "Swiss cheese"**. Vì sao tổn thương lại thành **dải ngang** chứ không lan đều? (Ảnh: `images/3208_dai-canxi-kinh-dien_Anh-mau_PMC12818042-Fig.jpg`)
+   - **Đáp án:** Hai "cú đánh": toàn thân **quá bão hòa calci × phospho** (suy thận, cường cận giáp) + tại chỗ **giác mạc hở không khí ở khe mi → CO₂ khuếch tán ra → pH kiềm cục bộ** và phim nước mắt cô đặc → canxi kết tủa đúng vùng phơi sáng. Vùng mi che phủ và vùng rìa có mạch không kết tủa → thành dải, khởi phát ở 3 và 9 giờ rồi lan vào.
+2. **[Hình ảnh]** AS-OCT: dải **tăng phản xạ** dưới biểu mô kèm **bóng mờ phía sau**. Bóng mờ nói lên điều gì, và trước khi bóc phải đo số nào? (Ảnh: `images/3208_AS-OCT-day-canxi_PMC11844240-Fig2.jpg`)
+   - **Đáp án:** Bóng mờ = **lắng đọng đặc, cản sáng** (hydroxyapatit) — dấu xác định của cặn đặc, và AS-OCT phát hiện được trước đèn khe (**82,7%** khi sàng lọc ở bệnh nhân lọc máu). Phải đo **độ dày nhu mô còn lại dưới dải**: PTK cần **≥ 250 µm** tồn dư (loạt khác chọn pachymetry > 450 µm và tổn thương sâu ≤ 100 µm).
+3. **[Thực hành]** Nữ 81 tuổi, 3 tuần sau phaco "trơn", đau nhiều, giác mạc mờ dần; đang nhỏ **NSAID + dexamethasone phosphate** nhiều lần/ngày, cấy âm. Việc đầu tiên và vì sao không phải kháng sinh?
+   - **Đáp án:** **Ngừng ngay thuốc nghi ngờ** (NSAID gây giảm cảm giác → trợt → tan chảy; **tá dược phosphate** kết tủa với calci khi mất biểu mô), dùng **kính tiếp xúc điều trị + thuốc không chất bảo quản**. Cấy âm không loại trừ độc chất; ca này tiến triển tới **DALK** vì tan chảy, nên "mờ + đau sau phaco" phải **hỏi thuốc** ngang với cấy.
+4. **[Cơ chế]** Vì sao sau bóc bằng EDTA vẫn bị gọi là "tái phát" ở **28,1%**, và vì sao bản đồ biểu mô không dùng để quyết định?
+   - **Đáp án:** EDTA **chỉ hòa tan canxi**; cặn **protein/không canxi** còn lại làm bề mặt vẫn mờ nên bị gọi là tái phát — PTK xử lý được cả cặn không canxi. Bản đồ biểu mô **không đáng tin** trên bề mặt canxi gồ ghề (nhóm PTK 2024 loại dữ liệu này khỏi phân tích), nên không lấy đó làm lý do trì hoãn mổ.
+
 ## Bài liên quan chéo
 
 - [400 — Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) — bản đồ chủ đề, bảng chẩn đoán phân biệt toàn hệ.

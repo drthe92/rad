@@ -246,6 +246,17 @@ flowchart TD
 - **Nguồn ảnh:** Sutra P et al., *Graefes Arch Clin Exp Ophthalmol* 2025 (PMC12373549), Fig. 2, **CC BY 4.0** — nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đèn khe: (A) vùng trung tâm **không có mạch**, lộ hắc mạc, staphyloma 12 × 11 mm, mạch ngoằn ngoèo ở bờ; (B) nốt đỏ sẫm, mạch sâu nổi trên nền củng mạc còn dày. Hai thể nào và khác nhau ở xử trí gì? (Ảnh: `images/composite_anh-mau_hoai-tu-vs-not.jpg`)
+   - **Đáp án:** (A) **viêm củng mạc hoại tử** (trong GPA) — cần **nhập viện, ức chế miễn dịch ngay, cân nhắc vá củng mạc**; (B) **viêm củng mạc dạng nốt** — **NSAID ± corticoid**, theo dõi ngoại trú. Chốt phân biệt là **mất mạch trong vùng tổn thương + lộ hắc mạc**, không phải mức đỏ.
+2. **[Hình ảnh]** Bé gái 12 tuổi đau nửa đầu, đau tăng khi liếc, phù đĩa thị; MRI cho dày/ngấm thuốc củng mạc sau, B-scan có **T-sign**. Vì sao không phải viêm thần kinh thị, và hai việc phải làm? (Ảnh: `images/3207_T-sign_Sieu-am_PMC11283761-Fig3.jpg`)
+   - **Đáp án:** **T-sign** = dịch dưới Tenon gặp dây thị, tức **viêm củng mạc sau** — đau do **cơ trực kéo củng mạc viêm**, kèm **đau khi ấn nhãn cầu** và **cận thị giả**, khác viêm thần kinh thị. Phải (1) **siêu âm B-scan hai mắt** trước khi truyền corticoid liều cao kéo dài; (2) **tầm soát hệ thống** (ANCA, RF, ANA, lao) và theo dõi **bong võng mạc tiết dịch**.
+3. **[Thực hành]** Nghiệm pháp phenylephrine đúng cách, và vì sao không được dùng "dày = nặng" để đánh giá?
+   - **Đáp án:** **Phenylephrine 2,5%** (không 10% vì tăng huyết áp/nhịp nhanh), đợi **10–15 phút**, đánh giá **cùng vùng**: trắng = thượng củng mạc, không trắng = củng mạc. Thể **hoại tử lại MỎNG hơn** mắt chứng (**692 vs 833 µm**) — chỉ đo độ dày sẽ bỏ sót ca nặng nhất; phải đọc thêm **mạch, màu, vùng không mạch**.
+4. **[Cơ chế]** Vì sao viêm củng mạc đau nhiều về đêm, và vì sao củng mạc còn "tím" dù độ dày không khác mắt bên?
+   - **Đáp án:** Củng mạc là mô **không giãn được, ít mạch**; nhánh V1 bị phù và chèn ép → đau lan trán–hàm–thái dương, tăng khi liếc. Ở mắt hết viêm còn tím: độ dày **582,93 vs 648,59 µm (p = 0,0885)** nhưng **độ tương phản tăng phản xạ 65,07% vs 42,70% (p = 0,0001)** — **collagen tái cấu trúc** làm lộ hắc mạc thẫm, không phải mỏng đo được, nhưng vẫn phải theo dõi.
+
 ## Bài liên quan chéo
 
 - [400 — Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) — bản đồ chủ đề, bảng chẩn đoán phân biệt toàn hệ.

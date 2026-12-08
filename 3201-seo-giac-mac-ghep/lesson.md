@@ -169,6 +169,17 @@ flowchart TD
 - **Nguồn ảnh:** *Indian J Ophthalmol* 2025, Fig. 3, **PMC12356419** — CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT trước mổ ghi sẹo dày **264 µm**, nhu mô còn lại phía sau **92 µm**; sau DALK bề dày **365 µm**. Số nào quyết định chọn DALK thay vì ghép xuyên, và vì sao? (Ảnh: `images/3201_seo-giac-mac_AS-OCT_PMC4354740.jpg`)
+   - **Đáp án:** Số **92 µm nhu mô còn lại phía sau sẹo** mới quyết định: còn đủ mô lành trên Descemet thì bóc tới Descemet (DALK) an toàn; 264 µm chỉ nói sẹo dày bao nhiêu, không nói còn giường để bóc hay không. Hết nhu mô an toàn mới phải PKP.
+2. **[Hình ảnh]** Ảnh trước/sau SALK: vì sao ca (c) không dùng PTK mà dùng SALK? (Ảnh: `images/3201_seo-giac-mac_SALK-TruocSau_PMC12356419.jpg`)
+   - **Đáp án:** Đục **dày, không đều, tới ~200 µm** — PTK phải bào nhiều nên gây **hyperopic shift lớn và haze**; SALK **cắt và thay một lớp nhu mô nông** đã đo trước bằng AS-OCT nên giữ độ cong sinh lý tốt hơn. Loạt RCT: **1,32 → 0,62 logMAR** sau 6 tháng.
+3. **[Thực hành]** Sẹo trung tâm đã lành, mắt hết đỏ. Trước khi bàn ghép phải đo/đánh giá 6 nhóm gì, và ngưỡng nào buộc bỏ ghép nhu mô thuần?
+   - **Đáp án:** **AS-OCT** (độ sâu đục, nhu mô còn lại, Descemet, khoảng cách tới trục thị giác), **ECD**, **topography**, **tân mạch (giờ đồng hồ + mm tới rìa ghép)**, **bề mặt nhãn cầu**, **đáy mắt/nhãn áp/thể thủy tinh**. **ECD < 1.000** hoặc phù nhu mô/guttata → không làm lamellar thuần, phải EK hoặc PKP.
+4. **[Cơ chế]** Vì sao sẹo "lâm sàng yên" vẫn có thể thải ghép, và vì sao tân mạch tới gần rìa ghép lại xấu?
+   - **Đáp án:** Mô sẹo còn **tế bào viêm cư trú mạn** tiết cytokine; mở tiền phòng + khâu chỉ tạo kích thích mới làm ổ viêm cũ bùng phát — nhóm có viêm **thải 56%** so với **33%** nhóm không viêm. Tân mạch mang tế bào miễn dịch tới sát mảnh ghép, phá đặc quyền miễn dịch tiền phòng nên **mạch < 2 mm tới rìa** làm tăng thải.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1460 – Viêm giác mạc do nấm](../1460-viem-giac-mac-do-nam/lesson.md) (nguồn sẹo sau loét)

@@ -216,6 +216,17 @@ flowchart TD
 - Nguồn: Agarwal M, Ranjan R, Mathur U, *J Ophthalmic Inflamm Infect* 2020 (PMID 31984430, PMC6983460), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba mắt trong ảnh ghép, cùng một quy luật: mảng trắng–xám, bề mặt lì, **không mạch bên trong**, nằm **đúng nơi đặt depot**. Dấu hiệu định vị nào mạnh nhất, và vì sao "không đau" không loại trừ nặng? (Ảnh: `images/composite_dung-vi-tri-tiem.jpg`)
+   - **Đáp án:** **Vị trí trùng khớp mũi tiêm** là dấu mạnh nhất, kèm mốc **3–30 ngày** và còn tinh thể. Mảng trắng là **hoại tử vô mạch**, không phải mủ; đau không đáng tin vì **corticoid làm giảm đau trong khi củng mạc vẫn mỏng tiến triển**, và thể **không viêm (scleromalacia) không đau nhưng vẫn có thể thủng**.
+2. **[Hình ảnh]** Nữ 62 tuổi sau cắt dịch kính + tiêm depot: ảnh A có khuyết biểu mô 3 × 4 mm, mỏng nhu mô 3 × 4 mm và mủ tiền phòng 2 mm; ảnh C–D là khối trắng dưới bao Tenon. Khối đó là gì và vì sao phải gỡ? (Ảnh: `images/3210_hoai-tu-cung-mac_Anh-mau_PMC6983460-Fig1.jpg`)
+   - **Đáp án:** Khối **tinh thể triamcinolone** không tan nằm trên vùng **củng mạc hoại tử rộng**. Phải gỡ vì tinh thể là **dị vật không tan**, tiếp tục gây thiếu máu tại chỗ và nuôi ổ viêm/nhiễm (ca này còn nhiễm *Aspergillus flavus*); sau gỡ + kháng nấm, củng mạc lành dần.
+3. **[Thực hành]** Liều nào xuất hiện trong các ca hoại tử so với các loạt an toàn, và khi nào mới vá củng mạc?
+   - **Đáp án:** Các loạt an toàn dùng **2–8 mg** (0/68 mắt, 0/6 mắt có hoại tử); các ca hoại tử dùng **20 mg** (0,5 mL × 40 mg/mL) — so sánh **gián tiếp**, nhưng là lý do dùng **liều thấp nhất có hiệu quả**. Chỉ **vá khi Seidel dương, lộ hắc mạc hoặc mỏng tiến triển trên 2 lần AS-OCT**; trong 3 ca, gỡ depot là đủ, không ca nào cần vá.
+4. **[Cơ chế]** Vì sao depot triamcinolone tồn tại nhiều tuần và gây tổn thương **khu trú đúng nơi tiêm**? Nêu ba nhánh cơ chế.
+   - **Đáp án:** Tinh thể **5,01–5,11 µm (Triesence)** tới **18,60–19,20 µm (Kenalog-40)**, lớn hơn mao mạch nên nằm lại ngoài lòng mạch, bị đại thực bào "vây" mà không tiêu được (**frustrated phagocytosis**). Ba nhánh: **thiếu máu tại chỗ** (chèn ép + co mạch), **độc tá dược benzyl alcohol**, và **viêm do tinh thể** giải phóng MMP/collagenase phá collagen type I — cả ba đều khu trú đúng nơi tiêm.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
