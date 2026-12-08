@@ -155,6 +155,17 @@ flowchart TD
 - Nếu vẫn muốn: tư vấn **trước xét nghiệm** (mục đích, khả năng âm/dương, 50% nguy cơ, biểu hiện biến thiên), **không xét nghiệm sàng lọc anh chị em** ngoài ý muốn; theo dõi mắt **hằng năm** dù chưa xét nghiệm.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT của ba người trong cùng gia đình mang **một mất đoạn OPA1** với BCVA **0,16 / 0,56 / 0,8 logMAR**, kèm bản đồ RNFL mỏng ở mức khác nhau; ở 34 người mang, BCVA trải từ **0 đến 1,61 logMAR**. Vì sao bác sĩ không được trả lời "chị không bị bệnh"? (Ảnh: `images/1627_opa1-carrier_OCT_PMC13382307-Fig3-CCBY.jpg`)
+   - **Đáp án:** DOA không hội chứng có **độ thấm ~70%**, nên **~30% người mang chưa biểu hiện** ở thời điểm khám; **44% người mang** trong gia đình lớn có BCVA < 0,3 logMAR nhưng **RNFL/GCL đã mỏng**. BCVA tương quan với RNFL (r = −0,50 đến −0,73) và GCL (r = −0,82 đến −0,86) → "không triệu chứng" là **trạng thái lâm sàng**, không phải **trạng thái phân tử**.
+2. **[Hình ảnh]** Đáy mắt có **teo đĩa thái dương hai bên**, ERG scotopic/photopic **giảm biên độ**, flash-VEP **giảm/trễ**. Bộ ba cấu trúc – chức năng này dùng để làm gì? (Ảnh: `images/1627_opa1-carrier_FUNDUS-ERG_PMC12534986-Fig3-CCBY.jpg`)
+   - **Đáp án:** Dùng để phân biệt **teo thị thật** với **giả teo thị**: drusen đĩa thị (OCT EDI "lumpy bumpy", siêu âm tăng âm), glaucoma góc mở sớm (mất RNFL **theo vùng**, có lõm đĩa), đĩa nghiêng do cận thị. ERG/VEP cũng cần khi **thị lực và OCT không khớp**.
+3. **[Cơ chế]** Vì sao phải theo dõi người mang OPA1 bằng **OCT cấu trúc** chứ không chỉ bằng thị lực, và ngưỡng nào gọi là "dưới lâm sàng"?
+   - **Đáp án:** Mất **3,2 µm mGCL** chỉ tương ứng **0,1 logMAR**, còn RNFL mất **1,13 µm/năm ở thái dương** và BCVA chỉ giảm **0,018 logMAR/năm** — bệnh nhân vẫn "thấy bình thường" khi cấu trúc đã mòn. Ngưỡng thực hành: **< bách phân vị 1** của chuẩn tuổi/máy = bất thường rõ; **1–5 bách phân vị** hoặc **bất đối xứng > 10 µm** = nghi ngờ, lặp lại **3–6 tháng cùng máy**.
+4. **[Thực hành]** Giải trình tự OPA1 **âm tính** có loại trừ người mang không? Cần thêm xét nghiệm gì, và tư vấn sinh sản ra sao?
+   - **Đáp án:** **Không** — gia đình lớn nhất trong y văn được phát hiện nhờ **mất đoạn 10-kb exon 30–31**, loại giải trình tự thường bỏ sót; phải có **MLPA/CNV**. Nguy cơ cho mỗi con là **50% bất kể người mang có triệu chứng hay không**, và không được hứa "con sẽ nhẹ như bố/mẹ" vì cùng một biến thể cho BCVA **0–1,61 logMAR**.
+
 ## Bài liên quan chéo
 - [479 – Tư vấn di truyền & xử lý VUS OPA1/WFS1](../479-tu-van-di-truyen-vus-opa1-wfs1/lesson.md) (ACMG/AMP, phân ly, tiền sản)
 - [437 – Teo thị kèm điếc: DOA+/OPA1 & WFS1 trội](../437-teo-thi-kem-diec/lesson.md)

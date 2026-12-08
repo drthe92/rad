@@ -176,6 +176,17 @@ flowchart TD
 - **Nếu góc đóng do PAS/Soemmering/IOL** → **giải quyết nguyên nhân**; nếu góc mở tiến triển → **góc mổ 360°** (thành công tới **93%**), không chờ mù.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sáu ô UBM góc tiền phòng (A là chứng bình thường, B–F là bất thường). Kể tên các hình thái làm hẹp góc và cho biết hình nào là **yếu tố nguy cơ độc lập** cho glaucoma sau mổ. (Ảnh: `images/1643_glaucoma-sau-mo_UBM_PMC5318954-F1.jpg`)
+   - **Đáp án:** **B** iris cắm cao (chân mống mắt ra trước), **C** PAS, **D** nang thể mi, **E** vòng Soemmering to, **F** mảnh thể thủy tinh tồn lưu. Yếu tố nguy cơ độc lập: **iris cắm cao OR 3,40 (1,03–11,17; p = 0,03)** và **IOL sulcus OR 1,39 (1,07–4,85; p = 0,04)**; mắt có glaucoma còn có **AOD500 nhỏ hơn (p = 0,01)** và **PAS nhiều hơn (p = 0,015)**.
+2. **[Hình ảnh]** UBM vị trí IOL ở C–F: mô tả từng vị trí, vị trí nào làm tăng nguy cơ glaucoma, và có cần mổ lại ngay không? (Ảnh: `images/1643_vi-tri-IOL_UBM_PMC5318954-F2.jpg`)
+   - **Đáp án:** **C** nghiêng (một hàptic trong bao, một ở sulcus), **D** lệch trung tâm + dính mống mắt, **E** subluxation do bao không đủ, **F** chuyển ra trước và **cắm vào thể mi**. **Sulcus** là yếu tố nguy cơ độc lập, còn **IOL trong bao giảm nguy cơ 14 lần** so với sulcus. Chỉ mổ lại khi IOL **cọ thể mi, gây viêm hoặc góc đóng** — không mổ lại chỉ vì "IOL sulcus".
+3. **[Cơ chế]** Vì sao trẻ mổ đục thể thủy tinh bẩm sinh **càng sớm** lại càng dễ glaucoma **góc mở** nhiều năm sau?
+   - **Đáp án:** Góc tiền phòng **chưa hoàn thiện**, giác mạc nhỏ, nhãn cầu ngắn; cắt thể thủy tinh làm **mất lực căng của dây chằng – bao sau** khiến **bè củng mạc xẹp** và góc hẹp lại, cộng thêm **viêm sau mổ và corticoid** vừa bít bè vừa làm tăng nhãn áp. Đoàn hệ UBM ghi khoảng cách từ mổ tới chẩn đoán **4,42 ± 2,65 năm**, tức bệnh đến **âm thầm** rất lâu sau mổ.
+4. **[Thực hành]** Bé 5 tuổi, mổ đục thể thủy tinh lúc 3 tháng, IOP **23 mmHg**, CCT **640 µm**, CDR **0,4** hai bên, AL **tăng 0,3 mm trong 6 tháng**. Kết luận và bước tiếp theo?
+   - **Đáp án:** **Không kết luận glaucoma chỉ vì IOP 23** (giác mạc dày làm IOP đọc cao giả — nhưng CCT dày cũng là yếu tố nguy cơ, **HR 1,021/µm**), tuy nhiên **AL tăng nhanh là tiêu chuẩn cấu trúc** (tương đương cận thị tiến triển) → coi là **nghi glaucoma**. Làm **UBM/AS-OCT góc**, **OCT ONH/RNFL cầm tay**, so AL theo đường cong tăng trưởng, kiểm tra corticoid; nếu góc đóng do PAS/Soemmering/IOL → **giải quyết nguyên nhân**, nếu góc mở tiến triển → **góc mổ 360°** (thành công tới **93%**).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

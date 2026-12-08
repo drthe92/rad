@@ -173,6 +173,17 @@ flowchart TD
    - **Hướng nghiên cứu:** khảo sát **tuân thủ + đo UV cá nhân** trong cùng một protocol ở cả hai nhóm nước.
    - **Nguồn:** PMC13353749 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sinh hiển vi khe hai mắt: **màng mỏng bong, mép cuộn, di động** trong tiền phòng, kèm đục nhân. Chẩn đoán là gì và vì sao phải đổi kế hoạch mổ? (Ảnh: `images/1520_true-exfoliation_SlitLamp_PMC7350437-Fig1.jpg`)
+   - **Đáp án:** **True exfoliation (tách lớp bao trước)**. Ở mắt này **xé bao dễ rách lan/bán phần** → cần **nhuộm trypan blue + viscoelastic đủ** (cân nhắc femtosecond) và ghi nhận **vòng đôi ở mép xé bao**, vốn là dấu của lớp bao tách chứ không phải rách bao.
+2. **[Hình ảnh]** AS-OCT tiền phòng: **màng tăng phản xạ, tự do, tách khỏi mặt trước bao**. Phân biệt với bệnh bong vảy bao thể thủy tinh (PXF) bằng những dấu nào? (Ảnh: `images/1520_true-exfoliation_AS-OCT_PMC12863414-Fig3.jpg`)
+   - **Đáp án:** PXF có **vảy trắng bờ đồng tử**, **ba vùng bao trước**, **dây chằng yếu/phacodonesis** và nguy cơ glôcôm — **không có màng tự do** như ảnh này. Gọi nhầm true exfoliation thành PXF dẫn tới **theo dõi glôcôm sai** và **bỏ sót bong bao trước mổ**.
+3. **[Cơ chế]** Vì sao tia UV gây đục ở **vỏ trước** còn tia hồng ngoại gây đục ở **nhân và bao trước**?
+   - **Đáp án:** Mắt là **chuỗi lọc bức xạ**: bước sóng **< 300 nm dừng ở giác mạc**, còn **300–400 nm hấp thụ ở thể thủy tinh** → triptophan sinh **kynurenine và ROS**, làm crystallin bị oxy hóa, kết tụ ở **vỏ trước/dưới bao trước** (nan hoa). **IR-A 780–1400 nm** xuyên qua được nhưng bị **sắc tố mống mắt và thể thủy tinh hấp thụ** → **nhiệt tại chỗ**, làm protein bao bị thủy phân (**tách lớp bao trước**) và gây **đục nhân**.
+4. **[Thực hành]** Phân tích gộp thợ hàn: **OR 2,95 (1,68–5,19)** ở nước thu nhập trung bình – thấp nhưng **1,22 (0,79–1,90)** ở nước thu nhập cao, **I² = 39%**. Tư vấn nghề nghiệp thế nào, và hình thái đục nào **không** phải "nghề hàn" điển hình?
+   - **Đáp án:** Nguy cơ **phụ thuộc tuân thủ bảo hộ và phơi nắng kèm theo**, không phải "hàn thì chắc chắn đục" → kiểm tra **shade đúng theo cường độ dòng** (60–160 A → shade 10; 160–250 A → 12; 250–550 A → 14), khám mắt định kỳ, xử lý triệu chứng cấp của "mắt hàn". **PSC không khác biệt ở thợ hàn** trong phân tích gộp → không quy PSC cho nghề hàn mà nghĩ **corticoid, xạ trị, đái tháo đường**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1519 – Bệnh võng mạc do ánh sáng](../1519-benh-vong-mac-do-anh-sang/lesson.md) (năng lượng tới võng mạc)

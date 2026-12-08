@@ -177,6 +177,17 @@ flowchart TD
 - Nguồn ảnh: *Neuro-Oncology* 2025, Fig. 3 — PMC12187376, CC BY 4.0 (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI T2 axial: **giao thoa thị và đoạn trước giao thoa dày, tăng tín hiệu** (mũi tên đỏ), bên cạnh có các **ổ tăng tín hiệu khác ở chất trắng** (mũi tên vàng). Cái nào là u, cái nào không, và vì sao ca này không sinh thiết? (Ảnh: `images/1758_opg_T2_PMC13015055-F2.jpg`)
+   - **Đáp án:** Mũi tên đỏ = **OPG** (u tế bào hình sao thể lông); mũi tên vàng = **FASI** — ổ T2/FLAIR tăng tín hiệu **không choán chỗ, không ngấm, giảm dần theo tuổi**, **không phải u** và không điều trị. Sinh thiết **không được khuyến cáo** ở trẻ NF1 có OPG điển hình (đồng thuận **100%**) vì nguy cơ tổn thương thị giác/thần kinh mà **không đổi điều trị**.
+2. **[Hình ảnh]** Biểu đồ waterfall thị lực (n = 52 mắt): trục tung là gì và chiều nào là tốt? Ngưỡng "đáp ứng"/"tiến triển" và tỉ lệ giữ được thị lực? (Ảnh: `images/1758_visual-response_PMC12187376-F3.jpg`)
+   - **Đáp án:** Trục tung là **thay đổi logMAR** so với ban đầu; **cột âm (giảm logMAR) = thị lực tốt lên**. **Đáp ứng:** giảm ≥ **0,2 logMAR** xác nhận ở **2 lần khám ~12 tuần**; **tiến triển:** tăng ≥ 0,2 logMAR. Nhóm OPG: cải thiện **31% bệnh nhân/27% mắt**, ổn định **49%/60%** → **giữ được thị lực 80% bệnh nhân/87% mắt**; đáp ứng u (ORR) **50–64%** tùy tiêu chuẩn RANO/RAPNO.
+3. **[Cơ chế]** Vì sao **mức ngấm thuốc** không dùng để chẩn đoán/phân độ OPG, và vì sao "MRI ổn định" không đồng nghĩa bệnh ổn định?
+   - **Đáp án:** Hàng rào máu–thần kinh thị bị phá vỡ **không hoàn toàn** nên u độ 1 ngấm **ít hoặc từng phần** — "không ngấm" **không loại trừ** OPG, "ngấm nhiều" **không** đồng nghĩa ác tính. Sợi trục **không hồi phục**: u có thể **ổn định trên ảnh trong khi thị lực đã giảm**, và **25% mắt xấu đi dù đã điều trị** → điều trị theo **thị lực**, không theo ảnh đơn thuần.
+4. **[Thực hành]** Trẻ 4 tuổi NF1, MRI sàng lọc thấy **dày dây thị một bên**, thị lực bình thường; mẹ hỏi "có phải chụp MRI mỗi năm không?". Trả lời và nêu lịch theo dõi.
+   - **Đáp án:** **Chưa điều trị** vì chỉ **30–50%** OPG–NF1 có triệu chứng và **> 50%** không giảm thị lực; theo dõi bằng **thị lực/đáy mắt 6–12 tháng đến 8 tuổi, sau đó hằng năm đến tuổi trưởng thành**. **Không chụp MRI định kỳ** khi thị lực ổn — MRI chỉ khi khám mắt gợi ý OPG hoặc trẻ > 2 tuổi khám nhiều lần không kết luận (guideline không khuyến cáo MRI sàng lọc vì **FASI dương tính giả**). Nếu cần điều trị thì **tránh xạ ở trẻ NF1**; xạ chỉ dành cho trẻ **> 8–10 tuổi** và khi đã hết lựa chọn.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [431 – U thần kinh thị: glioma vs meningioma](../431-u-than-kinh-thi/lesson.md) (phân biệt hình ảnh trong trục vs tram-track)

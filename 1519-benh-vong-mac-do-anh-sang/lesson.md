@@ -233,6 +233,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu triển khai (implementation) đánh giá quy trình sàng lọc–tư vấn và tỷ lệ tái phơi nhiễm.
    - **Nguồn:** PMC6460723 (2019); PMC10313552 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đối chiếu: bên trái là **laser con trỏ** — đốm vàng nhỏ đúng hố trung tâm, mắt bên kia bình thường; bên phải là **nhìn mặt trời** — đốm vàng nhưng **FAF và FA gần như bình thường**. Vì sao FAF/FA bình thường mà không được trấn an? (Ảnh: `images/composite_1519_laser-vs-solar.jpg`)
+   - **Đáp án:** FAF đo **lipofuscin trong RPE**; tổn thương do ánh sáng nằm ở **tế bào cảm quang** nên RPE còn sống → FAF bình thường, còn FA chỉ rò khi có CNV/viêm. Chốt chẩn đoán là **SD-OCT**: mất **EZ/IZ khu trú** ± khoang giảm phản xạ nhỏ dưới hố trung tâm.
+2. **[Hình ảnh]** OCT sau 6 tháng: mất **EZ/IZ và một phần nhân ngoài**, trong khi **các lớp trong và ILM còn liên tục**, không nang bờ, không operculum. Đây là tổn thương gì và có chỉ định mổ không? (Ảnh: `images/1519_solar-retinopathy_OuterHole-OCT_PMC6749640.jpg`)
+   - **Đáp án:** **Lỗ võng mạc ngoài (outer retinal hole)** — chỉ mất lớp ngoài. **Không phải lỗ hoàng điểm toàn thành** (lỗ toàn thành mất liên tục toàn bộ kể cả ILM, có nang bờ và thường có operculum), nên **không có chỉ định PPV**; mổ trong trường hợp này có thể làm nặng thêm.
+3. **[Cơ chế]** Vì sao cùng một nguồn sáng chỉ gây bỏng da nhẹ nhưng lại đốt cháy điểm vàng, và vì sao **nhật thực** nguy hiểm hơn nhìn mặt trời bình thường?
+   - **Đáp án:** Đồng tử giãn 7 mm có diện tích **0,385 cm²** nhưng ảnh hội tụ trên võng mạc chỉ ~**50 µm** (~2 × 10⁻⁵ cm²) → năng lượng tập trung **~19.000 lần**; hoàng điểm có mật độ tế bào nón cao nhất, không mạch máu trong hố và melanin RPE hấp thụ mạnh 400–700 nm. Khi nhật thực, ánh sáng môi trường yếu làm **đồng tử giãn** trong khi ảnh mặt trời vẫn chói → liều cao hơn.
+4. **[Thực hành]** Bé trai 12 tuổi bị điện giật, nhìn mờ hai mắt, OCT mất EZ và RPE, đáy mắt có "cherry-red spot". Có gọi là bệnh võng mạc do ánh sáng không? Cần khám thêm gì và tiên lượng ra sao?
+   - **Đáp án:** **Không** — cơ chế là **dòng điện và co mạch**, không phải photon, dù hình ảnh giống. Cần khám **thể thủy tinh** (đục là biểu hiện hay gặp nhất của điện giật) và tìm tổn thương kiểu **Purtscher** (đốm bông, xuất huyết). Tiên lượng có thể tốt: ca nguồn đi từ **6/9 lên 6/6** với OCT tái tổ chức sau **3 tháng**.
+
 ## Bài liên quan chéo
 - [441 – OCT hoàng điểm](../441-OCT-hoang-diem/lesson.md)
 - [484 – Nhiễm độc võng mạc do hydroxychloroquine](../484-nhiem-doc-vong-mac-hydroxychloroquine/lesson.md)

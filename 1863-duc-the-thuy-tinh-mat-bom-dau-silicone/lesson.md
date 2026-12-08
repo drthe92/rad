@@ -137,6 +137,17 @@ flowchart TD
 - Nguồn: Madanagopalan VG et al., Indian J Ophthalmol 2019 (PMC6498926), Fig. 1, CC BY-NC-SA 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: đèn khe cho thấy **đục nhân vàng, mất phản xạ đỏ**; AS-OCT tiền phòng bình thường; đáy mắt võng mạc áp. Với mắt đã PPV + bơm dầu 8 tháng, IOP 16 mmHg, không PVR: một thì hay hai thì, và vì sao phải hiệu chỉnh AL? (Ảnh: `images/composite_duc-the-thuy-tinh_va-dau-tien-phong.jpg`)
+   - **Đáp án:** Võng mạc áp, IOP kiểm soát, không PVR → có thể **một thì (phaco + IOL + lấy dầu)**. AL trong dầu **bị đo dài** vì vận tốc truyền trong dầu thấp hơn dịch kính (SS-OCT vẫn dài hơn ~**0,12 mm**) → IOL non → **viễn thị bất ngờ**; hiệu chỉnh **Zhang** đưa sai số về gần 0 và cải thiện ~**0,3 D** ở mắt > 25 mm, chọn **Kane** cho ± 0,50 D hoặc **EVO** cho ± 1,00 D.
+2. **[Hình ảnh]** Boxplot sai số khúc xạ: trước mổ (A) cả hai nhóm lệch **dương ~+4 D**; sau lấy dầu + phaco (C, D) lệch **âm**. Vì sao đảo chiều, và tư vấn trước mổ thay đổi thế nào? (Ảnh: `images/1863_sai-so-khuc-xa_Boxplot_PMC6498926-Fig1-CCBYNCSA.jpg`)
+   - **Đáp án:** Khi **còn dầu**, môi trường sau thể thủy tinh/IOL có **n > 1,336** → công suất khúc xạ hiệu dụng đổi, mắt lệch **viễn thị**; sau khi **lấy dầu**, môi trường về nước → lệch **cận thị** (loạt 135 mắt: **−4,18 ± 5,47 D ở 92% mắt tại tháng 3**). Phải **tư vấn trước** rằng có thể phải đổi kính dù mổ thành công; nhóm hai thì dự đoán tốt hơn (**−1,73 ± 2,04** vs **−0,64 ± 1,75 D**, p = 0,002).
+3. **[Cơ chế]** Vì sao đục thể thủy tinh gần như **chắc chắn** sau cắt dịch kính, và vì sao nhóm bơm dầu có **PSC** nhiều hơn?
+   - **Đáp án:** Sau PPV, khoang dịch kính được thay bằng dịch nội nhãn **giàu oxy hơn** → **áp lực oxy tăng** → đục **nhân xơ** tiến triển nhanh; tới **80%** mắt còn thể thủy tinh bị đục trong **2 năm**. Dầu tiếp xúc bao sau cùng **viêm sau mổ** đẩy nhanh **PSC** (**63,6%** ở nhóm bơm dầu; tuổi cắt **54,5** là ngưỡng nguy cơ cao).
+4. **[Thực hành]** Loạt 272 mắt: một thì vs hai thì có sai số dự đoán trung vị **−0,26 vs +0,21 D** (p = 0,008) nhưng **MAE tương đương**. Chọn thế nào, và làm gì để giảm bong tái phát khi mổ kết hợp?
+   - **Đáp án:** Chọn theo **tình trạng võng mạc**: áp ≥ **3 tháng**, IOP kiểm soát, không PVR tiến triển → **một thì** nếu bệnh nhân muốn một lần mổ; nếu ưu tiên **độ chính xác khúc xạ** hoặc không theo dõi được → **hai thì**. Khi mổ kết hợp: **duy trì tiền phòng bằng viscoelastic** để chặn dầu trào, **lấy dầu qua 3 port** thay vì qua đồng tử (bong **4,4% vs 15,8%**, p = 0,14), kiểm tra **dầu tồn lưu 7,1–7,4%**; ở 42 mắt phaco + lấy dầu đồng thời, bong tái phát chỉ **2,4%** — nhưng đây là loạt nhỏ, không được hứa "một thì là an toàn".
+
 ## Bài liên quan chéo
 - [1837 – Dầu silicone trong tiền phòng & tổn thương nội mô giác mạc](../1837-dau-silicone-tien-phong-ton-thuong-noi-mo/lesson.md)
 - [1410 – Lấy dầu silicone & dầu tồn lưu](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)

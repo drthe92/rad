@@ -159,6 +159,17 @@ flowchart TD
 - Nguồn ảnh: Hammer M và cs. 2025 (PMC11756122) Fig. 2, CC BY 4.0; Sborgia G và cs. 2026 (PMC13427321) Fig. 1, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** (a) Đèn khe: **lớp dầu ở nửa dưới tiền phòng, bờ trên phẳng và ngang**; (b) đáy mắt: **giọt trắng ngà bám võng mạc vùng dưới**. Vì sao tổn thương nằm ở phía dưới, và phân biệt với mủ tiền phòng bằng dấu nào? (Ảnh: `images/1864_dau-silicone-nang_Slitlamp_PMC4009140-Fig2-CCBY.jpg`)
+   - **Đáp án:** Dầu nặng (HSO) có **tỷ trọng 1,02–1,06 g/cm³ > 1** nên **chìm** và đọng ở nơi thấp nhất — đây là hệ quả vật lý, không phải vị trí đặt kim. Mủ có **bờ cong**, dịch đục, fibrin, đồng tử dính; dầu có **bờ ngang phẳng**, dịch phía trên trong, không fibrin, và khi **nghiêng đầu 30°** bờ dầu **vẫn ngang** còn mủ không đổi theo trọng lực.
+2. **[Hình ảnh]** UBM bốn góc: **Densiron XTRA tăng echo ở góc DƯỚI** (p < 0,01), trong khi dầu **2.000 cSt và 5.000 cSt tăng echo ở góc TRÊN** (p = 0,04 và 0,02). Giải thích và điều này đổi cách khám thế nào? (Ảnh: `images/1864_dau-silicone-nang_UBM_PMC11971159-Fig2-CCBY.jpg`)
+   - **Đáp án:** Cùng một hiện tượng **dầu thấm bè**, nhưng **vị trí đảo ngược theo tỷ trọng** (dầu nặng chìm xuống góc dưới, dầu nhẹ nổi lên góc trên). UBM phát hiện **dầu thấm bè dưới lâm sàng** khi đèn khe không thấy hạt dầu → giải thích **tăng nhãn áp muộn**. Vì vậy với HSO **luôn quét góc dưới** (và đáy dưới), không suy từ mắt dầu nhẹ sang mắt dầu nặng.
+3. **[Cơ chế]** Vì sao tăng nhãn áp sau bơm HSO có **hai đỉnh thời gian**, và vì sao không được mở thông đồng tử cho mọi ca tăng nhãn áp sớm?
+   - **Đáp án:** **Đỉnh sớm ≤ 14 ngày** do **bơm quá đầy (overfill) và viêm tiền phòng**; **đỉnh muộn** do **nhũ tương hóa bít bè + viêm**, đi kèm **hạt dầu ở góc dưới** (loạt 100 mắt: IOP **13,3 ± 5,6 → cao nhất 23,3 ± 8,5 → 13,7 ± 7,2 mmHg** sau lấy dầu). Mở thông đồng tử ở mắt **không có dầu bít đồng tử** là can thiệp **vô ích và có hại**: phải kiểm tra overfill bằng siêu âm và điều trị viêm trước.
+4. **[Thực hành]** Giữ dầu **1 tháng** so với **3 tháng**: dính **91,6% vs 81,8%** (p = 0,4), nhưng nhóm 3 tháng có **IOP tăng có ý nghĩa sau 3 tháng** (p < 0,001) và **mất lợi ích thị lực ở 12 tháng**. Chọn thời gian nào, và giới hạn của bằng chứng là gì?
+   - **Đáp án:** Chọn **ngắn nhất đủ để võng mạc ổn định** (1 tháng khi được) vì lợi ích giải phẫu **tương đương** mà ít biến chứng hơn; DensironXTRA tháo trung vị **70 ngày** vẫn đạt dính **98,8%**. Bằng chứng là **hồi cứu, 46 mắt, một trung tâm, không phải RCT** → không được biến thành "mọi ca chỉ cần 1 tháng"; tương tự, phân tích gộp cho **RR tăng nhãn áp 1,55 (1,06–2,28)** ở mô hình hiệu ứng cố định nhưng **1,51 (0,98–2,33; p = 0,06)** ở mô hình ngẫu nhiên — **xu hướng, chưa đủ chắc**, không được gọi là "HSO gây glôcôm".
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1837 – Dầu silicone trong tiền phòng & nội mô giác mạc (dầu NHẸ nổi trên)](../1837-dau-silicone-tien-phong-ton-thuong-noi-mo/lesson.md)

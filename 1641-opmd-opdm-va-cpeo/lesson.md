@@ -177,6 +177,17 @@ flowchart TD
 - Nguồn ảnh: sơ đồ tự vẽ, **CC0** (không phải ảnh bệnh nhân).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI T1 cẳng chân: **thay mỡ ưu thế cẳng chân**, nặng nhất ở **tibialis anterior** và **extensor digitorum longus**; T2 có **tăng tín hiệu ở tibialis anterior**; FLAIR sọ có tăng tín hiệu chất trắng nhẹ. Nghi bệnh nào, và vì sao **không** phải OPMD? (Ảnh: `images/1641_opdm-ptosis-mri_MRI_PMC11903759-F1.jpg`)
+   - **Đáp án:** Hướng **OPDM** (ca nguồn là OPDM4, **126 CGG ở RILPL1**). Yếu **gốc chi** chiếm **80% OPMD** và OPMD nặng ở **adductor magnus**, trong khi OPDM yếu **ngọn chi** (**77% OPDM1**) và thay mỡ **cẳng chân > đùi** (TA/EDL). T2 tăng ở TA nghĩa là **phù cơ trên nền thay mỡ** — hai quá trình cùng tồn tại, không loại trừ nhau.
+2. **[Hình ảnh]** Sơ đồ phân bố cơ: **A** khởi phát 56 tuổi, yếu **đùi** khi đứng dậy; **B** khởi phát 24 tuổi, yếu **cổ chân/bàn chân**, đi lại khó. Mỗi trường hợp là bệnh nào và xét nghiệm nào chốt? (Ảnh: `images/1641_so-do-phan-bo-co.png`)
+   - **Đáp án:** **A = OPMD** → **PABPN1 GCN (PCR)** + **videofluoroscopy** tìm cricopharyngeal bar. **B = OPDM** → **MRI cẳng chân** (thay mỡ TA/EDL) + **TP-PCR CGG/CCG**; nếu có **sa sút nhận thức/mất điều hòa** thì tìm **DWI viền vỏ–tủy** để nghĩ OPDM3/NIID. Cơ chế: cả hai đều là bệnh cơ di truyền có thay mỡ, nhưng **protein/chuỗi lặp và nhóm cơ đích khác nhau**.
+3. **[Cơ chế]** Vì sao OPDM3/NIID **sáng trên DWI**, và vì sao không được chẩn đoán "nhồi máu cấp" chỉ vì DWI sáng?
+   - **Đáp án:** Tổn thương **xốp bào (spongiform change)** và phù nội bào làm **giảm chuyển động phân tử nước** → DWI tăng tín hiệu. Nhưng tổn thương nằm ở **viền vỏ–tủy**, thường **hai bên**, **không theo lãnh thổ mạch**, **không có tắc mạch lớn tương ứng** và **tiến triển nhiều năm** → phải đọc **ADC + MRA + bối cảnh** trước khi nghĩ nhồi máu.
+4. **[Thực hành]** Cricopharyngeal bar gặp ở **53% OPMD** nhưng **80% ở viêm cơ thể vùi (IBM)**. Dùng dấu này thế nào cho đúng, và khi nào chỉ định mở cơ cricopharyngeus?
+   - **Đáp án:** Bar **không đặc hiệu** (còn gặp ở trào ngược, sau xạ, tuổi già) — chỉ có giá trị trong bối cảnh **yếu gốc chi, > 50 tuổi, PABPN1**. Chỉ định mở cơ khi **sặc/ứ đọng dai dẳng kèm sụt cân hoặc viêm phổi tái diễn**; tư vấn trước mổ rằng trong 39 ca, **25 hết triệu chứng, 10 cải thiện rõ**, nhưng **12/35 ca đáp ứng tái phát sau trung bình 39 tháng**.
+
 ## Bài liên quan chéo
 
 - [498 – Kearns–Sayre & CPEO](../498-kearns-sayre-cpeo/lesson.md) — thể ty thể của cùng mẫu hình sụp mi/liệt nhãn cầu, có **block dẫn truyền tim**.

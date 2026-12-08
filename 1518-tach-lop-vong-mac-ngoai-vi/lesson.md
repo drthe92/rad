@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu đo lặp UWF-OCT, tính **MDC** cho chiều cao khoang và đường kính lỗ; Delphi đồng thuận về khoảng theo dõi.
    - **Nguồn:** PMC13028219 (2026); PMC13316662 (2026); PMC7125323 (2020).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên trái là vòm trong suốt ở thái dương dưới với **mạch máu đi trên vòm**, bên phải là SD-OCT cắt qua vòm có **cột tăng phản xạ bắc ngang khoang**. Hai dấu này chốt tách lớp thay vì bong võng mạc như thế nào? (Ảnh: `images/composite_1518_fundus-va-oct.jpg`)
+   - **Đáp án:** Mạch máu nằm **trong lá trong** nên khi lá trong nâng lên, mạch **đi theo vòm**; bong võng mạc thì mạch nằm **trên màng bong, sát đáy**. Khoang giảm phản xạ **có cột Müller bắc cầu** là dấu đặc hiệu của tách lớp; bong võng mạc mạn **không có cột** và **dính đĩa thị/ora**.
+2. **[Hình ảnh]** Chuỗi ảnh hồng ngoại – FAF – OCT ở bốn thời điểm: lần chụp thứ hai xuất hiện **lỗ lớp ngoài** thấy rõ trên hồng ngoại nhưng không thấy trên FAF; lần thứ ba tổn thương thành **schisis-detachment**. Vì sao không được dùng FAF để "chốt" tách lớp, và vì sao lỗ lớp ngoài lại quan trọng đến thế? (Ảnh: `images/1518_tach-lop-ngoai-vi_FAF-IR-OCT_PMC7125323-Fig3.jpg`)
+   - **Đáp án:** Trong loạt 27 mắt, **toàn bộ tách lớp và 9/10 mắt bong võng mạc đều giảm huỳnh quang** → FAF chỉ để **lập bản đồ bờ tổn thương**, không phân biệt được ba thực thể; hồng ngoại xuyên qua lá trong và môi trường đục nên thấy lỗ sớm hơn. Lỗ lớp ngoài cho **dịch nhầy rỉ xuống khoảng dưới võng mạc**, biến tách lớp ổn định thành **schisis-detachment** cần **laser bao quanh**.
+3. **[Cơ chế]** Vì sao tách lớp gây **khiếm khuyết thị trường tuyệt đối**, còn bong võng mạc thường chỉ gây khiếm khuyết **tương đối**?
+   - **Đáp án:** Tách lớp cắt đứt **synapse giữa tế bào quang thụ và tế bào lưỡng cực tại lớp rối ngoài (OPL)** → tín hiệu mất hoàn toàn trên vùng tách. Bong võng mạc chỉ **đẩy võng mạc ra khỏi RPE**; tế bào quang thụ còn sống một thời gian nên vùng bong chỉ **giảm nhạy cảm**. Vì vậy **đo thị trường** có giá trị theo dõi hơn **đo thị lực**.
+4. **[Thực hành]** Nam 60 tuổi, vòm tách lớp thái dương dưới, thị lực 20/20, không triệu chứng, UWF-OCT **không có rách lớp ngoài** và **không dịch dưới võng mạc**. Theo dõi hay mổ? Nếu đồng nghiệp đề nghị "chọc hút dịch dưới võng mạc" thì trả lời thế nào?
+   - **Đáp án:** **Theo dõi 6–12 tháng** (chỉ **0,05%** tách lớp thoái hóa tiến triển thành R-RD; đoàn hệ **218 mắt/9 năm** có **0 ca** schisis-detachment khu trú tiến triển). **Không chọc:** dịch trong khoang là **dịch nhầy** nên không chảy qua kim, thao tác còn **tạo rách lớp ngoài** và **đưa dịch kính vào khoảng dưới võng mạc**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1481 – Lỗ rách võng mạc cấp chưa bong: laser dự phòng hay theo dõi](../1481-lo-rach-vong-mac-laser-du-phong/lesson.md) (mặt "có lỗ thật" của võng mạc ngoại vi)

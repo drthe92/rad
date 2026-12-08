@@ -170,6 +170,17 @@ flowchart TD
 - Nguồn ảnh: Shao Y, *Front Med* 2023 (PMC10288839) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép: bên trái là gonioscopy thấy **dầu ở góc**, đèn khe thấy **bờ dầu giới hạn rõ** trong tiền phòng; bên phải là specular microscopy cùng một mắt — trước bơm dầu **2.717 tế bào/mm²**, trước lấy dầu **2.624 tế bào/mm²**. Mức giảm là bao nhiêu và đã đủ chỉ định lấy dầu chưa? (Ảnh: `images/composite_dau-tien-phong-va-noi-mo.jpg`)
+   - **Đáp án:** Giảm **93 tế bào/mm² ≈ 3,4%**, **dưới mức trung bình 7,6%** của loạt 54 mắt → mất nhẹ **không** đồng nghĩa mổ ngay. Quyết định dựa trên **xu hướng ECD** + **thời gian còn phải giữ dầu** (nguy cơ tăng vọt từ ≥ 10 tháng) + **tình trạng võng mạc** (lấy dầu làm bong tái phát **14,9–22,4%**) + mắt bên làm chuẩn.
+2. **[Hình ảnh]** Dải trắng xám **ngang đúng khe mi**, bờ rõ, có **lỗ nhỏ kiểu phô mai Thụy Sĩ**, bắt đầu từ rìa hai bên. Chẩn đoán, vì sao tổn thương có hình dải, và điều trị bước đầu? (Ảnh: `images/1837_benh-giac-mac-dai_Slitlamp_PMC8342885-Fig1-CCBY.jpg`)
+   - **Đáp án:** **Bệnh giác mạc dải do dầu** — canxi (calci hydroxyapatit) lắng ở **màng Bowman/lớp đáy biểu mô**; khe mi là nơi **màng nước mắt bốc hơi mạnh nhất** nên pH và nồng độ canxi bề mặt tăng cục bộ → lắng **hình dải ngang**, không phải đốm tròn. Điều trị: **EDTA 0,05 mol/L thấm 5–30 phút** ± gọt biểu mô nông; dự phòng thật là **kiểm soát thời gian giữ dầu** (nhóm bệnh dải giữ dầu **13,96 ± 10,71** so với **7,86 ± 6,81** tháng; chấn thương vùng III **OR 6,88**).
+3. **[Cơ chế]** Vì sao tổn thương nội mô **khu trú đúng vùng dầu tiếp xúc** thay vì lan tỏa, và vì sao dầu nhẹ lại hay gây tổn thương **nửa trên** giác mạc?
+   - **Đáp án:** Giọt dầu **chặn trao đổi chất tại chỗ**: nội mô không có mạch, lấy glucose/oxy từ dịch tiền phòng nên vùng dưới giọt bị **ứ CO₂, thiếu glucose**, bơm Na⁺/K⁺-ATPase suy cục bộ → phù **khu trú**; cộng thêm **độc tế bào** và **viêm**. Dầu nhẹ có **tỷ trọng 0,97 g/cm³** nên **nổi lên trên** → khi ngồi đọng ở **12 giờ**, khi nằm ngửa dàn ra chạm **nội mô trung tâm** (thời gian tiếp xúc phụ thuộc tư thế ngủ).
+4. **[Thực hành]** Trong cùng 54 mắt, dầu thấy ở **12/54** trên đèn khe, **18/28** khi soi góc và **32/52** dưới kính hiển vi phẫu thuật. Điều này đổi cách khám thế nào, và khi nào mới rửa tiền phòng hoặc lấy dầu?
+   - **Đáp án:** Tỷ lệ phát hiện **phụ thuộc dụng cụ**, nên "đèn khe sạch" **không loại trừ** dầu → dùng **khe sáng hẹp quét mặt sau giác mạc**, **retroillumination** (giọt cản sáng thành đốm tối), **đổi tư thế ngồi–nằm** (bọt dầu nổi lên) và so mắt bên. **Rửa tiền phòng** khi **ECD giảm tiến triển hoặc bắt đầu phù, dầu bám diện rộng**; **lấy dầu** khi võng mạc an toàn và còn chỉ định khác (nhũ tương, nhãn áp, bệnh dải). **Số giọt không tương quan với mất tế bào** → không lấy "nhiều giọt" làm chỉ định.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1410 – Lấy dầu silicone & dầu tồn lưu: nhũ tương hóa, khi nào lấy](../1410-lay-dau-silicone-va-dau-ton-luu/lesson.md)
