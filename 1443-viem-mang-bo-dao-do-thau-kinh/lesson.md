@@ -179,6 +179,17 @@ flowchart TD
 - Nguồn ảnh: *Cureus* 2025 (PMC12457044) Fig. 1, **CC BY 4.0 — nguyên bản**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 83 tuổi, cataract chín 3 tháng, đau nhức vài ngày, IOP 50 mmHg, giác mạc phù, giả mủ, hạt trắng lơ lửng trong tiền phòng và vùng đồng tử. Đây là viêm nội nhãn hay bệnh do thấu kính, và xử trí cấp? (Ảnh: `images/1443_viem-mbd-thau-kinh_Slitlamp_PMC8697789.jpg`)
+   - **Đáp án:** **Phacolytic glaucoma** — bao còn nguyên nhưng protein phân tử lượng cao rò ra, đại thực bào bít bè, góc **mở**, mủ **vô khuẩn**. Xử trí: hạ áp (CAI, chẹn beta, osmotic) + corticoid + atropine rồi **lấy thể thủy tinh** (phaco/ECCE/MSICS); **không** chọc dịch kính + kháng sinh khi không có bằng chứng nhiễm trùng.
+2. **[Hình ảnh]** Nam 60 tuổi, 7 tháng sau phaco biến chứng, viêm nặng đã dùng steroid tại chỗ và uống vẫn tiến triển; đèn khe có mủ tiền phòng, OCT có bong võng mạc co kéo. Vì sao viêm không dứt, và cần tìm gì khi mổ? (Ảnh: `images/1443_viem-mbd-thau-kinh_Slitlamp-OCT_PMC7506203.jpg`)
+   - **Đáp án:** **Mảnh nhân thấu kính (~60% kích thước nhân) còn trong dịch kính, bị màng tăng sinh bao bọc** — ổ kháng nguyên nuôi viêm và gây PVR/bong co kéo. Cần **PPV lấy mảnh nhân**, không chỉ chọc kháng sinh; viêm tái phát dai dẳng sau phaco biến chứng phải nghĩ **LIU do mảnh nhân**, không phải "viêm vô căn".
+3. **[Thực hành]** Khi nào một lần nhãn áp bình thường **không** loại trừ glôcôm do thấu kính, và vì sao phải khám mắt bên?
+   - **Đáp án:** Trong tổng quan, IOP **9 mmHg** lúc đầu rồi **42 mmHg sau 2 ngày** (viêm làm giảm tiết thủy dịch, sau đó bít bè + viêm tăng) — phải đo lại nhiều lần và đo **cả hai mắt**. Khám mắt bên vì **3–23% LIU kết hợp viêm màng bồ đào giao cảm**, biến chứng **mù hai mắt** gắn với chỉ định cắt bỏ nhãn cầu.
+4. **[Cơ chế]** Vì sao "mủ" trong LIU cấy âm, kháng sinh không cải thiện, nhưng corticoid lại đỡ tạm?
+   - **Đáp án:** "Mủ" là **protein thấu kính + đại thực bào + fibrin**, không có vi khuẩn → cấy âm, kháng sinh vô hiệu. Corticoid chỉ **ức chế phản ứng viêm** quanh vật liệu, không loại bỏ kháng nguyên — nên viêm quay lại cho tới khi **lấy vật liệu thấu kính**.
+
 ## Bài liên quan chéo
 - [1438 – Viêm màng bồ đào giao cảm (SO)](../1438-viem-mang-bo-dao-giao-cam/lesson.md) (3–23% kết hợp LIU; mắt bên)
 - [1436 – Bệnh Vogt–Koyanagi–Harada](../1436-benh-vogt-koyanagi-harada/lesson.md) (bong thanh dịch hai bên, hắc mạc dày)

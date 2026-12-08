@@ -183,6 +183,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 78 tuổi, rung nhĩ, đang apixaban 5 mg × 2/ngày, tiêm anti-VEGF mắt phải hôm qua; nay đỏ mắt khu trú, không đau, thị lực 20/40 như trước tiêm. Tổn thương ở đâu, có nên ngừng apixaban, và vì sao? (Ảnh: `images/1449_tiem-noi-nhan_XHDKM-sau-tiem_AS_PMC13102109.jpg`)
+   - **Đáp án:** **Xuất huyết dưới kết mạc đơn thuần** — lành tính, tự tan 1–3 tuần, thị lực không đổi. **Tiếp tục apixaban**: chống đông làm tăng SCH (**OR 3,25**) nhưng không tăng biến chứng nặng trong đoàn hệ lớn; ngừng thuốc ở người có stent/van/rung nhĩ gây huyết khối hoặc đột quỵ, rủi ro lớn hơn nhiều.
+2. **[Hình ảnh]** Nam 54 tuổi, tiêm aflibercept mũi thứ 10: ngày 3 nhìn mờ, ngày 4 chỉ đếm ngón tay, IOP 20 mmHg, tiền phòng có mức máu; ngày 7 IOP 50 mmHg. Chẩn đoán, vì sao IOP tăng dù trước đó không có glôcôm, và hướng xử trí? (Ảnh: `images/1449_hyphema-tan-mau-sau-tiem_AS_PMC13137914.jpg`)
+   - **Đáp án:** Hyphema → **glaucoma tan máu**: hồng cầu thoái hóa giải phóng mảnh màng/hemoglobin **bít lỗ bè** → tăng nhãn áp thứ phát. Xử trí thuốc hạ áp + corticoid tại chỗ; **rửa tiền phòng/PPV khi IOP > 40–50 mmHg không đáp ứng**; **không** đổi hay ngừng anti-VEGF vì biến cố này.
+3. **[Thực hành]** Trước tiêm nội nhãn ở người dùng chống đông: hai câu hỏi bắt buộc về thuốc và thời điểm, ngưỡng INR phải hoãn, và vì sao "ngừng aspirin 3 ngày trước tiêm" là sai?
+   - **Đáp án:** Hỏi **thuốc gì, vì sao dùng** (stent vành < 1 tháng hoặc van cơ học → **tuyệt đối không ngừng**) và **lần dùng cuối** (DOAC tiêm vào **đáy nồng độ**: apixaban/rivaroxaban ~12 giờ, dabigatran 12–24 giờ). Chỉ **hoãn khi INR > 4,5** hoặc đang chảy máu hoạt động — **không có ngưỡng INR nào được chứng minh làm giảm biến chứng**. Tự ngừng aspirin không có bằng chứng và làm tăng biến cố tim mạch.
+4. **[Cơ chế]** Vì sao kháng kết tập tiểu cầu chủ yếu gây xuất huyết dưới kết mạc còn chống đông mới làm tăng xuất huyết **trong mắt** — và vì sao SCH gặp 40–70% kể cả người không dùng thuốc?
+   - **Đáp án:** Ba tầng cầm máu: **tiểu cầu** lo cầm máu tiên phát ở kết mạc/củng mạc (mô mềm, mao mạch nông); **thác đông máu** quyết định cục đông bền trong lòng mạch — nên warfarin (và màng tân mạch PCV/CNV dễ vỡ) mới gây xuất huyết nội nhãn. SCH phổ biến vì kim **27–30G** xuyên **đám rối mạch thượng củng mạc** ở 3,5–4,0 mm sau rìa, khoang dưới kết mạc lỏng nên **0,5–2 mL máu đã loang 360°**.
+
 ## Bài liên quan chéo
 
 - [1424 – Tăng huyết áp & biến cố tim mạch–thận toàn thân sau tiêm anti-VEGF](../1424-tang-ha-va-bien-co-toan-than-anti-vegf/lesson.md) (biến cố toàn thân, không phải tại chỗ)

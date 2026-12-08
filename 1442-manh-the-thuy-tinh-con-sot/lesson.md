@@ -175,6 +175,17 @@ flowchart TD
 
 - Ảnh: **2 tháng** sau lấy mảnh (ca 2), **ECD 458 tế bào/mm²**, **mất tính lục giác**; mắt bên (B) để so sánh. Nguồn *Korean J Ophthalmol* 2011 (PMC3039198), **CC BY-NC 3.0**, nguyên bản.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 65 tuổi, phaco 4 năm trước, mờ mắt 4 tháng, CDVA 20/200, IOP 14 mmHg; giác mạc phù lan tỏa có nếp Descemet, soi góc bị arcus dày che. Vì sao phù lan tỏa dù tổn thương chỉ vài mm², và vì sao IOP 14 mmHg vẫn không loại trừ nguyên nhân do mảnh thể thủy tinh? (Ảnh: `images/1442_manh-the-thuy-tinh_SlitLamp_PMC8844397-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** Viêm khu trú ở góc dưới khuếch tán cytokin trong thủy dịch → phù lan tỏa, nên phù **không tương xứng kích thước mảnh** (mảnh 0,96 × 0,75 mm vẫn cho CDVA 20/200). Mảnh thể thủy tinh tiền phòng **không gây tăng nhãn áp** (khác phacolytic); cả hai ca trong nguồn đều **14–15 mmHg**, nên IOP bình thường không loại trừ.
+2. **[Hình ảnh]** Ảnh UBM (trên) và AS-OCT (dưới) ở cùng bệnh nhân: mũi tên M1 chỉ một cấu trúc đặc nằm sát mặt sau giác mạc. Đây là gì, và vì sao hai thăm khám này — không phải đèn khe hay CT — lại là chốt? (Ảnh: `images/1442_manh-the-thuy-tinh_UBM-ASOCT_PMC8844397-Fig2-CCBYNCND.jpg`)
+   - **Đáp án:** Mảnh thể thủy tinh **0,96 × 0,75 mm ở 6 giờ, dính nội mô**. UBM 35–50 MHz xuyên qua arcus/sẹo/mống mắt, thấy mảnh tăng hồi âm và đo được **khoảng cách mảnh–nội mô**; AS-OCT cho mặt cắt góc phân giải cao. Đèn khe bị arcus che, còn CT/MRI vô ích vì mảnh **không cản quang**.
+3. **[Thực hành]** Mắt giả thể thủy tinh phù giác mạc một bên, soi góc không thấy gì. Trước khi đặt lịch ghép giác mạc, phải loại ba thứ nào và bằng cách nào?
+   - **Đáp án:** Loại **mảnh thể thủy tinh sót** (UBM + AS-OCT), **tăng nhãn áp do corticoid** (đo IOP, hỏi liều/thời gian corticoid), **viêm nội mô do HSV/CMV** (soi đèn khe tìm tế bào, PCR nếu cần). Chỉ đo **ECD sau khi hết phù** — số đo lúc giác mạc phù là sai hoặc không đo được.
+4. **[Cơ chế]** Vì sao một mảnh cỡ 1 mm có thể nằm yên 4–15 năm rồi mới gây viêm tiền phòng tái diễn?
+   - **Đáp án:** Mảnh bị **mống mắt che hoặc nằm trong túi bao** — ngách kín, không tiếp xúc nội mô nên không triệu chứng. Khi **đồng tử giãn/co**, **đổi tư thế đầu**, hoặc **dịch kính hóa lỏng làm mất giá đỡ**, mảnh thoát ra tiền phòng rồi **chìm xuống 6 giờ** (mảnh đặc nặng hơn thủy dịch) và bắt đầu cọ nội mô.
+
 ## Bài liên quan chéo
 - [1428 – Phù giác mạc mất bù sau implant corticoid lạc tiền phòng](../1428-phu-giac-mac-sau-implant-tien-phong/lesson.md) — **cùng gamut "vật trắng trong tiền phòng"**, khác hình thái (thanh 6 mm vs mảnh < 2 mm) và khác xử trí.
 - [1411 – Tăng nhãn áp do corticoid nội nhãn](../1411-tang-nhan-ap-do-corticoid-noi-nhan/lesson.md) — biến cố **thường đi kèm** vì bệnh nhân hay được dùng corticoid kéo dài cho "viêm không rõ nguyên nhân".

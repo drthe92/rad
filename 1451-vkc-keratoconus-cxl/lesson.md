@@ -175,6 +175,17 @@ flowchart TD
 - Bài học từ ca thật: bệnh nhân **bỏ tái khám từ 14 tuổi** và **tự dùng corticoid** → **IOP 54 mmHg, C/D 0,95** (PMC11847309). Giáo dục bệnh nhân/ gia đình là một phần của điều trị.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé gái 14 tuổi, ngứa mắt hai bên theo mùa, sợ ánh sáng, đổi kính liên tục; lật mi trên thấy nhú khổng lồ đỉnh dẹt xếp thành dãy. Chẩn đoán, phân độ Bonini, và hai việc phải làm ngay? (Ảnh: `images/1451_vkc_PMC11847309-cureus-0017-00000077901-i01.jpg`)
+   - **Đáp án:** **VKC thể sụn mi**. Có nhú khổng lồ + viêm giác mạc chấm nông → **Bonini grade 3**; nếu đã có sẹo/keratoconus → grade 4. Ngay: (1) **tomography giác mạc** tìm keratoconus; (2) **đo nhãn áp + nhuộm fluorescein** tìm loét khiên **trước khi kê corticoid**.
+2. **[Hình ảnh]** Bé trai 11 tuổi VKC nặng, đau mắt phải 5 ngày, khuyết biểu mô hình bầu dục ở 1/3 trên giác mạc, đáy trắng đục. Chẩn đoán, vì sao không phải loét nhiễm khuẩn thông thường, và phải kiểm tra gì cùng lúc? (Ảnh: `images/1451_vkc_shield-ulcer_PMC9376221-Fig4.jpg`)
+   - **Đáp án:** **Loét khiên** — đúng vị trí nhú khổng lồ cọ xát, đáy có **mảng fibrin**; cơ chế **cọ xát + viêm**, không có mủ tiền phòng. Vẫn phải **cấy/soi tươi** vì loét khiên có thể bội nhiễm và vì sắp dùng corticoid. Kiểm tra cùng lúc: **nhãn áp, tomography, mắt còn lại**; điều trị corticoid mạnh ngắn ngày + CsA/tacrolimus, bóc mảng fibrin, chống dụi mắt.
+3. **[Thực hành]** Checklist trước CXL ở trẻ VKC — bốn điều kiện, và ngưỡng CCT nào làm đổi protocol?
+   - **Đáp án:** **Bề mặt yên ≥ 2–4 tuần** (không loét khiên/mảng fibrin/viêm hoạt động — viêm mắt hoạt động là **chống chỉ định**), **IOP đã đo** và trong giới hạn (đo lại sau 2–4 tuần nếu đang corticoid), **CCT mỏng nhất > 400 µm** (nếu **< 400 µm** dùng **riboflavin ưu trương/nomogram sub400**), và **gia đình/trẻ cam kết** không dụi mắt, tái khám đúng hẹn, không tự mua corticoid.
+4. **[Cơ chế]** Vì sao "đã CXL" không có nghĩa "đã an toàn" ở trẻ VKC — và vì sao nhãn áp ở mắt keratoconus dễ bị đọc **thấp giả**?
+   - **Đáp án:** CXL **chặn ectasia, không chặn viêm**: ca 18 tuổi CXL hai mắt vẫn mờ đi rồi **bùng phát VKC**, tự dùng corticoid → **IOP 54 mmHg (OD)**, C/D 0,95; **4,2% phải CXL lại** (trung bình 36 tháng), **7,9% tiến triển sau 10 năm**, **25% mắt còn lại cần CXL**. Giác mạc mỏng (CCT thấp) làm IOP đo **thấp giả** → đo cùng máy/cùng thời điểm, so nền trước corticoid, soi đĩa thị + OCT RNFL.
+
 ## Bài liên quan chéo
 - [1414 – Keratoconus ở trẻ Down syndrome: ngưỡng tomography riêng, CXL](../1414-keratoconus-down-syndrome/lesson.md)
 - [1412 – Đo khúc xạ lý liệt ở trẻ đặc biệt](../1412-do-khuc-xa-ly-liet-tre-dac-biet/lesson.md)

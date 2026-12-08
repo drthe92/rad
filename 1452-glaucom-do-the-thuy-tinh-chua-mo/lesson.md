@@ -144,6 +144,17 @@ flowchart TD
 - Nguồn: Case Rep Ophthalmol Med 2011, PMC3350162, CC BY 3.0 (Fig. 1).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 76 tuổi, đau dữ dội mắt trái 1 ngày, thị lực sáng tối, IOP 48 mmHg; tiền phòng đục như sữa che mống mắt, có tinh thể trắng lấp lánh trên nội mô. Vì sao không thấy mống mắt, góc đóng hay mở, và điều trị nào chữa nguyên nhân? (Ảnh: `images/1452_phacolytic_SL-milky-AC_PMC8207859-F2.jpg`)
+   - **Đáp án:** Huyền phù **protein thể thủy tinh + đại thực bào + tinh thể cholesterol/lipid** tán xạ ánh sáng mạnh (Tyndall) → **đục như sữa**, che mống mắt. Thể **phacolytic**: tiền phòng **sâu, góc MỞ** (khác phacomorphic). Chữa nguyên nhân là **lấy thể thủy tinh**; hạ áp + corticoid chỉ là cầu nối.
+2. **[Hình ảnh]** Nam 79 tuổi, đã phaco 7 năm, nay IOP 60 mmHg, tiền phòng sâu 3,33 mm; vỏ trước canxi hóa, nhân nâu "lặn" xuống dưới. Vì sao đã có IOL mà vẫn phacolytic, và xử trí ca này? (Ảnh: `images/1452_phacolytic_SL-sunset-nucleus_PMC10627700-F1.jpg`)
+   - **Đáp án:** **Cortex còn lại sau bao sau** rò protein — thể hiếm nhưng đã báo cáo, nên **có IOL không loại trừ** phacolytic. Xử trí **ECCE + trabeculectomy** (ca gốc: ngày 1 **IOP 11 mmHg**, thị lực **đếm ngón tay 20 cm**); bao không vững nên không đặt IOL.
+3. **[Thực hành]** Mắt còn thể thủy tinh, IOP 48–60 mmHg do phacolytic: thuốc nào dùng làm cầu nối, thuốc nào tránh, và có nên chọc tiền phòng?
+   - **Đáp án:** Dùng **ức chế beta tại chỗ + alpha-agonist + ức chế carbonic anhydrase**, thêm **acetazolamide uống/IV** và **mannitol 20%** khi IOP rất cao; **tránh pilocarpine** (co đồng tử, tăng viêm, không mở được góc đã mở). **Không chọc tiền phòng thường quy** — làm chậm lấy thể thủy tinh; chỉ cấy khi nghi viêm nội nhãn. Sau đó **lấy thể thủy tinh ± trabeculectomy**.
+4. **[Cơ chế]** Vì sao phacolytic cho góc MỞ, tiền phòng SÂU còn phacomorphic cho góc ĐÓNG, tiền phòng NÔNG — và vì sao thể thủy tinh dính nội mô có thể bị đọc là "áp-xe giác mạc"?
+   - **Đáp án:** Phacolytic: bao còn nguyên nhưng **protein rò qua**, không đẩy mống mắt ra trước → góc mở, tiền phòng sâu. Phacomorphic: thể thủy tinh **phồng/to** đẩy mống mắt ra trước → góc đóng, tiền phòng nông. Thể thủy tinh **dính chặt nội mô** gây thâm nhiễm + khiếm khuyết biểu mô → **giả áp-xe** (ca 73 tuổi bị điều trị kháng sinh/kháng nấm 2 tháng); mô bệnh là **bạch cầu đa nhân + đại thực bào + tế bào khổng lồ** quanh chất thể thủy tinh, không phải nhiễm khuẩn.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1442 – Mảnh thể thủy tinh còn sót trong tiền phòng: mảnh 0,96 × 0,75 mm, IOP 14–15 mmHg, UBM/AS-OCT là chốt](../1442-manh-the-thuy-tinh-con-sot/lesson.md)

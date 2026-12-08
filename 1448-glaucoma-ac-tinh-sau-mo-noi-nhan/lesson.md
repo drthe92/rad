@@ -183,6 +183,17 @@ flowchart TD
 - Nguồn ảnh: Qin YJ và cs, *BMC Ophthalmol* 2025 (PMC12036250) Fig. 2, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba mắt PACG đã phaco, UBM trước phaco, sau phaco và sau ZHV. Hàng nào có màng mống mắt–IOL bị đẩy ra trước vượt đường nối hai gai củng mạc, và tham số nào khác nhau **trước cơn**? (Ảnh: `images/1448_glaucoma-ac-tinh_UBM-PACG_PMC12036250-F2.jpg`)
+   - **Đáp án:** **PACG-2 và PACG-3**; lúc cơn **lens vault 0,46 mm**, **AVD 0,69 mm** (dương = vượt đường nối gai củng mạc). Trước cơn chỉ **CBTmax** khác: **0,87 ± 0,09 vs 0,95 ± 0,09 mm** (p = 0,001; **AUC 0,74**), còn **AL và ACD không khác** (p = 0,101 và 0,638) — nên **AL ngắn/ACD nông không đủ để tiên đoán**.
+2. **[Hình ảnh]** Nam 82 tuổi, nanophthalmos, 2 tháng sau phaco không biến chứng, IOP 18,6–30,8 mmHg dù đã dùng thuốc hạ áp. (a,b) khác (c,d) thế nào, ba chẩn đoán phân biệt, và dấu hiệu nào loại trừ bít đồng tử? (Ảnh: `images/1448_glaucoma-ac-tinh_SL-nanophthalmos_PMC5824548-F1.jpg`)
+   - **Đáp án:** (a,b) **tiền phòng rất nông, mống mắt áp sát giác mạc**; (c,d) sau laser/mổ **tiền phòng sâu, thấy rõ IOL**. DDx: **aqueous misdirection**, **bít đồng tử**, **tràn dịch thể mi–hắc mạc** (kèm tắc bao). Loại bít đồng tử: mống mắt **không phồng kiểu iris bombe** và **mở mống mắt + gỡ dính góc đã thất bại**.
+3. **[Thực hành]** Nêu bộ ba chẩn đoán glôcôm ác tính, bước đầu tiên khi gặp tiền phòng dẹt sau mổ, và vì sao **pilocarpine chống chỉ định**?
+   - **Đáp án:** (1) tiền phòng dẹt **cả trung tâm lẫn ngoại vi**, (2) **IOP cao**, (3) **sau mổ nội nhãn** với **PI đã thông**. Bước đầu: **đo IOP trước** — dẹt + IOP **thấp** là rò/quá lọc, xử trí ngược. Pilocarpine **co thể mi**, đẩy mỏm thể mi áp sát chu biên thể thủy tinh/IOL, làm nặng thêm; thuốc chủ lực là **atropine 1%**.
+4. **[Cơ chế]** Vì sao nhãn áp cao mà tiền phòng lại dẹt, và vì sao chọc tiền phòng "cho xẹp" là vô ích?
+   - **Đáp án:** Thủy dịch bị đẩy **về khoang sau (dịch kính)**; áp lực khoang sau cao hơn tiền phòng, **củng mạc truyền áp lực đó ra thành nhãn cầu** nên đo được IOP cao, trong khi **tiền phòng bị bóp rỗng** — IOP không phản ánh áp lực tiền phòng. Chọc tiền phòng: dịch bị đẩy ra ngay, không giải quyết, lại có nguy cơ **rò/mất tiền phòng và viêm nội nhãn**.
+
 ## Bài liên quan chéo
 
 - [418 – Nanophthalmos & hội chứng tràn dịch hắc mạc](../418-nanophthalmos-tran-dich-hac-mac/lesson.md)

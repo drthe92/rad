@@ -165,6 +165,17 @@ flowchart TD
 - **Nguồn ảnh:** Üçgül AY, Aktaş Z. *Turk J Ophthalmol* 2026;56(2):135–139 (PMC13112503), Fig. 3 — **CC BY-NC-ND 4.0**, dùng **nguyên bản**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 40 tuổi, microhook 14 tháng trước, hạ áp kéo dài; AS-OCT mặc định và gonioscopy tuyến trước đều "không thấy khe". Vì sao bị bỏ sót, ảnh chỉnh trục tay cho thấy gì, và xử trí? (Ảnh: `images/1447_rach-the-mi-sau-migs-va-yamane_AS-OCT-manual_PMC11743908-Fig4.jpg`)
+   - **Đáp án:** Ở chế độ tự động 45°, **mống mắt xoay ra trước che góc**, nên máy báo bình thường. Chỉnh trục tay **23°–203°** mới lộ **bong góc + tiếp xúc mống mắt–bè** — khe thể mi **203°**. Xử trí: **cyclopexy** (ca gốc làm ab interno); sau mổ IOP **35 mmHg** do **tăng áp dội ngược**, phải thêm van.
+2. **[Hình ảnh]** Nam 71 tuổi, cố định IOL kiểu Yamane 1 tháng trước, IOP 4 mmHg, tiền phòng nông, gonioscopy không thấy khe. Ảnh đang phân độ gì, đây có phải khe thật, và vì sao vẫn phải làm UBM? (Ảnh: `images/1447_rach-the-mi-sau-migs-va-yamane_AS-OCT-CCD-grade_PMC11316275-Fig1.jpg`)
+   - **Đáp án:** Phân độ **tràn dịch thể mi–hắc mạc (CCD) grade 0–3** theo độ dày thể mi (1 < ½, 2 ≥ ½, 3 > độ dày). CCD sau Yamane gặp **80% ngày 1**, phần lớn thoáng qua; nhưng nếu **kéo dài + nếp hoàng điểm** phải tìm **khe sau** quanh haptic — khe này **nằm ngoài tầm gonioscopy** nên phải **UBM/siêu âm**; atropine thường thất bại vì haptic giữ khe mở.
+3. **[Thực hành]** Khe thể mi được xử trí theo kích thước thế nào, và dấu hiệu nào cho biết khe **đã đóng**?
+   - **Đáp án:** **< 3 giờ**: atropine 1% + corticoid 2–4 tuần, thất bại → **argon laser** qua gonioprism; **3–6 giờ**: **cyclopexy** (ab externo hoặc ab interno); **> 6 giờ**, khe 360° hoặc khe sau Yamane có haptic chèn → **PPV + bơm khí**, chỉnh/rút haptic. Sau đóng khe, **IOP 40–42 mmHg ngày 1–3 = tăng áp dội ngược, dấu hiệu thành công** — xử trí bằng thuốc, không mổ lại ngay.
+4. **[Cơ chế]** Vì sao đường kim Yamane tạo khe "phía sau" mà gonioscopy không thấy, và vì sao atropine hay thất bại ở thể này?
+   - **Đáp án:** Kim **27–30G** xuyên củng mạc **~2 mm sau rìa**, vào **ciliary sulcus**, nên đường thông nằm **phía sau góc** — ngoài tầm gương soi góc. Chính **haptic** có thể **chèn vào đường rò, giữ khe mở**, nên giãn thể mi bằng atropine không đóng được; phải **laser định vị** hoặc **rút/chỉnh haptic/PPV**.
+
 ## Bài liên quan chéo
 - [1434 – Hạ nhãn áp sau quang đông thể mi & rách thể mi](../1434-ha-nhan-ap-rach-the-mi-sau-quang-dong/lesson.md)
 - [1446 – Phù hoàng điểm sau quang đông thể mi](../1446-phu-hoang-diem-sau-quang-dong-the-mi/lesson.md)

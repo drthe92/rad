@@ -187,6 +187,17 @@ flowchart TD
 - **Nguồn ảnh:** *Korean J Ophthalmol* 2017;31(3):281 — PMC5469935, **CC BY-NC 4.0**; chú thích gốc Fig. 1.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 75 tuổi, chấn thương túi khí hai mắt 5 năm trước, nay IOP 28 mmHg mắt phải; soi góc thấy vùng góc dưới sâu bất thường. Dấu hiệu trên AS-OCT là gì, vì sao nhãn áp tăng nhiều năm sau chấn thương, và theo dõi mắt còn lại thế nào? (Ảnh: `images/1444_viem-mbd-chan-thuong_AS-OCT_PMC10532958.jpg`)
+   - **Đáp án:** **Góc lõm (angle recession)** — rễ mống mắt tách khỏi thành, khoảng sâu bất thường giữa mống mắt và thể mi. Bè củng mạc **mất chỗ bám và thoái hóa dần** nên nhãn áp tăng **nhiều năm sau**, không ngay. Theo dõi **IOP hai mắt mỗi 6–12 tháng**, soi góc/AS-OCT định kỳ, thị trường — mắt trái có thể tiến triển dù hiện chỉ tăng nhãn áp.
+2. **[Hình ảnh]** Nam 45 tuổi, chấn thương tù mắt trái: tiền phòng nông, máu tiền phòng độ 1, đồng tử méo lệch trên–mũi, nhãn áp thấp; OCT mắt phải ngày 18 sau mổ có nhiều khoang dịch dưới võng mạc, hắc mạc dày. Chẩn đoán và vì sao phải theo dõi ≥ 1 năm? (Ảnh: `images/1444_viem-mbd-chan-thuong_Slitlamp-OCT_PMC12520157.jpg`)
+   - **Đáp án:** **Vỡ nhãn cầu** mắt trái + **viêm màng bồ đào giao cảm khởi phát sớm** (ngày 18) ở mắt phải — SO luôn bắt đầu ở mắt "lành". Khoảng tiềm tàng **5 ngày–66 năm**, **80% < 3 tháng, 90% < 1 năm**, nên theo dõi **ít nhất 1 năm, tốt nhất 2 năm**; "cửa sổ 2 tuần" không bảo vệ được.
+3. **[Thực hành]** Viêm tiền phòng một bên sau chấn thương kín: phác đồ điều trị, và khi nào **không** được dùng thuốc hạ nhãn áp?
+   - **Đáp án:** **Prednisolone acetate 1%** 4–8 lần/ngày giảm dần theo tế bào/flare, thường 2–4 tuần + **cycloplegic** (cyclopentolate 1% hoặc atropine 1%) 2 lần/ngày; **không kháng sinh** cho viêm vô khuẩn; tái khám 24–48 giờ, 1 tuần, 2–4 tuần; **soi góc 360° sau khi máu tan**. Tránh hạ nhãn áp khi IOP thấp chưa loại trừ **tách thể mi**; khám mắt bên mỗi lần.
+4. **[Cơ chế]** Vì sao viêm do chấn thương kín tự giới hạn còn viêm giao cảm thì không — và vì sao "chờ 2 tuần rồi mới lo SO" là sai?
+   - **Đáp án:** Chấn thương kín để **bao kết mạc còn kín** → kháng nguyên võng mạc–hắc mạc không thoát ra mô lympho kết mạc → không có mẫn cảm tế bào T, viêm lắng khi hàng rào máu–thủy dịch đóng lại. SO cần **tổn thương xuyên thấu/sa u hắc mạc** cho kháng nguyên thoát ra; SO đã gặp **sớm nhất 5 ngày** sau chấn thương, nên không có "cửa sổ an toàn" 2 tuần.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1438 – Viêm màng bồ đào giao cảm: SO hai bên sau chấn thương/mổ](../1438-viem-mang-bo-dao-giao-cam/lesson.md)

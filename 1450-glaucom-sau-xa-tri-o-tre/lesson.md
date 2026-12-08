@@ -188,6 +188,17 @@ flowchart TD
 - Nguồn ảnh: Front Med 2025, PMC12392418, Figure 1, **CC BY 4.0**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 3 tuổi, RB nhóm D mắt trái đã plaque 18 tháng; mắt đỏ, nhìn kém, IOP 34 mmHg. Dấu hiệu chính, cơ chế, và việc phải làm **trước khi** đặt van? (Ảnh: `images/1450_glaucom-tan-mach_PMC8909862-F6.jpg`)
+   - **Đáp án:** **Tân mạch mống mắt + phù giác mạc + đồng tử dính = NVG**; nền là **bệnh võng mạc do xạ** → thiếu máu → VEGF → tân mạch góc. Trước khi đặt van: **loại trừ u hoạt động** (B-scan/MRI), FA/ICGA tìm vùng không tưới máu, gonioscopy; điều trị thuốc hạ áp + anti-VEGF ngắn hạn + PRP. **Không đặt van/lọc khi còn u hoạt động** vì nguy cơ gieo tế bào u.
+2. **[Hình ảnh]** Trẻ 2 tuổi, xạ ngoài 45 Gy cho RB hai bên; 3 tuần sau đau, tiền phòng nông, IOP 28 mmHg, **không tân mạch**; UBM thể mi dày, dịch dưới thể mi, góc hẹp không dính. Cơ chế, vì sao không dùng pilocarpine, điều trị đầu tay? (Ảnh: `images/1450_vong-mac-xa_PMC8909862-F3.jpg`)
+   - **Đáp án:** **Góc hẹp do phù thể mi/tràn dịch hắc mạc sau xạ** — không phải NVG vì không tân mạch và góc hẹp **không dính**. Không pilocarpine vì co đồng tử **kéo mống mắt vào thể mi đang phù**, làm góc hẹp nặng hơn. Điều trị: **cycloplegic (atropine) + corticoid** + thuốc hạ áp, theo dõi UBM; ảnh FA cho thấy vùng không tưới máu — nền của NVG về sau nên vẫn phải theo dõi góc.
+3. **[Thực hành]** Trẻ đã xạ trị RB: ngưỡng nhãn áp nào là bất thường, vì sao trị số đo dưới mê không đáng tin, và lịch theo dõi?
+   - **Đáp án:** IOP bình thường trẻ 0–12 tuổi **5–20 mmHg, trung bình 11,5** → **> 21 mmHg**, **chênh > 5 mmHg** so mắt bên hoặc **tăng ≥ 6 mmHg** so nền là bất thường. Sevoflurane làm IOP **giảm > 20%** nên phải đo **cùng độ sâu mê**, nhiều lần. Theo dõi **EUA 3 tháng/lần trong 2 năm đầu**, 6 tháng tới 5 năm, hằng năm sau đó.
+4. **[Cơ chế]** Nêu 4 cơ chế glôcôm sau xạ, và vì sao "pseudohypopyon ở mắt RB" không được mặc định là biến chứng xạ?
+   - **Đáp án:** (1) **NVG** do bệnh võng mạc do xạ; (2) **góc hẹp do phù thể mi/tràn dịch hắc mạc**; (3) **tăng nhãn áp do corticoid**; (4) **bít bè do tế bào u/máu/hemosiderin**. Pseudohypopyon hoặc máu tiền phòng có thể là **u xâm lấn góc/gieo tế bào** — cơ chế nguy hiểm nhất; phải chọc dịch tiền phòng tế bào học/B-scan/MRI để loại tái phát trước khi gọi là biến chứng xạ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1419 – Bệnh võng mạc do xạ ở trẻ sau xạ trị u não/RB](../1419-vong-mac-xa-tre-sau-xa-tri/lesson.md) (ngưỡng liều, lịch OCT/OCTA)

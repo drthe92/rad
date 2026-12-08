@@ -144,6 +144,17 @@ flowchart TD
 - **Nguồn ảnh:** Sacchi M và cs., *J Clin Med* 2025;14(9):3030 (PMC12072686), Fig. 2 — **CC BY 4.0**; ảnh gốc là hạ áp sau trabeculectomy được điều trị bằng tiêm máu tự thân, không phải sau đốt thể mi — dùng làm **mẫu hình OCT**, đã ghi rõ.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba ô của ảnh ghép là ba bệnh cảnh cùng gây "dày hoàng điểm" sau quang đông thể mi. Gọi tên từng ô, và cho biết ô nào phải **nâng** nhãn áp thay vì tăng chống viêm? (Ảnh: `images/composite_1446_CME-CE-hypotony.jpg`)
+   - **Đáp án:** (1) **CME** — nang giảm phản xạ trong lớp nhân trong/đám rối ngoài; (2) **tràn dịch thể mi–hắc mạc** — khoang giảm phản xạ giữa thể mi và củng mạc; (3) **bệnh hoàng điểm do hạ áp** — nếp võng mạc–hắc mạc, IOP ≤ 5 mmHg. Ô (3) phải **nâng nhãn áp**; ô (2) đa số tự hết, theo dõi 4–8 tuần.
+2. **[Hình ảnh]** Nữ 68 tuổi, micropulse 2 tuần, IOP 9 mmHg, tiền phòng hơi nông, OCT hoàng điểm chưa thấy nang; AS-OCT có khoang giảm phản xạ giữa thể mi và củng mạc (mũi tên). Có phải CME không, tỉ lệ gặp và xử trí? (Ảnh: `images/1446_phu-hoang-diem-sau-quang-dong-the-mi_AS-OCT-CE_PMC12610210-Fig4.jpg`)
+   - **Đáp án:** **Tràn dịch thể mi–hắc mạc (ciliochoroidal effusion)**, không phải CME — dịch nằm ngoài võng mạc. Gặp **59,4% (22/37)** sau micropulse, **hết trong 1 tháng ở 21/22 mắt**. Theo dõi 4–8 tuần + đo IOP; chỉ can thiệp khi hạ áp kéo dài/tiền phòng nông/thị lực giảm; **không tăng corticoid chỉ vì "hoàng điểm dày"**.
+3. **[Thực hành]** Bệnh nhân mờ mắt 4 tuần sau quang đông thể mi, IOP 14 mmHg. Thứ tự thăm khám và ba ngưỡng hành động?
+   - **Đáp án:** Đo **IOP** + đèn khe + **OCT hoàng điểm**, so với OCT nền. Ngưỡng: **CSFT tăng ≥ 10% mà không nang** → theo dõi, kiểm soát viêm; **có nang** → điều trị CME (NSAID tại chỗ ± corticoid); **IOP ≤ 5 mmHg + nếp võng mạc** → tìm nguyên nhân hạ áp (bài 1434), **không tăng corticoid mù**.
+4. **[Cơ chế]** Vì sao tỉ lệ CME sau đốt thể mi dao động 2,6–25,8%, và vì sao thị lực có thể không giảm dù đã có CME?
+   - **Đáp án:** Khác **cách phát hiện**: chỉ dựa lâm sàng/giảm thị lực ghi **2,65% (3/113)**, còn **chụp OCT chủ động** cho mọi mắt ghi **25,8% (8/31)**; micropulse **5,4%**. Thị lực **không khác** giữa nhóm có và không có CME (p = 0,992) vì mờ sau đốt phần lớn do bệnh glôcôm nền — nên không suy CME từ triệu chứng, phải chụp OCT theo chỉ định.
+
 ## Bài liên quan chéo
 - [1431 – Quang đông thể mi ở mắt bơm dầu: chọn CW/slow-coag/micropulse](../1431-quang-dong-the-mi-mat-bom-dau/lesson.md)
 - [1434 – Hạ nhãn áp sau quang đông thể mi & rách thể mi](../1434-ha-nhan-ap-rach-the-mi-sau-quang-dong/lesson.md)
