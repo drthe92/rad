@@ -210,6 +210,17 @@ flowchart TD
 - Nguồn: *Indian J Ophthalmol* 2013, PMC3959091, Fig. 4, CC BY-NC-SA 3.0 (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh OCT – đèn khe – retroillumination của bốn kiểu PCO cho thấy khe IOL–bao sau khác nhau. Kiểu nào cần năng lượng YAG cao nhất, bao nhiêu, và vì sao? (Ảnh: `images/1492_pco-sau-phacovitrectomy_OCT-PLUS_PMC4273457-Fig1.jpg`)
+   - **Đáp án:** Màng xơ dính sát IOL (khe 25,4 µm) cần 14,20 mJ/mm², so với ngọc trai (khe 112,1 µm) chỉ 5,75 mJ/mm²; hỗn hợp 83,1 µm cần 8,35. Khe hẹp làm khó tạo plasma đủ lớn nên phải tăng năng lượng mỗi diện tích, và cũng dễ khía IOL nhất.
+2. **[Cơ chế]** Vì sao mắt đã cắt dịch kính bị đục bao sau sớm hơn mắt phaco đơn thuần?
+   - **Đáp án:** Bốn cơ chế cộng lại: mất kho chống oxy hóa/hàng rào khuếch tán của dịch kính; màng hyaloid trước thành giá đỡ thứ hai cho tế bào biểu mô; viêm mạn mức thấp đẩy EMT qua TGF-β/IL-6 (ERM aOR 9,91; bong võng mạc 25,44; lấy dầu 22,44); khe IOL–bao rộng hơn tạo đường cho tế bào di cư. Thời gian tới YAG 29,1 tháng so với 36,3 tháng.
+3. **[Thực hành]** Mắt đã phacovitrectomy mờ lại. Nêu bốn câu hỏi phải trả lời trước khi chỉ định YAG, và cách phân biệt PCO thật với đục IOL, phimosis bao trước, màng hyaloid.
+   - **Đáp án:** (1) đã mổ đục thể thủy tinh chưa; (2) màng sau hay trước/trong IOL; (3) có phải màng hyaloid không; (4) thị lực giảm có tương xứng và có bệnh hoàng điểm song hành không. Màng dừng ở bờ quang học + haptic sạch = đục IOL (YAG vô ích); vòng xơ trước IOL = phimosis (mổ mở bao); bờ lỗ YAG cũ còn nhưng màng phủ qua = màng hyaloid (YAG hyaloid).
+4. **[Thực hành]** YAG mở bao có làm tăng bong võng mạc không? Cách đọc bằng chứng và ngưỡng năng lượng an toàn?
+   - **Đáp án:** Gộp 65.117 mắt cho RR 1,57 nhưng phân nhóm phaco p = 0,95; đoàn hệ 17.688 mắt cho HR 1,03 — nguy cơ thật nằm ở nền bệnh võng mạc (cận thị cao, đã cắt dịch kính, tiền sử bong, PCR), không ở bản thân laser. Kỹ thuật: < 1,8 mJ/nhát, hội tụ 100–200 µm sau bao, tăng 0,2–0,4 mJ mỗi bước; khía IOL gặp 20–40%, 9,3% phải thay IOL.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1480 – Đục thể thủy tinh sau bóc màng ERM: một thì hay hai thì, công suất IOL](../1480-duc-the-thuy-tinh-sau-boc-mang-erm/lesson.md) (bối cảnh trước khi có PCO)

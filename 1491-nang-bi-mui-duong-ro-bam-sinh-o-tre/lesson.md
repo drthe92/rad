@@ -159,6 +159,17 @@ flowchart TD
 - Nguồn ảnh: *Front Pediatr* 2025, PMC12827512, Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh lâm sàng: lỗ nhỏ ở đường giữa sống mũi, tiết chất bã trắng, có sợi lông nhô ra, kèm đỏ–nề tái diễn đúng chỗ. Mô tả tổn thương, vì sao sợi lông có giá trị, và bước tiếp theo? (Ảnh: `images/1491_nang-bi-mui_Anh-lam-sang_FrontPediatr2025-F1.jpg`)
+   - **Đáp án:** Lỗ rò đường giữa sống mũi tiết bã + lông = nang bì/đường rò bẩm sinh sống mũi (NDSC), đang nhiễm tái phát theo đường rò. Lông nhô ra lỗ rò là dấu gần như đặc hiệu, nhưng thiếu lông không loại trừ. Cần MRI lát mỏng 3 bình diện + T1 fat-sat tìm cuống tới sàng trước, CT xương ≤ 1 mm nếu cần, kiểm soát nhiễm rồi cắt trọn.
+2. **[Hình ảnh]** CT sagittal cửa sổ xương cho thấy khuyết xương ngay trước crista galli kèm dải mô mềm từ sống mũi chạy lên. Dấu này nghĩa là gì, cần thêm gì trước mổ, và đường mổ thay đổi ra sao? (Ảnh: `images/1491_nang-bi-mui_CT_Diagnostics2023-F4.jpg`)
+   - **Đáp án:** Đường rò xuyên sàng trước, tức đã lan nội sọ (Hartley III/IV). Cần MRI T1 + T1 fat-sat + T2 + T1 sau tiêm fat-sat, sagittal đường giữa, để xác định ngoài hay trong màng não. Nếu xuyên màng não phải mời ngoại thần kinh, mổ phối hợp đường mũi ± sọ và vá màng não; rò dịch não tủy trong mổ gặp 8,3%.
+3. **[Cơ chế]** Vì sao T1 fat-sat là chuỗi xung "chốt" để phân biệt nang bì với máu/nhầy đặc và dịch não tủy, và vì sao CT một mình không đủ?
+   - **Đáp án:** Mỡ trong nang bì mất tín hiệu khi xóa mỡ, còn máu/nhầy đặc vẫn sáng trên T1 fat-sat; dịch não tủy T1 tối sẵn nên không lẫn. Trên CT, keratin/bã làm tăng tỷ trọng lên 0–40 HU nên "không thấy mỡ" không loại trừ nang bì.
+4. **[Thực hành]** Vì sao nang bì mũi có lỗ rò không được "chờ lớn rồi mổ", và vì sao tuyệt đối không nặn/chọc/sinh thiết trước khi loại thoát vị não–màng não?
+   - **Đáp án:** Lỗ rò là cửa vào vi khuẩn với nguy cơ nhiễm ~7%/năm; 50% trẻ đã nhiễm trước 4 tuổi và > 90% trước 9 tuổi, nên phải cắt trọn sớm. Nếu là thoát vị não–màng não, nặn/sinh thiết có thể gây rò dịch não tủy và viêm màng não; phân biệt bằng Furstenberg, bóp xẹp, soi sáng, đập theo mạch.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md)

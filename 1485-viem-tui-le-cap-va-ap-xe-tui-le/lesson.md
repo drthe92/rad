@@ -176,6 +176,17 @@ flowchart TD
 - Nguồn ảnh: *Arq Bras Oftalmol* 2022, PMC11826754, Fig. 1, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT có cản quang ở bệnh nhân sưng đau góc mắt trong cho thấy ổ dịch trung tâm không ngấm thuốc, viền ngấm thuốc, mô mềm quanh ngấm thuốc, không lồi mắt. Tổn thương trước hay sau vách, phân độ nào, và bước tiếp theo? (Ảnh: `images/1485_viem-tui-le_CT_JClinMed2021-F1.jpg`)
+   - **Đáp án:** Ổ dịch trước vách = viêm túi lệ cấp có ổ áp-xe nhỏ, Chandler I, chưa lan hốc mắt. Kháng sinh toàn thân phủ tụ cầu và Gram âm + chườm ấm; dẫn lưu + cấy nếu dao động; DCR nội soi sớm ≤ 3 ngày đạt 87,8% giải phẫu / 82,9% chức năng.
+2. **[Cơ chế]** Vì sao vách hốc mắt là mốc sống còn trong viêm túi lệ, và vì sao giảm thị lực phải coi là cấp cứu?
+   - **Đáp án:** Túi lệ nằm trước vách; mủ thủng ra sau vách vào khoang ngoài nón, nơi có mỡ, cơ trực trong và thị thần kinh, có thể lan tới xoang hang. Giảm thị lực là do chèn ép + thiếu máu thị thần kinh (ca ổ dịch 4,7 × 2,0 × 2,1 cm, IOP 50 mmHg đã mù), không phải viêm dây thần kinh đơn thuần.
+3. **[Thực hành]** Nam 61 tuổi đái tháo đường sưng đau góc mắt trong, khối nằm trên dây chằng, không tiền sử chảy nước mắt; CT túi lệ căng dịch, không phá xương. Chẩn đoán, vì sao không mổ DCR ngay, và theo dõi gì?
+   - **Đáp án:** Viêm túi lệ ứ đọng (ADR) — tắc tạm thời, không phải PANDO. Điều trị nội khoa rồi rửa/thông lệ đạo sau khi hết viêm; ca gốc thông hoàn toàn sau 1 tháng, nên DCR ngay là can thiệp thừa. Chỉ còn tắc khi thử lại mới là PANDO và mới cần DCR.
+4. **[Thực hành]** Người đái tháo đường có viêm túi lệ không đáp ứng kháng sinh. Nghĩ đến chẩn đoán nào, dấu hình ảnh nào báo động, và việc phải làm?
+   - **Đáp án:** Nghĩ nấm mucor xâm lấn. Dấu báo động: phá xương, lan ra ngoài túi lệ, hoại tử da/mi, khí trong mô. Phải sinh thiết cấp + nhuộm nấm (kèm CT/MRI), không chờ đáp ứng kháng sinh.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu học mắt](../410-giai-phau-hoc-mat/lesson.md)

@@ -187,6 +187,17 @@ flowchart TD
 - Nguồn ảnh: *Turk J Ophthalmol* 2019, **PMC6961077**, Fig. 1, **CC BY 2.5** (nguyên bản).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh wide-field cho thấy một lỗ rách lớn ở thái dương trên với nắp lật ra sau, võng mạc còn áp. Tổn thương chiếm bao nhiêu giờ đồng hồ, gọi là gì, và vì sao phải dự phòng cả mắt bên kia? (Ảnh: `images/1481_lo-rach_FundusWide_PMC13378882-f1.jpg`)
+   - **Đáp án:** Tổn thương ≥ 90° (≥ 3 giờ) = lỗ rách khổng lồ (GRT) chưa bong. Xử trí laser hàng rào quanh lỗ + cerclage 360° vùng ngoại vi, theo dõi sát; dự phòng mắt bên kia vì bong mắt đối diện giảm 14,5% → 2% (meta OR 0,14).
+2. **[Thực hành]** Bệnh nhân 58 tuổi nhá đèn và ruồi bay mới 3 ngày, soi 360° có ấn sclera thấy một lỗ có nắp, không có dịch lan. Bước điều trị và lịch khám lại? Vì sao không đốt trực tiếp vào nắp/lỗ?
+   - **Đáp án:** Laser 2–3 hàng quanh lỗ, cách bờ 1–2 mm, đốm kề nhau; khám lại 1–2 tuần rồi 4–6 tuần. Không đốt nắp/lỗ vì nắp thiếu nuôi dưỡng, dễ chảy máu và co rúm làm lỗ rộng, không tăng dính; sẹo chỉ đạt sức bền tối đa sau ~1 tháng.
+3. **[Cơ chế]** Vì sao lỗ rách có triệu chứng đi kèm PVD cấp gần như luôn cần laser, còn lỗ/lattice không triệu chứng ở mắt bên kia không bong thì chỉ theo dõi?
+   - **Đáp án:** Lỗ có triệu chứng + PVD cấp có nguy cơ bong thực sự, laser quanh lỗ hạ nguy cơ xuống < 5%. Lỗ/lattice không triệu chứng ở mắt bên kia không bong chỉ có nguy cơ ~0,5% trong 11 năm, và Cochrane 2014 không tìm được RCT chứng minh lợi ích — laser hàng loạt là điều trị nhiều hơn bệnh.
+4. **[Hình ảnh]** Ảnh đáy mắt cho thấy dịch dưới võng mạc khu trú quanh một lỗ có nắp, hoàng điểm còn dính. Vì sao có thể chọn laser demarcation thay vì mổ, và yếu tố nào báo trước thất bại? (Ảnh: `images/1481_lo-rach_Fundus_PMC6961077-f1.jpg`)
+   - **Đáp án:** Đây là bong dưới lâm sàng (dịch < 2 giờ, không tới hoàng điểm, không PVR) nên laser demarcation chặn đường lan. Trong loạt 21 mắt chỉ 19% (4/21) tiến triển, và tất cả ca tiến triển đều cận thị > −3 D kèm nhiều lỗ ở góc trên; theo dõi sát 4–6 tuần, dịch vượt hàng rào thì mổ.
+
 ## Bài liên quan chéo
 - [1469 – Bong võng mạc có lỗ sau tiêm nội nhãn](../1469-bong-vong-mac-co-lo-sau-tiem-noi-nhan/lesson.md) (lỗ ở vùng tiêm 3,5–4,0 mm; soi 360° + ấn sclera)
 - [1479 – Bong võng mạc thanh dịch KHÔNG có lỗ](../1479-bong-vong-mac-thanh-dich/lesson.md) (dịch nhẵn, không lỗ → tìm nguyên nhân, không laser)

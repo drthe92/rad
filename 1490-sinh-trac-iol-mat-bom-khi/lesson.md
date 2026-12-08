@@ -175,6 +175,17 @@ flowchart TD
 - **Nguồn ảnh:** Luboń W et al., Diagnostics 2026;16:1267 (PMC13163974), **CC BY 4.0** — ảnh nguyên bản.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một mắt lỗ hoàng điểm ngày 1 sau bơm khí, bốn máy OCT cho bốn ảnh khác nhau. Vì sao chất lượng khác nhau, và ảnh xấu có được dùng để kết luận "lỗ chưa đóng" không? (Ảnh: `images/1490_bom-khi_OCT_Day1-4-may_IJRetinaVitreous2026-F3.jpg`)
+   - **Đáp án:** Điểm chất lượng trung vị lần lượt 5,0 / 5,0 / 4,0 / 2,0 (p < 0,001 trên 25 mắt) — khí làm giảm chất lượng tùy đặc tính thu nhận của từng máy. Ảnh xấu không đồng nghĩa lỗ chưa đóng; dùng máy cho ảnh tốt nhất hoặc chụp lại khi khí < 50%.
+2. **[Cơ chế]** Vì sao sinh trắc quang đọc ngắn ~25% ở mắt bơm khí, trong khi mắt bơm dầu lại đọc dài?
+   - **Đáp án:** Quang trình đoạn khí là 1,000 × d nhưng máy vẫn chia cho chiết suất dịch kính 1,336; 1,000/1,336 = 0,749 nên đoạn khí bị đọc ngắn 25,1%. Dầu có n = 1,403 > 1,336 nên đọc dài — hai sai số ngược dấu, không chuyển kinh nghiệm bù trừ từ mắt dầu sang mắt khí.
+3. **[Thực hành]** Ba tuần sau cắt dịch kính + C3F8, còn ~40% bóng khí, nay cần đo AL để tính công suất IOL. Làm gì ngay hôm nay?
+   - **Đáp án:** Không đo sinh trắc quang/A-scan khi khí còn cắt trục đo. Dùng AL đo trước lần mổ võng mạc (AL bền, ICC 0,97, CV 0,45% sau 2 năm); nếu không có thì chờ 0% khí — C3F8 thường 8–10 tuần, với 0,7 mL C3F8 100% trung bình 35,6 ± 3,9 ngày và mắt AL ngắn còn lâu hơn.
+4. **[Cơ chế]** Vì sao B-scan qua khí dễ bị đọc nhầm thành bong võng mạc, và vì sao "đổi công thức IOL" không sửa được sai số ở mắt có khí?
+   - **Đáp án:** Mặt phân cách khí–dịch cho hồi âm cong rất mạnh kèm bóng lưng, cấu trúc phía sau không thấy nên "không thấy ≠ không có". Sai số nằm ở thời điểm đo/đích khúc xạ chứ không ở công thức — so sánh công thức cho p = 0,546 (357 mắt) và p = 0,531 trong nhóm khí.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [1477 – Sinh trắc AL & công suất IOL ở mắt bơm dầu silicone](../1477-sinh-trac-iol-mat-bom-dau-silicone/lesson.md) (môi trường **dầu**: sai số ngược dấu với khí)

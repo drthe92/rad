@@ -223,6 +223,17 @@ flowchart TD
 - **Nguồn ảnh:** *Case Rep Med* 2026 (PMC13380033), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan cho khối hắc mạc hình nấm có "vai", hồi âm đỉnh cao hơn đáy. Mô tả hình dạng và kiểu hồi âm; ba chẩn đoán phân biệt và dấu A-scan củng cố? (Ảnh: `images/1486_khoi-hac-mac_B-scan_PMC13505472.jpg`)
+   - **Đáp án:** Hình nấm có vai = màng Bruch đã vỡ; hồi âm đỉnh cao hơn đáy = rỗng âm. Phân biệt CCH (hồi âm cao, không rỗng), di căn hắc mạc (đáy rộng, hồi âm trung bình–cao), névus lớn (dày < 2 mm, không nấm). A-scan qua đỉnh khối cho hồi âm nội bộ thấp và giảm dần về đáy.
+2. **[Cơ chế]** Vì sao melanoma hắc mạc cho hồi âm thấp–trung bình và "rỗng âm", còn hemangioma khu trú lại hồi âm cao đồng nhất?
+   - **Đáp án:** Melanoma là tế bào hình thoi/biểu mô xếp phiến đặc, ít mô đệm nên rất ít mặt phân cách trở kháng → hồi âm thấp và suy giảm mạnh khi đi qua khối (đáy tối). CCH gồm khoang mạch lớn ngăn bởi vách xơ → vô số mặt phân cách → hồi âm cao, "acoustic solidity", không rỗng.
+3. **[Thực hành]** Khối sẫm màu dày 2,3 mm, đáy 5 mm, không lớn sau 6 tháng. Tính điểm MOLES và nêu thái độ xử trí.
+   - **Đáp án:** Kích thước dày > 2,0 mm và/hoặc đáy > 6 mm = 2 điểm; các mục khác 0 → tổng 2 = névus nguy cơ cao, chuyển chuyên khoa theo dõi chứ chưa mổ ngay (ở dải 2–2,5 mm tỷ lệ névus : melanoma là 25 : 1). Muốn gọi "lớn lên" phải đo lại xác nhận tăng > 0,3–0,5 mm.
+4. **[Hình ảnh]** B-scan tăng hồi âm rất mạnh kèm CT hốc mắt có mảng tỉ trọng xương. Dấu nào trên CT chốt chẩn đoán, và vì sao khối "xẹp dần" không có nghĩa khỏi? (Ảnh: `images/1486_khoi-hac-mac_B-scan-CT_PMC13380033.jpg`)
+   - **Đáp án:** Mảng tỉ trọng xương trong hắc mạc trên CT chốt u xương hắc mạc (không cần cản quang). "Xẹp" chỉ là giảm canxi hóa (95,5%, trung bình 70,2 tuần) để lại vùng teo; 46,2% có FCE và ~1/3 phát triển CNV nên vẫn theo dõi 6 tháng/lần và tìm CNV.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [448 – U hắc mạc: melanoma vs nevus vs di căn — gamut + MRI + điều trị theo kích thước](../448-u-hac-mac/lesson.md) (bài tổng quan; 1486 là bài siêu âm chuyên sâu)

@@ -293,6 +293,17 @@ flowchart TD
 - **Nguồn ảnh:** *Acta Ophthalmol* 2020 (**PMC7216842**), Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan và OCT trước–sau đặt đai hoàng điểm. Trước mổ thấy gì, sau mổ thay đổi ra sao, và vì sao đây là "bằng chứng cơ học" của đai? (Ảnh: `images/1493_dai-hoang-diem_Sieu-am_PMC11350928.jpg`)
+   - **Đáp án:** Trước: lõm hắc mạc lớn + bong hoàng điểm, OCT có lỗ tầng trong + schisis; sau: lõm phẳng lại, võng mạc áp, hết lỗ tầng và bong. Đai độn ngoài củng mạc làm phẳng lõm hắc mạc và hạ lực trước–sau — tác dụng này mất đi nếu tháo đai.
+2. **[Cơ chế]** Vì sao đa số song thị sau đặt đai hoàng điểm tự hết, và vì sao không nên tháo đai trong 3 tháng đầu?
+   - **Đáp án:** Độ cao độn giảm khi phù quanh đai giảm và mô xơ co lại, kèm dung nạp trung ương và trương lực cơ thích nghi; loạt 155 mắt ghi triệu chứng hết trong 2 năm. Tháo sớm < 1 tháng có nguy cơ tái bong cao nhất (3/4 ca tái bong xảy ra khi tháo trong tháng đầu, mọi tái bong trong 3 tháng).
+3. **[Thực hành]** Bệnh nhân 4 tháng sau đặt đai: nhìn đôi khi nhìn lên và sang phải, không đau, không mủ, OCT võng mạc áp và lỗ đóng. Xử trí?
+   - **Đáp án:** Không tháo ngay — đây là vướng cơ học do dải đai, đa số giảm dần; cho lăng kính/orthoptics và theo dõi tới 6 tháng. Chỉ cân nhắc tháo/chỉnh đai nếu song thị dai dẳng > 6 tháng thất bại điều trị, hoặc có lộ đai/đau mạn/chèn ép thị thần kinh.
+4. **[Thực hành]** Phân biệt tại giường "vướng cơ học do đai" với liệt dây IV/VI, và vì sao cần đánh giá vận nhãn trước mổ?
+   - **Đáp án:** Vướng cơ học có forced duction dương tính, lác ổn định không tăng theo hướng liệt, Bielschowsky không điển hình. Liệt dây IV có hypertropia tăng khi nghiêng đầu về bên tổn thương và Bielschowsky dương; liệt dây VI có esotropia tăng khi nhìn sang bên liệt. 29% bệnh nhân đã có rối loạn vận nhãn trước mổ nên không có baseline là bẫy lớn.
+
 ## Bài liên quan chéo
 
 - [1878 – Bong võng mạc do lỗ hoàng điểm ở mắt cận thị nặng (MHRD): chọn đai hay cắt dịch kính](../1878-bong-vong-mac-lo-hoang-diem-can-thi-nang/lesson.md)

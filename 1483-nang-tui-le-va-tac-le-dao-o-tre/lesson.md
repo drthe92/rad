@@ -143,6 +143,17 @@ flowchart TD
 - Nguồn ảnh: *Clin Ophthalmol* 2014, PMC3942303, Fig. 1, CC BY-NC 3.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép cho thấy ba cấu trúc nối nhau trên cùng một hệ thống. Đó là bộ ba gì, và phải đọc theo thứ tự nào để không bỏ sót nguyên nhân gây suy hô hấp? (Ảnh: `images/composite_bo-ba-nang-tui-le.jpg`)
+   - **Đáp án:** Bộ ba nang túi lệ bẩm sinh: nang dịch ở góc mắt trong + ống lệ đạo giãn liên tục + nang trong ngách mũi dưới. Đọc từ góc mắt trong → nối với ống lệ đạo → xuống sàn mũi; bỏ bước sàn mũi là bỏ mất nang gây tắc mũi.
+2. **[Thực hành]** Bé gái 2 ngày khó thở từng cơn khi ngủ, không giảm khi khóc, chảy nước mắt và có ghèn mủ hai bên; CT không cản quang thấy hai khối giảm tỷ trọng ở sàn mũi đẩy cuốn mũi dưới vào vách. Chẩn đoán, ba chẩn đoán phân biệt, và bước tiếp theo?
+   - **Đáp án:** Nang túi lệ thể nang mũi hai bên. Phân biệt: teo màng mũi (khó thở giảm khi khóc, ống thông không qua), glioma mũi (khối đặc ngấm thuốc), thoát vị não–màng não (khuyết xương, liên tục nội sọ). Bảo tồn (chườm ấm, massage nhẹ, kháng sinh nhỏ mắt); giải áp nang sớm nếu suy hô hấp.
+3. **[Cơ chế]** Vì sao nang túi lệ bẩm sinh cần tắc ở hai chỗ, và vì sao trên CT nang là 0–20 HU, thành mỏng đều, không ngấm thuốc, không vôi hóa?
+   - **Đáp án:** Tắc xa ở màng Hasner + tắc chức năng ở van Rosenmüller tạo hiệu ứng van một chiều (ball-valve), nhốt nước ối/nước mắt trong túi lệ. Nội dung là dịch đơn thuần nên 0–20 HU, không ngấm thuốc, không vôi hóa; quá trình giãn chậm chỉ làm xương lệ nong mỏng chứ không phá hủy, và MRI T1 tối – T2 rất sáng, không hạn chế khuếch tán.
+4. **[Thực hành]** Bé trai 5 ngày có khối xanh tím dưới–trong góc mắt trong, chưa loại trừ thoát vị não–màng não. Việc tuyệt đối không được làm và vì sao; việc nên làm?
+   - **Đáp án:** Không nong lệ đạo hay nắn mạnh trước khi loại thoát vị não–màng não, vì có thể gây rò dịch não tủy và viêm màng não; nắn mạnh còn là yếu tố độc lập của nhiễm thứ phát (aOR 3,11). Nên chườm ấm + massage nhẹ hướng xuống dưới, kháng sinh khi có dấu nhiễm, và chụp CT cửa sổ xương/MRI khi nghi ngờ.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [410 – Giải phẫu hốc mắt](../410-giai-phau-hoc-mat/lesson.md)

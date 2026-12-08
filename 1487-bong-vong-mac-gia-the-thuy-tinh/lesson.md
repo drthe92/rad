@@ -185,6 +185,17 @@ flowchart TD
 - **Nguồn ảnh:** Eur J Ophthalmol 2026 (PMC13672910), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ultra-widefield và OCT hoàng điểm ở mắt đã cấy IOL: võng mạc bóng nước phía trên, có đường phân giới. Mô tả dấu chính, hoàng điểm đã bong chưa, và ba chẩn đoán phân biệt? (Ảnh: `images/1487_prd_UWFOCT_PMC12950224-f2.jpg`)
+   - **Đáp án:** Võng mạc bóng nước phía trên, phần dưới còn dính với đường phân giới; OCT cho dịch dưới võng mạc dưới hoàng điểm, lớp ngoài gấp nếp → đã bong hoàng điểm. Phân biệt bong thanh dịch (không lỗ, dịch không theo trọng lực), bong hắc mạc (không dính đĩa, nhãn áp thấp), tách lớp võng mạc (vòm mỏng, không lỗ).
+2. **[Cơ chế]** Vì sao mắt đã cấy IOL dễ bong võng mạc hơn, và vì sao lỗ thường nằm sát ora nên khó thấy?
+   - **Đáp án:** Lấy thể thủy tinh làm dịch kính di động hơn, PVD xảy ra sớm; lực kéo tập trung ở đáy dịch kính 360° bám qua ora → dialysis/lỗ nhỏ sát ora. Lỗ bị IOL và đồng tử nhỏ che, nên chỉ thấy khi soi 360° có ấn sclera hoặc UBM.
+3. **[Thực hành]** Trong phaco xảy ra rách bao sau kèm thoát dịch kính. Nguy cơ bong tăng bao nhiêu, và dự phòng bằng gì?
+   - **Đáp án:** PCR làm nguy cơ bong tăng HR 12,83; trong đoàn hệ 106 mắt PCR có 9,4% bong, trung bình 79,8 ± 81,6 tuần sau mổ. Cryo 360° dự phòng giảm tương đối 68%, tuyệt đối 11%, NNT 9,4, dù p = 0,087 — quyết định theo từng mắt.
+4. **[Thực hành]** Bong võng mạc macula-on ở mắt giả thể thủy tinh: mổ khi nào, chọn PPV có kèm vòng đai không, và cỡ dụng cụ nào?
+   - **Đáp án:** Macula-on là cấp cứu, mổ < 24 giờ (macula-off mổ ngày 0–3 tốt hơn 4–7). PPV là lựa chọn chính; thêm vòng đai không cải thiện (79,0% vs 73,5%, p = 0,558); 23/25G không thua 20G (87,7% vs 78,7%).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

@@ -220,6 +220,17 @@ flowchart TD
 - Nguồn ảnh: *Clin Ophthalmol* 2025 (PMC11766375), Fig. 5, CC BY-NC 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai ảnh B-scan cạnh nhau đều cho vòm dày không dính đĩa thị, nhưng nội dung khác nhau. Ảnh nào là thanh dịch, ảnh nào là xuất huyết, và dấu nào trên B-scan quyết định? (Ảnh: `images/1484_bong-hac-mac_US-Bscan-serous-vs-SCH_PMC11766375.jpg`)
+   - **Đáp án:** Vòm trống âm (anechoic) = bong hắc mạc thanh dịch; vòm hồi âm dày không đều = xuất huyết dưới hắc mạc. Cả hai không dính đĩa thị; nội dung phản ánh số mặt phân cách trở kháng (dịch trong vs máu đông).
+2. **[Cơ chế]** Vì sao bong hắc mạc không bao giờ vượt qua đĩa thị, và vì sao "dấu tam giác" có mặt ở 100% ca bong hắc mạc toàn bộ?
+   - **Đáp án:** Hắc mạc dính chắc ở rìa thể mi phía trước và quanh lỗ thị phía sau, còn bị tĩnh mạch xoắn ghì lại; khi bong 360° luôn còn một khoảng dịch kính hình tam giác trước đĩa thị. Võng mạc thì liên tục qua đĩa thị nên màng dính đĩa thị = võng mạc, không phải hắc mạc.
+3. **[Thực hành]** Ngày 3 sau trabeculectomy, IOP 6 mmHg, tiền phòng nông, B-scan thấy vòm trống âm. Có nên mổ ngay không, và vì sao?
+   - **Đáp án:** Không mổ ngay nếu không kissing, không tiền phòng dẹt, không đau: điều trị nội khoa (atropine, corticoid, sửa rò) và theo dõi. 79,9% ca hạ áp "số" không có di chứng, và tràn dịch thanh dịch hết trung bình 4,3 ± 5,0 tháng (2,7 tháng nếu bỏ ca kéo dài); mổ khi kissing kèm tiền phòng dẹt/đau/IOP không kiểm soát.
+4. **[Hình ảnh]** Ảnh B-scan có "dấu T" quanh thị thần kinh. Dấu này thuộc bệnh nào, và vì sao không được dùng để chẩn đoán bong hắc mạc? (Ảnh: `images/1484_bong-hac-mac_US-Bscan-Tsign_PMC9302307.jpg`)
+   - **Đáp án:** Dấu T là dịch dưới bao Tenon lan quanh thị thần kinh, dấu của viêm củng mạc sau (kèm củng mạc dày), không phải của khoang dưới hắc mạc. Bong hắc mạc toàn bộ có dấu riêng là dấu tam giác trước đĩa thị.
+
 ## Bài liên quan chéo
 
 - [411 – Siêu âm nhãn cầu: phân biệt màng dịch kính – võng mạc – hắc mạc](../411-sieu-am-nhan-cau/lesson.md)
