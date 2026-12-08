@@ -36555,7 +36555,27 @@
    "sha256": "0801f24ac349dba6872eb506c6ab97709ef918168d0935326f6677b72352e454",
    "size": 165607,
    "etag": "4b3be0c0a1221a60561cad191eb6e0c0"
+  },
+  "3451-irvan-viem-mach-vong-mac-kem-phinh-mach/images/3451_IRVAN-dau-hieu-mau-xanh_Multicolor_PMC12925481-F2.jpg": {
+   "sha256": "ea7417ef4c9a09921cdfe690f6a900d0839c5994db5a0a7b566daff4a3193ee2",
+   "size": 455125,
+   "etag": "fd30c36168785729eb0c90fed13dae7d"
+  },
+  "3451-irvan-viem-mach-vong-mac-kem-phinh-mach/images/3451_IRVAN-sau-PRP_Fundus-FA_PMC8905214-F2.jpg": {
+   "sha256": "fd207e90d1572fde3a5092e054e973039fdda08b6f932edd79099e6fdbcaa2ec",
+   "size": 93091,
+   "etag": "88bf61af0d2827f26bdb24e759a8c33a"
+  },
+  "3451-irvan-viem-mach-vong-mac-kem-phinh-mach/images/3451_IRVAN-OCT-theo-doi-18-thang_OCT_PMC11441943-F3.jpg": {
+   "sha256": "e8d5b217cf797bdbe533480d49f396229ecfdbfd2e4470730bd27c5f390f157c",
+   "size": 117364,
+   "etag": "0454c722ccf4fc5badca883c044c13ea"
+  },
+  "3451-irvan-viem-mach-vong-mac-kem-phinh-mach/images/3451_IRVAN-dien-hinh_Fundus-FA_PMC8905214-F1.jpg": {
+   "sha256": "bad574e6cd474d5e3ba476820f1d2f4134cc0333f4ecfcd7c806484bdb1d61ff",
+   "size": 127549,
+   "etag": "89a23160df62266672be502ccdd8afff"
   }
  },
- "generated_at": "2026-12-08T13:26:45Z"
+ "generated_at": "2026-12-08T15:33:38Z"
 }
