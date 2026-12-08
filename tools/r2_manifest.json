@@ -36525,7 +36525,22 @@
    "sha256": "33f58785a7ad7bbac9eef695cc754344aa14eaea6c69e528173d8482ae1f376b",
    "size": 111149,
    "etag": "a6df27bf0cd46dbb094d7f004579f7b3"
+  },
+  "3402-thoai-hoa-hoang-diem-kho-va-teo-dia-ly/images/3402_thoai-hoa-hoang-diem-kho_MMI_PMC13091899-F1-CCBY.jpg": {
+   "sha256": "529ac73829126824a6a86bde7f54329395c9b6c3add39aa7eb9b5ad5c150671c",
+   "size": 238990,
+   "etag": "450ee1c96a0147d98f994006bf606a12"
+  },
+  "3402-thoai-hoa-hoang-diem-kho-va-teo-dia-ly/images/3402_thoai-hoa-hoang-diem-kho_FAF_PMC13091899-F3-CCBY.jpg": {
+   "sha256": "24d2649325beef25646c212a339d23b895c6975d219975c4758eb467ec6436bb",
+   "size": 130396,
+   "etag": "6264e8feced6d85cbd765a6bca477627"
+  },
+  "3402-thoai-hoa-hoang-diem-kho-va-teo-dia-ly/images/3402_thoai-hoa-hoang-diem-kho_OCT_PMC13091899-F2-CCBY.jpg": {
+   "sha256": "359fb615e97f9eedb7276339f4200f8c10641f60cfc5590162b723c83835b940",
+   "size": 33689,
+   "etag": "734ea243ee75eee7e207409afb71e8f3"
   }
  },
- "generated_at": "2026-12-08T09:41:30Z"
+ "generated_at": "2026-12-08T11:22:26Z"
 }
