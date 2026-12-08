@@ -36495,7 +36495,22 @@
    "sha256": "0c8f4f21d269c05f161da6cfa218bd2cc1a98f98033433a65ab089b86ae06116",
    "size": 172952,
    "etag": "8ab787816974e2dd22e3769a93ee0b05"
+  },
+  "3400-benh-mach-hoc-mac-dang-polyp/images/3400_pcv-ba-dau-hieu_CFP-OCT_PMC10216902-F1-CCBY.jpg": {
+   "sha256": "36b6b526c561b196ae3035bf3cc45f6e139a7c2747a7999eef36f52a4acbd1aa",
+   "size": 104980,
+   "etag": "37be6d2c0223d3d9f56753fa106f8abe"
+  },
+  "3400-benh-mach-hoc-mac-dang-polyp/images/3400_pcv-SPED-ring-DLS_OCT_PMC13316682-F3-CCBY.jpg": {
+   "sha256": "81640a51b476bd6c33e56088a013365c44f11351d572818ae87fafbc366a8237",
+   "size": 521902,
+   "etag": "9a420310dca3e87cc1f3eb21a5f18bdd"
+  },
+  "3400-benh-mach-hoc-mac-dang-polyp/images/3400_pcv-ring-ICGA_OCT_PMC13316682-F4-CCBY.jpg": {
+   "sha256": "23d84c82b17e272c403a9c5101d6211e738bd8ba76dfc741556674addb1f323d",
+   "size": 254876,
+   "etag": "d9297bba6b32fc5f855322b16376af70"
   }
  },
- "generated_at": "2026-12-08T05:51:09Z"
+ "generated_at": "2026-12-08T07:39:54Z"
 }
