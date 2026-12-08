@@ -36475,7 +36475,27 @@
    "sha256": "e4c64fe42a904dbe4128b01264ae3b907bc61b82e3067801ba4ce60692112af2",
    "size": 83075,
    "etag": "43fa7edac2aa8a3a6ca1c476fd26f5fa"
+  },
+  "1521-u-xuong-hac-mac/images/1521_u-xuong-hac-mac_Sieu-am-MRI-CT_PMC13630659-F2.jpg": {
+   "sha256": "5799a9a31ea8fff5acbdfdb318a9cee1329907dae0bb212e6cf352f66a3e3473",
+   "size": 262291,
+   "etag": "5ee112ff92fd199fae948552c82e40ef"
+  },
+  "1521-u-xuong-hac-mac/images/1521_u-xuong-hac-mac_Bscan_PMC13310494-F5.jpg": {
+   "sha256": "6ab0ce7193e1a8f9d1ada0ffd7df0326f131941d79cf6a7763a329cb2ce0926d",
+   "size": 39360,
+   "etag": "b2640dd8a7c14be1cd1d3dd61aa6a4db"
+  },
+  "1521-u-xuong-hac-mac/images/composite_u-xuong-hac-mac_chan-doan.jpg": {
+   "sha256": "b1195965b250d73867b0768dab1ff512a5bff64619515c5f1574ce2e68b8259b",
+   "size": 219660,
+   "etag": "ff8fd48d1a6e453e3b9a372edb831252"
+  },
+  "1521-u-xuong-hac-mac/images/1521_u-xuong-hac-mac_Day-mat-OCT_PMC13630659-F1.jpg": {
+   "sha256": "0c8f4f21d269c05f161da6cfa218bd2cc1a98f98033433a65ab089b86ae06116",
+   "size": 172952,
+   "etag": "8ab787816974e2dd22e3769a93ee0b05"
   }
  },
- "generated_at": "2026-12-06T12:53:35Z"
+ "generated_at": "2026-12-08T05:51:09Z"
 }
