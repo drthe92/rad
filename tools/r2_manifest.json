@@ -36540,7 +36540,22 @@
    "sha256": "359fb615e97f9eedb7276339f4200f8c10641f60cfc5590162b723c83835b940",
    "size": 33689,
    "etag": "734ea243ee75eee7e207409afb71e8f3"
+  },
+  "3403-phinh-dong-mach-vong-mac-ram-xuat-huyet-duoi-hoang-diem/images/3403_RAM-do-dac-300um_FA-OCT_PMC10613568-F2-CCBYNC.jpg": {
+   "sha256": "4134a4de3aae7779e547292f607289547fc5b2e7d6886361f0e231e4667737d4",
+   "size": 144293,
+   "etag": "b2402e240f8288b7ae744089db0962a0"
+  },
+  "3403-phinh-dong-mach-vong-mac-ram-xuat-huyet-duoi-hoang-diem/images/3403_RAM-the-xuat-huyet-va-tiet-dich_Fundus_PMC12734383-F1-CCBY.jpg": {
+   "sha256": "209d77881b806d94a089390df16825c44b76e0e50e01f5cac1ee9d911b43bebe",
+   "size": 132995,
+   "etag": "961e4209704b8ff24054b2cafe4a2f30"
+  },
+  "3403-phinh-dong-mach-vong-mac-ram-xuat-huyet-duoi-hoang-diem/images/3403_RAM-OCTA-dong-cao_OCT_PMC12734383-F2-CCBY.jpg": {
+   "sha256": "0801f24ac349dba6872eb506c6ab97709ef918168d0935326f6677b72352e454",
+   "size": 165607,
+   "etag": "4b3be0c0a1221a60561cad191eb6e0c0"
   }
  },
- "generated_at": "2026-12-08T11:22:26Z"
+ "generated_at": "2026-12-08T13:26:45Z"
 }
