@@ -269,6 +269,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry theo dõi **vị trí ống** và **ECD**, so sánh **giữ tại chỗ vs chuyển sang rãnh/hậu phòng** với outcome **ECD 2 năm, ghép nội mô, IOP**.
    - **Nguồn:** PMC8217260 (2021); PMID 36877315 (2023); PMID 32830103 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT tiền phòng 2 tuần sau DSAEK ở mắt có ống (`images/3284_ghep-noi-mo-giac-mac-ong-dan-luu_AS-OCT_PMC10814678-Fig13.jpg`): dấu hiệu chính là gì, và vì sao **chỉ bơm khí** thường thất bại?
+   - **Đáp án:** **Dải giảm hồi âm giữa mảnh ghép và mô đệm** = mảnh ghép bong, đầu ống thấy ở góc tiền phòng; sau **rebubble + khâu cố định ống** mảnh ghép áp hoàn toàn. Bơm khí đơn thuần thất bại vì **khí thoát qua lòng ống** (đường áp lực thấp ra bọng lọc) làm tamponade xẹp không đều, và mảnh ghép **không bắc qua được gờ ống**. Bằng chứng gián tiếp: **bơm khí liên tục 30 mmHg × 10 phút** đưa bong từ **33,3% → 0%**, sống 1 năm **66,7% → 100%**.
+2. **[Hình ảnh]** Đèn khe trước và sau triple-DMEK trên mắt có van Baerveldt (`images/3284_ghep-noi-mo-giac-mac-ong-dan-luu_Slit-lamp_PMC9007781-Fig4.jpg`): vì sao **giữ van** thay vì tháo, và tiên lượng sống mảnh ghép nói gì phải tư vấn?
+   - **Đáp án:** Van **còn chức năng** — tháo van làm **mất kiểm soát IOP**, tăng nguy cơ hạ áp/bong hắc mạc; ghép nội mô vẫn cho phép **trải mảnh ghép quanh ống**. Tiên lượng phải nói trước: sống ghép **75 / 60 / 43 / 27%** ở **1 / 2 / 3 / 4 năm** (so với **88%** ở mắt không mổ glôcôm), **re-DMEK 55,6%**, sống trung bình **25 ± 11 tháng**.
+3. **[Thực hành]** Mắt có van, bong mảnh ghép **tái phát đúng quanh ống** sau 2 lần rebubble; AS-OCT cho **TTE (đầu ống–nội mô) 100 µm**. Bước tiếp theo và căn cứ định lượng?
+   - **Đáp án:** **Cắt ngắn phần ống trong tiền phòng** (cùng thì hoặc trước) — can thiệp làm tốc độ mất nội mô từ **−12,2%/năm xuống −3,5%/năm** (p = 0,002); ngưỡng thực hành để **giữ van** là **TTE > 150 µm**. Rebubble lặp vô ích còn **tăng OR 9,51 cho đục IOL** và làm mảnh ghép xơ. Nhớ ống **tự tiến về phía giác mạc** (−0,20 mm chiều dài, −6,7° góc T–C trong 12 tháng) nên phải hẹn **AS-OCT lặp**.
+4. **[Cơ chế]** Vì sao đường bong lại **ôm đúng đầu ống**, và vì sao không nên quy nguyên nhân này cho "kỹ thuật trải mảnh ghép kém"?
+   - **Đáp án:** Hai cơ chế chồng nhau: (1) **khoảng chết/dịch diện** — mảnh ghép áp lên mô đệm ở mọi nơi **trừ nơi có ống chống lên**; (2) **khí thoát qua lòng ống** làm tamponade xẹp không đều ở nửa tiền phòng phía ống, cộng thêm đầu ống **hất mép mảnh ghép**. Không phải kỹ thuật vì cùng kỹ thuật: nhóm có shunt bong **26,0%** (OR **4,6**) và thất bại **26,0%** (OR **10,3**) so với **2,7% / 3,0%** ở mắt không glôcôm — yếu tố quyết định là **cấu trúc ống**, nên phải xử lý ống chứ không chỉ bơm khí.
+
 ## Bài liên quan chéo
 
 - [3291 – Đổi IOL ở mắt đã ghép giác mạc](../3291-doi-iol-sau-ghep-giac-mac/lesson.md) (nội mô hiến tặng, một thì/hai thì, ECL)

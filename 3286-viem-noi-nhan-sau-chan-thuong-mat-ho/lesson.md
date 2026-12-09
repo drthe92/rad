@@ -301,6 +301,17 @@ flowchart TD
 
 > **Ghi chú mục 7:** các "chưa rõ" ở trên đều suy ra từ **giới hạn của nghiên cứu đã dẫn** (cỡ mẫu, phân tầng, thiết kế hồi cứu), không phải từ cảm nhận. Không có tranh cãi nào được tạo thêm ngoài nguồn.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 40 tuổi, 3 ngày sau dị vật thép, đau tăng và nhìn kém; đèn khe và B-scan (`images/3286_viem-noi-nhan-sau-chan-thuong_DenKhe-BScan_PMC11347439-Fig1.jpg`): dấu hiệu chính là gì, và vì sao chốt **nhiễm** chứ không phải TASS hay viêm vô khuẩn?
+   - **Đáp án:** **Hypopyon 2,0 mm + màng fibrin + tế bào tiền phòng 4+** che thể thủy tinh; B-scan có **dị vật** kèm **đục dịch kính dày** (caliper 0,92 mm). Chốt nhiễm = **đau tăng + mủ tiền phòng + viêm dịch kính** ở mắt có **vết thương hở**; TASS không có vitritis, phù **limbus-to-limbus** và **đáp ứng corticoid**; viêm vô khuẩn do protein thể thủy tinh bắt đầu **ngay** và **không tiến triển**; viêm do mảnh thể thủy tinh cũng giống nhiễm nhưng **cấy âm** và điều trị là **lấy mảnh**.
+2. **[Hình ảnh]** CT hốc mắt của nam 38 tuổi mờ mắt 4 tháng (`images/3286_viem-noi-nhan-sau-chan-thuong_CT-hai-IOFB_PMC10924439-Fig2.jpg`): đọc được gì, và vì sao **không được kết luận chỉ dựa vào CT**?
+   - **Đáp án:** Mặt phẳng **vành có một ổ**, mặt phẳng **trục có hai ổ** tăng đậm độ ở cực dưới hậu đoạn (**2,6 mm và 2,5 mm**) → dị vật kim loại. Nhưng phẫu thuật **chỉ lấy được một** dị vật — ổ thứ hai có thể là **mảnh vỡ/giả ảnh tia**; ngược lại **CT âm không loại trừ** gỗ/nhựa/thuỷ tinh nhỏ (dưới ngưỡng phát hiện). Phải đọc **đa bình diện + cửa sổ rộng**, khám toàn nhãn cầu và **đối chiếu trong mổ**.
+3. **[Thực hành]** Mắt hở đã khâu **36 giờ** trước, nay **đau tăng**, **hypopyon 1 mm**, có **viêm dịch kính**. Ba việc phải làm ngay và vì sao không chờ kết quả cấy?
+   - **Đáp án:** (1) **Chọc hút dịch kính + cấy** (Gram, nhuộm, PCR 16S); (2) **kháng sinh nội nhãn ngay** — **vancomycin 1 mg/0,1 mL + ceftazidime 2,25 mg/0,1 mL**; (3) **PPV sớm** nếu thị lực ≤ đếm ngón tay, dịch kính đục dày, có IOFB, hoặc không cải thiện sau 24–48 giờ, kèm **lấy dị vật**. Không chờ cấy vì khâu muộn **> 24 giờ** làm tăng nguy cơ (**OR 3,9**), còn **hypopyon vắng mặt ở hơn nửa số trẻ** lúc chẩn đoán — chờ "đủ dấu hiệu" là chờ quá muộn.
+4. **[Cơ chế]** Vì sao **"nhịp thời gian"** quyết định xử trí hơn tên vi khuẩn — và vì sao "đỡ sau corticoid rồi tái phát" lại gợi ý **nấm**?
+   - **Đáp án:** **< 48 giờ** sau chấn thương đất/nông nghiệp → xử trí như **Bacillus** (mất thị lực/mất mắt trong **12–48 giờ**) → **PPV + kháng sinh sớm, không chờ cấy**; **2–7 ngày** là cửa sổ điển hình của vi khuẩn thường (**73,8%** ca); **1–4 tuần** → **nấm/Nocardia/Mycobacterium**, cấy có thể âm. Corticoid chỉ **ức chế phản ứng viêm** nên triệu chứng **giảm tạm rồi bùng lại sau 1–3 tuần** — đúng chân dung nấm, nên **không được coi đáp ứng corticoid là bằng chứng loại nấm**.
+
 ## Bài liên quan chéo
 - [3283 – Đứt thị thần kinh do chấn thương](../3283-dut-thi-than-kinh-chan-thuong/lesson.md) (cùng bệnh cảnh chấn thương mắt hở, khác cơ chế mù)
 - [449 – Chấn thương mắt do dị vật](../449-chan-thuong-mat-dich-vat/lesson.md) (lấy dị vật, phân loại)

@@ -246,6 +246,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **triển khai (implementation)** về cung ứng kính tiếp xúc, đào tạo phụ huynh, giá và tỷ lệ mất kính; so sánh với IOL sơ phát theo **hệ thống y tế**, không chỉ theo thị lực.
    - **Nguồn:** PMC4138810 (2014); PMC6425554 (2019); PMID 25439604 (2015).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan trước mổ của bé 4 tuổi đục thể thủy tinh một bên (`images/3278_duc-the-thuy-tinh-mot-ben_Bscan_PMC13713874-f2.jpg`): B-scan trả lời được gì, không loại trừ được gì, và khi nào mới cần MRI?
+   - **Đáp án:** Thấy **thể thủy tinh còn nguyên**, PVD và condensations dịch kính, **không** khối đặc/vôi hóa/dây xơ neo đĩa thị/bong võng mạc → loại tổn thương hậu đoạn lớn. **Không loại trừ PFV thể trước** (màng xơ sát bao, mỏm thể mi dài cần **UBM 35–50 MHz**). MRI chỉ khi B-scan nghi **khối/vôi hóa** hoặc không giải thích được mất thị lực sau mổ.
+2. **[Hình ảnh]** Biểu đồ thị lực logMAR theo tuổi mổ (`images/3278_duc-the-thuy-tinh-mot-ben_BieuDo_PMC13600075-f1.jpg`): hai đường hồi quy gần phẳng nói gì, và vì sao không được suy ra "mổ muộn không sao"?
+   - **Đáp án:** Trong đoàn hệ 173 mắt, **tuổi mổ một mình không dự báo** thị lực dài hạn; nhóm **một bên** kém hơn gần như toàn dải. Kết cục do **nhược thị + tuân thủ bịt mắt/kính, PFV, glaucoma, đục trục quang**; đoàn hệ khác (IoLunder2) vẫn thấy mỗi tháng chậm trong 3 tháng đầu làm kết cục xấu hơn.
+3. **[Thực hành]** Nhũ nhi 3 tháng, đục thể thủy tinh một bên, gia đình ở xa không thể duy trì kính tiếp xúc. Chọn quang học nào và phải tư vấn trước hai nguy cơ gì?
+   - **Đáp án:** IATS ủng hộ **aphakia + kính tiếp xúc** ở trẻ < 7 tháng, nhưng **đặt IOL sơ phát khi kính tiếp xúc thật sự bất khả thi**. Tư vấn trước: **mổ nội nhãn thêm 72% vs 21%** (IOL ngăn mép bao dính → tái sinh vào trục quang gấp ~10 lần) và **cận thị hóa** (đặt IOL lúc 1 tháng → **+8,97 D** đến 5 tuổi) nên phải **undercorrect** và chỉnh kính đúng hẹn.
+4. **[Cơ chế]** Vì sao khoảng 50% mắt trong IATS vẫn ≤ 20/200 dù mổ lúc 1–6 tháng?
+   - **Đáp án:** Vì thị lực bị **nhược thị** chi phối: ảnh mờ trước mổ + lệch khúc xạ sau mổ + lác → ức chế trung tâm ở vỏ thị giác đang phát triển. Bịt mắt là nửa còn lại của điều trị (trung bình **3,73 giờ/ngày** năm đầu, tương quan nghịch với logMAR **r = −0,32 đến −0,36**).
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

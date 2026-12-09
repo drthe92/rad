@@ -214,6 +214,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry quốc tế ghi **liều, thời điểm, có/không chấn thương sọ não, tử vong và thị lực**, kèm **phân tích theo nhóm**; RCT ở TON **không có chấn thương sọ não nặng** nếu đạo đức cho phép.
    - **Nguồn:** PMID 15474134; PMC11306366; PMID 42636456; PMID 39693625.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** CT + MRI của nam 19 tuổi mù hoàn toàn mắt phải sau khi vật đập vào **má trái** (`images/3281_benh-than-kinh-thi-chan-thuong-tre_CT-MRI_PMC12021382-Fig1.jpg`): vì sao tổn thương lại ở **bên phải**, và dấu hiệu nào trên hình quyết định **mổ** thay vì theo dõi?
+   - **Đáp án:** Lực truyền qua xương mặt sang **ống thị bên đối diện**: CT cửa sổ xương thấy **vỡ thành dưới–trong ống thị phải + vỡ trần xoang bướm**, **mảnh xương chèn dây thị**; MRI T1 fat-sat sau tiêm thấy **ngấm thuốc đoạn trong sọ và trong ống thị**. Chốt mổ = **mảnh xương tiếp xúc/chèn thị thần kinh trên CT lát ≤ 1 mm** + thị lực NLP → **giải ép nội soi trong ≤ 7 ngày**; bài học: khám hai mắt, đọc đa bình diện.
+2. **[Hình ảnh]** Đáy mắt – OCT – thị trường 2 tuần và 3 tháng sau chấn thương (`images/3281_benh-than-kinh-thi-chan-thuong-tre_Fundus-OCT-VF_PMC13668188-Fig4.webp`): vì sao đáy mắt "bình thường" mà vẫn mờ, và vì sao **mGCIPL mỏng trước pRNFL**?
+   - **Đáp án:** Tổn thương nằm ở **sợi trục sau nhãn cầu**, nên **nhợt đĩa thị chỉ xuất hiện sau vài tuần**; **thoái hóa ngược dòng** làm tế bào hạch mỏng dần. **pRNFL quanh đĩa có thể còn phù che** giai đoạn đầu, còn **mGCIPL không bị phù quanh đĩa** nên mỏng sớm hơn; lúc 3 tháng cả hai đều mỏng rõ.
+3. **[Thực hành]** Báo cáo OCT lúc vào của một trẻ TON ghi "pRNFL 84 µm, bình thường". Vì sao không được kết luận như vậy, và cần đo lại thế nào?
+   - **Đáp án:** Một **con số tuyệt đối** không đủ — TON biểu hiện bằng **mỏng dần theo thời gian**. Đo **lúc vào + 4–8 tuần**, cùng máy/cùng vùng, và **so mắt bên kia**; dung sai lặp lại của pRNFL là **± 4 µm**, tốc độ mỏng tham chiếu **1,74 µm/tháng** (Marshall II) đến **3,69 µm/tháng** (chấn thương nặng).
+4. **[Cơ chế]** Vì sao "cho corticoid rồi thấy khá" không chứng minh corticoid có công, và CRASH đã đổi thực hành ra sao?
+   - **Đáp án:** Ở IONTS, nhóm **không điều trị** cải thiện ≥ 3 dòng tới **57%**, nhóm corticoid **52%**, nhóm mổ **32%** (p = 0,22) → phần lớn là **hồi phục tự nhiên**. CRASH (**10.008** bệnh nhân chấn thương sọ não) cho thấy methylprednisolone liều cao **tăng tử vong 21,1% vs 17,9%, RR 1,18** → **không dùng liều cao thường quy**, đặc biệt khi có chấn thương sọ não.
+
 ## Bài liên quan chéo
 
 - [3277 – Rách hắc mạc do chấn thương ở trẻ](../3277-rach-hac-mac-chan-thuong-tre/lesson.md)

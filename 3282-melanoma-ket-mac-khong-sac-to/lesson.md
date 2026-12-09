@@ -280,6 +280,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy tiến cứu**, so AS-OCT ± UBM với mô học, outcome **thời gian từ khám đầu đến chẩn đoán** và **tỷ lệ bờ dương**.
    - **Nguồn:** PMC13408978 (2026); PMC13267324 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai nhân hồng–trắng ở kết mạc nhãn cầu, **không một chấm sắc tố** (`images/3282_melanoma-ket-mac-khong-sac-to_Clinical-TwoNodules_DenKhe_PMC13163445-Fig1.jpg`): bộ ba dấu hiệu nào **thay cho sắc tố** để buộc sinh thiết, và vì sao "không sắc tố" không đồng nghĩa lành?
+   - **Đáp án:** **Một bên + mới/dày lên + mạch nuôi từ cùng đồ**, không đáp ứng điều trị sau **4–8 tuần**. Tế bào u vẫn **xâm lấn mô đệm và di căn**, chỉ **không tích lũy đủ melanin**; trong loạt AS-OCT 37 u, **93,75% u ác là không sắc tố**. Ca này tái phát **10 lần/10 năm** và **di căn mi sau 11 năm**.
+2. **[Hình ảnh]** Chuỗi bốn mốc 06/2014 – 04/2016 – 10/2019 – 08/2023 (`images/3282_melanoma-ket-mac-khong-sac-to_SerialRecurrence_DenKhe_PMC13163445-Fig3.jpg`): điều gì trên ảnh chứng minh **"cắt rồi là xong" là sai**, và hệ quả cho theo dõi?
+   - **Đáp án:** Mỗi mốc là một **nhân hồng–trắng MỚI, có mạch nuôi, nằm đúng vùng đã mổ** → **tái phát tại chỗ 30–60%**, nhiều đợt, xuất phát từ **vùng PAM/mô còn lại** (vì vậy cần **map biopsy** + bờ âm + áp lạnh bờ). Hệ quả: **ảnh chuẩn hóa mỗi lần khám** (kể cả sau lật mi), khám **mi và hạch**, theo dõi **suốt đời** — không dừng ở 5 năm.
+3. **[Thực hành]** Nữ 50 tuổi, "pinguecula" **2 × 4,8 mm** lớn thành **4 × 5 mm trong 4 tháng**, không sắc tố, có mạch nuôi. Xử trí, và vì sao không được chờ thêm 6 tháng để "xem sao"?
+   - **Đáp án:** **Sinh thiết cắt trọn** ngay (khối hồng–trắng + mạch nuôi + **tăng 2–3 lần trong 4 tháng** là dấu hiệu ác tính mạnh hơn màu sắc); ca gốc hoá ra melanoma **6,8 mm × 3,2 mm sâu**. Chờ thêm làm **bề dày tăng**, mà mỗi **+1,0 mm = +16% nguy cơ di căn** (dưới **0,8 mm** rất ít di căn) — và bài học chung: **gửi mô bệnh mọi mộng thịt đã cắt** (**0,30%** chứa tổn thương hắc tố ác, **75%** trong số đó không sắc tố).
+4. **[Cơ chế]** Vì sao AS-OCT lại **nhìn rõ hơn** ở melanoma không sắc tố, nhưng "thấy rõ" vẫn **không thay thế sinh thiết**?
+   - **Đáp án:** **Melanin hấp thụ mạnh** ánh sáng 1000–1300 nm nên tổn thương sẫm màu tạo **bóng lưng** che bờ sâu; không melanin → thấy **khối dưới biểu mô tăng hồi âm, đồng nhất**, đo bề dày tốt hơn. Nhưng AS-OCT **không đọc được mức loạn sản tế bào** và **không phân biệt PAM với CAM**; khối dưới biểu mô tăng hồi âm có thể là nevus/lymphoma/melanoma → cần **mô học + IHC** (S100/SOX10/Melan-A/HMB45 dương, cytokeratin âm mới loại OSSN).
+
 ## Bài liên quan chéo
 - [3280 – Melanoma kết mạc & melanoma bờ mi: **có sắc tố** — mảng/nốt MỘT BÊN + gồ + mạch nuôi = sinh thiết cắt trọn](../3280-melanoma-ket-mac-mi/lesson.md)
 - [3276 – Carcinoma tuyến bã của mi: **"chắp" tái phát + mất lông mi** — mặt bờ mi của cùng câu hỏi "tổn thương dai dẳng phải sinh thiết"](../3276-carcinoma-tuyen-ba-mi/lesson.md)

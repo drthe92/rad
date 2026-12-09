@@ -254,6 +254,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm pha II–III **bổ trợ sau cắt** ở Co-M **cT2–cT3/bờ dương**, outcome **sống không di căn**, có phân tầng **BRAF/NRAS/NF1**.
    - **Nguồn:** PMC12171484 (2025); PMC8616295 (2021); PMC11461447 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Khối hồng–nâu gồ có mạch nuôi trên nền mảng sắc tố phẳng, kèm AS-OCT (`images/3280_melanoma-ket-mac_ASOCT-Melanoma_PMC13408978-Fig5.jpg`): dấu hiệu nào nói "không phải nevus", và vì sao AS-OCT **không đo được bề dày thật**?
+   - **Đáp án:** **Khối gồ + sắc tố không đều + mạch nuôi hình nan hoa từ cùng đồ**, nằm trên **mảng PAM phẳng** — nevus thường có nang và ổn định. AS-OCT thấy **khối dưới biểu mô tăng hồi âm** nhưng **nửa sâu bị bóng lưng che** vì melanin hấp thụ mạnh ánh sáng 1000–1300 nm → không đo bề dày, **không loại trừ xâm lấn củng mạc**; cần **UBM 25–50 µm** hoặc MRI hốc mắt.
+2. **[Hình ảnh]** "Cái nang" ở kết mạc bé gái 9 tuổi (`images/3280_melanoma-ket-mac_ASOCT-Nevus_PMC13408978-Fig7.jpg`): dấu hiệu nào giúp nghiêng nevus, và khi nào mới phải cắt?
+   - **Đáp án:** **Các ổ giảm hồi âm tròn (nang)** trong khối dưới biểu mô đồng nhất, bờ rõ = **tuyến kết mạc bị giam** trong nevus; melanoma/PAM hiếm khi có nang. Cắt khi **mất nang, lớn nhanh, mạch nuôi mới, bờ mất rõ** — ca này theo dõi ảnh **6 năm** rồi mới cắt vì lý do thẩm mỹ.
+3. **[Thực hành]** Bệnh nhân 60 tuổi, mảng sắc tố kết mạc **một bên, phẳng, 1 giờ cung**, không mạch nuôi, ảnh chuẩn hóa 2 năm **không đổi**. Xử trí thế nào, và yếu tố nào sẽ đổi quyết định sang sinh thiết?
+   - **Đáp án:** Tổn thương phẳng **< 2 giờ cung, không mạch nuôi, không đổi** → **theo dõi ảnh chuẩn hóa** (mỗi lần vẫn **lật mi** + khám hạch). Chuyển sang **sinh thiết/map biopsy** khi: **> 2 giờ cung**, có **mạch nuôi/xuất huyết**, dày lên, đổi kích thước–sắc tố, hoặc ở **cùng đồ/sụn mi**. AS-OCT **không đọc được mức loạn sản tế bào** và không phân biệt CAM với PAM, nên chỉ mô học mới chốt.
+4. **[Cơ chế]** Vì sao melanoma kết mạc di căn **hạch vùng** trong khi u hắc mạc gần như chỉ di căn **gan** — và điều đó đổi cách theo dõi ra sao?
+   - **Đáp án:** Kết mạc có **bạch mạch thật** (kết mạc cùng đồ và sụn mi dẫn về hạch **trước tai, mang tai, dưới hàm, cổ**), còn **hắc mạc không có bạch mạch** nên u hắc mạc đi đường máu về gan. Hệ quả: **khám hạch là bước bắt buộc mỗi lần thăm khám**, siêu âm hạch + FNA khi nghi (hạch có thể **không sờ thấy**), và **SLNB chỉ có ý nghĩa ở Co-M**; di căn hạch vùng gặp **25–52%**.
+
 ## Bài liên quan chéo
 - [3276 – Carcinoma tuyến bã của mi: **"chắp" tái phát + mất lông mi** — mặt bờ mi của cùng câu hỏi "nốt sắc tố/u dai dẳng phải sinh thiết"](../3276-carcinoma-tuyen-ba-mi/lesson.md)
 - [1515 – Theo dõi hốc mắt sau múc nhãn cầu vì melanoma hắc mạc: **tái phát ~3%, 18% nếu lan ngoài củng mạc**, tới **40 năm** sau mổ](../1515-theo-doi-hoc-mat-sau-muc-nhan-cau/lesson.md)

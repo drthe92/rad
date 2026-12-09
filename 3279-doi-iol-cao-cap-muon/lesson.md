@@ -251,6 +251,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm so **hai chiến lược** với **QoV/VF-14 làm outcome chính**, phân tầng **nhu cầu gần** và **loại dysphotopsia**.
    - **Nguồn:** PMID 38780148 (2024); PMC8887122 (2022); PMC9623973 (2022).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ CDVA và straylight của loạt 53 mắt đục IOL (`images/3279_doi-iol-cao-cap_Thi-luc-vs-straylight_PMC11610101-Fig4.jpg`): vì sao bệnh nhân vẫn than chói dù CDVA 0,0, và ngưỡng nào mới đủ để cân nhắc đổi IOL?
+   - **Đáp án:** **CDVA** đo độ phân giải tương phản cao ở vùng nhỏ, **straylight** đo ánh sáng tán xạ góc rộng — hai đại lượng **độc lập, không tương quan**: nhiều mắt CDVA 0,0 vẫn có straylight 1,0–2,6. Ngưỡng quyết định là **straylight > 1,56 log(s)** (điểm hòa vốn, trên ngưỡng xác suất cải thiện > 50%), mức bệnh nhân cảm nhận được là **≥ 0,21 log(s)**; sau đổi: **2,32 → 1,23 log(s)**.
+2. **[Hình ảnh]** Ảnh IOL đa tiêu lệch trục (`images/3279_doi-iol-cao-cap_IOL-lech-haptic_PMC8988965-Fig1.jpg`): mô tả vị trí hai haptic và dấu hiệu đi kèm; vì sao tăng công suất kính không giải quyết triệu chứng?
+   - **Đáp án:** **Một haptic trong bao, một haptic trong rãnh** → IOL nghiêng/lệch, mống mắt thái dương bị đẩy ra trước, kèm **sắc tố mống mắt trên IOL** (iris chafing) và khúc xạ loạn thị. Đổi kính chỉ chỉnh **một phần khúc xạ**, không sửa **quang sai do lệch trục** và không xử lý sắc tố/viêm; ngưỡng tham chiếu tilt **5,63°** / decentration **0,24 mm** (Q3), mức **> 7° / > 0,4 mm** làm IOL mất lợi thế.
+3. **[Thực hành]** Bệnh nhân 2 năm sau phaco IOL đa tiêu, nay **PCO nhiều** và **không dung nạp** (chói, quầng) nên được đề nghị **YAG bao sau**. Vì sao phải chuyển phẫu thuật viên có kinh nghiệm đổi IOL **trước** khi YAG, và dựa vào số nào?
+   - **Đáp án:** Vì **YAG biến bao kín thành bao đã mở**: nhóm bao sau đã mở có **sinh lý dịch kính trước 56% vs 24%**, **đặt lại IOL trong bao 62% vs 100%**, **biến chứng hậu phẫu 43,7% vs 14,3%** (P = 0,012). YAG mở màng giới hạn trước của dịch kính, nên muốn lấy IOL trong bao phải cắt dịch kính trước — tức làm ca khó hơn hẳn. Nguyên tắc: **chỉ YAG khi khó có khả năng phải đổi IOL**.
+4. **[Cơ chế]** Vì sao "chờ 3–6 tháng" là đúng nhưng "chờ vài năm" lại làm ca mổ khó hơn?
+   - **Đáp án:** 3–6 tháng đầu là cửa sổ **neuroadaptation** — đa số triệu chứng giảm (negative dysphotopsia **15–26% ở tuần 1** xuống **0,13–3,2% ở 1 năm**), nên không mổ lại sớm. Nhưng chờ nhiều năm thì **tế bào biểu mô thể thủy tinh tăng sinh** làm bao **dính chặt haptic + phimosis**, dễ phải YAG — và bao đã mở thì mổ khó hơn. Các loạt đổi IOL cao cấp thực tế mổ ở **11,8–15,8 tháng**, không phải sau nhiều năm.
+
 ## Bài liên quan chéo
 
 - [3275 – IOL cao cấp ở mắt đã cắt dịch kính](../3275-iol-cao-cap-mat-da-cat-dich-kinh/lesson.md) (chọn EDOF/đa tiêu, ngưỡng nghiêng/lệch 5,63°/0,24 mm)

@@ -272,6 +272,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry ghi **thời điểm bắt đầu bịt, số giờ, thị lực hai mắt, OCT hoàng điểm**, so sánh với nhóm chỉ đeo kính.
    - **Nguồn:** PMID 29502623; PMC13440916; PMC3764958.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đối chiếu hai hình thái OCT (`images/composite_rach-hac-mac_type1_vs_type2.jpg`): hình thái nào phải theo dõi sát CNV hơn, và dựa vào dấu hiệu nào để phân biệt?
+   - **Đáp án:** **Type 2** — **mất liên tục thật** của RPE–choriocapillaris + EZ ± ELM, các lớp võng mạc trượt xuống theo chỗ đứt; type 1 chỉ mất liên tục ở **đáy vòm** vì màng Bruch còn liên tục trên đỉnh. Type 2 hay gặp với vật nhỏ hơn ổ mắt và **gần hoàng điểm/trong cung mạch** — đúng nhóm nguy cơ CNV cao; type 1 ngoại vi theo dõi thưa hơn.
+2. **[Hình ảnh]** Trẻ 14 tuổi, OCT hoàng điểm 3 ngày sau chấn thương bóng rổ (`images/3277_rach-hac-mac_OCT-AcuteRPE-Bruch_PMC13440916-Fig3.jpg`): lớp nào bị đứt, và vì sao "bờ hắc mạc lõm ra ngoài" loại được xuất huyết dưới võng mạc đơn thuần?
+   - **Đáp án:** Đứt **dải RPE–Bruch** (khối tăng hồi âm dưới võng mạc là máu làm vòm hóa). Bờ hắc mạc **biến dạng/lõm ra ngoài** tại chỗ đứt chứng tỏ mất liên tục Bruch thật; xuất huyết đơn thuần giữ **RPE–Bruch liên tục, bờ phẳng**.
+3. **[Thực hành]** Ngày 1 sau chấn thương kín, đáy mắt chỉ thấy commotio trắng, không thấy vệt cung. Hai việc phải làm ngay trong buổi khám, và vì sao không được kết luận "chỉ commotio"?
+   - **Đáp án:** **OCT raster/cube qua toàn bộ vùng nghi** (tìm mất liên tục RPE–Bruch dưới vẩn đục) và **đo khúc xạ lý liệt** để lên kế hoạch nhược thị, kèm APD + nhãn áp + soi đáy mắt 360°; hẹn lại **2–4 tuần**. Commotio có thể **che vệt cung mảnh**, và đường rách còn lan rộng (16/20 → đếm ngón tay 30 cm lúc 3 tuần).
+4. **[Cơ chế]** Vì sao "khám 1 tháng thấy ổn" không phải điểm kết thúc theo dõi ở rách hắc mạc?
+   - **Đáp án:** CNV mọc qua **cửa mở Bruch** đúng lúc máu tan — trung vị **62 ngày**, trung bình **5,7 ± 4,75 tháng**, phần lớn **< 1 năm**. Vì vậy lịch OCT/FA phải phủ **≥ 12 tháng** (4–6 tuần/lần trong 6 tháng đầu) và chụp mạch ngay nếu thị lực giảm lại hoặc nhìn vật cong.
+
 ## Bài liên quan chéo
 
 - [3271 – Iridodialysis ở trẻ em: khi nào khâu, khi nào chờ](../3271-iridodialysis-tre-em-khi-nao-khau/lesson.md)

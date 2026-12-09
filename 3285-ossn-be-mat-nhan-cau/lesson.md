@@ -275,6 +275,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu **HIV/HPV + OSSN** với outcome **tái phát và tiến triển SCC**, kèm phân tích chi phí–hiệu quả của tầm soát.
    - **Nguồn:** PMC11289340 (2024); PMC13026025 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép AS-OCT mộng thịt và OSSN (`images/composite_ossn-vs-mong-thit.jpg`): câu hỏi duy nhất cần trả lời trước khi quyết định là gì, và mỗi bên cho số đo nào?
+   - **Đáp án:** **Biểu mô DÀY hay có khối DƯỚI biểu mô?** Mộng thịt: **biểu mô phủ mỏng bình thường (~60 µm)**, tổn thương nằm **dưới biểu mô** dạng sợi/xơ. OSSN: **biểu mô dày tăng hồi âm (~452 µm)** với **chuyển tiếp 90°** sang biểu mô lành. Ngưỡng văn liệu: OSSN **295–346 µm** vs mộng thịt **80–101 µm**, cắt **97–142 µm** cho độ nhạy **87–100%**, đặc hiệu **94,7–100%**.
+2. **[Hình ảnh]** AS-OCT và UBM của hai ca OSSN (`images/3285_ossn-be-mat-nhan-cau_AS-OCT-UBM_PMC13017243-Fig4.jpg`): vì sao AS-OCT bị **bóng lưng**, khi nào phải chuyển UBM, và UBM trả lời câu hỏi gì?
+   - **Đáp án:** Bề mặt **sừng hoá/tán xạ rất cao** hấp thụ gần hết photon nên **không dựng được lớp bên dưới** — bóng lưng nghĩa là **"không nhìn thấy"**, không phải "không xâm lấn". Chuyển **UBM 35–50 MHz** (xuyên 4–5 mm) khi có bóng lưng, u **> 5 mm**, thể nốt, tái phát: dấu xâm lấn là **mất mặt phẳng tách** với củng mạc, **dày thể mi** — độ đặc hiệu **100%** nhưng độ nhạy chỉ **71,4%**, nên UBM nói "không xâm lấn" vẫn có thể sai.
+3. **[Thực hành]** Mảng gelatin một bên **3 giờ cung** ở rìa, đã nhỏ kháng sinh–corticoid 3 tuần không đỡ. Xử trí thế nào, và ngưỡng **4 giờ cung** đổi chiến lược ra sao?
+   - **Đáp án:** **Sinh thiết, không theo dõi mù.** Tổn thương **≤ 4 giờ cung** → **cắt trọn no-touch bờ 4 mm + áp lạnh hai lần đông–tan** (± bóc biểu mô bằng cồn). **> 4 giờ cung/khối lớn** → **sinh thiết một phần + hoá trị tại chỗ** (5-FU 1% hoặc MMC 0,04%) để tránh **LSCD** và dính cùng đồ. Bờ dương gặp **36%** → xử trí bằng **chu kỳ 5-FU bổ trợ**; theo dõi **3 tháng/lần** năm đầu.
+4. **[Cơ chế]** Vì sao OSSN mọc đúng ở **rìa**, và vì sao tái phát cao dù đã cắt "hết khối"?
+   - **Đáp án:** Vùng rìa tập trung **tế bào gốc biểu mô** — phân chia nhanh, sống lâu, là **bia trực tiếp của UVB** (đột biến **TP53/TERT** tới **48%** ca CiS/SCC); mất p53 → tế bào loạn sản **không apoptosis** → chồng lớp thành mảng. Tái phát vì **field cancerization**: UV tổn thương **toàn bộ vùng rìa**, nên cắt khối mà bỏ biểu mô loạn sản xung quanh → tái phát (cắt đơn thuần **56%** khi bờ dương, **33%** khi bờ âm; thêm **áp lạnh** giảm **28,5% → 7,7%**).
+
 ## Bài liên quan chéo
 - [3282 – Melanoma kết mạc KHÔNG sắc tố: **khối DƯỚI biểu mô** — cặp phân biệt sát nhất với OSSN trên AS-OCT](../3282-melanoma-ket-mac-khong-sac-to/lesson.md)
 - [3280 – Melanoma kết mạc & melanoma bờ mi: **mảng/nốt sắc tố MỘT BÊN** — khi tổn thương rìa CÓ sắc tố](../3280-melanoma-ket-mac-mi/lesson.md)

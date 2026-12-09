@@ -233,6 +233,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy tiến cứu** so MRI đa bình diện + B-scan + OCT với xác nhận trong mổ, outcome **thời gian đến chẩn đoán** và **tỷ lệ bỏ sót**.
    - **Nguồn:** PMC10493133; PMC13739848; PMC11152889; PMC9234610.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** B-scan và CT/MRI của nam 21 tuổi NLP sau chấn thương vật kim loại (`images/3283_dut-thi-than-kinh-chan-thuong_CT-MRI_PMC10493133-Fig3.jpg`): vì sao **CT ban đầu có thể bình thường** dù dây đã đứt, và MRI T2 fat-sat thấy gì?
+   - **Đáp án:** **Bao thị đàn hồi hơn dây thần kinh** nên dây đứt và **co rút bên trong bao còn nguyên bám vào củng mạc**; trên CT, dây co rút trong bao chứa dịch gần như **đồng đậm với dịch** → không thấy bất thường. MRI **T2 fat-sat** thấy **dây giãn rộng** và **mất đường viền tối của bao thị** (dịch/máu trong bao tăng tín hiệu) — đó là lý do phải làm MRI khi CT âm tính mà lâm sàng nghi.
+2. **[Hình ảnh]** Bé trai 16 tuổi, thị lực 20/2400, OCT đĩa thị và hoàng điểm (`images/3283_dut-thi-than-kinh-chan-thuong_US-OCT_PMC11152889-Fig1.jpg`): dấu hiệu nào cho biết **đứt một phần**, và hai việc cần làm để cứu thị lực trung tâm?
+   - **Đáp án:** OCT đĩa thị có **hang/lõm sâu khu trú một phần chu vi** (phần sợi trục còn lại vẫn dẫn truyền), kèm **xuất huyết dưới hoàng điểm** lan tới hõm trung tâm. Hai việc: **đẩy máu bằng khí** (SF6 0,6 mL + rtPA 25 µg/0,1 mL, nằm sấp 3 ngày) và **theo dõi OCT đĩa/hoàng điểm + RNFL**; ca này **20/2400 → 20/150** sau 6 tháng.
+3. **[Thực hành]** Bệnh nhân **NLP, đứt hoàn toàn, bao thị còn nguyên**, không có máu tụ hay mảnh xương chèn. Có nên cho corticoid liều cao hoặc giải ép ống thị "cho chắc"?
+   - **Đáp án:** **Không.** Không có phẫu thuật nối thị thần kinh; IONTS cho thấy cải thiện **mổ 30%, corticoid 52%, quan sát 57%** — **không khác biệt có ý nghĩa**, còn **CRASH** cho thấy corticoid liều cao **tăng tử vong** khi có chấn thương sọ não. Chỉ **giải ép khi có chèn ép cơ học rõ** (máu tụ trong bao thị, máu tụ hốc mắt, mảnh xương ống thị); còn lại điều trị **triệu chứng + tổn thương kèm theo + tư vấn mù vĩnh viễn**.
+4. **[Cơ chế]** Vì sao đứt **hoàn toàn** là mù vĩnh viễn, còn đứt **một phần** có thể hồi phục — và vì sao đĩa thị có thể trông "gần bình thường" sau vài tháng?
+   - **Đáp án:** Sợi trục thần kinh trung ương **không tái sinh** qua ổ đứt; sau đứt, tế bào hạch chết theo chương trình vì mất yếu tố dinh dưỡng, còn **mô thần kinh đệm chỉ lấp chỗ trống** chứ không nối đường dẫn truyền. Đứt một phần còn **một phần sợi trục lành** → hồi phục một phần, nhưng thường kèm **khuyết thị trường trung tâm + teo RNFL vùng tương ứng**; mô thần kinh đệm lấp dần hang làm đĩa trông **gần bình thường**, nhưng **RNFL/GCL vẫn mỏng** và thị lực không hồi phục tương ứng.
+
 ## Bài liên quan chéo
 - [3281 – Bệnh thần kinh thị do chấn thương ở trẻ: **APD là dấu chốt, đĩa thị lúc đầu bình thường, CT âm tính không loại trừ**](../3281-benh-than-kinh-thi-chan-thuong-tre/lesson.md)
 - [3277 – Rách hắc mạc do chấn thương ở trẻ: **vệt cung quanh đĩa thị, không đỏ mắt**](../3277-rach-hac-mac-chan-thuong-tre/lesson.md)
