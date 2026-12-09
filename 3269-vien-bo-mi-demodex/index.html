@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: a54dbc80a1abfe3f42aa3487d7f18f4d0aac65100bb3581f7d935457d9c2a12e -->
+<!-- lesson-sha256: 63902b1f9142ee603eb76c58c5bb32304474ca65c5f8f5d403c2a57839c47d65 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -456,7 +456,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Trái: bọc sừng dạng ống ôm sát chân lông mi. Phải: cục sừng ở đầu sợi lông mi, chân sạch. Hình nào là Demodex, hình nào là tụ cầu, và vì sao vị trí lại phân biệt được?</p><img src="https://img.matcauvong.com/3269-vien-bo-mi-demodex/images/composite_collarette_chan_vs_dau.jpg" alt="Trái: bọc sừng dạng ống ôm sát chân lông mi. Phải: cục sừng ở đầu sợi lông mi, chân sạch. Hình nào là Demodex, hình nào " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Trái là Demodex — D. folliculorum sống trong nang lông, gây tăng sừng hóa quanh nang nên bọc sừng nằm ở chân; phải là collarette của tụ cầu ở đầu sợi. Chỉ cần thấy collarette ở chân là đủ chẩn đoán, không bắt buộc nhổ lông mi (đồng thuận DEPTH 15/15).</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Chắp mi dưới tái phát kèm cương tụ bờ dưới và thâm nhiễm giác mạc vô khuẩn; meibography mất tuyến khu trú đúng vị trí chắp. Nối với Demodex thế nào, và vì sao meibograde tổng thể bình thường không loại trừ bệnh?</p><img src="https://img.matcauvong.com/3269-vien-bo-mi-demodex/images/3269_demodex_Meibography_PMC11831939-Fig6.jpg" alt="Chắp mi dưới tái phát kèm cương tụ bờ dưới và thâm nhiễm giác mạc vô khuẩn; meibography mất tuyến khu trú đúng vị trí ch" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>D. brevis sống sâu trong tuyến Meibomius/tuyến bã → tắc ống tuyến cục bộ, mất tuyến khu trú, viêm giác mạc bờ dưới. Meibograde tổng thể không khác nhóm không Demodex; cái khác là độ không đều (UAS) cao hơn, nhất là mi trên.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Thang collarette 0–4 dùng để quyết định điều trị thế nào? Vì sao &quot;grade 0&quot; không có nghĩa là không có collarette?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Grade 0 = 0–2 sợi/mi và cần ≥ 1 dấu phụ mới điều trị; grade 1 (3–10 sợi) cũng cần dấu phụ; grade 2 (&gt; 10 sợi đến &lt; 1/3) điều trị dù không triệu chứng; grade 3–4 điều trị. Grade 0 là 0–2 sợi chứ không phải 0 — đây chính là tiêu chí của thử nghiệm lotilaner; mục tiêu là giảm tải mite, không diệt tuyệt đối.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao ngứa trong viêm bờ mi Demodex nặng về đêm và sáng sớm, và vì sao kháng histamine không đỡ?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mite sợ ánh sáng, ban ngày ẩn trong nang/tuyến và bò ra ngoài ban đêm để giao phối–đẻ trứng, nên triệu chứng nặng khi thức giấc. Ngứa qua trung gian tế bào + men ký sinh (IL-1β, IL-17, MMP-9), không phải IgE, nên kháng histamine không hiệu quả và corticoid chỉ che triệu chứng.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -487,7 +495,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3269-q1", "3269-q2", "3269-q3", "3269-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

@@ -237,6 +237,17 @@ flowchart TD
    - **Hướng nghiên cứu:** Đoàn hệ so sánh **khúc xạ cuối, số lần mổ lại, thị lực và tuân thủ** giữa hai chiến lược, phân tầng theo tuổi và bệnh nền.
    - **Nguồn:** PMID 20162296 (2010); PMID 17583817 (2007); PMC12366033 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba đường cong xác suất KHÔNG phải mổ thể thủy tinh: không khí/không tamponade, khí, dầu silicon. Đường nào là dầu, ở 24–36 tháng còn bao nhiêu, và câu tư vấn nào sai? (Ảnh: `images/3272_dau-silicone-tre-em_KM_Hinh-PMC12366033-Fig2-CCBY.jpg`)
+   - **Đáp án:** Dầu là đường tụt dốc nhất, cắt mốc 50% sau ~12 tháng và còn ~10–15% ở 24–36 tháng (khí ~0,67 ở 60 tháng). Câu sai là "bơm dầu xong là yên tâm, chỉ cần kiểm tra võng mạc" — dầu gần như chắc chắn làm đục thể thủy tinh (33,1% phải mổ, PSC 76,3%).
+2. **[Hình ảnh]** 14 tháng sau bơm dầu, võng mạc áp, nhãn áp 33 mmHg; OCT có khoang giảm tín hiệu dưới võng mạc lan dưới hoàng điểm. Chẩn đoán, ba phân biệt, và vì sao không chọc dẫn lưu như dịch dưới võng mạc thật? (Ảnh: `images/composite_ca-15-tuoi.jpg`)
+   - **Đáp án:** Dầu silicon dưới võng mạc; phân biệt bong thanh dịch (dịch tăng tín hiệu), retinoschisis (tách lớp trong võng mạc), khối/nang dưới võng mạc (có tín hiệu mô). Không chọc vì dầu không phải dịch, không di chuyển theo tư thế, chọc có thể làm dầu lan rộng hơn và không giải quyết nguồn dầu — xử lý là tháo dầu + dẫn lưu có kiểm soát.
+3. **[Thực hành]** Trẻ 2 tuổi ROP 4B sau cắt dịch kính + dầu, võng mạc áp, lỗ hoàng điểm đóng, nhãn áp 18 mmHg, đồng tử đen. Ngoài đáy mắt phải đo gì, và khi nào lên kế hoạch tháo dầu?
+   - **Đáp án:** Đo nhãn áp nhiều lần (biến cố glôcôm trung vị 2,0 tháng, HR 1,52), khúc xạ lý liệt hai mắt (chênh ≥ 1,5 D), trục nhãn cầu (chênh ≥ 2,0 mm) và hành vi nhìn từng mắt. Tháo dầu khi võng mạc áp ổn định, lỗ đóng, không còn PVR tiến triển — đặt mốc cụ thể trong hồ sơ; dữ liệu người lớn: ≤ 60 ngày 0/25 mất thị lực không giải thích được so với 5/12 khi > 60 ngày.
+4. **[Cơ chế]** Vì sao "võng mạc áp" không phải đích cuối ở trẻ bơm dầu — ba đồng hồ nào chạy song song?
+   - **Đáp án:** Nhược thị (cửa sổ nhạy cảm tính bằng năm), nhãn cầu đang lớn (trục/khúc xạ đổi, IOL công suất cố định sẽ lệch độ) và biến chứng của dầu (glôcôm, đục thể thủy tinh 21% sau 1 năm → 47% sau 5 năm, band keratopathy 21–44%). Mắt trẻ nhỏ nên cùng thể tích dầu chiếm tỷ lệ lớn hơn, mặt phân cách sát thể thủy tinh/góc hơn và nhũ tương hóa nhanh hơn.
+
 ## Bài liên quan chéo
 
 - [3263 – Bệnh thần kinh thị do dầu silicon: mất thị lực trung tâm dù võng mạc áp tốt](../3263-benh-than-kinh-thi-dau-silicone/lesson.md) *(đã có)*

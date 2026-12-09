@@ -219,6 +219,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **loại phẫu thuật, mức nhão kết mạc, mô học, tái phát 2 năm**; RCT màng ối so với không màng ối.
    - **Nguồn:** PMID 20539210 (2010), DOI 10.1097/ico.0b013e3181d1d1cc; PMID 18835475 (2009), DOI 10.1016/j.ajo.2008.07.047; PMID 40445593 (2026), DOI 10.1080/08820538.2025.2512750.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai bệnh nhân cùng đỏ–cộm và nhuộm bắt màu ở 1/3 trên: hàng A nhuộm lissamine green thành dải liên tục sát rìa trên, hàng B nhuộm không thành dải kèm nếp kết mạc thừa. Hàng nào là SLK và dấu hiệu nào quyết định? (Ảnh: `images/3267_slk_LissamineGreen_PMC12271041-Fig2.jpg`)
+   - **Đáp án:** Hàng A là SLK — nhuộm thành dải liên tục sát rìa trên, bờ dưới theo viền mi trên, có cương tụ cùng vùng; hàng B là nhão kết mạc vì nhuộm không thành dải sát rìa mà theo nếp kết mạc thừa, rõ hơn khi cho liếc xuống.
+2. **[Hình ảnh]** Bệnh nhân Graves đã kiểm soát, đau mắt phải, cương tụ kết mạc nhãn cầu trên và pannus mạch máu lan 5 mm vào giác mạc trên. Pannus này có loại trừ OSSN không, và ngưỡng nào buộc sinh thiết? (Ảnh: `images/3267_slk_SlitLamp-Pannus_PMC4362972-Fig1.jpg`)
+   - **Đáp án:** Không — pannus không đặc hiệu (còn gặp ở LSCD, OSSN, Herpes, bỏng hóa chất); tổn thương một bên mà không đáp ứng corticoid sau 4–6 tuần thì bắt buộc sinh thiết, vì ca OSSN giả SLK đã bị điều trị corticoid 10 tháng.
+3. **[Thực hành]** Nữ 60 tuổi đỏ mắt một bên tái diễn, đã dùng corticoid và cyclosporine 0,1% không đỡ. Trình tự khám nào phải làm trước khi kết luận SLK, và mốc nào để đổi hướng chẩn đoán?
+   - **Đáp án:** Hỏi thuốc nhỏ mắt/bệnh tuyến giáp/ghép tạng; đèn khe trước nhuộm (lật mi, tìm pannus, chỉ khâu nhầy); nhuộm fluorescein rồi lissamine green 1% (không trộn rose bengal với fluorescein); TBUT/Schirmer; TSH/FT4/TRAb nếu có hở mi/lồi mắt. Một bên và không đáp ứng sau 4–6 tuần → sinh thiết loại OSSN.
+4. **[Cơ chế]** Vì sao SLK khu trú đúng dải 1/3 trên, và vì sao bệnh mắt tuyến giáp lại làm bệnh nặng hơn?
+   - **Đáp án:** Đây là vùng kết mạc sụn mi trên trượt qua khi chớp, phim nước mắt mỏng nhất và tập trung tế bào đài; mất tế bào đài làm thiếu mucin → tăng ma sát → vi chấn thương lặp lại đúng dải đó. TED gây hở mi/lồi mắt làm tăng diện phơi nhiễm và lực cọ xát, nên SLK gặp ở 31,0% số mắt TED (hút thuốc OR 1,785; Graefe OR 2,912).
+
 ## Bài liên quan chéo
 - [3260 – VKC thể rìa: rìa sền sệt + nốt Horner–Trantas](../3260-viem-ket-mac-mua-xuan-the-ria/lesson.md)
 - [3255 – Loét giác mạc hình khiên trong VKC](../3255-vkc-loet-giac-mac-hinh-khien/lesson.md)

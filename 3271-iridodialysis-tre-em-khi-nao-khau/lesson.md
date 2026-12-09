@@ -257,6 +257,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **tuổi, giờ cung, tình trạng bao/zonule, ECD, thị lực tương phản, biến chứng**, theo dõi ≥ 5 năm.
    - **Nguồn:** DOI 10.1016/j.jaapos.2007.11.014; PMC11084487; PMC13674913.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 7 tuổi sau bóng tennis đập vào mắt: đồng tử trắng xám, dải mống mắt băng ngang đồng tử, vùng lộ thể mi ở ngoại vi, nhãn áp 16 mmHg. Hai chẩn đoán? Vì sao không được chỉ theo dõi cho máu tan? (Ảnh: `images/3271_iridodialysis_CataractChild_PMC4741166-Fig2.jpg`)
+   - **Đáp án:** Đục thể thủy tinh do chấn thương kín + iridodialysis. Trục quang đã mờ hoàn toàn ở trẻ < 8 tuổi là tước đoạt thị lực trong thời kỳ nhạy cảm (nhược thị sau mổ 51–57,6%), nên phải mổ thể thủy tinh + khâu mống mắt cùng lúc, không chờ.
+2. **[Hình ảnh]** Bé 12 tuổi, 6 tháng sau chấn thương kín, nhãn áp 22 mmHg, mắt bên 14 mmHg; soi góc thấy dải thể mi lộ rộng, mống mắt liên tục. Chẩn đoán và vì sao nhãn áp có thể tăng nhiều năm sau? (Ảnh: `images/3271_angle-recession_Gonioscopy_PMC4741166-Fig4.jpg`)
+   - **Đáp án:** Góc rẽ (angle recession), không phải iridodialysis vì không có notch/bờ tự do. Góc rẽ gặp 20–94% mắt chấn thương, 5–20% tiến triển glôcôm (nguy cơ cao khi > 180°); vùng bè xơ hóa tiến triển nhiều năm, còn giai đoạn đầu thể mi giảm tiết che lấp tăng trở lực thoát.
+3. **[Thực hành]** Trẻ có iridodialysis: ngưỡng nào khâu, ngưỡng nào theo dõi, và theo dõi những gì (không phải "cái notch")?
+   - **Đáp án:** Khuyết > 2 giờ cung kèm chói/nhìn đôi/ảnh hưởng sinh hoạt → khâu chân mống mắt vào củng mạc 1,5–2 mm sau rìa (đường hầm củng mạc + 10-0 polypropylene); ≤ 2 giờ cung không triệu chứng → theo dõi nhãn áp, khúc xạ, thị lực hai mắt, soi góc, vì iridodialysis dự báo tăng nhãn áp muộn (p = 0,007) nên phải khám qua mốc 28 ngày.
+4. **[Cơ chế]** Vì sao ở trẻ câu hỏi không phải "khuyết mấy giờ cung thì khâu" như người lớn, và vì sao nhãn áp là biến số nguy hiểm "im lặng"?
+   - **Đáp án:** Ở trẻ mối đe dọa chính là nhược thị do mất trục quang (đục thể thủy tinh, máu tiền phòng đặc, ngấm máu giác mạc) và lệch khúc xạ/lác, chứ không phải bản thân khuyết mống mắt. Nhãn áp tăng âm thầm vì thể mi giảm tiết sau chấn thương che lấp tăng trở lực thoát hàng tuần đến hàng năm — một lần đo bình thường không phải bằng chứng an toàn.
+
 ## Bài liên quan chéo
 
 - [3262 – Rách chân mống mắt do chấn thương (iridodialysis) — người lớn](../3262-rach-chan-mong-mat-iridodialysis/lesson.md)

@@ -236,6 +236,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry so **CTR dự phòng vs chọn lọc**, outcome **IOL nghiêng/di lệch, PCO, thời gian mổ, biến chứng**.
    - **Nguồn:** DOI 10.1136/bjophthalmol-2015-307001 (2016); PMC12685262 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một mắt đã cắt dịch kính: (A) vừa đưa tip vào thì tiền phòng sâu, đồng tử giãn; (B) ngay sau đó khi phaco thì tiền phòng nông, đồng tử co. Hiện tượng gì, cơ chế, và vì sao "tiền phòng sâu = an toàn" là sai? (Ảnh: `images/3274_lidrs-bom-va-hut_Mo-phaco_PMC10058855-Fig2.jpg`)
+   - **Đáp án:** LIDRS/IDS — mất đệm và điện trở dịch kính nên màng chắn mống mắt–thể thủy tinh di chuyển theo chênh áp: bơm → sâu + giãn + đau, hút → nông + miosis. Sâu bất thường nghĩa là dịch bị giữ sai chỗ với mống mắt áp vào bao; khi hút màng chắn bật về trước và đó là lúc tip gần bao nhất.
+2. **[Hình ảnh]** Mắt heo cắt dịch kính toàn bộ, bơm dịch cản quang: (e) tiền phòng rất sâu, cột dịch ứ phía trước; (f) sau khi nâng mống mắt, dịch tràn xuống khoang sau. Thao tác lâm sàng tương đương và số đo ACD? (Ảnh: `images/3274_nang-mong-mat-nuoc_Phuong-chieu_PMC4834173-Fig3.jpg`)
+   - **Đáp án:** Tương đương nâng mống mắt bằng kim đầu tù + bơm BSS dưới mống mắt để cân bằng hai khoang. ACD sau khi bắt đầu bơm 3,17 ± 0,11 mm (cắt dịch kính toàn bộ) so với 2,25 ± 0,06 mm (còn dịch kính); cột dịch khoang sau 2,19 ± 0,35 mm so với 0,00 mm.
+3. **[Thực hành]** Mắt đã PPV 23G: vừa đưa tip vào tiền phòng sâu, đồng tử giãn, bệnh nhân đau; đạp bàn đạp phaco thì tiền phòng nông nhanh và đồng tử co. Nêu thứ tự xử trí và các cài đặt phải đổi.
+   - **Đáp án:** Giảm/ngắt chân không → hạ bình truyền 10–20 cm → nâng mống mắt + bơm BSS dưới mống mắt → nếu không hết: móc mống mắt hoặc 25G pars plana irrigation. Cài đặt: bình 90 cm (~66 mmHg), chân không ≤ 350 mmHg, vết mổ 2,2 mm, phaco 0–50%, lưu lượng thấp, tránh occlusion đột ngột; nghi vỡ bao sau khi tiền phòng sâu rồi nông đột ngột, miosis không hồi phục, "màn the"/mép bao rách.
+4. **[Cơ chế]** Vì sao bao sau "dễ vỡ hơn" ở mắt đã cắt dịch kính dù bao không mỏng đi, và LIDRS khác áp lực dịch kính dương ở đâu?
+   - **Đáp án:** Bao mất hai lớp bảo vệ động: đệm dịch kính (mọi chênh áp tức thời dồn vào bao) và giá đỡ dây chằng (bao di động theo dòng chảy), thêm mống mắt áp vào bao khi tiền phòng thất thường. LIDRS: trục dài, tiền phòng sâu, đồng tử giãn, đau, hết khi hạ bình/nâng mống mắt; áp lực dịch kính dương: trục ngắn, tiền phòng nông, đồng tử co, nếp gấp bao sau, nhãn cầu cứng.
+
 ## Bài liên quan chéo
 
 - [3266 – Vỡ bao sau trong phaco](../3266-vo-bao-sau-phaco-iol-ranh-mi/lesson.md) (bao sau đã vỡ: hyaloid, rãnh thể mi, mảnh nhân rơi)

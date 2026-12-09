@@ -220,6 +220,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu **phân tầng nguy cơ** (T, pagetoid, vị trí) so **SLNB vs theo dõi siêu âm**, outcome **di căn hạch + sống 5 năm**.
    - **Nguồn:** PMC13162734 (2026); PMC13614682 (2026); PMC6027821 (2018).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chín kiểu trình bày của carcinoma tuyến bã: nốt bờ mi không đau, đã nạo "chắp" 2 lần trong 8 tháng, lông mi vùng đó thưa hẳn. Dấu hiệu nào loại chắp, và việc gì không được làm? (Ảnh: `images/3276_carcinoma-tuyen-ba_ClinicalVaried_PMC5848342-Fig1.jpg`)
+   - **Đáp án:** Mất lông mi khu trú (nang lông bị u phá) + tái phát đúng một vị trí sau nạo loại chắp — chắp là viêm tuyến dầu, không phá nang lông nên lông vẫn mọc. Không được nạo/chích lần thứ ba: phải sinh thiết toàn chiều dày + gửi một phần mẫu tươi để nhuộm oil red O.
+2. **[Hình ảnh]** Nữ 80 tuổi "viêm kết mạc" một bên 4 tháng, không có khối bờ mi rõ, kết mạc sụn mi trên nhú đỏ; H&E cho thấy biểu mô bị thay gần toàn bộ bởi tế bào u. Vì sao không khối mà vẫn là ung thư, sinh thiết ở đâu, và vì sao tái phát dù bờ cắt khối âm? (Ảnh: `images/3276_carcinoma-tuyen-ba_PagetoidHistology_PMC12473728-Fig3.jpg`)
+   - **Đáp án:** U lan pagetoid trong biểu mô kết mạc theo kiểu nhảy cóc nên không tạo khối, chỉ làm kết mạc dày–đỏ–nhú giả viêm kết mạc. Phải sinh thiết kết mạc sụn mi (map biopsy 4 vùng, đọc cắt thường); bờ cắt trên khối không đại diện toàn bộ bề mặt kết mạc nên vẫn tái phát dù bờ âm.
+3. **[Thực hành]** Nốt mi trên ở người 62 tuổi dai dẳng 6 tháng kèm madarosis khu trú. Nêu các bước khám/lấy mẫu và ngưỡng bờ cắt.
+   - **Đáp án:** Đếm lông mi hai bên → lật mi + đèn khe ± fluorescein → đo kích thước, độ dính sụn, loét → sinh thiết toàn chiều dày + mẫu tươi oil red O → map biopsy 4 vùng kết mạc nếu nghi pagetoid → hóa mô miễn dịch (adipophilin, EMA, Ber-EP4, p63/p40, Melan-A/SOX10; MMR nếu trẻ/nhiều u) → khám hạch + siêu âm/FNA, CT/MRI hốc mắt, chụp ngực. Cắt rộng bờ ≥ 5 mm nếu không kiểm soát bằng frozen; Mohs/frozen giảm tái phát (aHR 0,42).
+4. **[Cơ chế]** Vì sao mô bệnh carcinoma tuyến bã trông "bọt", vì sao oil red O chỉ dương trên mẫu tươi, và vì sao "chắp" ở người lớn tuổi phải coi là u?
+   - **Đáp án:** Tế bào tuyến bã chứa giọt lipid nội bào; formalin hòa tan và rửa trôi lipid nên H&E để lại bào tương bọt, nhiều không bào — dấu ấn biệt hóa tuyến bã chứ không phải hoại tử. Oil red O nhuộm lipid nên chỉ dương trên mô tươi/lạnh; mẫu đã cố định âm không loại trừ. Tuyến Meibomius nằm trong sụn nên u khởi phát là khối chắc, dính sụn, giống chắp; 38% bị chẩn đoán sai lần đầu và trễ trung vị 12 tháng.
+
 ## Bài liên quan chéo
 - [3270 – Rụng lông mi (madarosis) & lông mi mọc lệch: **"chắp tái phát + mất lông mi = sinh thiết carcinoma tuyến bã"**](../3270-rung-long-mi-madarosis-trichiasis/lesson.md)
 - [3269 – Viêm bờ mi do Demodex: **nguyên nhân lành tính hay bị nhầm với u bờ mi**](../3269-vien-bo-mi-demodex/lesson.md)

@@ -291,6 +291,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT phân tầng theo **AS-OCT/iOCT type**, outcome **rách bao trước, chuyển ECCE, BCVA**.
    - **Nguồn:** PMC5742978 (2017); PMC10941923 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đục trắng, vừa mở bao bằng cystotome: bao nhuộm xanh, nhân trắng, hai mép rách tách ra tạo dải xanh–trắng–xanh. Tên dấu hiệu, cơ chế, và việc phải làm trước khi đưa đầu phaco vào? (Ảnh: `images/3273_afs-bao-trang-xanh_Mo-phaco_PMC10941923-Fig1.jpg`)
+   - **Đáp án:** Dấu cờ Argentina (AFS) — áp lực nội tại thể thủy tinh cao ở đục trương phồng: chọc thủng bao trước làm khoang trước mất áp đột ngột trong khi khoang sau còn tăng áp nên đường rách tự lan. Phải giảm áp thể thủy tinh trước (kim 30 G/hai thì mở bao), bơm OVD phân tán, rạch xả 3 điểm cách 2–3 giờ cung, rồi mới phaco trên bao với dòng thấp.
+2. **[Hình ảnh]** Sơ đồ phân loại rách bao trước: kiểu nào buộc dừng phaco, và vì sao hướng lật của mép quan trọng hơn độ dài đường rách? (Ảnh: `images/3273_hinh-thai-rach_So-do_PMC5558569-Fig2.jpg`)
+   - **Đáp án:** Type II/IV (sau xích đạo: mép lật vào, không rung) buộc dừng phaco — 100% vỡ bao sau (19/19); type I/III (trước xích đạo: mép lật ra, rung) không ca nào vỡ (102/102). Mép chỉ lật vào khi đã qua xích đạo và mất lực nâng từ tiền phòng, lúc đó không còn mép tự do để cứu, nên hướng lật là dấu hiệu vị trí còn độ dài chỉ là ước lượng.
+3. **[Thực hành]** Trong phaco thấy notch chữ V + lưỡi bao lật ra và rung. Nêu chuỗi xử trí và ngưỡng quyết định vị trí IOL.
+   - **Đáp án:** Giữ tiền phòng bằng OVD phân tán → rạch xả 3 vết cách 2–3 giờ cung (94,1% không lan tới bao sau trong 51 mắt) → phaco trên bao, dòng thấp, không xoay nhân, trong 3 mm trung tâm → hút vỏ theo hướng tiếp tuyến về phía đường rách, vùng rách sau cùng → đặt IOL vuông góc đường rách. Vành bao trước còn liên tục 360° → IOL trong túi; mất vành/vượt xích đạo → IOL 3 mảnh rãnh thể mi hoặc cố định củng mạc.
+4. **[Cơ chế]** Vì sao rách bao trước là "vết nứt tự lan" chứ không phải vết xước, và vì sao mép lật vào là dấu hiệu muộn?
+   - **Đáp án:** Bao là vật liệu nhớt–đàn hồi; ứng suất tập trung ở đỉnh đường nứt nên khi lực kéo vượt độ bền, đường rách chạy vuông góc với lực căng vòng, tức hướng tâm ra xích đạo, và mọi thao tác sau đó đều đẩy đỉnh đi xa hơn. Mép lật vào chỉ khi đã qua xích đạo và mất điểm tựa; 6/10 ca lan tới bao sau xảy ra ở thì đặt IOL, nên đặt IOL là thì nguy hiểm chứ không phải thì an toàn.
+
 ## Bài liên quan chéo
 
 - [3266 – Vỡ bao sau thể thủy tinh trong phaco: IOL rãnh thể mi vs túi bao, mảnh nhân rơi](../3266-vo-bao-sau-phaco-iol-ranh-mi/lesson.md)

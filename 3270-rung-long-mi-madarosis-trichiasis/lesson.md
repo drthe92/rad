@@ -256,6 +256,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT **theo cơ chế** (sẹo vs không sẹo), outcome **tái phát – tổn thương giác mạc – chất lượng sống**.
    - **Nguồn:** PMC13614734 (2026); PMC11039596 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 66 tuổi, phù giác mạc toàn chiều dày khu trú đúng vùng lông mi chúc vào; không thể bệnh nội mô, không tủa KP, dịch tiền phòng âm HSV/CMV/VZV. Vì sao phù khu trú và phải xử lý gì trước khi ghép giác mạc? (Ảnh: `images/3270_trichiasis_SlitLamp_PMC5793455-Fig1.jpg`)
+   - **Đáp án:** Lông mi cào biểu mô lặp lại → mất nội mô khu trú → bơm nội mô hỏng đúng vùng nên nhu mô không khử nước được, phù khu trú. Phải nhổ lông + sửa bờ mi triệt để trước, nếu không mảnh ghép sẽ tiếp tục bị cào và thất bại.
+2. **[Hình ảnh]** Ba kiểu mất lông mày: (1) từng mảng, da nhẵn; (2) 1/3 trong, da đỏ–teo; (3) hai bên lan tỏa, da dày, mất cảm giác. Trường hợp nào có sẹo, cần sinh thiết, và xét nghiệm gì? (Ảnh: `images/composite_madarosis_nguyen_nhan.jpg`)
+   - **Đáp án:** (1) alopecia areata — không sẹo, nang còn, không sinh thiết, trichoscopy thấy yellow dots/tóc dấu chấm than; (2) lupus đĩa — có sẹo, sinh thiết da + ANA; (3) phong thể đa khuẩn — có sẹo, phết da/sinh thiết tìm trực khuẩn, điều trị MDT và tầm soát tiếp xúc.
+3. **[Thực hành]** Trẻ 5 tuổi lông mi dưới chúc giác mạc, bờ mi không cuộn vào. Phân biệt epiblepharon, entropion, distichiasis và thái độ xử trí.
+   - **Đáp án:** Epiblepharon = nếp da/cơ trùm bờ mi dưới, hay gặp trẻ Đông Á, bờ mi không cuộn thật, đa số cải thiện theo tuổi → bôi trơn + theo dõi, mổ khi trợt giác mạc/loạn thị kéo dài; entropion = toàn bộ/phần bờ mi cuộn vào, không nhìn thấy bờ mi; distichiasis = hàng lông thứ hai mọc từ lỗ tuyến Meibomius, phải triệt nang chứ không xoay bờ mi.
+4. **[Cơ chế]** Vì sao nhổ lông mi không bao giờ là điều trị triệt để, và vì sao sẹo kết mạc sụn mi gây trichiasis mà thuốc chống viêm không sửa được?
+   - **Đáp án:** Lông mi mọc lại sau nhổ 8–10 tuần (dài 0,15 mm/ngày, tồn tại 5–6 tháng) trong khi nguyên nhân cơ học vẫn còn. Sẹo co rút kéo bờ mi sau vào trong, sợi lông vẫn mọc đúng nang nhưng hướng đã chúc vào giác mạc — thuốc không đổi được hướng cơ học; FLAME cho 13,4% vs 13,4% tái phát với fluorometholone.
+
 ## Bài liên quan chéo
 - [3269 – Viêm bờ mi do Demodex: **collarette ở chân lông mi + lông mi rụng/lệch**](../3269-vien-bo-mi-demodex/lesson.md) — nguyên nhân điều trị được của madarosis/trichiasis
 - [3262 – Rách chân mống mắt (iridodialysis): **chấn thương kín gây chói và glôcôm muộn**](../3262-rach-chan-mong-mat-iridodialysis/lesson.md)

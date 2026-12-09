@@ -211,6 +211,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh **ngừng ngay vs che phủ corticoid ngắn** trên cùng phác đồ, outcome là **thời gian hồi phục và nhãn áp**.
    - **Nguồn:** PMC12129204 (2025); PMC12459914 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mặt của cùng bệnh cảnh "đỏ mắt do thuốc": trái là nhu li ti trên kết mạc sụn mi, phải là cương tụ lan + nhuộm lissamine green dải 1/3 dưới. Mỗi hình tương ứng cơ chế nào, và vì sao một bệnh nhân có thể có cả hai? (Ảnh: `images/composite_medicamentosa_follicle_vs_stain.jpg`)
+   - **Đáp án:** Trái là quá mẫn muộn type IV với hoạt chất (brimonidine) → nhu; phải là độc tế bào của chất bảo quản BAK → nhuộm dải 1/3 dưới. Hai cơ chế chồng lấp trên cùng một mắt nên có thể cùng tồn tại.
+2. **[Hình ảnh]** Bờ mi đỏ, telangiectasia, tuyến Meibomius bị bít sau 7 năm dùng latanoprost 0,005% có BAK. Đây là dị ứng cấp hay bệnh bề mặt do chất bảo quản, và vì sao bệnh nhân chỉ than khô–rát? (Ảnh: `images/3268_medicamentosa_External_PMC10403269-Fig4.jpg`)
+   - **Đáp án:** Bệnh bề mặt mạn do BAK — mất tế bào đài, dị sản vảy, tắc tuyến Meibomius. Tổn thương nằm ở bờ mi/da nên không "đỏ rực" như dị ứng cấp; bệnh nhân chỉ than khô–rát và dễ bị bỏ sót nếu chỉ nhìn kết mạc.
+3. **[Thực hành]** Bệnh nhân glôcôm dùng brimonidine 0,15% 5 tháng, đỏ–cộm hai bên, không ngứa nhiều, nhãn áp 14 → 15 mmHg. Nêu nguyên tắc "test chẩn đoán" bằng ngừng thuốc, các mốc đánh giá, và vì sao không ngừng toàn bộ thuốc hạ nhãn áp.
+   - **Đáp án:** Ngừng đúng thuốc nghi ngờ hoặc đổi sang công thức không chất bảo quản; đánh giá 2 tuần (bắt đầu giảm), 4 tuần (phần lớn cải thiện), kết luận 6–8 tuần (trung vị cải thiện 5,5 tuần). Không ngừng tất cả thuốc hạ nhãn áp cùng lúc vì nguy cơ tăng nhãn áp cấp; phải theo dõi nhãn áp vì dị ứng brimonidine làm nhãn áp tăng +1,25 mmHg (+9,2%) ở nhóm đơn trị.
+4. **[Cơ chế]** Vì sao tổn thương medicamentosa nằm ở dải 1/3 dưới, ngược với SLK ở 1/3 trên?
+   - **Đáp án:** Giọt thuốc đọng ở túi kết mạc dưới — nơi sức chứa lớn nhất, lưu lâu nhất — nên nồng độ và thời gian tiếp xúc của hoạt chất + BAK cao nhất ở kết mạc sụn mi dưới và 1/3 dưới giác mạc; phim nước mắt mỏng ở dưới còn làm nồng độ thuốc cao hơn. SLK là tổn thương cọ xát của bờ mi trên nên nằm ở 1/3 trên.
+
 ## Bài liên quan chéo
 - [3267 – Viêm kết mạc rìa trên (SLK): **nhuộm 1/3 TRÊN** + chỉ khâu nhầy ± pannus](../3267-viem-ket-mac-ria-tren/lesson.md)
 - [3260 – VKC thể rìa: **rìa sền sệt + nốt Horner–Trantas + ngứa theo mùa**](../3260-viem-ket-mac-mua-xuan-the-ria/lesson.md)

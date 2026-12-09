@@ -233,6 +233,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm **hai nhánh khúc xạ mục tiêu** trên mắt đã PPV, outcome **UNVA, hài lòng, phụ thuộc kính, quầng**.
    - **Nguồn:** PMC13518711 (2026); PMC13200907 (2026); PMID 37584791 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Đường cong defocus của Vivity sau cắt dịch kính vì bong võng mạc: macula-on, macula-off và mắt bạn gần trùng nhau, đỉnh ở 0 D, 0,2 logMAR ở −1 D và 0,5 logMAR ở −2 D. Đường cong này hứa gì và không hứa gì? (Ảnh: `images/3275_iol-cao-cap_Do-thi-defocus_PMC13518711-Fig3.jpg`)
+   - **Đáp án:** Hứa thị lực xa và trung gian tốt (đến khoảng −1,5 D), không hứa đọc sách: UNVA 0,47 ± 0,23 logMAR một mắt (≈ 20/60). Phải tư vấn "bỏ kính xa–trung gian, kính đọc mỏng khi cần", không hứa bỏ kính hoàn toàn.
+2. **[Hình ảnh]** Biểu đồ cực 260 mắt với 5 IOL: đa số dưới 6° và 0,3 mm nhưng có đuôi > 8° và > 0,5 mm. Với ngưỡng Q3 5,63°/0,24 mm, IOL nào mất chất lượng ở nhóm trên ngưỡng? (Ảnh: `images/3275_iol-cao-cap_Do-thi-tilt-decentration_PMC13200907-Fig1.jpg`)
+   - **Đáp án:** TFNT00 (ba tiêu) giảm hài lòng 3,25 so với 3,83; ZFR00V giảm tương phản cả thị giác sáng và tối có chói; ZMB00 giảm MTF. Vivity và ZXR00 không khác biệt giữa nhóm trên/dưới ngưỡng — EDOF dung nạp nghiêng/lệch tốt hơn.
+3. **[Thực hành]** Nam 54 tuổi, PPV 6 tháng vì bong võng mạc, retina áp, CDVA 0,4, xin "bỏ kính hoàn toàn". Chọn IOL gì, mục tiêu khúc xạ nào, và ba điều bắt buộc phải nói trước mổ?
+   - **Đáp án:** EDOF không nhiễu xạ (Vivity) nếu đủ tiêu chuẩn (retina áp ≥ 3 tháng, CDVA 0,3–0,7, AL 21–28,5 mm, loạn thị ≤ 3 D, không glôcôm, ERM ≤ độ 2), mục tiêu chính thị (trôi 0,04 D). Phải nói: không hứa đọc sách không kính (UNVA 0,47 một mắt; phụ thuộc kính đọc 40% so với 10,6% khi hai mắt), có thể có quầng, và PCO/YAG đến sớm hơn (29,1 so với 36,3 tháng; 27,41% trong 6 năm).
+4. **[Cơ chế]** Vì sao mắt đã cắt dịch kính là mắt "tương phản thấp", và vì sao điều đó làm EDOF hợp hơn ba tiêu?
+   - **Đáp án:** Cắt dịch kính lấy đi môi trường quang học trong suốt và hàng rào chống oxy hóa → tán xạ nhiều hơn; AULCSF 1,5 ± 0,1 ở mắt có PVD so với 1,7 ± 0,1 khi không PVD, nhóm PVD có triệu chứng chỉ 1,4 và tăng lại 1,7 sau PPV. Ba tiêu chia sáng thành nhiều tiêu điểm nên mỗi tiêu điểm nhận ít sáng hơn và sinh ánh sáng lạc, khuếch đại khoản lỗ tương phản; EDOF làm dài một vùng tiêu nên ít ánh sáng lạc hơn.
+
 ## Bài liên quan chéo
 
 - [3274 – Phaco trên mắt đã cắt dịch kính](../3274-phaco-mat-da-cat-dich-kinh/lesson.md) (LIDRS, tiền phòng sâu/nông, vỡ bao sau, cận thị hóa)

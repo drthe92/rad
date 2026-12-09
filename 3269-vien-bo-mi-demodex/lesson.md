@@ -236,6 +236,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **diagnostic accuracy** so với **collarette làm chuẩn lâm sàng**, kèm **IVCM định lượng** và **kết cục dài hạn**.
    - **Nguồn:** PMC11831939 (2025); PMC13713378 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trái: bọc sừng dạng ống ôm sát chân lông mi. Phải: cục sừng ở đầu sợi lông mi, chân sạch. Hình nào là Demodex, hình nào là tụ cầu, và vì sao vị trí lại phân biệt được? (Ảnh: `images/composite_collarette_chan_vs_dau.jpg`)
+   - **Đáp án:** Trái là Demodex — D. folliculorum sống trong nang lông, gây tăng sừng hóa quanh nang nên bọc sừng nằm ở chân; phải là collarette của tụ cầu ở đầu sợi. Chỉ cần thấy collarette ở chân là đủ chẩn đoán, không bắt buộc nhổ lông mi (đồng thuận DEPTH 15/15).
+2. **[Hình ảnh]** Chắp mi dưới tái phát kèm cương tụ bờ dưới và thâm nhiễm giác mạc vô khuẩn; meibography mất tuyến khu trú đúng vị trí chắp. Nối với Demodex thế nào, và vì sao meibograde tổng thể bình thường không loại trừ bệnh? (Ảnh: `images/3269_demodex_Meibography_PMC11831939-Fig6.jpg`)
+   - **Đáp án:** D. brevis sống sâu trong tuyến Meibomius/tuyến bã → tắc ống tuyến cục bộ, mất tuyến khu trú, viêm giác mạc bờ dưới. Meibograde tổng thể không khác nhóm không Demodex; cái khác là độ không đều (UAS) cao hơn, nhất là mi trên.
+3. **[Thực hành]** Thang collarette 0–4 dùng để quyết định điều trị thế nào? Vì sao "grade 0" không có nghĩa là không có collarette?
+   - **Đáp án:** Grade 0 = 0–2 sợi/mi và cần ≥ 1 dấu phụ mới điều trị; grade 1 (3–10 sợi) cũng cần dấu phụ; grade 2 (> 10 sợi đến < 1/3) điều trị dù không triệu chứng; grade 3–4 điều trị. Grade 0 là 0–2 sợi chứ không phải 0 — đây chính là tiêu chí của thử nghiệm lotilaner; mục tiêu là giảm tải mite, không diệt tuyệt đối.
+4. **[Cơ chế]** Vì sao ngứa trong viêm bờ mi Demodex nặng về đêm và sáng sớm, và vì sao kháng histamine không đỡ?
+   - **Đáp án:** Mite sợ ánh sáng, ban ngày ẩn trong nang/tuyến và bò ra ngoài ban đêm để giao phối–đẻ trứng, nên triệu chứng nặng khi thức giấc. Ngứa qua trung gian tế bào + men ký sinh (IL-1β, IL-17, MMP-9), không phải IgE, nên kháng histamine không hiệu quả và corticoid chỉ che triệu chứng.
+
 ## Bài liên quan chéo
 - [3268 – Viêm kết mạc do thuốc nhỏ mắt (medicamentosa): **đỏ hai bên + nhuộm 1/3 dưới, khỏi sau ngừng thuốc**](../3268-vien-ket-mac-do-thuoc-nho-mat/lesson.md) — hàng phân biệt sát nhất của “đỏ bờ mi – kết mạc dai dẳng”
 - [3267 – Viêm kết mạc rìa trên (SLK): **nhuộm dải 1/3 TRÊN + chỉ khâu nhầy**](../3267-viem-ket-mac-ria-tren/lesson.md)
