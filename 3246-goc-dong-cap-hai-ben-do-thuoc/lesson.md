@@ -248,6 +248,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **registry** bệnh nhân từng bị góc đóng do thuốc, theo dõi **tái phơi nhiễm có kiểm soát**, và **RCT/đoàn hệ** đánh giá **LPI dự phòng** ở người góc hẹp dùng topiramate (outcome: **góc đóng cấp, nhập viện, thị lực**).
    - **Nguồn:** PMC13467174 (2026); PMC9333044 (2022); PMC13075613 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 35 tuổi, mờ mắt hai bên 1 tuần sau khi bắt đầu topiramate; IOP 45/48 mmHg, khúc xạ −9,00/−8,25 D, van Herick độ I. Ảnh AS-OCT ngày 1 và ngày 10 sau ngừng thuốc. Mô tả dấu hiệu, vì sao **không** có iris bombe, và chẩn đoán? (Ảnh: `images/composite_goc-dong-do-thuoc_AS-OCT.jpg`)
+   - **Đáp án:** Ngày 1: **màng mống mắt–thể thủy tinh bị đẩy ra trước**, tiền phòng nông, góc đóng chu vi, nhưng **mặt sau mống mắt vẫn phẳng, không vồng** → không có chênh áp qua đồng tử. Ngày 10: tiền phòng sâu trở lại sau ngừng thuốc. Chẩn đoán **góc đóng cấp hai bên do tràn dịch thể mi–hắc mạc sau topiramate**, không phải PACG.
+2. **[Hình ảnh]** UWF-OCT hậu đoạn ngày 1 và ngày 10 ở cùng bệnh nhân, hai mắt. Dải bất thường là gì, nó giải thích cận thị cấp thế nào, và cần làm thêm gì trên lâm sàng? (Ảnh: `images/3246_tran-dich-hac-mac_UWF-OCT_PMC13058677-Fig3.jpg`)
+   - **Đáp án:** **Dải giảm tín hiệu hình liềm giữa hắc mạc và củng mạc** ở cả hai mắt = **tràn dịch trên hắc mạc**, mất hoàn toàn ngày 10. Dịch đẩy thể mi ra trước, kéo màng mống mắt–thể thủy tinh ra trước → tăng công suất khúc xạ hiệu dụng → cận thị cấp, hết khi dịch tiêu. Cần **B-scan/UBM xác nhận dịch, đo lại khúc xạ + ACD, soi đáy tìm nếp gấp/bong thanh dịch**; điều trị chính vẫn là **ngừng thuốc**.
+3. **[Thực hành]** Bệnh nhân dùng hydrochlorothiazide, mờ mắt hai bên, **IOP 14/13 mmHg**, khúc xạ −4,00 D hai bên, đáy mắt có nếp gấp võng mạc. Nhãn áp bình thường có loại trừ thể do thuốc không, và ba việc phải làm/không được làm?
+   - **Đáp án:** **Không loại trừ** — thể do thuốc có thể có IOP bình thường, nhất là khi đã dùng thuốc hạ áp, vì cơ chế là **tràn dịch thể mi–hắc mạc** chứ không phải tăng áp. Làm: **ngừng thuốc nghi ngờ**, **atropine 1%** giãn cơ thể mi + **corticoid tra** + hạ áp theo mức IOP; soi góc/AS-OCT hai mắt. **Không** làm LPI, **không** dùng pilocarpine, **không** mổ trabeculectomy trong giai đoạn cấp.
+4. **[Cơ chế]** Vì sao LPI vô hiệu — thậm chí có hại — trong thể góc đóng do tràn dịch thể mi–hắc mạc, và vì sao cycloplegic lại đúng?
+   - **Đáp án:** LPI chỉ **tháo chênh áp qua lỗ đồng tử**, nhưng ở thể này không có pupillary block: khối dịch sau thể mi **đẩy cả màng mống mắt–thể thủy tinh ra trước**, lỗ thông không kéo được màng về sau (8 ca vẫn được làm LPI, **không ca nào được ghi nhận là giải quyết bệnh**). **Pilocarpine** co cơ vòng, kéo phức hợp mống mắt–thể thủy tinh ra trước thêm, và khi IOP > 40–50 mmHg cơ vòng thiếu máu không đáp ứng. **Cycloplegic** giãn cơ thể mi, căng dây chằng Zinn → **kéo thể thủy tinh về sau**, mở tiền phòng.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

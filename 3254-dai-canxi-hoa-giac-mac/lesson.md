@@ -243,6 +243,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT đa trung tâm phân tầng theo **độ sâu AS-OCT**, outcome **thị lực + tái phát + lệch khúc xạ**.
    - **Nguồn:** PMC5770724 (2018); PMC11476468 (2024); PMC6171751 (2018).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân lớn tuổi, mờ mắt + chói hai bên nhiều tháng, không đau, ĐTĐ type 2 và suy thận mạn; đèn khe: dải trắng–xám ngang, bề mặt nhám, có vùng trong nhỏ. Mô tả hình thái–vị trí, ba chẩn đoán phân biệt, và xét nghiệm **bắt buộc** trước điều trị? (Ảnh: `images/3254_dai-canxi_SlitLamp_PMC12818042-Fig1.jpg`)
+   - **Đáp án:** **Dải trắng–xám nằm ngang đúng khe mi, bờ rõ, nhám như phấn, có lỗ/vùng trong, chừa rìa** = **dải canxi hóa giác mạc** (hydroxyapatite ở màng Bowman/mô đệm nông). Phân biệt: **arcus senilis** (vòng kín sát rìa, chừa khoảng trong), **Salzmann** (nốt nổi rời, không tôn trọng khe mi), **loạn dưỡng giác mạc** (hai bên, dạng hạt/lưới), và **dải do dầu silicon** nếu có tiền sử bơm dầu. Bắt buộc: **calci, phosphate, PTH, creatinin/eGFR** + **rà toa thuốc nhỏ mắt tìm phosphate**; AS-OCT đo độ sâu.
+2. **[Hình ảnh]** AS-OCT ba mắt của cùng một gia đình: dải **tăng phản hồi sát bề mặt** + **che bóng** phía sau. Vì sao canxi cho hai dấu hiệu này, và AS-OCT đổi quyết định điều trị thế nào? (Ảnh: `images/3254_AS-OCT_PMC10925011-Fig2.jpg`)
+   - **Đáp án:** Hydroxyapatite là vật liệu **đặc, chắn sáng** → **tăng phản hồi mạnh** ở lớp nông và **che bóng** các lớp phía sau; bề dày giác mạc trung tâm trong ảnh 551/462/446 µm. AS-OCT cho biết **độ sâu**: tổn thương **nông** → **EDTA (± bào nông)**; canxi **dày/sâu** hoặc còn sau EDTA → **PTK hoặc ghép giác mạc nông/xuyên**; còn dùng theo dõi thoái triển (thấy rõ sau 6 tháng khi điều trị bệnh nền).
+3. **[Thực hành]** Bệnh nhân lọc máu mạn, dải canxi chạm trục thị giác, chói nặng, thị lực giảm. Điều trị tại mắt đầu tay, kết quả mong đợi, và ba việc phải làm song song/không được làm?
+   - **Đáp án:** **Bóc biểu mô + EDTA 0,37–1%** (chelation): **sạch trục thị giác 97,8%**, thị lực **giữ/cải thiện 79,8%**, mổ ~20 phút, **tái phát 28,1%** (trung bình 546 ngày). Song song: **kiểm soát Ca–P–PTH/bệnh thận** (binder không calci, calcimimetic, dịch lọc Ca thấp), **ngừng thuốc nhỏ đệm phosphate**, và **không dùng corticoid đơn thuần** (không tan canxi, còn gây mỏng giác mạc/tăng nhãn áp). **Không chelation khi đang mất biểu mô/nhiễm** — điều trị nhiễm trước.
+4. **[Cơ chế]** Vì sao canxi lắng thành **dải ngang đúng khe mi** mà không thành đám tròn, và vì sao trong dải lại có **lỗ "phô mai Thụy Sĩ"**?
+   - **Đáp án:** Vùng khe mi là phần giác mạc **phơi ra không khí**: **CO₂ khuếch tán ra ngoài → pH tại chỗ tăng nhẹ (kiềm hóa cục bộ)**, đồng thời **nước mắt bay hơi làm Ca và phosphate cô đặc** → khi **tích Ca × P vượt tích số hòa tan** thì kết tủa đúng vùng phơi sáng, tạo hình dải (khô mắt làm nặng thêm). Lỗ là **các nhánh thần kinh giác mạc xuyên qua màng Bowman**, vùng đó **không lắng tinh thể** nên còn trong — dấu gần như đặc hiệu, fluorescein âm trừ khi biểu mô trên đó mất.
+
 ## Bài liên quan chéo
 
 - [3243 – Độc tính mắt của thuốc ức chế FGFR (đính chính "canxi hóa giác mạc")](../3243-doc-tinh-mat-thuoc-uc-che-fgfr/lesson.md)

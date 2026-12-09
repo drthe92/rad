@@ -226,6 +226,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ **tiền cứu, đo thể tích MRI bán tự động**, tương quan **thể tích – thị trường – OCT RNFL**, xây mô hình dự báo và **kiểm định ngoài**.
    - **Nguồn:** PMC10234882; PMC12647749; 10.1016/j.ajo.2010.07.027.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 65 tuổi, khối vùng trên–ngoài hốc mắt trái tiến triển chậm, không đau; bộ ảnh T2/T2FS/T1/T1FS+C/DCE/ADC/CT, ADC 1,160 × 10⁻³ mm²/s. Ba dấu hiệu gợi ý CVM, ADC nói gì, và vì sao không chọc sinh thiết? (Ảnh: `images/3250_cvm-hoc-mat_MRI-T2-DCE-ADC-PMC12615646.jpg`)
+   - **Đáp án:** **T2 tăng tín hiệu mạnh** (có thể kèm đường T2 thấp tuyến tính), **ngấm nút thì sớm → lan dần thì muộn**, **CT đồng đậm cao hơn cơ**. ADC 1,160 vẫn **cao hơn lymphoma (~0,9)** và không hạn chế khuếch tán mạnh, nhưng **ADC một mình không chốt** — phải đọc cùng T2 + kiểu ngấm. **Không sinh thiết** khi hình ảnh điển hình: chọc gây **chảy máu, rách bao, làm mổ khó hơn** mà không đổi điều trị.
+2. **[Hình ảnh]** Bé trai 3 tuổi, lồi mắt trái 1 tuần; 2 tuần sau sốt, li bì, lồi nặng hơn; MRI T2 axial có khối trong và ngoài nón. Vì sao ban đầu nghĩ rhabdomyosarcoma/viêm mô tế bào, dấu hiệu nào gợi ý chảy máu trong dị dạng, và xử trí ban đầu? (Ảnh: `images/3250_cvm-hoc-mat_MRI-Tre-chay-mau-PMC13037030.jpg`)
+   - **Đáp án:** **Lồi mắt tiến triển nhanh + sốt + khối lớn ở trẻ** là bệnh cảnh kinh điển của **rhabdomyosarcoma** và **viêm mô tế bào/áp-xe**; CVM ở trẻ hiếm và thường chậm. Dấu gợi ý chảy máu trong dị dạng: **mức dịch–dịch của sản phẩm máu**, mạch máu bất thường trong khối, **tĩnh mạch mắt trên giãn**. Xử trí: **MRI + hội chẩn nhi–mắt–hình ảnh, không chọc mù**; debulking khi chèn ép/thị lực đe dọa; mô bệnh xác nhận.
+3. **[Thực hành]** Khối trong nón, bờ rõ, T2 rất sáng, ngấm tiến triển, ADC 1,6, không giãn theo Valsalva; bệnh nhân **không triệu chứng**, tổn thương nằm sau nhãn cầu. Theo dõi hay mổ, và mục tiêu phẫu thuật là gì khi tổn thương ở đỉnh hốc mắt?
+   - **Đáp án:** **Theo dõi là lựa chọn đầu tay**: MRI 6–12 tháng rồi hằng năm, **đo thể tích** (không chỉ nhìn một mặt phẳng) — 67,4% u hốc mắt tình cờ được theo dõi, 96,6% ổn định. Mổ khi **lồi mắt tiến triển, giảm thị lực/thiếu hụt thị trường, chèn thần kinh thị, nhìn đôi, hoặc thể tích tăng đã xác nhận**; **không có ngưỡng mm** được validate. Ở đỉnh hốc mắt, mục tiêu là **giải ép thần kinh thị**, chấp nhận **cắt bán phần** thay vì cắt trọn bằng mọi giá.
+4. **[Cơ chế]** Vì sao CVM cho **T2 rất sáng, ngấm thuốc tiến triển nhưng ADC cao** — và vì sao bộ ba này tách được nó khỏi lymphoma và schwannoma?
+   - **Đáp án:** Khoang mạch chứa máu/plasma chảy rất chậm = **nhiều nước ngoại bào, T2 dài**, không có mô tế bào dày đặc; thuốc đi vào **khoang lớn, dòng chậm** nên **nút sớm rồi lấp dần** (93,9%), khác schwannoma **ngấm lan sớm**. **Mật độ tế bào thấp → ADC cao** (1,26; tỷ lệ 1,8), còn lymphoma xếp tế bào cực dày nên **ADC 0,9 và T2 tối** — đó là ngưỡng tách hai bệnh.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

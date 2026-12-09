@@ -229,6 +229,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu kết hợp **PRS + AS-OCT**, kết cục chuyển PG/tiến triển thị trường.
    - **Nguồn:** PMC12797852 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 28 tuổi, cận thị −3,75 D hai mắt, IOP 15/16 mmHg nhưng MD −17,7 dB; ảnh A–D là mắt phải, có các mũi tên vàng/trắng/đỏ/xanh. Ba dấu hiệu được đánh dấu là gì, và vì sao nhãn áp "bình thường" mà đĩa thị đã tổn thương nặng? (Ảnh: `images/3249_pds-glaucoma_SlitLamp-Gonio-OCT_PMC9223319.jpg`)
+   - **Đáp án:** **Giảm sắc tố mống mắt giữa ngoại vi** (vàng), **lõm mống mắt** (trắng), **sắc tố dải bè + vạch Schwalbe** (đỏ), **dấu đảo sắc tố trên > dưới** (xanh) ở giai đoạn thoái triển; RNFL/GCC mỏng. Tổn thương do **cơn tăng nhãn áp lặp lại (spike)**, không phải trị số đo một lần → phải đo nhiều thời điểm + chụp OCT/thị trường; chẩn đoán **glôcôm sắc tố**.
+2. **[Hình ảnh]** Nam 30 tuổi, **viễn thị +2,5 D**, IOP 38/16 mmHg, **không có TID**, đĩa thị và thị trường bình thường; ảnh Krukenberg + sắc tố dải bè. Hai dấu hiệu trong ảnh, vì sao ca này không điển hình, và có loại trừ PDS vì viễn thị/không TID không? (Ảnh: `images/composite_bo-ba-dau-hieu.jpg`)
+   - **Đáp án:** **Krukenberg spindle** (sắc tố trục dọc trên nội mô) và **sắc tố dày đồng nhất ở dải bè**, kèm sắc tố mống mắt đồng tâm. Không điển hình vì PDS thường ở **nam cận thị** và có TID nan hoa. **Không loại trừ**: bộ ba không bắt buộc đủ — ở người Nhật TID **0%**, Krukenberg **10%**, bù lại Sampaolesi **100%** và lõm mống mắt **100%**; chẩn đoán dựa **sắc tố bè + lõm mống mắt + hai bên**.
+3. **[Thực hành]** Nam 32 tuổi PDS hai bên, IOP 15–16 mmHg nhiều lần đo, chưa có tổn thương đĩa thị/thị trường. Có nên làm LPI dự phòng không, và theo dõi/điều trị thế nào nếu IOP bắt đầu > 21 mmHg?
+   - **Đáp án:** **Không hứa LPI ngăn glôcôm**: Cochrane 2016 (5 RCT, 260 mắt/195 người) không chứng minh giảm tiến triển thị trường; chỉ **cân nhắc** ở người **< 40 tuổi, còn tiếp xúc mống mắt–zonule**, chưa tổn thương. Theo dõi: **GAT nhiều thời điểm trong ngày** (không dùng nhãn áp không tiếp xúc vì đọc cao hơn), soi góc hai mắt, AS-OCT độ lõm, OCT RNFL/GCC + thị trường lặp lại. Khi IOP > 21 mmHg rõ: **prostaglandin trước**, **SLT năng lượng thấp** vì bè đầy sắc tố dễ vọt nhãn áp.
+4. **[Cơ chế]** Vì sao mắt **cận thị, tiền phòng sâu** lại là điều kiện cho mống mắt **lõm ra sau** ("reverse pupillary block"), và vì sao bệnh lại "dịu" khi về già?
+   - **Đáp án:** Tiền phòng sâu, thể tích lớn, góc rộng + cấu hình thể thủy tinh–mống mắt đặc biệt làm **áp lực tiền phòng tương đối cao hơn sau mống mắt** (khi chớp, thủy dịch bị dồn vào tiền phòng) → mống mắt bị ép ra sau; vận động làm tăng độ lõm (−0,078 → −0,153 mm sau 20 phút chạy). Về già, **thể thủy tinh dày lên kéo mống mắt ra khỏi zonule**, sắc tố **không tái sinh** và có thể được thải khỏi bè → 28% cần ít thuốc hơn (PDS không hoạt động).
+
 ## Bài liên quan chéo
 
 - [3245 – Glôcôm trên nền melanocytosis mắt: sắc tố MỘT bên](../3245-glaucoma-melanocytosis-mat/lesson.md)

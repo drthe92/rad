@@ -230,6 +230,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu theo vật liệu ở nhóm nguy cơ, outcome canxi hóa **≥ 5 năm**.
    - **Nguồn:** PMC13670496 (2026); PMC11472889 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 72 tuổi, phaco 6 năm trước, mờ mắt phải 1 năm, không đau; bao sau trong, chưa YAG; CDVA 0,16 logMAR nhưng chói nặng khi lái xe, straylight 2,4 log(s). Ảnh đèn khe + AS-OCT. Mờ nằm ở đâu, YAG có ích không, ngưỡng nào quyết định mổ? (Ảnh: `images/3253_dong-nhat_SlitLamp_PMC11610101-Fig1.jpg`)
+   - **Đáp án:** IOL **trắng đục đồng nhất tại optic**, bao sau **trong**, không màng xơ; AS-OCT mặt IOL **không đều** → **canxi hóa IOL** (hydrophilic). **YAG không có ích** vì canxi nằm **trong lòng polymer/mặt trước**, không phải màng bao sau. Chỉ định: **straylight > 1,56 log(s)** kèm triệu chứng chói → **thay IOL** (trong loạt: CDVA 0,16 → 0,05; straylight 2,32 → 1,23).
+2. **[Hình ảnh]** Ảnh ghép hai IOL tháo ra: **hạt mịn** và **vảy cứng**. Mô tả hai hình thái, hình thái nào tách được nguyên phát/thứ phát, và vì sao không được suy ngược từ hình thái ra nguyên nhân? (Ảnh: `images/composite_hat-min_vay-cung.jpg`)
+   - **Đáp án:** **Hạt mịn** = hạt nhỏ rải đều, có thể kèm **khiếm khuyết trung tâm/đảo trong** (67/75 = 89%); **vảy cứng** = mảng dày, bờ nham nhở (8/75 = 11%). Chỉ **vảy cứng** giới hạn ở **type 2 (thứ phát)**; **hạt mịn gặp ở cả hai type**, nên hình thái **không tách được** nguyên phát/thứ phát — phải dựa bối cảnh (PPV/khí/dầu, ĐTĐ, suy thận, ghép nội mô) và mô bệnh.
+3. **[Thực hành]** Nam 60 tuổi, ĐTĐ tăng sinh, phaco + PPV + C₂F₆ 2 năm trước, nay mờ dần; lắng dày ở **mặt trước** optic, haptic trong. Vì sao lắng mặt trước, cần gì để chốt canxi, và xử trí kèm kế hoạch cho mắt thứ hai?
+   - **Đáp án:** **Khí/gas thoát vào tiền phòng** tạo **mâm khí–IOL**; nước bay hơi ở mặt phân cách làm **Ca/P cô đặc cục bộ** → kết tủa men theo bờ bọt khí (thời gian PPV → canxi hóa 20,5 ± 18,6 tháng). Chốt: **Alizarin red/von Kossa** dương đúng vùng mặt trước + **SEM–EDS** thấy Ca/P (Ca 69,69%/P 30,31%). Xử trí: **thay IOL** khi ảnh hưởng chức năng; **mắt thứ hai chọn hydrophobic/PMMA**, kiểm soát ĐTĐ.
+4. **[Cơ chế]** Vì sao chỉ **acrylic ưa nước** mới canxi hóa, và vì sao độ "trắng" của IOL **không tỷ lệ** với thị lực?
+   - **Đáp án:** IOL **hydrophilic** ngậm nước trong lòng polymer; **nước nội tại** là đường cho **Ca²⁺ và PO₄³⁻** của thủy dịch gặp nhau kết tinh thành **calcium phosphate/hydroxyapatite** không tan; hydrophobic chỉ tạo **glistenings**, silicone lắng mặt sau. Canxi chủ yếu **tăng tán xạ (straylight) nhiều hơn giảm MTF** → bệnh nhân có thể còn **20/20 mà chói dữ dội**; trong loạt 53 mắt, **CDVA và straylight trước mổ không tương quan**.
+
 ## Bài liên quan chéo
 
 - [1492 – Đục bao sau (PCO) và YAG sau cắt dịch kính](../1492-duc-bao-sau-iol-yag-sau-cat-dich-kinh/lesson.md)

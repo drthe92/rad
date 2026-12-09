@@ -220,6 +220,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry theo **ECD, vault, LOCS III**, so **thời điểm mổ** với outcome **CDVA 1 năm, PCO, bong võng mạc**.
    - **Nguồn:** DOI 10.1097/j.jcrs.0000000000000920 (2022); DOI 10.1055/a-2209-5251 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 34 tuổi, cận thị −11,00 D, đặt ICL 6 năm, mờ mắt từ từ 8 tháng, không đau; vault 180 µm; ảnh đèn khe ánh sáng ngược sau giãn đồng tử. Mô tả vị trí/hình thái đục, vì sao đục khởi đầu ở ngoại vi, và ba chẩn đoán phân biệt? (Ảnh: `images/3247_asc-ngoai-vi_SlitLamp_PMC7730447-Fig1.jpg`)
+   - **Đáp án:** Đục **trắng–xám dưới bao trước, ngoại vi, hình cung** (đốm tối trên nền đỏ cam khi soi ngược), bao trước còn liên tục, không fibrin/tế bào. Vùng tì cơ học là **chu vi optic nơi gặp haptic**, không phải tâm optic, nên xơ hóa biểu mô thể thủy tinh (LEC) **bắt đầu ở ngoại vi** rồi lan vào trục. Phân biệt: **đục nhân** (trung tâm, vàng–nâu), **PSC** (sau, trục quang, corticoid/ĐTĐ), **đục vỏ chấn thương** (nan hoa, rách bao).
+2. **[Hình ảnh]** TEM biểu mô thể thủy tinh: so nhóm đục nhân (A–B) với nhóm ASC (C–D). Ba dấu hiệu siêu cấu trúc nào chứng minh ASC là **xơ hóa dưới bao** chứ không phải "vẩn đục do tuổi"? (Ảnh: `images/3247_asc-bieu-mo_TEM_PMC13572004-Fig5.webp`)
+   - **Đáp án:** LEC **dẹt một lớp**, **không bào quanh nhân**, lưới nội bào hạt giãn, và **collagen phủ mặt LEC** (mũi tên đặc) — tức **lắng đọng fibronectin/collagen dưới bao** do LEC. Khác nhóm đục nhân (LEC dày/một lớp, không bào gian bào), nên ASC hình thành **muộn theo tháng–năm**, không phải ngày 1 (trừ thể do bơm rửa).
+3. **[Thực hành]** Mắt đặt ICL có **vault 0–100 µm nhưng chưa đục**, thị lực tốt. Theo dõi hay tháo ICL ngay, và những mốc nào thật sự đổi quyết định?
+   - **Đáp án:** **Theo dõi sát, không mổ ngay**: vault 0 µm không đồng nghĩa chỉ định mổ (ca vault 0 µm hai mắt được theo dõi; thay ICL lớn hơn vẫn 0 µm vì mỏm thể mi ngắn). Khám **3–6 tháng/lần**: triệu chứng, **vault AS-OCT cùng máy**, **ECD**, đèn khe giãn đồng tử; UBM rãnh thể mi nếu vault không giải thích được. Đổi quyết định khi **ASC có triệu chứng**, **đục tiến triển**, hoặc **ECD giảm nhanh hơn dự kiến** → bilensectomy.
+4. **[Cơ chế]** Vì sao "chờ đục chín" là sai ở mắt đã đặt ICL, trong khi với đục thể thủy tinh thông thường ta vẫn có thể chờ?
+   - **Đáp án:** ICL nằm **sát bao trước**: bao xơ hóa làm **tách ICL và mở bao trước khó hơn**, dễ rách bao/mất nhân vào dịch kính. Nhân càng cứng thì **năng lượng phaco càng cao** trên mắt **cận thị cao, tiền phòng nông, nội mô đã mỏng** — đúng nhóm dễ mất bù nội mô (4,6% phải ghép giác mạc trong loạt tháo pIOL). Vì vậy mục tiêu là phát hiện ASC khi còn khu trú + theo dõi ECD.
+
 ## Bài liên quan chéo
 - [3238 – UGH sau ICL (viêm – glôcôm – xuất huyết tiền phòng)](../3238-ugh-sau-icl-phakic-iol/lesson.md) — cùng mắt đặt ICL, khác mặt bệnh (cọ xát → hyphema/IOP), dùng chung UBM/AS-OCT.
 - [3237 – PXF + góc đóng: LPI hay lấy thể thủy tinh](../3237-pxf-goc-dong-lpi-hay-lay-the-thuy-tinh/lesson.md) — đo ACD/thể thủy tinh trước phaco.

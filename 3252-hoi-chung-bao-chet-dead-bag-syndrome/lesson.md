@@ -220,6 +220,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu phân tầng theo mức lệch và hành vi dụi mắt.
    - **Nguồn:** DOI 10.1111/ceo.14606 (2025); PMC13393839 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 55 tuổi, phaco không biến chứng 17 tháng trước, nay mờ mắt trái 1 tháng, không đau; BCVA 20/66, IOP 29,8 mmHg, AL 25,96 mm; đèn khe + AS-OCT. Bao có đục/xơ không, vì sao IOL trôi dù bao sau còn nguyên, và ba chẩn đoán phân biệt? (Ảnh: `images/3252_bao-chet_SlitLamp_PMC13393839-Fig2.jpg`)
+   - **Đáp án:** Bao **mềm, nhăn, trong**, **không PCO, không phimosis**, không màng xơ sau IOL; IOL **trong bao** lệch ra thái dương; AS-OCT: bao **nới lỏng** + **dịch kính tiền phòng**. Trôi vì **mất LEC → bao mỏng/tách lớp ở chỗ zonule bám** → mất lực giữ, bao không co quanh IOL. Phân biệt: **PXF** (vảy bờ đồng tử, giãn kém, IOP cao), **phimosis** (bờ bao trắng dày, lỗ mở bao nhỏ), **rách bao sau muộn** (mảnh bao cuộn, IOL ra khỏi bao).
+2. **[Hình ảnh]** Mô bệnh bao lấy trong mổ: H&E, Masson, collagen IV. Ba dấu hiệu chốt DBS, và dấu hiệu nào chứng minh **màng đáy còn nhưng thành phần xơ mất**? (Ảnh: `images/3252_bao-chet_Histology_PMC13393839-Fig4.jpg`)
+   - **Đáp án:** (1) **LEC thưa/gần như mất**; (2) **bao mỏng và tách lớp** ở xích đạo; (3) **không tăng sinh thứ phát/xơ hóa**. **Collagen IV dương tính dọc màng đáy** trong khi **collagen I/fibronectin gần như không có** → màng đáy được bảo tồn nhưng mất thành phần xơ, giải thích bao **trong như kính** trên đèn khe.
+3. **[Thực hành]** Nữ 74 tuổi, phaco 12 năm trước, IOL lệch xuống dưới, bao trong, không PCO, IOP 18 mmHg, thị lực còn tốt. Nêu 5 bước khám, khi nào theo dõi/mổ, và vì sao **không** đặt IOL mới vào bao này?
+   - **Đáp án:** Khám: giãn đồng tử + **ánh sáng ngược**; **AS-OCT/UBM** bao và bao sau; **IOP**; **ECD**; **soi đáy** (bong võng mạc/CME) — và **khám mắt bên** (16,3% hai mắt). **Theo dõi** khi thị lực tốt, IOL chưa ra trục quang; **mổ** khi lệch trục quang, thị lực giảm, trôi tiến triển, hoặc có dịch kính tiền phòng. **Không đặt IOL vào bao chết** vì bao mất LEC, mỏng/tách lớp, không tạo xơ dính giữ IOL → **trôi tái phát 14%**; chọn **Yamane/cố định củng mạc**.
+4. **[Cơ chế]** Ở mắt đã phaco nhiều năm, vì sao bao **trong** lại là dấu hiệu **xấu** chứ không phải bao khỏe, và vì sao mất vững lại xảy ra **muộn**?
+   - **Đáp án:** Tán xạ ánh sáng cần **bất đồng chiết suất**: mô xơ/tế bào tán xạ mạnh nên trắng đục; ở DBS chỉ còn **collagen IV/laminin** của màng đáy, **collagen I/fibronectin gần như mất** → bao trong. Mất LEC → **ECM không được tái tạo** → bao mỏng dần và **tách lớp đúng nơi dây chằng Zinn bám**; quá trình tích lũy nhiều năm nên IOL trôi muộn (trung bình 9,25 ± 4,79 năm).
+
 ## Bài liên quan chéo
 
 - [1512 – Bệnh bong vảy bao thể thủy tinh (PXF) trước phaco](../1512-pseudoexfoliation-truoc-phaco/lesson.md)

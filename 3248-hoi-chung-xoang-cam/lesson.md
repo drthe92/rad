@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **Delphi đồng thuận** đa chuyên khoa (mắt–TMH–CĐHA) + **registry** quốc tế ghi tiêu chuẩn chẩn đoán, để so sánh kết cục giữa các thể.
    - **Nguồn:** PMC12098178 (2025); PMID 29726628 (2018); PMC12955829 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 47 tuổi, mắt phải tụt xuống, rãnh mi trên sâu nhiều năm, không đau, không chảy mũi, không chấn thương. CT coronal xoang–hốc mắt. So sánh hai xoang hàm/hai sàn hốc mắt, dấu hiệu nào cho thấy nguyên nhân là **áp lực âm** chứ không phải khối, và bước điều trị đầu tiên? (Ảnh: `images/3248_hoi-chung-xoang-cam_CT_PMC13399144.jpg`)
+   - **Đáp án:** Xoang hàm phải **mờ, thể tích giảm**, **uncinate ra ngoài**, **sàn hốc mắt hạ**, nhãn cầu và mỡ hốc mắt bị kéo xuống; xoang trái thông khí rộng bình thường. Chốt áp lực âm: **thành xoang cong VÀO lòng, xoang nhỏ đều, không phần đặc, không tiêu xương nham nhở**; mỡ sau xoang tăng, hõm chân bướm–khẩu cái rộng ra. Điều trị đầu: **FESS (uncinectomy + middle meatal antrostomy)**; chỉ tái tạo sàn khi còn biến dạng sau khi xoang đã thông.
+2. **[Hình ảnh]** CT sagittal: hõm chân bướm–khẩu cái bên xoang bệnh (A) rộng hơn bên lành (B), củ xương hàm cao hơn, thành sau xoang lồi vào. Vì sao phẫu thuật viên có thể **gặp mỡ trong xoang dù không vào hốc mắt**, và hiểu sai điều này dẫn tới sai lầm gì? (Ảnh: `images/3248_hoi-chung-xoang-cam_CT_PMC12955829.jpg`)
+   - **Đáp án:** Áp lực âm hút **mỡ của hõm/hố chân bướm–khẩu cái** vào; hõm rộng thêm **2,354 mm**, củ xương hàm cao thêm **4,99 mm**, thành sau lồi vào **3,763 mm** — nên mỡ có thể xuất hiện mà sàn hốc mắt còn nguyên. Hiểu sai → **dừng mổ hoặc vá hốc mắt không cần thiết** vì tưởng đã vào hốc mắt.
+3. **[Thực hành]** SSS một bên, enophthalmos 2,7 mm, hypoglobus 2,2 mm, nhìn đôi khi nhìn lên, CT điển hình. Nêu thứ tự xử trí, điều **không** nên làm, và điều phải tư vấn trước mổ.
+   - **Đáp án:** **FESS trước** (uncinectomy + middle meatal antrostomy): 87% bệnh nhân trong tổng quan được FESS, enophthalmos giảm 2,67 → 0,33 mm, hypoglobus 2,22 → 0,23 mm, 83,2% hết/giảm triệu chứng; **chỉ 23,5% cần tái tạo sàn**, dành cho biến dạng tồn tại sau khi xoang đã thông. **Không** chọc hút xoang, **không** "nâng sàn" ngay khi chưa mở thông (nguyên nhân là áp lực âm). Tư vấn rõ **có thể cần hai thì** (6% còn enophthalmos, 3,4% phải tái tạo sàn sau FESS).
+4. **[Cơ chế]** Vì sao xoang **xẹp** lại kéo **sàn hốc mắt xuống** và làm mắt **tụt**, trong khi trần hốc mắt gần như không đổi?
+   - **Đáp án:** Bít lỗ thông → khí bị niêm mạc hấp thu → **áp lực trong xoang thấp hơn khí quyển**; chênh áp + hủy xương do hủy cốt bào làm **thành mỏng nhất (sàn ~1,05 mm) cong xuống** vào lòng xoang. Hốc mắt **sâu thêm ~2,1 mm** (chiều cao 16,95 vs 14,81 mm, p = 0,003) trong khi khoảng **trần → nhãn cầu không đổi** (p = 0,276) → nhãn cầu trượt xuống, **enophthalmos + hypoglobus**, không lồi.
+
 ## Bài liên quan chéo
 - [3241 – Nang nhầy xoang lan vào hốc mắt](../3241-nang-nhay-xoang-hoc-mat/lesson.md) — chiều ngược lại: xoang **giãn**, xương **đẩy ra**, **lồi mắt**.
 - [410 – Giải phẫu hốc mắt trên hình ảnh](../410-giai-phau-hoc-mat/lesson.md) — bảng giải phẫu, có dòng phân biệt xoang hàm kém phát triển với xẹp xoang sau chấn thương.

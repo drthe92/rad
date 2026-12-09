@@ -240,6 +240,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT **không kém hơn (non-inferiority)** CsA 0,1% vs tacrolimus 0,03%, outcome **thời gian kiểm soát**, **số đợt cấp/năm**, **lượng corticoid tiết kiệm**, **tuân thủ**.
    - **Nguồn:** PMC9376221 (2022); PMID 33144336 (2022, DOI 10.1136/ejhpharm-2020-002447); PMC7852099 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 8 tuổi, ngứa mắt tái diễn mỗi mùa 3 năm, nay sợ ánh sáng, chảy nước mắt; đèn khe: ổ loét bầu dục bờ rõ ở 1/3 trên, kết mạc rìa phù. Dấu hiệu chính, việc phải khám ngay để tìm nguồn cọ xát, và ba chẩn đoán phân biệt? (Ảnh: `images/3255_loet-khien_SlitLamp_PMC11319060-Fig1.jpg`)
+   - **Đáp án:** **Loét hình khiên ở 1/3 trên giác mạc**, bờ rõ, đáy mờ đục = **loét khiên trong VKC**. Phải **lộn mi trên** tìm **nhú gai lớn > 1 mm** (và dải Trantas) — đây là chốt chẩn đoán và là "cối xay" cọ giác mạc mỗi lần chớp. Phân biệt: **Herpes** (dendrite có nhánh, giảm cảm giác), **viêm giác mạc vi khuẩn** (thâm nhiễm đặc, mủ tiền phòng, khởi phát < 48 giờ), **loét thần kinh dưỡng** (không đau, bờ cuộn, đáy khô).
+2. **[Hình ảnh]** Bé trai 4 tuổi, ngứa mắt 1 năm, nhỏ thuốc nhiều tháng không đỡ; ổ loét 8,0 × 3,5 mm với **mảng đặc trắng–vàng ở trung tâm**; các ảnh sau là diễn tiến. Phân độ Cameron, vì sao thuốc đơn thuần gần như chắc chắn thất bại, và hai lựa chọn phẫu thuật kèm nguy cơ? (Ảnh: `images/3255_loet-khien-plaque_SlitLamp_PMC7298766-Fig2.jpg`)
+   - **Đáp án:** **Grade 3** — mảng xơ–protein dày, protein lắng vào màng Bowman. Mảng là **hàng rào cơ học + kho protein độc của eosinophil**; corticoid **không phân giải mảng**, biểu mô không bắc cầu qua bậc thềm → chỉ **1,7% (1/59) grade 3 lành bằng thuốc** so với **100% khi bóc + màng ối**. Phẫu thuật: **bóc mảng** (kể cả bờ gồ quanh ổ) ± **màng ối**; nguy cơ **thủng giác mạc nếu mô đệm mỏng** (AS-OCT < 250 µm → bóc nông + màng ối khô + kính băng), nhiễm sau mổ, mờ mô đệm tồn tại.
+3. **[Thực hành]** Trẻ VKC có loét khiên **grade 2 không lành sau 2 tuần** điều trị thuốc. Bước tiếp theo theo thứ tự, và ngưỡng AS-OCT nào đổi cách làm?
+   - **Đáp án:** Trước can thiệp: **nhuộm Gram/KOH + cấy** (loại bội nhiễm nấm/vi khuẩn), đo **nhãn áp** (glôcôm do corticoid 8,89%). **AS-OCT đo bề dày mô đệm dưới đáy**: nếu **≥ 250 µm** → **bóc mảng** (grade 2: 95% lành) ± màng ối; nếu **< 250 µm** → **bóc nông + màng ối khô + kính áp tròng băng** vì nguy cơ thủng. Sau đó **immunomodulator duy trì** (CsA là bước đầu, tacrolimus khi kháng trị), theo dõi thị lực/nhược thị và topography hằng năm.
+4. **[Cơ chế]** Vì sao mảng xơ–protein ở đáy loét **chặn biểu mô lành**, và vì sao **corticoid đơn thuần không bao giờ làm tan mảng**?
+   - **Đáp án:** Biểu mô lành bằng **di chuyển từ rìa vào** nhưng cần **nền (màng đáy) tương thích**; mảng **che mất màng Bowman**, tạo **bậc thềm cao** và chứa **canxi** nên biểu mô không bám được. Mảng là **cấu trúc xơ–protein bám chắc** (sợi collagen chạy từ Bowman vào mảng + **MBP dương tính**), không phải giả màng rửa trôi; corticoid chỉ **giảm viêm**, không phân giải mật độ xơ–canxi → phải **bóc cơ học**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

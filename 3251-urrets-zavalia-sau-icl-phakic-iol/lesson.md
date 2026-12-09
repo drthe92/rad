@@ -269,6 +269,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh tiến cứu **đổi trục trước** với **thay ICL ngay**, và thử nghiệm thời điểm goniosynechialysis ở UZS có PAS.
    - **Nguồn:** PMC12070703 (2025); PMC10062078 (2023); PMC11845084 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 20 tuổi, đặt ICL mắt phải, 1 giờ sau IOP 48 mmHg, hạ về 15 mmHg trong 24 giờ; ngày 1 đồng tử 6 mm còn phản xạ ánh sáng yếu; panel a là trước, panel b sau pilocarpin 2%. Đồng tử này do thuốc giãn hay UZS, panel a/b nói gì, và ba yếu tố dự báo hồi phục? (Ảnh: `images/3251_uzs-icl_SlitLamp-Pilocarpine_PMC8456705.jpg`)
+   - **Đáp án:** Là **UZS sau ICL**, không phải giãn do thuốc, vì kèm **tăng IOP ngày 1** và đồng tử không tự co; panel b cho thấy sau **pilocarpin 2% (4 giọt/15 phút) đồng tử co còn ~3 mm** → **cơ vòng còn sống**. Ba yếu tố tiên lượng thuận: **IOP hạ < 24 giờ**, **còn phản xạ ánh sáng**, **co với pilocarpin 2%** (theo dõi 3 tháng: 6 → 3,5 mm, không teo mống mắt).
+2. **[Hình ảnh]** Nữ 33 tuổi, toric ICL hai mắt; mắt trái ngày 2 IOP 40 mmHg, đồng tử 5 mm, ngày 9 giãn 7 mm; AS-OCT vault 690 µm (OD)/650 µm (OS), và khi nhỏ pilocarpin **vault mắt trái tăng**. Vault "bình thường" có loại trừ ICL quá cỡ, vì sao vault tăng khi co đồng tử, và hướng ít xâm lấn nhất? (Ảnh: `images/3251_uzs-icl_AS-OCT-Vault_PMC12070703.jpg`)
+   - **Đáp án:** **Không loại trừ** — vault là khoảng cách **trung tâm**, không phản ánh **đường kính ngang** của ICL trong rãnh thể mi. Vault **tăng khi co đồng tử** là **ngược sinh lý**, chứng tỏ ICL **quá dài theo trục ngang**: mống mắt co ép ICL ra sau (khi đặt trục dọc, co đồng tử làm vault giảm bình thường). Ít xâm lấn nhất: **đổi trục ICL** (đồng thời kiểm chứng giả thuyết), sau đó **thay ICL cỡ nhỏ hơn** nếu cần.
+3. **[Thực hành]** Sau ICL, đồng tử giãn cố định, IOP 34 mmHg dù đã dùng thuốc. Bộ khám tối thiểu gồm gì, ngưỡng nào phải **rửa tiền phòng**, và khi nào **không** rửa?
+   - **Đáp án:** Đèn khe (đường kính đồng tử, phản xạ, teo mống mắt, sắc tố), **GAT**, **soi góc tìm PAS theo giờ/độ**, **test pilocarpin 2%** (tiên lượng), **AS-OCT vault**, **UBM** haptic/nang thể mi, ECD, soi đáy. **IOP > 30 mmHg và còn tăng → rửa tiền phòng lấy OVD**; **> 40 mmHg hoặc phù giác mạc → acetazolamide ± mannitol**, ngừng mọi thuốc giãn. **Không rửa thường quy khi là TASS nặng** (làm nặng viêm) — dùng corticoid tại chỗ/toàn thân. **PAS → goniosynechialysis sớm** vì can thiệp muộn thường thất bại.
+4. **[Cơ chế]** Vì sao tăng nhãn áp cấp sau mổ làm **đồng tử giãn cố định**, và vì sao **thời gian** tăng áp quan trọng hơn **trị số đỉnh**?
+   - **Đáp án:** Cơ vòng đồng tử nuôi bằng **mao mạch tận**, tưới máu = **áp lực động mạch − IOP**; khi IOP 40–60 mmHg, mống mắt là mô "đầu cuối" nên **giảm tưới máu trước tiên** → hoại tử cơ vòng, cơ giãn kéo đồng tử ra. IOP **48 mmHg trong 1 giờ nhưng hạ ngay** vẫn có thể chỉ giãn một phần và hồi phục, còn **52–65 mmHg kéo đến ngày 1** gây giãn cố định; FA mống mắt cho thấy **chậm làm đầy từng đoạn** ở 4–6 tuần.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3238 – UGH sau ICL: máu tiền phòng + tăng nhãn áp tái diễn](../3238-ugh-sau-icl-phakic-iol/lesson.md)
