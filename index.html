@@ -1963,7 +1963,7 @@ function addDays(t, n){ var y = Math.floor(t / 10000), m = Math.floor(t / 100) %
         : "Hôm nay không có câu ôn";
     }
   }
-  fetch("review-data.json", {cache: "force-cache"}).then(function(r){
+  fetch("review-data.json").then(function(r){
     return r.ok ? r.json() : null;
   }).then(function(data){
     if (!data || !data.questions) return;

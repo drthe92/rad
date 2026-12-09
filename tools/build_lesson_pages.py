@@ -1567,6 +1567,7 @@ __BODY__
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
+__REVIEWQ__
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){
@@ -1762,6 +1763,29 @@ def review_block(qs):
     return "\n".join(parts)
 
 
+def review_state_init(qs, uid):
+    """Script nhỏ nạp state `rad-review` cho câu của bài ngay khi mở trang bài.
+
+    Câu chưa có entry được đặt lịch ôn lần đầu vào NGÀY MAI (thiết kế §5), không
+    cần chờ tick "Đã học" hay mở hub/review.html; entry đã có giữ nguyên. Chỉ nhúng
+    ID câu (đã biết lúc build) — không fetch review-data.json trên trang bài.
+    """
+    if not qs:
+        return ""
+    ids = json.dumps([f"{uid}-q{i}" for i in range(1, len(qs) + 1)], ensure_ascii=False)
+    return f"""<script>
+(function(){{
+  var ids={ids}, K='rad-review', st;
+  try{{ st=JSON.parse(localStorage.getItem(K)||'{{}}')||{{}}; }}catch(e){{ st={{}}; }}
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){{ if(!st[ids[i]]){{ st[ids[i]]={{r:0,i:0,d:d,l:0}}; ch=true; }} }}
+  if(ch){{ try{{ localStorage.setItem(K,JSON.stringify(st)); }}catch(e){{}} }}
+}})();
+</script>"""
+
+
 def collect_review_questions():
     """Gom câu hỏi của MỌI bài (không phụ thuộc --only) → review-data.json."""
     questions = []
@@ -1915,6 +1939,7 @@ def main(argv=None):
                 .replace("__UID__", uid)
                 .replace("__CERT__", html.escape(cert_label))
                 .replace("__BODY__", body_html)
+                .replace("__REVIEWQ__", review_state_init(qs, uid))
                 .replace("__PREV__", prev_html)
                 .replace("__NEXT__", next_html)
                 .replace("__MERMAID__", MERMAID if it.get("mermaid") else ""))
