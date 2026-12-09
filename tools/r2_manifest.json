@@ -36730,7 +36730,37 @@
    "sha256": "dcda52d4701ff58fd6b9ec24ce7ca5ddf7d27904b160f29c1e346616e03d6341",
    "size": 142519,
    "etag": "c8dab41a6d3890d41d59438b86500c8a"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/3460_di-vat-noi-nhan-huu-co_CT_PMC13828555-F2-CCBY.jpg": {
+   "sha256": "03dafaeb90b65f8f39c50d06cef65f9fb76f4ca9e27f686ee46f2cae98b442cc",
+   "size": 41281,
+   "etag": "97898a6275cedf82f973ff3b3a9c20cf"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/composite_ct_go_am_tinh_vs_duong_tinh.jpg": {
+   "sha256": "ae4560a753513e5a7587d6e6b3cf598eb95d69123fb56f3c9c0efeadd401b1a3",
+   "size": 58983,
+   "etag": "243ee5d70ce2461daf93e112bd88d184"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/3460_di-vat-noi-nhan-huu-co_GiacMac_PMC8123265-F1-CCBY.jpg": {
+   "sha256": "3e70c05f475db629f2aeedc317523a435ed3ee5e9dd520c4837db413be2ff019",
+   "size": 132021,
+   "etag": "99a06cecc8c4aa23d5db712a8255f7be"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/3460_di-vat-noi-nhan-huu-co_CT-Bscan_PMC7195745-F1-CCBY.jpg": {
+   "sha256": "2f59d21fdb32fe02ecfd0f712f99aad168e2e8d66f459f1ae11f54c22759dc07",
+   "size": 30384,
+   "etag": "1de5247d41b54d64fe658d5753ea8221"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/3460_di-vat-noi-nhan-huu-co_CT_PMC11694155-F1-CCBY.jpg": {
+   "sha256": "844a42d17a5ee9398676ad830639c3063a432c36d2702f75192ee7638e16f710",
+   "size": 110356,
+   "etag": "d7bc619a7e1bc2c0a1bc25321bd989dc"
+  },
+  "3460-di-vat-noi-nhan-huu-co-tre/images/3460_di-vat-noi-nhan-huu-co_TienPhong-UBM_PMC7195745-F2-CCBY.jpg": {
+   "sha256": "3e903c6fcf05bdf9d58df7e83c96423d84bcc08369b953e292a44de4720e7d4f",
+   "size": 63827,
+   "etag": "847912c3340611d8dbb490e1430695fa"
   }
  },
- "generated_at": "2026-12-09T05:29:14Z"
+ "generated_at": "2026-12-09T07:34:53Z"
 }
