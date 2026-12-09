@@ -223,6 +223,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **độ rộng khe, vị trí haptic, phương pháp, nhãn áp 1–3–6 tháng**; thử nghiệm so **TSCPC sớm** với **kéo haptic/cyclopexy**.
    - **Nguồn:** PMC8889342 (DOI 10.1016/j.ajoc.2022.101457); PMC11316275 (DOI 10.7759/cureus.66562); PMC12356440 (DOI 10.4103/ijo.ijo_2812_24).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM bốn mặt cắt vị trí haptic sau cố định củng mạc (`images/3299_haptic-iol_UBM_PMC12752167-Fig2.jpg`): xếp panel (a)–(d) theo mức 0–3, panel nào là "cửa ngõ" của khoang trên hắc mạc, và vì sao Seidel âm?
+   - **Đáp án:** (a) **sau mống mắt = mức 0**; (b) **trong rãnh thể mi = mức 1**; (c) **trong thể mi = mức 2**; (d) **sau thể mi = mức 3**. Panel (d) là **cửa ngõ khoang trên hắc mạc** và là nhóm nguy cơ cao nhất. Seidel âm vì khe là **cửa nội** (tiền phòng → khoang trên hắc mạc), không thông ra kết mạc.
+2. **[Hình ảnh]** AS-OCT phân độ bong thể mi–hắc mạc (CCD) 0–3 sau Yamane (`images/3299_haptic-iol_AS-OCT_PMC11316275-Fig1.jpg`): mô tả bốn độ, và vì sao **không được can thiệp chỉ vì có CCD**?
+   - **Đáp án:** Độ 0 không bong; độ 1 khe mảnh **< 1/2 độ dày thể mi**; độ 2 dạng dải **≥ 1/2**; độ 3 rõ **> độ dày thể mi**. Sau Yamane **80% có CCD ngày 1**, **28% nhãn áp ≤ 5 mmHg**, nhưng **chỉ 8% còn CCD ở 1 tháng** và nhãn áp thường về bình thường sau 1 tuần. Chỉ can thiệp khi **nhãn áp ≤ 6 mmHg kéo dài > 1 tuần** hoặc **có nếp hằn hoàng điểm**.
+3. **[Thực hành]** Mắt 2 tuần sau cố định củng mạc: nhãn áp 5 mmHg, Seidel âm, không bọng lọc, UBM thấy haptic mức 3 nằm trong dải dịch, OCT hoàng điểm có nếp hằn. Bước tiếp theo?
+   - **Đáp án:** **Kéo haptic về rãnh + khâu cố định củng mạc**; nếu IOL không cứu được thì **đổi IOL**. **Không chờ atropine** vì thanh haptic giữ khe mở; nếu thất bại sau 2–4 tuần → **đóng khe (TSCPC khu trú hoặc cyclopexy)**, cân nhắc dầu silicon. Luôn **UBM 8 hướng + OCT raster dọc** trước và sau.
+4. **[Cơ chế]** Vì sao atropine thất bại khi haptic nằm trong khe thể mi, và vì sao soi góc bình thường không loại trừ được khe?
+   - **Đáp án:** Atropine làm **giãn cơ thể mi** nhưng **không thể ép cơ thể mi trở lại củng mạc** khi **thanh haptic cứng nằm giữa hai lớp** — ca điển hình vẫn **1–4 mmHg** và **bơm BSS vào tiền phòng không tạo bọng**, chứng tỏ cửa là **nội bộ**. Khe nằm **sau chân mống mắt**, nên **soi góc chỉ loại trừ khe phía trước**; phải **UBM 50 MHz** (8 hướng) mới thấy.
+
 ## Bài liên quan chéo
 - [3298 – Hạ nhãn áp & bệnh hoàng điểm do hạ nhãn áp sau cố định IOL xuyên củng mạc ở trẻ](../3298-ha-nhan-ap-hoang-diem-sau-co-dinh-iol-tre/lesson.md)
 - [3296 – Bắt giữ đồng tử sau cố định IOL xuyên củng mạc ở trẻ](../3296-bat-giu-dong-tu-sau-co-dinh-iol-cung-mac-tre/lesson.md)

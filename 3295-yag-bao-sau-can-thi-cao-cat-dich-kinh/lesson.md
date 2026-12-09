@@ -225,6 +225,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm ngẫu nhiên **laser dự phòng trước YAG** ở mắt **AL ≥ 26 mm + lattice**, outcome **RRD trong 12 tháng** và **khiếm khuyết thị trường**.
    - **Nguồn:** PMC13308635 (2026); PMC13212168 (2026); PMC12579876 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sơ đồ cơ chế dịch kính–võng mạc (`images/3295_yag-bao-sau-can-thi-cao_So-do-co-che_PMC13212168-Fig2.jpg`): ba bước A→C diễn ra thế nào, và vì sao mắt cận thị cao dễ rách ở vùng tổn thương?
+   - **Đáp án:** (A) mặt phân cách dịch kính–võng mạc nguyên vẹn; (B) vùng thoái hóa ngoại vi (lattice, snail track, tuft) tạo **dính khu trú**; (C) **PVD cấp** → co kéo không đối xứng → **rách có nắp** → **bong**. Ở mắt AL ≥ 26 mm, võng mạc căng hơn, lattice gặp **15,5%** (so 10,5% không cận), mỗi **1 mm AL** làm **OR 1,53**.
+2. **[Hình ảnh]** UWF và SS-OCT ngoại vi (`images/3295_yag-bao-sau-can-thi-cao_Lattice-UWF-OCT_PMC12650825-Fig1.jpg`): gọi tên tổn thương, dấu nào trên OCT nói có nguy cơ, và xử lý khi chưa có lỗ toàn bộ?
+   - **Đáp án:** **Thoái hóa dạng lưới (lattice)**: vùng mỏng, đường trắng bắc cầu, chấm sắc tố, mạch xuyên. Nguy cơ khi **co kéo dịch kính còn hoạt động**, **dịch dưới võng mạc**, **chớp sáng mới**; nếu chỉ mỏng + không co kéo + không dịch thì nguy cơ thấp hơn. Chưa có lỗ toàn bộ → **theo dõi sát 1–3 tháng** và dặn triệu chứng; có rách có nắp/dịch tiến triển → **laser hoặc mổ**; **không đốt dự phòng mọi lattice không triệu chứng**.
+3. **[Thực hành]** Mắt cận thị cao AL 27,8 mm có PCO và lattice thái dương trên: trước khi bắn phải soi/chụp gì, lịch theo dõi ra sao, và khi nào mổ cấp?
+   - **Đáp án:** **Soi đáy mắt 360° có ấn củng mạc + UWF/SS-OCT ngoại vi**, ghi vị trí theo **cung giờ** và khoảng cách tới ora; bắn **năng lượng thấp nhất, ít nhát**, **không kết hợp vitreolysis**. Theo dõi **1 giờ (nhãn áp) – 1 tuần – 1 tháng – 3 tháng – 6 tháng**. Mổ cấp khi **bong lan tới hoàng điểm**, **lỗ hoàng điểm**, hoặc **bong tiến triển** trên soi/UWF.
+4. **[Cơ chế]** Vì sao số nhát và tổng năng lượng YAG quyết định nguy cơ võng mạc, và vì sao "đã cắt dịch kính" không tự động là an toàn?
+   - **Đáp án:** Sóng xung kích **không dừng ở bao**: trong 277 mắt, **tổn thương màng hyaloid trước (AHD) 19,2%**, và nhóm AHD có **biến chứng võng mạc cao gấp 12,7 lần** sau hiệu chỉnh tổng năng lượng. Mắt đã PPV **mất màng hyaloid làm "van"** nhưng lại thường có **bệnh võng mạc nền** (mổ vì bong làm odds phải YAG tăng **25,4 lần**), và YAG ở mắt PPV đến **sớm hơn** (HR 1,337) — nên phải xử lý như hai yếu tố nguy cơ cộng lại.
+
 ## Bài liên quan chéo
 
 - [1492 – PCO sau phacovitrectomy: YAG lúc nào, năng lượng bao nhiêu, nguy cơ bong võng mạc](../1492-duc-bao-sau-iol-yag-sau-cat-dich-kinh/lesson.md)

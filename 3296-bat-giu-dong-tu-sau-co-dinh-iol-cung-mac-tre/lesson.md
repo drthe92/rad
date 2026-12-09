@@ -225,6 +225,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh trực tiếp có đối chứng giữa **khâu mống mắt định vị** và **khâu chặn xuyên củng mạc**, outcome **tái phát 2 năm** + **giảm nội mô** + **nhãn áp**.
    - **Nguồn:** PMC13489607 (2026); PMC10918005 (2024); PMC4943309 (2016); DOI 10.1007/s10792-025-03822-w (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT tiền đoạn hai ca (`images/3296_bat-giu-dong-tu_AS-OCT_PMC11921500-Fig2.jpg`): (a) và (b) khác nhau ở đâu, vì sao chỉ nhóm (b) mới bắt giữ đồng tử, và ACD/độ nghiêng có khác không?
+   - **Đáp án:** (a) **còn bao** — dải bao nằm giữa mống mắt và mặt trước IOL, đóng vai **vách cơ học**; (b) **mất bao** — mống mắt tựa trực tiếp lên mép quang học. Bắt giữ **8/57 mắt mất bao**, **0/26 mắt giữ bao** (p = 0,044), trong khi **ACD, độ nghiêng và độ lệch IOL không khác** (p > 0,05) — chốt là **sự có mặt của bao**, không phải IOL nằm thấp.
+2. **[Hình ảnh]** Scheimpflug sau 5 phút trong tối (`images/3296_bat-giu-dong-tu_Scheimpflug_PMC5369920-Fig2.jpg`): dấu hiệu là gì, vì sao chỉ hiện trong tối, và xử trí bước đầu?
+   - **Đáp án:** **Mép quang học nằm TRƯỚC mống mắt phía mũi** = **bắt giữ đồng tử ngắt quãng ("ghost capture")**; đèn khe trong phòng sáng bình thường. Trong tối đồng tử giãn, mép đồng tử rời mép quang → dịch dồn qua khe → mống mắt retroflex → mép đồng tử trượt ra trước (van một chiều); rọi sáng thì tự trượt về. Xử trí: **pilocarpine 1%** ± kháng viêm, theo dõi nhãn áp.
+3. **[Thực hành]** Bắt giữ một phần 4 cung, **tiền phòng rất sâu (7,07 mm)**, mống mắt retroflex, góc mở: hướng xử lý và vì sao không được dùng atropine/giãn đồng tử theo phác đồ góc đóng?
+   - **Đáp án:** Đây là **reverse pupillary block** do van một chiều, không phải góc đóng kinh điển. Dùng **pilocarpine** (co đồng tử, chặn van), và khi cần: **khâu mống mắt** hoặc **lỗ thông mống mắt ngoại vi**. **Atropine/mydriatic làm nặng** vì giãn đồng tử thêm; phải **đo ACD trước khi kết luận**.
+4. **[Cơ chế]** Vì sao chỉ khác vị trí xuyên củng mạc **2,0 mm so với 2,5 mm** mà tỉ lệ bắt giữ đổi từ **50% xuống 8,3%**?
+   - **Đáp án:** Đường xuyên càng **ra trước**, haptic càng kéo mép quang học **ra trước tương đối** so với mặt phẳng mống mắt → **khoảng nhô ra trước tăng** → mép đồng tử chỉ cần **trượt một đoạn ngắn** là bắt được. Chỉ 0,5 mm làm giảm **6 lần** (7/14 so với 1/12, p = 0,02); thị lực cải thiện ở cả hai nhóm nên khác biệt là do **vị trí đặt**, không phải "mổ tốt hơn".
+
 ## Bài liên quan chéo
 
 - [3294 – Trẻ aphakia trước IOL thứ phát: bao trước còn bao nhiêu là đủ? UBM/AS-OCT](../3294-tre-aphakia-danh-gia-ho-tro-bao-ubm-as-oct/lesson.md)

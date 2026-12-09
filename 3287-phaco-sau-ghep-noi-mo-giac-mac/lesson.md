@@ -280,6 +280,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu tiến cứu so sánh **K thực đo vs K ước tính vs ray-tracing** ở phaco tuần tự, outcome **sai số cầu tương đương, tỷ lệ trong ±0,50 D, hài lòng, đổi IOL**.
    - **Nguồn:** PMID 37144644 (2023); PMID 41793364 (2026); PMID 41369663 (2025); PMC12083999 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT tiền phòng sau DMEK chia ba nhóm A–E, F–J, K–O (`images/3287_phaco-sau-ghep-noi-mo_AS-OCT_PMC11377527-Fig1.jpg`): nhóm nào cần rebubble, và vì sao không thể ước lượng mức bong bằng đèn khe?
+   - **Đáp án:** A–E mảnh ghép áp; F–J bong **< 1/3** diện tích, có thể tự khỏi **22,7%**; K–O bong **≥ 1/3** → **rebubbling**. Đèn khe bỏ sót bong ngoại vi nhỏ; AS-OCT mới đo được diện tích/thể tích. Trong loạt này CCT < 600 µm ở 1 tuần gặp **90% / 50% / 36,4%** và thị lực cải thiện **90% / 86,7% / 18,2%** theo ba mức bong.
+2. **[Hình ảnh]** Bản đồ bong mảnh ghép DMEK đơn so với triple-DMEK (`images/3287_phaco-sau-ghep-noi-mo_BanDo-bong_PMC9754956-Fig3.jpg`): bong tập trung ở đâu, và vì sao triple bong nhiều hơn?
+   - **Đáp án:** Bong tập trung ở **rìa** mảnh ghép, trung tâm thường áp. Triple-DMEK có diện tích bong **1,85×** và thể tích **2,41×** ở tuần 2; ngày 3 **38% vs 28%**, tuần 2 **25% vs 16%**, rebubbling **20% vs 9%** (aRR 3,1) vì mảnh ghép **chưa take** đã phải chịu dòng tưới/hút, xoay nhân, viscoelastic và đặt IOL.
+3. **[Thực hành]** Mắt DMEK 5 tháng, giác mạc trong, ECD 1.420 tế bào/mm², bề dày 528 µm, nhân độ 2, không bong: bước tiếp theo và lấy keratometry nào để tính IOL?
+   - **Đáp án:** **Phaco tuần tự** với đường vào xa mảnh ghép, tưới áp thấp, viscoelastic đủ, mở bao chậm và kiểm soát. Dùng **K đo trên giác mạc đã ghép, sau khi khúc xạ ổn định (≥ 3 tháng)**; không dùng K trước ghép và không áp thêm hệ số bù; mục tiêu **0 đến −0,25 D** (không lấy −0,5 D của triple).
+4. **[Cơ chế]** Vì sao phaco tuần tự ít bong mảnh ghép hơn triple nhưng vẫn làm mất nội mô?
+   - **Đáp án:** Sau vài tháng mảnh ghép **đã take**, dính vào mô đệm nhờ bơm nội mô và lực hút mô đệm, nên dòng tưới/hút khó bóc toàn bộ mảnh ghép (**0/35** và **0/5** ca bong trong hai loạt tuần tự). Nhưng cùng dòng chảy vẫn đủ **bóc tế bào nội mô** dù mảnh ghép vẫn áp: ECD giảm **−11%** và **−24,6%** mà giác mạc vẫn trong — cạm bẫy "giác mạc trong = mọi thứ ổn".
+
 ## Bài liên quan chéo
 
 - [3291 – Đổi IOL ở mắt đã ghép giác mạc](../3291-doi-iol-sau-ghep-giac-mac/lesson.md) (đổi IOL, ECL 57,7–85,3%, một thì vs hai thì)

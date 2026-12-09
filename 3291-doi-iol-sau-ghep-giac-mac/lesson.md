@@ -285,6 +285,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh **đổi IOL vs IOL phụ** với outcome **ECD, khúc xạ, IOP, đục IOL, mổ lại**; phân tầng **vật liệu IOL ban đầu**.
    - **Nguồn:** DOI 10.1097/ICO.0000000000003649 (2024); PMC12336521 (2025); PMID 32437670 (2020).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT sau DMEK + IOL phụ trong rãnh (`images/3291_doi-iol-sau-ghep-giac-mac_AS-OCT_PMC12336521-Fig3.jpg`): mũi tên và dấu sao là gì, và vì sao đây là chiến lược "không đổi IOL"?
+   - **Đáp án:** **Mũi tên** = IOL phụ trong rãnh thể mi; **dấu sao** = IOL chính trong bao; giác mạc trong, mảnh ghép áp. Khi vấn đề **chỉ là khúc xạ** (không phải vị trí hay vật liệu IOL), **IOL phụ (piggyback)** ít xâm lấn hơn đổi IOL — ca gốc DMEK + IOL phụ +8 D đạt **BCVA 20/20, ECD 1.778** ở 10 tháng.
+2. **[Hình ảnh]** Ảnh mổ đổi IOL qua đường "saloon door" (`images/3291_doi-iol-sau-ghep-giac-mac_Mo-hop_PMC12466138-Fig2.jpg`): kỹ thuật làm gì, vì sao phải mổ open-sky, và theo dõi gì sau mổ?
+   - **Đáp án:** Rạch **hai đường 180°** trên mống mắt nhân tạo, luồn IOL 3 mảnh qua **"cửa lùa"** vào hậu phòng rồi **kéo haptic ra ngoài và flange** (Yamane cải biên). Phải **open-sky** để **kiểm soát toàn bộ tiền phòng** và **giữ mống mắt nhân tạo** — đây là phương án cuối, nguy cơ nội mô/chảy máu cao. Theo dõi **IOP, mức áp mảnh ghép, vị trí IOL, thải ghép, thị lực**.
+3. **[Thực hành]** Bốn mắt phải đổi IOL sau DMEK vì IOL đục: cái giá nội mô là bao nhiêu, và chọn đường vào theo thứ tự nào?
+   - **Đáp án:** ECL **57,7–85,3%** dù không ca nào thất bại mảnh ghép ngay (theo dõi trung vị 45 tháng) — gần xóa sổ dự trữ nội mô hiến tặng. Ưu tiên **ít chạm nội mô nhất**: **trong bao** khi bao còn đỡ → **rãnh 3 mảnh ± optic capture** khi thiếu đỡ → **Yamane/Carlevale** khi không còn bao → **tránh ACIOL** vì cọ góc và mất nội mô. Tránh mổ trong **3 tháng đầu** vì đó là pha mất nội mô nhanh nhất (**31 ± 18%** trong 3 tháng đầu ở DMEK đơn).
+4. **[Cơ chế]** Vì sao IOL acrylic ưa nước (hydrophilic) dễ đục sau DMEK, và vì sao càng nhiều lần rebubbling càng dễ phải thay IOL?
+   - **Đáp án:** IOL **hàm lượng nước cao** hấp thụ nước thủy dịch; khi tiếp xúc **khí/SF6** dùng ép mảnh ghép, **canxi và phosphat kết tủa** trong vật liệu → đục hạt trắng–xám. Đa biến cho **OR 65,5** với IOL hàm lượng nước cao và **OR 9,51** cho **mỗi lần rebubbling**; **9,05% (21/232)** mắt DMEK có IOL đục — tức càng bơm khí cứu mảnh ghép, càng dễ phải thay IOL về sau.
+
 ## Bài liên quan chéo
 
 - [3279 – Đổi IOL cao cấp muộn do không dung nạp](../3279-doi-iol-cao-cap-muon/lesson.md) (ngưỡng straylight, đường vào, YAG trước đổi IOL)

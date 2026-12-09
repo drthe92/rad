@@ -213,6 +213,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **so sánh hai phương thức trên cùng bệnh nhi dưới gây mê**, outcome **tỉ lệ đổi vị trí IOL** và **biến chứng 1 năm**.
    - **Nguồn:** PMC13077139 (2026); PMC13705174 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM đo tiền phòng và độ nghiêng IOL (`images/3294_ho-tro-bao_UBM_PMC5354427-Fig1.jpg`): đường AB là gì, ACD đo từ đâu đến đâu, độ lệch và độ nghiêng tính thế nào?
+   - **Đáp án:** **AB** nối **hai gai củng mạc (scleral spur)** — mốc chuẩn đoạn trước. **ACD** từ **mặt trong giác mạc trung tâm** đến **điểm trước nhất của IOL**. **Lệch = (|AE − FB|)/2**; **nghiêng θ** = góc giữa **đường nối hai mép quang học** và **đường AB**. Ngưỡng "đáng kể": nghiêng **> 2–5°**, lệch **> 1 mm**; IOL rãnh ở trẻ đo **7,08 ± 4,16°** nên thường vượt ngưỡng.
+2. **[Hình ảnh]** UBM một mỏm IOL dưới vành bao, mỏm kia ở rãnh (`images/3294_ho-tro-bao_UBM_PMC12707385-Fig4.jpg`): kiểu tựa này gọi là gì, vì sao gây nghiêng, và hai cách xử lý?
+   - **Đáp án:** **Hỗ trợ không đối xứng** — một mép dưới vành bao trước, mép kia tựa rãnh thể mi → **mô-men lệch trục** → nghiêng ("một chân trên bờ, một chân dưới vực"). Xử lý: (a) **đưa cả hai mỏm vào rãnh + optic capture** nếu vành bao còn liên tục; (b) **chuyển sang cố định củng mạc** nếu vành bao đứt đoạn/không đủ bắt mép.
+3. **[Thực hành]** Trẻ 3 tuổi đục thể thủy tinh dày, UBM 50 MHz thấy khuyết bao trước, AS-OCT không xác nhận được bao sau: vì sao chọn UBM, kế hoạch mổ đổi thế nào, và có được kết luận "bao sau còn nguyên"?
+   - **Đáp án:** UBM **xuyên qua đục dày và mống mắt**, thấy khuyết bao + đứt zonule; AS-OCT bị **bóng sắc tố** và đục chặn. Kế hoạch: **chuẩn bị móc bao/CTR**, không đặt IOL trong bao một cách máy móc, **dự phòng rãnh/cố định củng mạc**. **Không** được kết luận bao sau nguyên khi không thấy — ghi **"chưa rõ"** và mổ với phương án dự phòng.
+4. **[Cơ chế]** Vì sao AS-OCT cho hình sắc nét nhưng "mù" sau mống mắt, còn UBM nhìn được rãnh thể mi và mỏm haptic?
+   - **Đáp án:** AS-OCT dùng **ánh sáng ~1310 nm**, phân giải **5–10 µm** nhưng **không xuyên sắc tố mống mắt** → vùng sau mống mắt luôn là **bóng**. UBM dùng **siêu âm 35–50 MHz**, phản xạ ở **mặt phân cách trở kháng** nên không cần đường quang trong suốt, xuyên **4–5 mm** qua mống mắt/giác mạc đục, phân giải **35–50 µm**. Hai phương thức **bổ sung**: AS-OCT đo đường kính mở bao/dính, UBM đo rãnh, haptic, zonule.
+
 ## Bài liên quan chéo
 
 - [3289 – Theo dõi dài hạn sau viêm nội nhãn chấn thương ở trẻ: IOL thứ phát, nhược thị, bong võng mạc muộn](../3289-theo-doi-dai-han-sau-viem-noi-nhan-chan-thuong-tre/lesson.md)

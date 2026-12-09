@@ -196,6 +196,17 @@ flowchart TD
    - **Hướng nghiên cứu:** khảo sát Delphi chuyên gia giác mạc + thử nghiệm so sánh **kích thước lỗ mở** với **ECD và độ áp mảnh ghép**.
    - **Nguồn:** PMC13676808 (2026); PMC12741075 (2025); PMID 37399913 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép đối chiếu PCO và đục bao trước (ACO) (`images/composite_pco-vs-aco.jpg`): cùng là "mờ sau IOL" nhưng khác lớp thế nào, và xử trí khác nhau ra sao?
+   - **Đáp án:** **PCO** nằm **sau IOL** — ngược sáng thấy đám xám/hạt Elschnig tối trên nền đỏ cam → **YAG bao sau**. **ACO/phimosis** là vòng xơ bám **rìa bao trước**, lỗ bao co nhỏ → **vết rạch tỏa bằng YAG** hoặc mổ, **không mở bao sau**. Đục **trong thân IOL** (vôi hóa hydrophilic) thì YAG không cải thiện.
+2. **[Hình ảnh]** AS-OCT tiền phòng trước khi YAG (`images/3292_pco-yag_AS-OCT_PMC8597509.jpg`): panel a và b cho biết gì, và điều kiện nào phải đạt trước khi bắn?
+   - **Đáp án:** Panel a: **IOL đứng yên, bao sau còn nguyên** — hàng rào giữ khí còn. Panel b: **mảnh ghép DMEK dày 9 µm**, bề dày giác mạc toàn phần **455 µm** — mảnh ghép áp. Chỉ YAG khi **mảnh ghép áp hoàn toàn, khí đã tan, và PCO là nguyên nhân mờ**; nếu là **túi bao căng/tăng sinh** thì chọn **rửa túi bao giữ bao sau**.
+3. **[Thực hành]** Mắt đã DMEK có PCO, đồng thời đang cân nhắc phaco hoặc đổi IOL: làm theo thứ tự nào và vì sao?
+   - **Đáp án:** **Phaco/đổi IOL trước, YAG sau** — vì YAG mở bao sau làm **mất chỗ đặt IOL trong bao**, khi đó chỉ còn **IOL rãnh** hoặc **cố định củng mạc**. Ngược lại, YAG khi mảnh ghép **chưa áp** sẽ làm mất **tamponade khí** → bong; nên chỉ YAG sau khi mảnh ghép áp và khí tan, thực hành thường **≥ 2–4 tuần**.
+4. **[Cơ chế]** Vì sao YAG bao sau trên mắt đã ghép nội mô không phải thủ thuật vô hại — cả về cơ học lẫn dự trữ nội mô?
+   - **Đáp án:** Sau EK, **bao sau nguyên vẹn + mặt phẳng mống mắt–IOL** là van giữ khí; mở bao = mở van → khí thoát ra dịch kính, mảnh ghép mất lực ép. Loạt DSAEK cho bong **50%** khi không còn hỗ trợ bao so với **22,5%** chung; đã ghi nhận **IOL plate-haptic trôi vào dịch kính** khi bơm khí ở mắt có lỗ YAG. Về nội mô, sau ghép xuyên ECD giảm **6,25%** tháng đầu so với **1,44%** ở mắt chứng — trong khi mảnh ghép đã mất **43–45% ECD ở 1 năm** và **68–72% ở 10 năm**.
+
 ## Bài liên quan chéo
 
 - [3287 – Phaco trên mắt đã ghép nội mô (DMEK/DSAEK)](../3287-phaco-sau-ghep-noi-mo-giac-mac/lesson.md)

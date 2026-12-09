@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: ef37690110aee445dfbfc0699e6ca7a2ca048167d4b619076519d0adf1754124 -->
+<!-- lesson-sha256: 75e8e4599167d72d14131bd30ec9ee9044b086b2dace1f24a4d16f5dd37096d8 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -353,7 +353,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ảnh ghép đối chiếu PCO và đục bao trước (ACO) (images/composite_pco-vs-aco.jpg): cùng là &quot;mờ sau IOL&quot; nhưng khác lớp thế nào, và xử trí khác nhau ra sao?</p><img src="https://img.matcauvong.com/3292-duc-bao-sau-yag-sau-ghep-noi-mo/images/composite_pco-vs-aco.jpg" alt="Ảnh ghép đối chiếu PCO và đục bao trước (ACO) (images/composite_pco-vs-aco.jpg): cùng là &quot;mờ sau IOL&quot; nhưng khác lớp thế" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>PCO nằm sau IOL — ngược sáng thấy đám xám/hạt Elschnig tối trên nền đỏ cam → YAG bao sau. ACO/phimosis là vòng xơ bám rìa bao trước, lỗ bao co nhỏ → vết rạch tỏa bằng YAG hoặc mổ, không mở bao sau. Đục trong thân IOL (vôi hóa hydrophilic) thì YAG không cải thiện.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">AS-OCT tiền phòng trước khi YAG (images/3292_pco-yag_AS-OCT_PMC8597509.jpg): panel a và b cho biết gì, và điều kiện nào phải đạt trước khi bắn?</p><img src="https://img.matcauvong.com/3292-duc-bao-sau-yag-sau-ghep-noi-mo/images/3292_pco-yag_AS-OCT_PMC8597509.jpg" alt="AS-OCT tiền phòng trước khi YAG (images/3292_pco-yag_AS-OCT_PMC8597509.jpg): panel a và b cho biết gì, và điều kiện nào " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Panel a: IOL đứng yên, bao sau còn nguyên — hàng rào giữ khí còn. Panel b: mảnh ghép DMEK dày 9 µm, bề dày giác mạc toàn phần 455 µm — mảnh ghép áp. Chỉ YAG khi mảnh ghép áp hoàn toàn, khí đã tan, và PCO là nguyên nhân mờ; nếu là túi bao căng/tăng sinh thì chọn rửa túi bao giữ bao sau.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Mắt đã DMEK có PCO, đồng thời đang cân nhắc phaco hoặc đổi IOL: làm theo thứ tự nào và vì sao?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Phaco/đổi IOL trước, YAG sau — vì YAG mở bao sau làm mất chỗ đặt IOL trong bao, khi đó chỉ còn IOL rãnh hoặc cố định củng mạc. Ngược lại, YAG khi mảnh ghép chưa áp sẽ làm mất tamponade khí → bong; nên chỉ YAG sau khi mảnh ghép áp và khí tan, thực hành thường ≥ 2–4 tuần.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao YAG bao sau trên mắt đã ghép nội mô không phải thủ thuật vô hại — cả về cơ học lẫn dự trữ nội mô?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Sau EK, bao sau nguyên vẹn + mặt phẳng mống mắt–IOL là van giữ khí; mở bao = mở van → khí thoát ra dịch kính, mảnh ghép mất lực ép. Loạt DSAEK cho bong 50% khi không còn hỗ trợ bao so với 22,5% chung; đã ghi nhận IOL plate-haptic trôi vào dịch kính khi bơm khí ở mắt có lỗ YAG. Về nội mô, sau ghép xuyên ECD giảm 6,25% tháng đầu so với 1,44% ở mắt chứng — trong khi mảnh ghép đã mất 43–45% ECD ở 1 năm và 68–72% ở 10 năm.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -384,7 +392,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3292-q1", "3292-q2", "3292-q3", "3292-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

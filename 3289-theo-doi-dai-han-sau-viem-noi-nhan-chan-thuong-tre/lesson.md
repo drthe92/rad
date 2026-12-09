@@ -253,6 +253,17 @@ flowchart TD
 
 > **Ghi chú mục 7:** các "chưa rõ" đều suy ra từ **giới hạn thiết kế** của nghiên cứu đã dẫn (hồi cứu, chọn lọc, cỡ mẫu nhỏ, không phân tầng), không phải từ cảm nhận. Không thêm tranh cãi ngoài nguồn.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe cho thấy vết rách giác mạc toàn bộ bề dày hình chữ C đã khâu và thể thủy tinh đã lấy một phần (`images/3289_theo-doi-sau-viem-noi-nhan_DenKhe-rach-giac-mac_PMC13589642-Fig1.jpg`): vì sao mắt này không đặt được IOL trong bao/rãnh, và cần đo gì trước khi tính công suất?
+   - **Đáp án:** Còn **rất ít bao**, không đủ hỗ trợ 360° cho IOL trong bao hay rãnh → phải **cố định củng mạc**, **IOL mống mắt**, hoặc **aphakia + kính tiếp xúc**. Trước khi tính IOL: **cắt chỉ/đợi giác mạc ổn định**, đo **AL và K**; nếu không đo được mắt bệnh thì dùng **mắt lành** (AL 22,76 mm, ACD 3,49 mm, K1 7,94, K2 7,59) và **ghi rõ giả định** — ca gốc chọn SRK/II, **22,0 D**.
+2. **[Hình ảnh]** AS-OCT 5 năm sau mổ (`images/3289_theo-doi-sau-viem-noi-nhan_AS-OCT-synechia_PMC13589642-Fig5.jpg`): hai tổn thương là gì, có phải biến chứng cần mổ không, và khi nào nang mống mắt mới thành chỉ định can thiệp?
+   - **Đáp án:** **Nang mống mắt phía mũi** (trống âm, bờ đều) và **dính giác mạc–mống mắt phía thái dương** — di chứng chấn thương/viêm, **không phải u hay nhiễm hoạt động**; ổn định 5 năm nên **không can thiệp**. Chỉ can thiệp khi nang **to lên**, **bít góc/tăng nhãn áp**, **che trục thị giác**, **gây đau**, hoặc **nghi u** (không điển hình trên AS-OCT/UBM).
+3. **[Thực hành]** Trẻ aphakia sau viêm nội nhãn chấn thương "không tiến bộ dù bịt mắt đúng": phải kiểm tra những tầng nào trước khi tăng giờ bịt?
+   - **Đáp án:** Đi đủ **năm tầng**: **quang học** (khúc xạ/aphakia), **trục thị giác (VAO/PCO)**, **vị trí IOL**, **nhãn áp/glôcôm**, **võng mạc (PVR/bong)**. VAO xuất hiện **trung vị 10 tháng**, gặp **47%** mắt giả thủy tinh phải mổ lại (**aHR 11,4** nếu không cắt dịch kính trước), nên phải **soi lại trục + đo IOP + OCT/B-scan** trước khi kết luận "nhược thị khó chữa".
+4. **[Cơ chế]** Vì sao IOL cố định công suất ở mắt trẻ lại "cận thị hóa" theo thời gian, và vì sao đặt IOL muộn cho khúc xạ dễ dự đoán hơn?
+   - **Đáp án:** Trục nhãn cầu dài ra (**+1,7 đến +5,8 mm** trong các đoàn hệ nhi khoa); công suất hiệu dụng của IOL cố định tăng khi khoảng cách IOL–võng mạc tăng → ảnh hội tụ **trước võng mạc** → cận thị. IATS ghi **0,35 D/tháng** trong 1,5 năm đầu rồi **0,97 D/năm**; đặt muộn (khi mắt gần hết giai đoạn lớn nhanh) cho sai số nhỏ hơn — IOL thứ phát ở 5,4 tuổi có **sai số tuyệt đối 1,00 ± 0,70 D**, khúc xạ **−3,20 D** so với **−5,50 D** khi đặt cùng thì.
+
 ## Bài liên quan chéo
 - [3286 – Viêm nội nhãn sau chấn thương mắt hở](../3286-viem-noi-nhan-sau-chan-thuong-mat-ho/lesson.md) (đợt cấp: chẩn đoán, kháng sinh, PPV)
 - [3278 – Đục thể thủy tinh bẩm sinh một bên: IOL hay aphakia + kính tiếp xúc](../3278-duc-the-thuy-tinh-bam-sinh-mot-ben-iol-hay-aphakia/lesson.md) (cùng bài toán quang học ở trẻ)

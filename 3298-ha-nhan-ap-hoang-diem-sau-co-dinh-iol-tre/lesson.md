@@ -222,6 +222,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **độ rộng khe, phương pháp, nhãn áp 1–3–6 tháng**; thử nghiệm so **laser sớm** với **theo dõi 2 tuần**.
    - **Nguồn:** PMC8889342 (DOI 10.1016/j.ajoc.2022.101457); PMC8858868 (DOI 10.1016/j.ajoc.2022.101385).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT hoàng điểm trước/sau và UBM khe thể mi (`images/3298_ha-nhan-ap_OCT-UBM_PMC8889342-Fig2.jpg`): hai dấu hiệu trên OCT, hình C trên UBM cho thấy gì, và vì sao **Seidel âm** mà vẫn hạ nhãn áp?
+   - **Đáp án:** OCT: **nếp hằn hắc mạc–võng mạc thô xuyên hoàng điểm**. UBM (C): **khe thể mi từ 12 đến 2 giờ**, **haptic nằm trong khoang trên hắc mạc**. Seidel âm vì đây là **cửa nội**: dịch đi từ tiền phòng vào khoang trên hắc mạc, không ra kết mạc → **không có bọng lọc**, bơm BSS không tạo bọng.
+2. **[Hình ảnh]** Siêu âm B hai mắt (`images/3298_ha-nhan-ap_Bscan_PMC9396541-Fig2.jpg`): dấu hiệu chính là gì, phân biệt bong hắc mạc với bong võng mạc ra sao, và độ dày **2,3 so với 1,04 mm** nói lên điều gì?
+   - **Đáp án:** Mắt bệnh có **vòm hắc mạc dày + dịch dưới hắc mạc**, độ dày **2,3 mm** so với **1,04 mm** mắt lành. **Bong hắc mạc** = vòm dày, trơn, **không di động theo nhịp tim**, chạm ora, có dịch dưới hắc mạc; **bong võng mạc** = màng mỏng, gấp nếp, **di động**, dính đĩa thị/ora. Hắc mạc dày gấp đôi = **tràn dịch do hạ áp**, nhưng nếp hằn hoàng điểm lại do **thành mắt co** (trục giảm ≥ 2% → **OR 11,67**), không do hắc mạc dày.
+3. **[Thực hành]** Trẻ 17 tuổi cận thị nặng, **nhãn áp 10 mmHg** đo ban ngày nhưng vẫn có phù đĩa thị + nếp hằn hắc mạc: vì sao, cần hỏi gì, và xử trí?
+   - **Đáp án:** Hạ nhãn áp **từng đợt về đêm** do **chèn ép mắt** (đeo tai nghe bó sát khi ngủ) → đo ban ngày đã "bình thường" nhưng **một lần đo không loại trừ**. Phải hỏi **tư thế ngủ, vật chèn ép, kính bảo hộ bó sát**; bỏ được thói quen là hết, không cần can thiệp.
+4. **[Cơ chế]** Vì sao hạ nhãn áp làm **nhăn võng mạc** chứ không phải do hắc mạc dày lên, và vì sao có "vòng xoáy tự duy trì"?
+   - **Đáp án:** Độ căng thành mắt tỉ lệ với **chênh áp xuyên thành**; khi IOP về 0–5 mmHg, **củng mạc bị ép lún vào**, **trục nhãn cầu ngắn lại** → hắc mạc–võng mạc gấp nếp. Nhóm bệnh có trục giảm **2,8%** so với **0,7%**, trong khi **độ dày hắc mạc không khác** giữa hai nhóm. Vòng xoáy: hạ áp → giãn mạch/tăng thấm hắc mạc → **tràn dịch** → **phù thể mi giảm tiết thủy dịch** → càng hạ áp; nên phải **cắt vòng xoáy** (đóng rò, bơm khí, giảm viêm), không chỉ bù dịch.
+
 ## Bài liên quan chéo
 - [3296 – Bắt giữ đồng tử sau cố định IOL xuyên củng mạc ở trẻ](../3296-bat-giu-dong-tu-sau-co-dinh-iol-cung-mac-tre/lesson.md)
 - [3294 – Trẻ aphakia: đánh giá hỗ trợ bao bằng UBM/AS-OCT](../3294-tre-aphakia-danh-gia-ho-tro-bao-ubm-as-oct/lesson.md)

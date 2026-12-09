@@ -285,6 +285,17 @@ flowchart TD
    - **Hướng nghiên cứu:** audit tuân thủ đa trung tâm + nghiên cứu can thiệp (trước–sau) đo **ca EKC liên quan chăm sóc sức khỏe**.
    - **Nguồn:** PMC6329482 (2018); PMC8763748 (2022).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn ảnh đèn khe của EKC (`images/3288_ekc-giac-mac-ket-mac_DenKhe_PMC13707637-Fig1.jpg`): A, B thuộc pha nào và C, D thuộc pha nào; vì sao các đám ở C, D **không nhuộm fluorescein**?
+   - **Đáp án:** A, B là **pha 1 — nhiễm trùng**: cương tụ kết mạc, viêm kết mạc sụn mi, trợt biểu mô. C, D là **pha 2 — miễn dịch**: thâm nhiễm dưới biểu mô (nummuli) tròn, xám, rải rác trung tâm. Fluorescein âm vì tổn thương nằm **dưới biểu mô còn nguyên**; fluorescein chỉ bắt biểu mô mất liên kết.
+2. **[Hình ảnh]** Cùng một mắt trước và sau 4 tuần corticoid (`images/composite_ekc-truoc-sau-corticoid.jpg`): corticoid làm được gì và **không** làm được gì?
+   - **Đáp án:** Corticoid làm **mờ thâm nhiễm** nhưng **không xóa sẹo** đã xơ — sau 4 tuần vẫn còn nummular opacity và giác mạc không hoàn toàn trong. Vì vậy phải đánh giá bằng **thị lực + AS-OCT**, không chỉ nhìn "đỡ đỏ"; trong 8 ca, **75% (6/8)** khỏi hoàn toàn với taper, **25%** cần cyclosporine 0,09%, và SEI tái phát **17,5%** sau khi ngừng.
+3. **[Thực hành]** Nam 30 tuổi đỏ–chảy mủ hai mắt 1 tuần, đã nhỏ kháng sinh nhưng thị lực tụt; nay chấm viêm biểu mô chuyển thành đám tròn **fluorescein âm** ở trung tâm. Vì sao kháng sinh thất bại và xử trí thế nào?
+   - **Đáp án:** Kháng sinh **không diệt adenovirus** (virus không có thymidine kinase nên acyclovir cũng vô hiệu); tổn thương lúc này là **pha 2 miễn dịch**, đáp ứng corticoid. Dùng **corticoid liều thấp–trung bình × 4 lần/ngày rồi taper 1 giọt/tuần trong 4 tuần**, đo nhãn áp mỗi 4–6 tuần (ngưỡng can thiệp **> 21 mmHg**), hẹn khám lại 2–4 tuần.
+4. **[Cơ chế]** Vì sao thâm nhiễm dưới biểu mô xuất hiện đúng lúc mắt **đã bớt đỏ**, và vì sao AdenoPlus âm không loại trừ EKC?
+   - **Đáp án:** SEI là **phản ứng quá mẫn type IV** với kháng nguyên virus tồn dư: tế bào Langerhans đã "học" kháng nguyên rồi kéo lympho–histiocyte vào mô đệm nông, quá trình này cần **1–2 tuần** — nên đỏ càng giảm thì SEI càng dễ lộ. AdenoPlus chỉ có **độ nhạy 40–63%** (đặc hiệu cao), nên **âm tính không loại trừ**; **PCR** dịch kết mạc mới là chuẩn vàng.
+
 ## Bài liên quan chéo
 - [3285 – OSSN: **mảng nhú sùi/gelatin ở rìa MỘT BÊN, "mộng thịt không khỏi"** — bệnh bắt chước "viêm một bên dai dẳng"](../3285-ossn-be-mat-nhan-cau/lesson.md)
 - [3267 – Viêm kết mạc rìa trên (SLK): **đỏ + nhuộm dải 1/3 trên** — bảng phân biệt "đỏ mắt một bên"](../3267-viem-ket-mac-ria-tren/lesson.md)
