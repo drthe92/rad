@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 7127f6a68251f182a1517ae18dd9861d45ca9a1c0381004b4ea22b106f71dfe8 -->
+<!-- lesson-sha256: f302fa872a32f4ad78fac9671e3b12a8c43e3304b1fe3ea995f454688e8d5f49 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -350,7 +350,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">AS-OCT dọc trục tại 2 ngày, 16 tháng và 20 tháng sau repeat-DMEK: khoảng tách trung tâm xuất hiện ở 16 tháng, giữ nguyên ở 20 tháng, nhưng giác mạc vẫn trong. Vì sao giác mạc trong và nên bơm khí hay theo dõi?</p><img src="https://img.matcauvong.com/3311-bong-manh-ghep-tai-phat-sau-rebubble/images/3311_bong-tai-phat_AS-OCT_PMC10359705-F2.jpg" alt="AS-OCT dọc trục tại 2 ngày, 16 tháng và 20 tháng sau repeat-DMEK: khoảng tách trung tâm xuất hiện ở 16 tháng, giữ nguyên" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nội mô của mảnh ghép thứ nhất di chuyển ra ngoài vẫn hút nước cho trung tâm (lớp nội mô kép), nên không phù dù bong. ECD trung tâm 842 tế bào/mm², theo dõi 20 tháng không can thiệp — hình ảnh bong không đồng nghĩa phải bơm khí.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Bản đồ 3 chiều chồng lớp vị trí bong ở ngày 3 và tuần 2: vùng sáng tập trung ở rìa mảnh ghép, trung tâm tối. Vì sao thị lực trung tâm thường còn tốt và điều này thay đổi cách bơm khí thế nào?</p><img src="https://img.matcauvong.com/3311-bong-manh-ghep-tai-phat-sau-rebubble/images/3311_ban-do-vi-tri_SO-DO_PMC9754956-F3.jpg" alt="Bản đồ 3 chiều chồng lớp vị trí bong ở ngày 3 và tuần 2: vùng sáng tập trung ở rìa mảnh ghép, trung tâm tối. Vì sao thị " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Bong chủ yếu ở rìa, trung tâm còn dính nên trục thị giác không bị che. Bơm khí phải nhắm vào vùng rìa bong; không đánh giá nặng/nhẹ chỉ bằng thị lực và không bơm chỉ vì thấy màu vàng ở rìa.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Đã rebubble 1 lần, bong tái phát đúng vị trí cũ trong 2 tuần, chạm trục thị giác, giác mạc còn phù. Bước tiếp theo là gì?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Tìm vật cản cơ học trên AS-OCT (Descemet sót, bước nhu mô ở rìa PK, mực in, PAS, fibrin) và xử lý trước; nếu khí thoát/hạ nhãn áp thì sửa rồi dùng gas nặng hơn. Nếu không có vật cản mà chạm trục + còn phù → rebubble lần 2 với SF6 20% hoặc C3F8 10%; thất bại mảnh ghép/bong toàn bộ → re-DMEK, không bơm lần 3.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao rebubble không sửa được bong tái phát?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mảnh ghép dính nhờ ba lực: bơm nội mô, sức căng bề mặt bóng khí, áp lực thủy tĩnh. Rebubble chỉ lặp lại hai lực sau, không sửa vật cản cơ học hay vùng đã mất bơm nội mô; bóng khí chỉ dính phần ngoài vật cản, khi khí tan vùng đó bong lại đúng chỗ cũ.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -381,7 +389,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3311-q1", "3311-q2", "3311-q3", "3311-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

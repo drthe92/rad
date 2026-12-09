@@ -212,6 +212,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ tiến cứu đa trung tâm với đèn khe theo lịch cố định; phân tích chi phí–hiệu quả của sàng lọc mắt ở trẻ AIN.
    - **Nguồn:** PMC5513333 (2017); PMC9457268 (2022); PMC10895161 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai bệnh nhi TINU: (a) KP nhỏ, đều, rải rác; (b) KP lớn hơn, dày, cạnh trung tâm. Kiểu nào phổ biến hơn và điều này nói gì về chẩn đoán? (Ảnh: `images/3305_TINU_KP-tien-phong_PMC10895161-Fig1-CCBYNCND.jpg`)
+   - **Đáp án:** KP không hạt (nhỏ, đều) phổ biến hơn; KP hạt gặp khoảng 20%. TINU có thể gặp cả hai kiểu nên không dùng hình thái KP để loại trừ; điều kiện thiết yếu là có viêm tiền phòng.
+2. **[Hình ảnh]** Sinh thiết thận H&E: thâm nhiễm tế bào đơn nhân dày đặc ở mô kẽ, ống thận bị tách/viêm, cầu thận còn nguyên. Cấu trúc nào được bảo tồn và vì sao điều đó quan trọng? (Ảnh: `images/3305_TINU_Sinh-thiet-than_PMC12712788-Fig2-CCBYNC.jpg`)
+   - **Đáp án:** Cầu thận còn nguyên — tổn thương là viêm ống thận mô kẽ (AIN), không phải bệnh cầu thận, nên không có protein niệu lớn/phù/đái máu đại thể. Mức xơ hóa mô kẽ (Banff ct) lúc sinh thiết dự báo chức năng thận 1 năm.
+3. **[Thực hành]** Nữ 14 tuổi viêm màng bồ đào trước hai bên kèm mệt, sụt cân, đái nhiều. Ngoài khám mắt, ba xét nghiệm cần làm ngay là gì và vì sao không chỉ kê corticoid nhỏ rồi hẹn?
+   - **Đáp án:** Creatinin/eGFR, tổng phân tích nước tiểu, β2-microglobulin niệu (kèm IGRA/RPR/ANA trước corticoid dài). Corticoid nhỏ có thể làm mắt đỡ trong khi AIN vẫn tiến triển âm thầm — 92% ca Trung Quốc còn bệnh thận mạn/rối loạn ống thận sau 12 tháng.
+4. **[Cơ chế]** Vì sao creatinin có thể bình thường khi viêm ống thận mô kẽ đang hoạt động, và vì sao β2-microglobulin niệu nhạy hơn?
+   - **Đáp án:** Creatinin chỉ tăng khi ≥ 50% khối lượng lọc đã mất. β2-microglobulin lọc tự do qua cầu thận và được ống gần tái hấp thu 90%; khi ống thận viêm, tái hấp thu giảm nên β2M niệu tăng sớm và kéo dài 1–2 năm dù creatinin đã về bình thường.
+
 ## Bài liên quan chéo
 - [3302 – Viêm màng bồ đào do giang mai](../3302-viem-mang-bao-dau-giang-mai/lesson.md) (nguyên nhân nhiễm trùng của cùng mẫu hình; RPR âm ~40%)
 - [1436 – Bệnh Vogt–Koyanagi–Harada](../1436-benh-vogt-koyanagi-harada/lesson.md) (hai bên + hắc mạc dày, thận bình thường)

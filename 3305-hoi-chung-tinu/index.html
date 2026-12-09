@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: d6d76275d5f38339c3b961a711e2381137a16ada06a085b97173f2c02da4ac51 -->
+<!-- lesson-sha256: cfbba60d3c5088b0f7494f789ff5866944dd528f55cfc3ceb3adc11dc3107acc -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -431,7 +431,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Hai bệnh nhi TINU: (a) KP nhỏ, đều, rải rác; (b) KP lớn hơn, dày, cạnh trung tâm. Kiểu nào phổ biến hơn và điều này nói gì về chẩn đoán?</p><img src="https://img.matcauvong.com/3305-hoi-chung-tinu/images/3305_TINU_KP-tien-phong_PMC10895161-Fig1-CCBYNCND.jpg" alt="Hai bệnh nhi TINU: (a) KP nhỏ, đều, rải rác; (b) KP lớn hơn, dày, cạnh trung tâm. Kiểu nào phổ biến hơn và điều này nói " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>KP không hạt (nhỏ, đều) phổ biến hơn; KP hạt gặp khoảng 20%. TINU có thể gặp cả hai kiểu nên không dùng hình thái KP để loại trừ; điều kiện thiết yếu là có viêm tiền phòng.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Sinh thiết thận H&amp;E: thâm nhiễm tế bào đơn nhân dày đặc ở mô kẽ, ống thận bị tách/viêm, cầu thận còn nguyên. Cấu trúc nào được bảo tồn và vì sao điều đó quan trọng?</p><img src="https://img.matcauvong.com/3305-hoi-chung-tinu/images/3305_TINU_Sinh-thiet-than_PMC12712788-Fig2-CCBYNC.jpg" alt="Sinh thiết thận H&amp;E: thâm nhiễm tế bào đơn nhân dày đặc ở mô kẽ, ống thận bị tách/viêm, cầu thận còn nguyên. Cấu trúc nà" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Cầu thận còn nguyên — tổn thương là viêm ống thận mô kẽ (AIN), không phải bệnh cầu thận, nên không có protein niệu lớn/phù/đái máu đại thể. Mức xơ hóa mô kẽ (Banff ct) lúc sinh thiết dự báo chức năng thận 1 năm.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nữ 14 tuổi viêm màng bồ đào trước hai bên kèm mệt, sụt cân, đái nhiều. Ngoài khám mắt, ba xét nghiệm cần làm ngay là gì và vì sao không chỉ kê corticoid nhỏ rồi hẹn?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Creatinin/eGFR, tổng phân tích nước tiểu, β2-microglobulin niệu (kèm IGRA/RPR/ANA trước corticoid dài). Corticoid nhỏ có thể làm mắt đỡ trong khi AIN vẫn tiến triển âm thầm — 92% ca Trung Quốc còn bệnh thận mạn/rối loạn ống thận sau 12 tháng.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao creatinin có thể bình thường khi viêm ống thận mô kẽ đang hoạt động, và vì sao β2-microglobulin niệu nhạy hơn?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Creatinin chỉ tăng khi ≥ 50% khối lượng lọc đã mất. β2-microglobulin lọc tự do qua cầu thận và được ống gần tái hấp thu 90%; khi ống thận viêm, tái hấp thu giảm nên β2M niệu tăng sớm và kéo dài 1–2 năm dù creatinin đã về bình thường.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -462,7 +470,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3305-q1", "3305-q2", "3305-q3", "3305-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

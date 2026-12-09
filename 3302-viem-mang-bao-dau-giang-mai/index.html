@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: c8392ec1957b04017db4abe76fb438ea71e1e1c975980990285b69d7e267bf81 -->
+<!-- lesson-sha256: 4735f58e0ab20d1f08d87d0fbc77e7dff4038f0dee2f184423f8e5cc0f0db88f -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -402,7 +402,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Mảng vàng–kem ở lớp RPE cạnh hoàng điểm, FAF tăng tự phát huỳnh quang rộng hơn mảng, OCT có nốt tăng phản hồi trên RPE và đứt dải ellipsoid. Tổn thương ở lớp nào và vì sao OCT &quot;sạch&quot; lúc 3 tháng không loại trừ đợt viêm trước đó?</p><img src="https://img.matcauvong.com/3302-viem-mang-bao-dau-giang-mai/images/3302_giang-mai-mat_Day-mat-OCT-FAF_PMC11306553-Fig3-CCBY.jpg" alt="Mảng vàng–kem ở lớp RPE cạnh hoàng điểm, FAF tăng tự phát huỳnh quang rộng hơn mảng, OCT có nốt tăng phản hồi trên RPE v" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Tổn thương ở RPE–mao mạch hắc mạc (ASPPC). Dải ellipsoid và nốt RPE có thể tái lập trong 7–14 ngày đến vài tuần sau kháng sinh, nên ảnh muộn có thể trông &quot;sạch&quot; dù bệnh từng hoạt động.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Nhiều chấm trắng 50–500 µm thành đám trước võng mạc, nền võng mạc &quot;kính mờ&quot;; OCT thấy chấm tăng phản hồi trên màng giới hạn trong. Đây là thể nào và khác ASPPC ở điểm nào?</p><img src="https://img.matcauvong.com/3302-viem-mang-bao-dau-giang-mai/images/3302_giang-mai-mat_Vong-mac-diem_PMC11306553-Fig4-CCBY.jpg" alt="Nhiều chấm trắng 50–500 µm thành đám trước võng mạc, nền võng mạc &quot;kính mờ&quot;; OCT thấy chấm tăng phản hồi trên màng giới " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Viêm võng mạc điểm do giang mai — chấm lắng trên bề mặt võng mạc trong, không phải mảng placoid ở RPE. Không điều trị có thể tiến triển viêm võng mạc hoại tử hoặc bong võng mạc.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bệnh nhân viêm màng bồ đào nghi giang mai, RPR âm nhưng treponemal test dương. Bước tiếp theo là gì và vì sao không được kết luận &quot;không giang mai&quot;?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>~40% giang mai mắt có RPR âm/hiệu giá thấp; lặp RPR sau 2 tuần, pha loãng để loại prozone, làm HIV (bắt buộc) và cân nhắc PCR thủy dịch bổ trợ. Treponemal dương suốt đời nên phải phối hợp hiệu giá RPR với bối cảnh lâm sàng.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao mọi tổn thương hậu đoạn/toàn bộ hoặc dây thị phải điều trị như giang mai thần kinh bằng penicillin G 18–24 triệu UI/ngày × 10–14 ngày?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>60–70% ca giang mai mắt có bất thường dịch não tủy; một liều benzathine penicillin 2,4 MU không đủ thấm vào mắt/hệ thần kinh trung ương, nên tổn thương sau/dây thị dễ tiến triển và mất thị lực không hồi phục.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -433,7 +441,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3302-q1", "3302-q2", "3302-q3", "3302-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

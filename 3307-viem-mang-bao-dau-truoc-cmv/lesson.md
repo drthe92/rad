@@ -219,6 +219,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa quốc gia ghi **công thức pha, liều, ECD, IOP, loại phẫu thuật glôcôm** để so sánh hiệu quả thực hành giữa các khu vực.
    - **Nguồn:** PMC13357539 (2026); PMC11219762 (2024); PMC12821118 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Các đám tròn, bờ rõ, riêng rẽ 0,3–0,5 mm trên nội mô, kèm phù giác mạc khu trú đúng vùng đó. Gọi tên dấu hiệu; nó có đặc hiệu tuyệt đối cho CMV không và làm tăng khả năng PCR dương bao nhiêu? (Ảnh: `images/3307_CMV-AU_Coin-KP_PMC8065052-Fig1.jpg`)
+   - **Đáp án:** KP đồng tiền (coin-shaped/nummular). Không đặc hiệu tuyệt đối — gặp cả ở HSV, rubella, viêm nội mô do thuốc; nhưng trong viêm màng bồ đào trước tăng nhãn áp, KP đồng tiền là yếu tố độc lập gắn với PCR dương: OR 6,01 (p = 0,044).
+2. **[Hình ảnh]** Ảnh ghép so sánh thể cấp kiểu PSS (giác mạc hơi mờ, KP rải rác, nhãn áp tăng) với Fuchs kinh điển (mống mắt mất vân "ruỗi ăn", KP mịn). Vì sao không thể phân biệt CMV với rubella bằng mắt thường? (Ảnh: `images/composite_PSS-vs-Fuchs.jpg`)
+   - **Đáp án:** Dị sắc tố, teo mống mắt lan tỏa và KP mịn đều không đặc hiệu; CMV thể Fuchs-like có thể bắt chước FUS hoàn hảo (1,9% trong loạt 53 mắt, không ca nào dị sắc tố). Phải chốt bằng PCR CMV + GWC thủy dịch.
+3. **[Thực hành]** Nam 38 tuổi, tái phát nhiều đợt một mắt, nhãn áp 44 mmHg nhưng tiền phòng chỉ 1+ tế bào, đồng tử tròn, không dính sau. Xét nghiệm nào chốt và chọc thủy dịch lúc nào?
+   - **Đáp án:** PCR CMV (kèm HSV/VZV) + GWC, chọc tiền phòng đúng lúc nhãn áp đang tăng và trước khi dùng kháng virus. PCR âm không loại trừ (tải thấp, lấy muộn); có thể chọc lại hoặc dựa vào GWC ≥ 4,0.
+4. **[Cơ chế]** Vì sao nhãn áp rất cao mà viêm lại nhẹ, và vì sao corticoid đơn thuần là "cạm bẫy kép"?
+   - **Đáp án:** Virus gây viêm lưới bè mạnh nhưng phản ứng tiền phòng ít; PAS sau nhiều đợt làm mất thoát vĩnh viễn. Corticoid chỉ giảm viêm tạm thời, không diệt virus, lại gây đáp ứng tăng nhãn áp và làm nội mô mất dần (endothelitis).
+
 ## Bài liên quan chéo
 - [3306 – Viêm màng bồ đào trước do HSV/VZV](../3306-viem-mang-bao-dau-truoc-hsv-vzv/lesson.md) (nhóm herpes cùng mẫu hình "một bên + tăng nhãn áp + teo mống mắt"; acyclovir, không phải ganciclovir)
 - [3305 – Hội chứng TINU](../3305-hoi-chung-tinu/lesson.md) (viêm màng bồ đào trước **hai bên**; đừng quên thận)

@@ -208,6 +208,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT/registry đa trung tâm so sánh penicillin TM, ceftriaxone và doxycycline với kết cục **thị lực + hiệu giá RPR + tái phát**.
    - **Nguồn:** PMC13638310 (2026); PMC11620497 (2024); PMC11624577 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Mảng vàng–kem ở lớp RPE cạnh hoàng điểm, FAF tăng tự phát huỳnh quang rộng hơn mảng, OCT có nốt tăng phản hồi trên RPE và đứt dải ellipsoid. Tổn thương ở lớp nào và vì sao OCT "sạch" lúc 3 tháng không loại trừ đợt viêm trước đó? (Ảnh: `images/3302_giang-mai-mat_Day-mat-OCT-FAF_PMC11306553-Fig3-CCBY.jpg`)
+   - **Đáp án:** Tổn thương ở RPE–mao mạch hắc mạc (ASPPC). Dải ellipsoid và nốt RPE có thể tái lập trong 7–14 ngày đến vài tuần sau kháng sinh, nên ảnh muộn có thể trông "sạch" dù bệnh từng hoạt động.
+2. **[Hình ảnh]** Nhiều chấm trắng 50–500 µm thành đám trước võng mạc, nền võng mạc "kính mờ"; OCT thấy chấm tăng phản hồi trên màng giới hạn trong. Đây là thể nào và khác ASPPC ở điểm nào? (Ảnh: `images/3302_giang-mai-mat_Vong-mac-diem_PMC11306553-Fig4-CCBY.jpg`)
+   - **Đáp án:** Viêm võng mạc điểm do giang mai — chấm lắng trên bề mặt võng mạc trong, không phải mảng placoid ở RPE. Không điều trị có thể tiến triển viêm võng mạc hoại tử hoặc bong võng mạc.
+3. **[Thực hành]** Bệnh nhân viêm màng bồ đào nghi giang mai, RPR âm nhưng treponemal test dương. Bước tiếp theo là gì và vì sao không được kết luận "không giang mai"?
+   - **Đáp án:** ~40% giang mai mắt có RPR âm/hiệu giá thấp; lặp RPR sau 2 tuần, pha loãng để loại prozone, làm HIV (bắt buộc) và cân nhắc PCR thủy dịch bổ trợ. Treponemal dương suốt đời nên phải phối hợp hiệu giá RPR với bối cảnh lâm sàng.
+4. **[Cơ chế]** Vì sao mọi tổn thương hậu đoạn/toàn bộ hoặc dây thị phải điều trị như giang mai thần kinh bằng penicillin G 18–24 triệu UI/ngày × 10–14 ngày?
+   - **Đáp án:** 60–70% ca giang mai mắt có bất thường dịch não tủy; một liều benzathine penicillin 2,4 MU không đủ thấm vào mắt/hệ thần kinh trung ương, nên tổn thương sau/dây thị dễ tiến triển và mất thị lực không hồi phục.
+
 ## Bài liên quan chéo
 - [1435 – Hội chứng masquerade: u lympho nội nhãn giả viêm màng bồ đào](../1435-hoi-chung-masquerade-u-lympho-noi-nhan/lesson.md)
 - [455 – Viêm mạch võng mạc do Behçet và lupus](../455-behcet-lupus-mat/lesson.md)

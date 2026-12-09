@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: d6470c348af403bd77056970ff05c229c693e8359fc011f920d5bf883808fbba -->
+<!-- lesson-sha256: 0da55e17353e1c8853853f47fdaf521bb4e0a6f264885dcf3ccf20971c2ecf71 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -468,7 +468,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Hai ảnh cùng một mắt: (a) đồng tử giãn, mống mắt trông &quot;bình thường&quot;; (b) đồng tử co, thấy rõ mất vân quanh vòng collarette và vài KP hình sao. Vì sao giãn đồng tử làm mất chẩn đoán và dấu hiệu nào còn lại giúp chốt?</p><img src="https://img.matcauvong.com/3308-viem-mong-mat-the-mi-di-sac-fuchs-rubella/images/3308_FUS_Undilated-vs-Dilated_PMC12659839-Fig3.jpg" alt="Hai ảnh cùng một mắt: (a) đồng tử giãn, mống mắt trông &quot;bình thường&quot;; (b) đồng tử co, thấy rõ mất vân quanh vòng collare" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Vân mống mắt và teo bờ đồng tử chỉ rõ khi mống mắt căng ra; giãn đồng tử làm mờ vân và che vùng bờ. Dấu hiệu còn lại là KP hình sao rải rác + tế bào dịch kính; phải khám và chụp ảnh trước khi giãn.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Mắt bệnh nhạt màu hơn mắt lành dưới cùng cường độ sáng. Vì sao dị sắc tố không đáng tin ở người mống mắt sẫm màu, và dấu hiệu nào nhạy hơn?</p><img src="https://img.matcauvong.com/3308-viem-mong-mat-the-mi-di-sac-fuchs-rubella/images/3308_FUS_Heterochromia_PMC9811927-Fig5.jpg" alt="Mắt bệnh nhạt màu hơn mắt lành dưới cùng cường độ sáng. Vì sao dị sắc tố không đáng tin ở người mống mắt sẫm màu, và dấu" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Dị sắc tố chỉ 6,4% (Ấn Độ), 27,4% (Thổ Nhĩ Kỳ), 39,5% (Áo); ở mống mắt sẫm gần như không thấy. Dấu hiệu nhạy hơn là mất vân mống mắt (100% khi khám kỹ) và teo bờ đồng tử.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nam 34 tuổi, một mắt mờ dần 2 năm, không đau không đỏ, nhãn áp 18 mmHg, KP hình sao rải rác, teo mống mắt lan tỏa, có tế bào dịch kính, không dính sau. Xử trí thế nào và điều gì phải loại trừ?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>FUS nghi rubella: không kháng virus, không corticoid dài; chốt bằng GWC rubella ≥ 3,0 và bắt buộc loại trừ CMV (PCR/GWC) vì CMV chữa được. Theo dõi nhãn áp, đục thể thủy tinh, thị trường; corticoid chỉ đẩy nhanh đục TTT/glôcôm và xóa dấu hiệu.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao PCR rubella trong thủy dịch chỉ dương 10–20% trong khi IgG rubella dương 87–100%?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>FUS là phản ứng miễn dịch mạn mức thấp với tổng hợp kháng thể tại chỗ, không phải sao chép virus đang hoạt động. Vì vậy phải dùng hệ số Goldmann–Witmer (GWC ≥ 3,0) thay vì dựa vào PCR.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -499,7 +507,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3308-q1", "3308-q2", "3308-q3", "3308-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

@@ -212,6 +212,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu chẩn đoán tiến cứu so sánh **PCR + GWC + AI** với **chẩn đoán lâm sàng của hội đồng**, kết cục là **độ chính xác và thời gian tới lui bệnh**.
    - **Nguồn:** PMC9811927 (2022); PMC7690545 (2020); DOI 10.1016/j.ajo.2021.03.053 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Soi đèn nền thấy vùng mống mắt phát sáng đỏ hình múi; đèn khe thấy KP trắng ngà dính nhau xếp thành tam giác ở nửa dưới giác mạc. Hai dấu hiệu này hình thành thế nào, và vị trí KP có giúp phân biệt HSV với VZV không? (Ảnh: `images/3306_HSV-AU_Retroillumination_PMC9811927-Fig1.jpg`)
+   - **Đáp án:** Teo mống mắt vùng do hoại tử thiếu máu theo nhánh mạch; KP hạt dồn nửa dưới thành tam giác Arlt do trọng lực và thủy dịch ấm phía trên. Tam giác Arlt là dấu hiệu của vị trí, không phải của virus — HSV và VZV không phân biệt được bằng hình thái KP.
+2. **[Hình ảnh]** KP có sắc tố, đồng tử méo hình chữ D, sẹo zona vùng trán–mũi; sau 6 tháng teo mống mắt hình nêm. "Dấu Hutchinson" là gì và vì sao phải soi đáy mắt giãn đồng tử? (Ảnh: `images/3306_VZV-AU_Slit-lamp_PMC7690545-Fig2.jpg`)
+   - **Đáp án:** Dấu Hutchinson là mụn nước ở chóp mũi (nhánh mũi–mi của thần kinh mắt), dự báo viêm nội nhãn. Phải soi đáy mắt để loại trừ viêm võng mạc hoại tử (ARN) — bệnh cần kháng virus tĩnh mạch, không điều trị ngoại trú.
+3. **[Thực hành]** Nam 45 tuổi, một mắt đỏ đau, nhãn áp 42 mmHg, KP hạt tam giác Arlt, teo mống mắt vùng, PCR đang chờ. Khởi trị gì và việc gì phải làm trước khi giãn đồng tử?
+   - **Đáp án:** Acyclovir 400 mg × 5 lần/ngày × 4 tuần (hoặc valacyclovir 500 mg × 3 lần/ngày) + corticoid nhỏ giảm liều chậm + giãn đồng tử chống dính. Phải soi góc trước khi giãn đồng tử vì góc hẹp/dính góc có thể gây cơn glôcôm cấp; không bao giờ dùng corticoid đơn thuần khi còn nghi herpes.
+4. **[Cơ chế]** Vì sao nhãn áp tăng dù viêm "chỉ ở tiền phòng", và vì sao nhãn áp về bình thường không có nghĩa là bệnh đã ngừng tiến triển?
+   - **Đáp án:** Virus và tế bào viêm gây viêm lưới bè và lắng mảnh vụn làm giảm thoát thủy dịch. Corticoid chỉ giảm viêm lưới bè tạm thời; dính sau và teo mống mắt vẫn tiến triển, glôcôm thứ phát có thể xuất hiện nhiều năm sau (18–54% ở HSV).
+
 ## Bài liên quan chéo
 - [3305 – Hội chứng TINU](../3305-hoi-chung-tinu/lesson.md) (viêm màng bồ đào trước **hai bên** ở người trẻ; đừng quên thận)
 - [3302 – Viêm màng bồ đào do giang mai](../3302-viem-mang-bao-dau-giang-mai/lesson.md) (nguyên nhân nhiễm trùng “bắt chước mọi thứ”; RPR âm ~40%)

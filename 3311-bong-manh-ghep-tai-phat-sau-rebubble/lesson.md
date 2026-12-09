@@ -182,6 +182,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh tiến cứu hoặc đăng ký quốc gia phân tầng theo **đường kính mảnh ghép so miệng PK**.
    - **Nguồn:** PMC10775423 (2024); PMC9418298 (2022).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT dọc trục tại 2 ngày, 16 tháng và 20 tháng sau repeat-DMEK: khoảng tách trung tâm xuất hiện ở 16 tháng, giữ nguyên ở 20 tháng, nhưng giác mạc vẫn trong. Vì sao giác mạc trong và nên bơm khí hay theo dõi? (Ảnh: `images/3311_bong-tai-phat_AS-OCT_PMC10359705-F2.jpg`)
+   - **Đáp án:** Nội mô của mảnh ghép thứ nhất di chuyển ra ngoài vẫn hút nước cho trung tâm (lớp nội mô kép), nên không phù dù bong. ECD trung tâm 842 tế bào/mm², theo dõi 20 tháng không can thiệp — hình ảnh bong không đồng nghĩa phải bơm khí.
+2. **[Hình ảnh]** Bản đồ 3 chiều chồng lớp vị trí bong ở ngày 3 và tuần 2: vùng sáng tập trung ở rìa mảnh ghép, trung tâm tối. Vì sao thị lực trung tâm thường còn tốt và điều này thay đổi cách bơm khí thế nào? (Ảnh: `images/3311_ban-do-vi-tri_SO-DO_PMC9754956-F3.jpg`)
+   - **Đáp án:** Bong chủ yếu ở rìa, trung tâm còn dính nên trục thị giác không bị che. Bơm khí phải nhắm vào vùng rìa bong; không đánh giá nặng/nhẹ chỉ bằng thị lực và không bơm chỉ vì thấy màu vàng ở rìa.
+3. **[Thực hành]** Đã rebubble 1 lần, bong tái phát đúng vị trí cũ trong 2 tuần, chạm trục thị giác, giác mạc còn phù. Bước tiếp theo là gì?
+   - **Đáp án:** Tìm vật cản cơ học trên AS-OCT (Descemet sót, bước nhu mô ở rìa PK, mực in, PAS, fibrin) và xử lý trước; nếu khí thoát/hạ nhãn áp thì sửa rồi dùng gas nặng hơn. Nếu không có vật cản mà chạm trục + còn phù → rebubble lần 2 với SF6 20% hoặc C3F8 10%; thất bại mảnh ghép/bong toàn bộ → re-DMEK, không bơm lần 3.
+4. **[Cơ chế]** Vì sao rebubble không sửa được bong tái phát?
+   - **Đáp án:** Mảnh ghép dính nhờ ba lực: bơm nội mô, sức căng bề mặt bóng khí, áp lực thủy tĩnh. Rebubble chỉ lặp lại hai lực sau, không sửa vật cản cơ học hay vùng đã mất bơm nội mô; bóng khí chỉ dính phần ngoài vật cản, khi khí tan vùng đó bong lại đúng chỗ cũ.
+
 ## Bài liên quan chéo
 - [1445 – Bong mảnh ghép nội mô sau DSAEK/DMEK: theo dõi hay rebubble](../1445-bong-manh-ghep-dsaek-dmek-rebubble/lesson.md) (lần bong đầu tiên, kỹ thuật rebubble)
 - [3310 – Tăng nhãn áp do corticoid sau ghép nội mô giác mạc](../3310-tang-nhan-ap-corticoid-sau-ghep-noi-mo-giac-mac/lesson.md) (bong là biến cố cơ học sớm; corticoid và ECD)

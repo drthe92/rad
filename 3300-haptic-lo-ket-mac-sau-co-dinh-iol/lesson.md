@@ -226,6 +226,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm/đoàn hệ so **kết mạc đơn thuần vs vạt củng mạc vs groove-flap**, kết cục **lộ haptic, nhiễm, thời gian mổ**.
    - **Nguồn:** PMID 36441084; PMC13615741 (DOI 10.2147/IMCRJ.S620459); PMC13056145 (DOI 10.4103/IJO.IJO_192_26).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép bên trái cho thấy đầu haptic lộ qua kết mạc; bên phải là sơ đồ haptic cong bị kéo vào đường hầm củng mạc thẳng. Cơ chế nào giải thích vì sao flange "ăn" qua kết mạc theo thời gian? (Ảnh: `images/composite_3300_haptic-lo_co-che.jpg`)
+   - **Đáp án:** Haptic cong sẵn tạo lực xoắn lên củng mạc tại điểm ra vào, làm củng mạc mỏng dần; flange chỉ được phủ bởi kết mạc mỏng vài chục micromet, không có lớp đệm, nên ma sát lặp khi chớp mắt làm kết mạc rách rồi lộ haptic.
+2. **[Hình ảnh]** Đầu haptic thái dương lộ sau glued IOL, flange gồ ghề, kết mạc quanh viêm nhẹ, không mủ. Đây là mức mấy và vì sao không được chỉ khâu kết mạc đè lên? (Ảnh: `images/3300_haptic-lo_Slitlamp_PMC6461564-Fig4.jpg`)
+   - **Đáp án:** Mức 2 (lộ + viêm/mô hạt, không mủ tiền phòng). Khâu kết mạc đè lên flange vẫn nhô chỉ tạo căng, thiếu máu rồi hoại tử và lộ lại; phải cắt ngắn, hàn lại flange và đưa vào túi củng mạc mới.
+3. **[Thực hành]** AS-OCT phát hiện 14% flange nằm ngoài đường hầm dưới kết mạc còn nguyên, nhưng chỉ 2,1–3,3% lộ có triệu chứng. Mắt không triệu chứng, kết mạc liên tục thì xử trí thế nào và phải khám thêm gì?
+   - **Đáp án:** Theo dõi 1–3 tháng bằng ảnh đèn khe cùng góc và AS-OCT, không can thiệp. Phải khám cả hai đầu haptic vì 43% lộ ở trên, 47% ở dưới và nhiều mắt có hai đầu bất thường.
+4. **[Cơ chế]** Vì sao không được cắt/hàn lại haptic lặp tại phòng khám?
+   - **Đáp án:** Mỗi lần hàn cần đốt bớt ~1 mm haptic, lặp lại làm haptic ngắn dần, kéo IOL ra trước và gây bít đồng tử (pupillary block); làm ngoài phòng mổ còn không vô khuẩn, tăng nguy cơ nhiễm nội nhãn.
+
 ## Bài liên quan chéo
 - [3299 – Haptic IOL lạc vào khoang trên hắc mạc sau cố định xuyên củng mạc](../3299-haptic-iol-khoang-tren-hac-mac/lesson.md)
 - [3298 – Hạ nhãn áp & bệnh hoàng điểm do hạ nhãn áp sau cố định IOL xuyên củng mạc ở trẻ](../3298-ha-nhan-ap-hoang-diem-sau-co-dinh-iol-tre/lesson.md)

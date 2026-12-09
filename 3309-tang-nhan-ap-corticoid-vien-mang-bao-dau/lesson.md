@@ -273,6 +273,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **loại phẫu thuật, mức viêm trước mổ, PAS, nhãn áp mục tiêu, số thuốc, thất bại** để so sánh hiệu quả thực hành.
    - **Nguồn:** PMC10272257 (2023); PMC13311963 (2026); PMC9940537 (2022); PMC13487927 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trước: phù giác mạc lan tỏa, nhãn áp 65 mmHg ngay sáng hôm sau khi bắt đầu betamethasone. Sau: giác mạc trong, nhãn áp 12 mmHg khi ngừng corticoid. Điều này chứng minh gì và chưa ngăn được hậu quả nào? (Ảnh: `images/composite_corticoid-truoc-sau.jpg`)
+   - **Đáp án:** Chứng minh đáp ứng corticoid kiểu dechallenge (ngừng thuốc → nhãn áp giảm). Nhưng trước khi nhãn áp về bình thường, bệnh nhân đã có xuất huyết đĩa thị và khuyết thị trường — tổn thương thần kinh có thể xảy ra trước khi kiểm soát được nhãn áp.
+2. **[Hình ảnh]** AS-OCT đo chiều cao lưới bè: nhóm tăng nhãn áp có lưới bè thấp hơn (716 so với 784 µm). Ngưỡng < 646,75 µm có độ nhạy 94,7%. Chiều cao lưới bè thấp phản ánh điều gì? (Ảnh: `images/3309_tang-nhan-ap-corticoid_AS-OCT-TM_PMC10241928-Fig1.jpg`)
+   - **Đáp án:** Corticoid làm tăng chất nền ngoại bào và giảm enzym phân hủy, dày vùng cribriform/thành trong ống Schlemm, làm hẹp đường thoát — lưới bè "bít" chứ không viêm. Đây là thông số hỗ trợ, chưa thay được tiền sử đáp ứng corticoid.
+3. **[Thực hành]** Mắt viêm màng bồ đào đang nhỏ corticoid, nay nhãn áp 35 mmHg, mắt yên, góc mở, không KP/tế bào mới. Bước đầu tiên là gì và dùng thuốc hạ nhãn áp nào cần tránh?
+   - **Đáp án:** Giảm/ngừng corticoid có kế hoạch + thuốc tiết kiệm corticoid, đo lại nhãn áp sau 1–2 tuần; thêm beta-blocker/CAI/alpha-2. Tránh pilocarpine (gây dính sau, bít đồng tử) và thận trọng prostaglandin khi viêm còn hoạt động.
+4. **[Cơ chế]** Vì sao corticoid làm tăng nhãn áp mà không cần viêm, và vì sao "nhãn áp về bình thường" không đồng nghĩa "hết nguy cơ"?
+   - **Đáp án:** Glucocorticoid gắn thụ thể GRα trên tế bào lưới bè → tăng tổng hợp chất nền ngoại bào (fibronectin, collagen, proteoglycan) và giảm MMP → giảm khả năng thoát C, không tăng lưu lượng F. Tổn thương thị thần kinh phụ thuộc tích áp lực × thời gian và áp lực tưới máu, nên có thể xảy ra trước khi nhãn áp được hạ.
+
 ## Bài liên quan chéo
 
 - [3307 – Viêm màng bồ đào trước do CMV](../3307-viem-mang-bao-dau-truoc-cmv/lesson.md) (trabeculitis + nhãn áp tăng; **không tăng corticoid mù**)

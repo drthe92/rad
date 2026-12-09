@@ -200,6 +200,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đồng thuận Delphi + nghiên cứu đa trung tâm dùng **cùng máy, cùng protocol** để tách khác biệt thiết bị khỏi khác biệt bệnh nhân.
    - **Nguồn:** DOI 10.1097/ICO.0000000000000385 (2015); DOI 10.1177/112067211002000503 (2010); DOI 10.1016/j.jfo.2023.09.017 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn ảnh siêu soi nội mô cùng máy, cùng độ phóng đại, xếp từ grade 1 đến grade 4. Ảnh nào không dùng được để đếm và ngưỡng % diện tích đọc được của từng grade? (Ảnh: `images/3312_vi-tri-chup_SO-DO_PMC12669210-F1.jpg`)
+   - **Đáp án:** Grade 1 (< 25% diện tích đọc được) không dùng; grade 2 (25–50%) dùng được, grade 3 (50–75%), grade 4 (> 75%) là ưu tiên. Nếu chỉ có grade 2 thì ghi rõ và đo lại khi giác mạc trong hơn, không so với lần grade 4.
+2. **[Hình ảnh]** Hai mắt DMEK chụp 15 vị trí lúc nền và sau 6 tháng: mắt A giảm cả trung tâm và ngoại vi; mắt B trung tâm không giảm nhưng ngoại vi giảm 769 tế bào/mm². Vì sao đo trung tâm đơn thuần có thể bỏ sót? (Ảnh: `images/3312_ecd-vung_SPECULAR_PMC12669210-F3.jpg`)
+   - **Đáp án:** Vùng trung tâm chỉ ~1/1.000 diện tích nội mô và tế bào sau DMEK có thể tái phân bố ra ngoại vi; mắt B sẽ bị kết luận sai là "ECD ổn định" nếu chỉ đo trung tâm. Cần siêu soi trường rộng hoặc ít nhất đo thêm ngoại vi khi nghi ngờ.
+3. **[Thực hành]** Sau DMEK, ECD 950 tế bào/mm² nhưng giác mạc trong, BCVA tốt, mảnh ghép dính. Có nên ghép lại chỉ vì con số này?
+   - **Đáp án:** Không. < 1.000 là ngưỡng nguy cơ, không phải công tắc; sai số giữa hai thiết bị có thể tới ±400 tế bào/mm². Đo lại cùng máy/vùng/phương pháp sau 4–8 tuần, kèm CCT, BCVA, AS-OCT và xu hướng; chỉ ghép lại khi phù tiến triển/giảm nhanh/thải ghép.
+4. **[Cơ chế]** Vì sao ngưỡng "1.000 tế bào/mm²" nằm trong vùng nhiễu của phép đo?
+   - **Đáp án:** ECD là ước lượng từ vùng nhỏ (~0,1375 mm², khoảng 1/1.000 diện tích nội mô): test–retest SD ~17,7 tế bào/mm² nhưng giới hạn đồng thuận giữa hai máy tới −435…+339 và bất đối xứng sinh lý hai mắt −177…+182. Muốn dùng ngưỡng phải cố định máy/phần mềm/vùng/phương pháp và đọc xu hướng ≥ 2–3 lần.
+
 ## Bài liên quan chéo
 - [3311 – Bong mảnh ghép nội mô TÁI PHÁT sau rebubble: bơm khí nữa hay ghép lại](../3311-bong-manh-ghep-tai-phat-sau-rebubble/lesson.md) (giá ECD của rebubble; ca ECD 842 vẫn trong)
 - [1445 – Bong mảnh ghép nội mô sau DSAEK/DMEK: theo dõi hay rebubble](../1445-bong-manh-ghep-dsaek-dmek-rebubble/lesson.md) (bong lần đầu; CCT 1 tuần)

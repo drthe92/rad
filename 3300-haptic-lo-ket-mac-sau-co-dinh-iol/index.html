@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 4c34ae83c02097d8f6bf9fd034ff179140a46398e0fd31440602e6041989b39a -->
+<!-- lesson-sha256: 9b36d39d40ece27758a7fb8d667ccefaf6da7d9bc9759c6787135e1cb5ca1b8c -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -508,7 +508,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ảnh ghép bên trái cho thấy đầu haptic lộ qua kết mạc; bên phải là sơ đồ haptic cong bị kéo vào đường hầm củng mạc thẳng. Cơ chế nào giải thích vì sao flange &quot;ăn&quot; qua kết mạc theo thời gian?</p><img src="https://img.matcauvong.com/3300-haptic-lo-ket-mac-sau-co-dinh-iol/images/composite_3300_haptic-lo_co-che.jpg" alt="Ảnh ghép bên trái cho thấy đầu haptic lộ qua kết mạc; bên phải là sơ đồ haptic cong bị kéo vào đường hầm củng mạc thẳng." loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Haptic cong sẵn tạo lực xoắn lên củng mạc tại điểm ra vào, làm củng mạc mỏng dần; flange chỉ được phủ bởi kết mạc mỏng vài chục micromet, không có lớp đệm, nên ma sát lặp khi chớp mắt làm kết mạc rách rồi lộ haptic.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Đầu haptic thái dương lộ sau glued IOL, flange gồ ghề, kết mạc quanh viêm nhẹ, không mủ. Đây là mức mấy và vì sao không được chỉ khâu kết mạc đè lên?</p><img src="https://img.matcauvong.com/3300-haptic-lo-ket-mac-sau-co-dinh-iol/images/3300_haptic-lo_Slitlamp_PMC6461564-Fig4.jpg" alt="Đầu haptic thái dương lộ sau glued IOL, flange gồ ghề, kết mạc quanh viêm nhẹ, không mủ. Đây là mức mấy và vì sao không " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mức 2 (lộ + viêm/mô hạt, không mủ tiền phòng). Khâu kết mạc đè lên flange vẫn nhô chỉ tạo căng, thiếu máu rồi hoại tử và lộ lại; phải cắt ngắn, hàn lại flange và đưa vào túi củng mạc mới.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">AS-OCT phát hiện 14% flange nằm ngoài đường hầm dưới kết mạc còn nguyên, nhưng chỉ 2,1–3,3% lộ có triệu chứng. Mắt không triệu chứng, kết mạc liên tục thì xử trí thế nào và phải khám thêm gì?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Theo dõi 1–3 tháng bằng ảnh đèn khe cùng góc và AS-OCT, không can thiệp. Phải khám cả hai đầu haptic vì 43% lộ ở trên, 47% ở dưới và nhiều mắt có hai đầu bất thường.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao không được cắt/hàn lại haptic lặp tại phòng khám?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mỗi lần hàn cần đốt bớt ~1 mm haptic, lặp lại làm haptic ngắn dần, kéo IOL ra trước và gây bít đồng tử (pupillary block); làm ngoài phòng mổ còn không vô khuẩn, tăng nguy cơ nhiễm nội nhãn.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -539,7 +547,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3300-q1", "3300-q2", "3300-q3", "3300-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

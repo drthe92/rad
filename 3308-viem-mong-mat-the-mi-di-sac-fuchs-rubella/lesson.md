@@ -220,6 +220,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT so **có/không corticoid chu phẫu** và **hydrophilic so với hydrophobic** với kết cục **PCO, tế bào khổng lồ, thị lực 12 tháng, glôcôm sau mổ**.
    - **Nguồn:** PMC9925659 (2023); PMC9811927 (2022); PMC11016535 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai ảnh cùng một mắt: (a) đồng tử giãn, mống mắt trông "bình thường"; (b) đồng tử co, thấy rõ mất vân quanh vòng collarette và vài KP hình sao. Vì sao giãn đồng tử làm mất chẩn đoán và dấu hiệu nào còn lại giúp chốt? (Ảnh: `images/3308_FUS_Undilated-vs-Dilated_PMC12659839-Fig3.jpg`)
+   - **Đáp án:** Vân mống mắt và teo bờ đồng tử chỉ rõ khi mống mắt căng ra; giãn đồng tử làm mờ vân và che vùng bờ. Dấu hiệu còn lại là KP hình sao rải rác + tế bào dịch kính; phải khám và chụp ảnh trước khi giãn.
+2. **[Hình ảnh]** Mắt bệnh nhạt màu hơn mắt lành dưới cùng cường độ sáng. Vì sao dị sắc tố không đáng tin ở người mống mắt sẫm màu, và dấu hiệu nào nhạy hơn? (Ảnh: `images/3308_FUS_Heterochromia_PMC9811927-Fig5.jpg`)
+   - **Đáp án:** Dị sắc tố chỉ 6,4% (Ấn Độ), 27,4% (Thổ Nhĩ Kỳ), 39,5% (Áo); ở mống mắt sẫm gần như không thấy. Dấu hiệu nhạy hơn là mất vân mống mắt (100% khi khám kỹ) và teo bờ đồng tử.
+3. **[Thực hành]** Nam 34 tuổi, một mắt mờ dần 2 năm, không đau không đỏ, nhãn áp 18 mmHg, KP hình sao rải rác, teo mống mắt lan tỏa, có tế bào dịch kính, không dính sau. Xử trí thế nào và điều gì phải loại trừ?
+   - **Đáp án:** FUS nghi rubella: không kháng virus, không corticoid dài; chốt bằng GWC rubella ≥ 3,0 và bắt buộc loại trừ CMV (PCR/GWC) vì CMV chữa được. Theo dõi nhãn áp, đục thể thủy tinh, thị trường; corticoid chỉ đẩy nhanh đục TTT/glôcôm và xóa dấu hiệu.
+4. **[Cơ chế]** Vì sao PCR rubella trong thủy dịch chỉ dương 10–20% trong khi IgG rubella dương 87–100%?
+   - **Đáp án:** FUS là phản ứng miễn dịch mạn mức thấp với tổng hợp kháng thể tại chỗ, không phải sao chép virus đang hoạt động. Vì vậy phải dùng hệ số Goldmann–Witmer (GWC ≥ 3,0) thay vì dựa vào PCR.
+
 ## Bài liên quan chéo
 - [3307 – Viêm màng bồ đào trước do CMV: thể PSS và thể giống Fuchs](../3307-viem-mang-bao-dau-truoc-cmv/lesson.md) (nguyên nhân **chữa được** của cùng mẫu hình; KP đồng tiền, không tế bào dịch kính)
 - [3306 – Viêm màng bồ đào trước do HSV/VZV](../3306-viem-mang-bao-dau-truoc-hsv-vzv/lesson.md) (teo mống mắt **vùng**, KP dính, giảm cảm giác giác mạc)

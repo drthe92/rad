@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: f442881e1e355dca45be2022df0522dd0ebfe0dea7b981c9c7e89e0e3743604c -->
+<!-- lesson-sha256: 24b71db5ad72c50891203a69f982a8901cfc824dc2af7ba8a66d3b374762de76 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -362,7 +362,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Bốn ảnh siêu soi nội mô cùng máy, cùng độ phóng đại, xếp từ grade 1 đến grade 4. Ảnh nào không dùng được để đếm và ngưỡng % diện tích đọc được của từng grade?</p><img src="https://img.matcauvong.com/3312-dem-te-bao-noi-mo-giac-mac-sau-ghep/images/3312_vi-tri-chup_SO-DO_PMC12669210-F1.jpg" alt="Bốn ảnh siêu soi nội mô cùng máy, cùng độ phóng đại, xếp từ grade 1 đến grade 4. Ảnh nào không dùng được để đếm và ngưỡn" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Grade 1 (&lt; 25% diện tích đọc được) không dùng; grade 2 (25–50%) dùng được, grade 3 (50–75%), grade 4 (&gt; 75%) là ưu tiên. Nếu chỉ có grade 2 thì ghi rõ và đo lại khi giác mạc trong hơn, không so với lần grade 4.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Hai mắt DMEK chụp 15 vị trí lúc nền và sau 6 tháng: mắt A giảm cả trung tâm và ngoại vi; mắt B trung tâm không giảm nhưng ngoại vi giảm 769 tế bào/mm². Vì sao đo trung tâm đơn thuần có thể bỏ sót?</p><img src="https://img.matcauvong.com/3312-dem-te-bao-noi-mo-giac-mac-sau-ghep/images/3312_ecd-vung_SPECULAR_PMC12669210-F3.jpg" alt="Hai mắt DMEK chụp 15 vị trí lúc nền và sau 6 tháng: mắt A giảm cả trung tâm và ngoại vi; mắt B trung tâm không giảm nhưn" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Vùng trung tâm chỉ ~1/1.000 diện tích nội mô và tế bào sau DMEK có thể tái phân bố ra ngoại vi; mắt B sẽ bị kết luận sai là &quot;ECD ổn định&quot; nếu chỉ đo trung tâm. Cần siêu soi trường rộng hoặc ít nhất đo thêm ngoại vi khi nghi ngờ.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Sau DMEK, ECD 950 tế bào/mm² nhưng giác mạc trong, BCVA tốt, mảnh ghép dính. Có nên ghép lại chỉ vì con số này?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Không. &lt; 1.000 là ngưỡng nguy cơ, không phải công tắc; sai số giữa hai thiết bị có thể tới ±400 tế bào/mm². Đo lại cùng máy/vùng/phương pháp sau 4–8 tuần, kèm CCT, BCVA, AS-OCT và xu hướng; chỉ ghép lại khi phù tiến triển/giảm nhanh/thải ghép.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao ngưỡng &quot;1.000 tế bào/mm²&quot; nằm trong vùng nhiễu của phép đo?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>ECD là ước lượng từ vùng nhỏ (~0,1375 mm², khoảng 1/1.000 diện tích nội mô): test–retest SD ~17,7 tế bào/mm² nhưng giới hạn đồng thuận giữa hai máy tới −435…+339 và bất đối xứng sinh lý hai mắt −177…+182. Muốn dùng ngưỡng phải cố định máy/phần mềm/vùng/phương pháp và đọc xu hướng ≥ 2–3 lần.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -393,7 +401,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3312-q1", "3312-q2", "3312-q3", "3312-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

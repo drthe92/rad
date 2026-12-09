@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 4205bb9ab58fe083cfae9bf1a5d7cc2b20ea95f74573497610a4a29a04771e40 -->
+<!-- lesson-sha256: 23652045e3f9d20aec1dcd3a00a8359bf68eabbcdafdd81287996a053a11f88c -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -580,7 +580,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Trước: phù giác mạc lan tỏa, nhãn áp 65 mmHg ngay sáng hôm sau khi bắt đầu betamethasone. Sau: giác mạc trong, nhãn áp 12 mmHg khi ngừng corticoid. Điều này chứng minh gì và chưa ngăn được hậu quả nào?</p><img src="https://img.matcauvong.com/3309-tang-nhan-ap-corticoid-vien-mang-bao-dau/images/composite_corticoid-truoc-sau.jpg" alt="Trước: phù giác mạc lan tỏa, nhãn áp 65 mmHg ngay sáng hôm sau khi bắt đầu betamethasone. Sau: giác mạc trong, nhãn áp 1" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Chứng minh đáp ứng corticoid kiểu dechallenge (ngừng thuốc → nhãn áp giảm). Nhưng trước khi nhãn áp về bình thường, bệnh nhân đã có xuất huyết đĩa thị và khuyết thị trường — tổn thương thần kinh có thể xảy ra trước khi kiểm soát được nhãn áp.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">AS-OCT đo chiều cao lưới bè: nhóm tăng nhãn áp có lưới bè thấp hơn (716 so với 784 µm). Ngưỡng &lt; 646,75 µm có độ nhạy 94,7%. Chiều cao lưới bè thấp phản ánh điều gì?</p><img src="https://img.matcauvong.com/3309-tang-nhan-ap-corticoid-vien-mang-bao-dau/images/3309_tang-nhan-ap-corticoid_AS-OCT-TM_PMC10241928-Fig1.jpg" alt="AS-OCT đo chiều cao lưới bè: nhóm tăng nhãn áp có lưới bè thấp hơn (716 so với 784 µm). Ngưỡng &lt; 646,75 µm có độ nhạy 94" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Corticoid làm tăng chất nền ngoại bào và giảm enzym phân hủy, dày vùng cribriform/thành trong ống Schlemm, làm hẹp đường thoát — lưới bè &quot;bít&quot; chứ không viêm. Đây là thông số hỗ trợ, chưa thay được tiền sử đáp ứng corticoid.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Mắt viêm màng bồ đào đang nhỏ corticoid, nay nhãn áp 35 mmHg, mắt yên, góc mở, không KP/tế bào mới. Bước đầu tiên là gì và dùng thuốc hạ nhãn áp nào cần tránh?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Giảm/ngừng corticoid có kế hoạch + thuốc tiết kiệm corticoid, đo lại nhãn áp sau 1–2 tuần; thêm beta-blocker/CAI/alpha-2. Tránh pilocarpine (gây dính sau, bít đồng tử) và thận trọng prostaglandin khi viêm còn hoạt động.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao corticoid làm tăng nhãn áp mà không cần viêm, và vì sao &quot;nhãn áp về bình thường&quot; không đồng nghĩa &quot;hết nguy cơ&quot;?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Glucocorticoid gắn thụ thể GRα trên tế bào lưới bè → tăng tổng hợp chất nền ngoại bào (fibronectin, collagen, proteoglycan) và giảm MMP → giảm khả năng thoát C, không tăng lưu lượng F. Tổn thương thị thần kinh phụ thuộc tích áp lực × thời gian và áp lực tưới máu, nên có thể xảy ra trước khi nhãn áp được hạ.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -611,7 +619,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3309-q1", "3309-q2", "3309-q3", "3309-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

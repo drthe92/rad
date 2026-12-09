@@ -166,6 +166,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ lớn có propensity score hoặc RCT.
    - **Nguồn:** PMC13082562 (2024/2026); DOI 10.4103/sjopt.sjopt_68_24.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh góc rộng cho thấy khối mạch máu ở thái dương–dưới, mạch nuôi/dẫn giãn và xuất tiết cứng lan rộng; OCT hoàng điểm có lỗ và màng trước võng mạc. Vì sao thị lực giảm nặng dù u nằm xa hậu cực? (Ảnh: `images/3301_vpt_Widefield_JCM-2025-f2.jpg`)
+   - **Đáp án:** Màng trước võng mạc co kéo gây lỗ hoàng điểm và bong võng mạc trong/nang; xuất tiết và dịch từ u lan tới hậu cực. Thị lực mất do bệnh hoàng điểm thứ phát, không phải do bản thân khối u.
+2. **[Hình ảnh]** FA cho thấy mạng mạch trong u bắt thuốc thì sớm và rò rỉ thì muộn. Vì sao FA vẫn có thể còn rò rỉ dù u đã "nguội", và điều đó thay đổi theo dõi thế nào? (Ảnh: `images/3301_vpt_Fundus-FA-OCT_JCM-2025-f1.jpg`)
+   - **Đáp án:** Mạch trong u mất liên kết chặt giữa tế bào nội mô nên vẫn rò dù khối giảm mạch. Không dùng FA đơn thuần để ngừng theo dõi; phải theo dõi OCT hoàng điểm + FA + kích thước u.
+3. **[Thực hành]** Người trung niên, một mắt, VPT dày > 3 mm, không có bệnh nền. Chọn điều trị nào và vì sao không chọn áp lạnh?
+   - **Đáp án:** Xạ áp bản (plaque brachytherapy) vì u dày > 3 mm. Áp lạnh chỉ dành cho u ≤ 6 mm đường kính và ≤ 3 mm độ dày; áp lạnh quá tay ở u dày gây bong võng mạc rách, lỗ hoàng điểm, xuất huyết dịch kính.
+4. **[Cơ chế]** Vì sao VPT không phải u thật, và vì sao trên siêu âm B nó hồi âm cao trong khi melanoma hắc mạc hồi âm thấp–trung bình?
+   - **Đáp án:** Mô học là tăng sinh phản ứng gồm tế bào thần kinh đệm xen mạng mao mạch, không có tế bào u thật. Vô số mặt phân cách mô–mạch tạo hồi âm cao; melanoma đồng nhất, giàu melanin nên hồi âm thấp–trung bình.
+
 ## Bài liên quan chéo
 
 - [3232 – Bệnh Coats ở người lớn](../3232-coats-nguoi-lon/lesson.md) (không khối, telangiectasia + xuất tiết)

@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: 88361d8fb2cd14452c88a1d9e3d0e020dc24c45ef49e576191aae47126a9ab28 -->
+<!-- lesson-sha256: c3b748e391ffc78f28c44d3bff54a1fed1b14267367131c02c48aae6c3458140 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -308,7 +308,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ảnh góc rộng cho thấy khối mạch máu ở thái dương–dưới, mạch nuôi/dẫn giãn và xuất tiết cứng lan rộng; OCT hoàng điểm có lỗ và màng trước võng mạc. Vì sao thị lực giảm nặng dù u nằm xa hậu cực?</p><img src="https://img.matcauvong.com/3301-u-tang-sinh-mach-vong-mac-ngoai-vi/images/3301_vpt_Widefield_JCM-2025-f2.jpg" alt="Ảnh góc rộng cho thấy khối mạch máu ở thái dương–dưới, mạch nuôi/dẫn giãn và xuất tiết cứng lan rộng; OCT hoàng điểm có " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Màng trước võng mạc co kéo gây lỗ hoàng điểm và bong võng mạc trong/nang; xuất tiết và dịch từ u lan tới hậu cực. Thị lực mất do bệnh hoàng điểm thứ phát, không phải do bản thân khối u.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">FA cho thấy mạng mạch trong u bắt thuốc thì sớm và rò rỉ thì muộn. Vì sao FA vẫn có thể còn rò rỉ dù u đã &quot;nguội&quot;, và điều đó thay đổi theo dõi thế nào?</p><img src="https://img.matcauvong.com/3301-u-tang-sinh-mach-vong-mac-ngoai-vi/images/3301_vpt_Fundus-FA-OCT_JCM-2025-f1.jpg" alt="FA cho thấy mạng mạch trong u bắt thuốc thì sớm và rò rỉ thì muộn. Vì sao FA vẫn có thể còn rò rỉ dù u đã &quot;nguội&quot;, và đi" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mạch trong u mất liên kết chặt giữa tế bào nội mô nên vẫn rò dù khối giảm mạch. Không dùng FA đơn thuần để ngừng theo dõi; phải theo dõi OCT hoàng điểm + FA + kích thước u.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Người trung niên, một mắt, VPT dày &gt; 3 mm, không có bệnh nền. Chọn điều trị nào và vì sao không chọn áp lạnh?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Xạ áp bản (plaque brachytherapy) vì u dày &gt; 3 mm. Áp lạnh chỉ dành cho u ≤ 6 mm đường kính và ≤ 3 mm độ dày; áp lạnh quá tay ở u dày gây bong võng mạc rách, lỗ hoàng điểm, xuất huyết dịch kính.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao VPT không phải u thật, và vì sao trên siêu âm B nó hồi âm cao trong khi melanoma hắc mạc hồi âm thấp–trung bình?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Mô học là tăng sinh phản ứng gồm tế bào thần kinh đệm xen mạng mao mạch, không có tế bào u thật. Vô số mặt phân cách mô–mạch tạo hồi âm cao; melanoma đồng nhất, giàu melanin nên hồi âm thấp–trung bình.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -339,7 +347,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3301-q1", "3301-q2", "3301-q3", "3301-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

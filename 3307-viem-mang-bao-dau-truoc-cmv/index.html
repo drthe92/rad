@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: fc243e589532866b584baee25cf7b6dd373a214e32cd527b11be685773a9cda7 -->
+<!-- lesson-sha256: 8ee6a9980bc5689b164b25dda5155bc318166351db2d9b0241248d803c627060 -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -467,7 +467,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Các đám tròn, bờ rõ, riêng rẽ 0,3–0,5 mm trên nội mô, kèm phù giác mạc khu trú đúng vùng đó. Gọi tên dấu hiệu; nó có đặc hiệu tuyệt đối cho CMV không và làm tăng khả năng PCR dương bao nhiêu?</p><img src="https://img.matcauvong.com/3307-viem-mang-bao-dau-truoc-cmv/images/3307_CMV-AU_Coin-KP_PMC8065052-Fig1.jpg" alt="Các đám tròn, bờ rõ, riêng rẽ 0,3–0,5 mm trên nội mô, kèm phù giác mạc khu trú đúng vùng đó. Gọi tên dấu hiệu; nó có đặc" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>KP đồng tiền (coin-shaped/nummular). Không đặc hiệu tuyệt đối — gặp cả ở HSV, rubella, viêm nội mô do thuốc; nhưng trong viêm màng bồ đào trước tăng nhãn áp, KP đồng tiền là yếu tố độc lập gắn với PCR dương: OR 6,01 (p = 0,044).</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ảnh ghép so sánh thể cấp kiểu PSS (giác mạc hơi mờ, KP rải rác, nhãn áp tăng) với Fuchs kinh điển (mống mắt mất vân &quot;ruỗi ăn&quot;, KP mịn). Vì sao không thể phân biệt CMV với rubella bằng mắt thường?</p><img src="https://img.matcauvong.com/3307-viem-mang-bao-dau-truoc-cmv/images/composite_PSS-vs-Fuchs.jpg" alt="Ảnh ghép so sánh thể cấp kiểu PSS (giác mạc hơi mờ, KP rải rác, nhãn áp tăng) với Fuchs kinh điển (mống mắt mất vân &quot;ruỗ" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Dị sắc tố, teo mống mắt lan tỏa và KP mịn đều không đặc hiệu; CMV thể Fuchs-like có thể bắt chước FUS hoàn hảo (1,9% trong loạt 53 mắt, không ca nào dị sắc tố). Phải chốt bằng PCR CMV + GWC thủy dịch.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nam 38 tuổi, tái phát nhiều đợt một mắt, nhãn áp 44 mmHg nhưng tiền phòng chỉ 1+ tế bào, đồng tử tròn, không dính sau. Xét nghiệm nào chốt và chọc thủy dịch lúc nào?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>PCR CMV (kèm HSV/VZV) + GWC, chọc tiền phòng đúng lúc nhãn áp đang tăng và trước khi dùng kháng virus. PCR âm không loại trừ (tải thấp, lấy muộn); có thể chọc lại hoặc dựa vào GWC ≥ 4,0.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao nhãn áp rất cao mà viêm lại nhẹ, và vì sao corticoid đơn thuần là &quot;cạm bẫy kép&quot;?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Virus gây viêm lưới bè mạnh nhưng phản ứng tiền phòng ít; PAS sau nhiều đợt làm mất thoát vĩnh viễn. Corticoid chỉ giảm viêm tạm thời, không diệt virus, lại gây đáp ứng tăng nhãn áp và làm nội mô mất dần (endothelitis).</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -498,7 +506,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3307-q1", "3307-q2", "3307-q3", "3307-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){
