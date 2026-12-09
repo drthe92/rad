@@ -136,6 +136,19 @@ flowchart TD
 - Nguồn ảnh: Case Rep Radiol 2026 (PMC13051784), Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Sơ sinh đầu nhỏ, mẹ sốt phát ban 3 tháng đầu thai kỳ ở vùng có dịch Zika; CT sọ không cản quang có vôi hóa dạng chấm và dạng thô. Vôi hóa nằm ở đâu, và vì sao vị trí này khác CMV và toxo? (Ảnh: `images/6103_zika_CT_PMC6290748-F1.jpg`)
+   - **Đáp án:** Vôi hóa ở **ranh giới vỏ–chất trắng dưới vỏ** (trán **100%**, đỉnh 68,7%, chẩm 50%), kèm giảm thể tích não và dãn não thất. Zika hướng **tế bào tiền thân thần kinh** → vỏ mỏng, canxi hóa ở ranh giới vỏ–chất trắng. CMV ưu tiên **ma trận mầm quanh não thất**; toxo gây **hoại tử rải rác theo đường máu** ở hạch nền/vỏ.
+2. **[Hình ảnh]** Sơ sinh 2 tháng đầu to nhanh, bú kém; MRI dãn hai não thất bên rất lớn, vỏ não mỏng như tờ giấy; CT cùng ca **không thấy vôi hóa**. Thiếu vôi hóa có loại trừ toxo không, và cơ chế dãn não thất? (Ảnh: `images/6103_toxo_MRI_PMC13051784-F1a.jpg`)
+   - **Đáp án:** **Không loại trừ** — vôi hóa chỉ có ở **50–80%** ca toxo; chẩn đoán dựa vào huyết thanh + tổn thương mắt + hình ảnh não. Dãn não thất do **viêm nội mạc ống Sylvius và tắc hấp thu dịch não tủy** → **não úng thủy tắc nghẽn**, không phải dãn nhẹ.
+3. **[Hình ảnh]** Bé gái 2 tháng không nhìn theo vật; MRI hốc mắt: FLAIR tăng tín hiệu hắc–võng mạc hai bên, T1 sau tiêm ngấm thuốc tương ứng. Chẩn đoán gì, và vì sao phải soi đáy mắt mọi trẻ nghi nhiễm dù không có triệu chứng thần kinh? (Ảnh: `images/6103_toxo_MRI_PMC13051784-F3.jpg`)
+   - **Đáp án:** **Viêm hắc–võng mạc do toxo bẩm sinh, hai bên**. **75–85%** trẻ nhiễm toxo bẩm sinh bình thường lúc khám sơ sinh, và viêm hắc–võng mạc có thể xuất hiện **muộn** → phải soi đáy mắt và theo dõi thị lực tới tuổi trưởng thành.
+4. **[Thực hành]** Mẹ huyết thanh chuyển đổi toxo ở tuần 12. Khi nào được chọc ối, xét nghiệm gì, và điều trị thay đổi theo tuổi thai ra sao?
+   - **Đáp án:** Chọc ối khi **≥ 16–18 tuần** và **≥ 4 tuần sau nhiễm mẹ** (sớm hơn dễ âm tính giả); **PCR dịch ối: nhạy 83%, đặc hiệu 98,3%**. Trước 16 tuần dùng **spiramycin**; sau 16 tuần nếu PCR dương hoặc siêu âm có tổn thương → **pyrimethamine + sulfadiazine + acid folinic**.
+5. **[Cơ chế]** Vì sao nguy cơ truyền toxo **tăng** theo tuổi thai nhưng **độ nặng giảm**?
+   - **Đáp án:** Nhau dày hơn và diện trao đổi tăng dần → truyền dễ hơn về cuối thai (**2,2% ở tuần 6 → 23,0% tuần 18 → 56,0% tuần 30**). Nhưng 3 tháng đầu là cửa sổ **sinh sản–di trú tế bào thần kinh** và tạo mắt (nang thủy tinh thể tuần 4–7), nên tổn thương não–mắt nặng nhất khi nhiễm sớm; nhiễm muộn thường không để lại dị tật rõ.
+
 ## Bài liên quan chéo
 - [6102 – Nhiễm CMV bào thai](../6102-nhiem-cmv-bao-thai/lesson.md) — hàng "vôi hóa quanh não thất" của cùng bảng TORCH
 - [600 – Tổng quan Nhi khoa](../600-tong-quan-nhi-khoa/lesson.md) — bản đồ hệ Nhi

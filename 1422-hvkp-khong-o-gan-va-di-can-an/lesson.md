@@ -183,6 +183,17 @@ flowchart TD
 - **Nguồn:** IDCases 2026 (PMC13099360), CC BY-NC 4.0; ca nguyên văn.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 46 tuổi đái tháo đường, nhiễm khuẩn huyết từ đường niệu; CT bụng–chậu không có ổ gan, MRI T1 sau tiêm có nốt 10 mm viền ngấm thuốc ở tiểu não phải. Chẩn đoán ổ não là gì, và vì sao "gan sạch" không loại trừ hvKP? (Ảnh: `images/1422_hvkp_MRI-nao_PMC12817846.jpg`)
+   - **Đáp án:** **Thuyên tắc nhiễm khuẩn/áp-xe não do hvKP**, đường vào niệu. Trong 778 ca hvKP, **475 ca (61,1%) không có ổ gan** — ổ gan có thể chưa hình thành, đã vỡ/dẫn lưu, hoặc quá nhỏ; vì vậy phải khám mắt 24 giờ + CT ngực–bụng–chậu + MRI não thay vì dừng ở "CT gan âm".
+2. **[Hình ảnh]** Nam 47 tuổi, sốt kéo dài dù đã dẫn lưu áp-xe gan 8,8 cm; CT cho nhiều ổ ở phổi và thận. Ổ nào giải thích sốt dai dẳng, và bằng cách nào tìm ra nó? (Ảnh: `images/1422_hvkp_CT-da-o_PMC13122242.jpg`)
+   - **Đáp án:** **Áp-xe tuyến tiền liệt 2,7 cm im lặng** — lọt khỏi lần đọc CT ban đầu; **Gallium-67** phát hiện, sau đó **chọc hút qua trực tràng** mới kiểm soát được nguồn. Ổ mắt (viêm nội nhãn) trong ca này tiến triển **phthisis bulbi** dù đã tiêm nội nhãn: thời điểm can thiệp quan trọng hơn việc "đã điều trị".
+3. **[Thực hành]** Cấy máu ra *K. pneumoniae* ở người đái tháo đường, CT gan âm. Nêu bộ việc tối thiểu trong 24–48 giờ đầu và xét nghiệm chốt định danh hvKP; vì sao không được dựa vào string test?
+   - **Đáp án:** **Khám mắt trong 24 giờ**; **CT ngực–bụng–chậu có cản quang**; **MRI não** nếu có triệu chứng thần kinh; siêu âm tim khi có tiếng thổi/cấy kéo dài; Gallium-67 hoặc FDG-PET nếu sốt dai dẳng mà CT âm. Định danh: **PCR iucA/iroB/peg-344/rmpA/rmpA2** (hoặc WGS/Kleborate ≥ 3). String test **nhạy 92% nhưng đặc hiệu chỉ 54,5%**, và **22% chủng hvKP string test âm** → không dùng một mình để loại trừ.
+4. **[Cơ chế]** Vì sao hvKP **không có ổ gan** vẫn di căn mắt/não, và vì sao carbapenem không phải lựa chọn mặc định?
+   - **Đáp án:** Vỏ **K1/K2** chống thực bào và ly giải bổ thể; **siderophore** (aerobactin, salmochelin) lấy sắt của vật chủ; **rmpA/rmpA2** gây nhầy, tạo màng sinh học. Đường vào có thể là **niệu, phổi, tuyến tiền liệt, catheter** → nhiễm khuẩn huyết → bám giường mao mạch mắt, não, phổi. Carbapenem **không tốt hơn** non-carbapenem (tử vong 28 ngày **23,1% vs 10,3%**, OR 1,39; 0,47–4,10) → chọn theo **kháng sinh đồ**.
+
 ## Bài liên quan chéo
 
 - [103 – Áp-xe gan do *Klebsiella pneumoniae* & thể tăng độc lực](../103-ap-xe-gan-klebsiella/lesson.md)

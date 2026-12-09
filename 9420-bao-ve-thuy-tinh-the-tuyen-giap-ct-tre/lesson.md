@@ -136,6 +136,17 @@ Tấm chắn làm suy giảm chùm tia → **AEC tăng mAs** để giữ độ n
 **Giới hạn trường chiếu**: bắt đầu từ **đỉnh phổi/carina** theo chỉ định, không lấy trọn cổ. Nghiên cứu 1.306 ca cho thấy tuyến giáp nằm trong trường **99,8%** và trọn tuyến **76,9%** — đây là lỗi protocol, không phải hạn chế kỹ thuật. Kèm preset theo cân nặng và IR.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Máy CT đã nghiêng gantry **+5°** theo đường ổ mắt–lỗ tai nhưng lát cắt đầu tiên vẫn đi qua nhãn cầu. Lợi ích giảm liều là bao nhiêu, và kiểm tra bằng gì? Vì sao 84,8% ca có nghiêng mà chỉ 1,8% thật sự loại được mắt? (Ảnh: `images/9420_gantry-tilt_PMC12950018-Fig1-CCBY.jpg`)
+   - **Đáp án:** Lợi ích **gần như bằng 0** — phải **loại hẳn nhãn cầu khỏi trường** mới giảm từ **25,9 mGy xuống 1,5 mGy (~17 lần)**; kiểm tra trên **ảnh scout/lát cắt đầu**, không tin vào con số nghiêng. 84,8% có nghiêng nhưng chỉ 1,8% thành công vì **kỹ năng đặt góc** mới là biến số, không phải bật/tắt nghiêng.
+2. **[Hình ảnh]** Trên biểu đồ liều thủy tinh thể theo tổ hợp kỹ thuật: bismuth đơn thuần giảm khoảng 30–42%, nhưng có ca **không giảm** khi máy đang bật AEC. Vì sao, và khi nào che chắn mới đáng dùng? (Ảnh: `images/9420_bismuth-lieu_PMC10779489-Fig4-CCBY.jpg`)
+   - **Đáp án:** Tấm chắn làm suy giảm chùm tia → **AEC tăng mAs** để giữ độ nhiễu → liều có thể không giảm hoặc tăng ở vùng lân cận. Hiệu quả rõ khi phối hợp **AEC + OBTCM** (71,25%/58,75% trên phantom) và có **foam đệm 1–2 cm**. Chỉ dùng khi **không nghiêng được + không có OBTCM**, đặt **trước scout**; đồng thuận châu Âu không khuyến cáo che chắn thường quy.
+3. **[Thực hành]** Trẻ 3 tuổi chấn thương đầu nhẹ cần CT sọ; máy nghiêng được và có OBTCM. Nêu thứ tự các việc quyết định liều thủy tinh thể.
+   - **Đáp án:** (1) Xác định chỉ định **sọ đơn thuần** — không lấy cổ, không lấy hốc mắt; (2) topogram, đánh dấu **đường OM**; (3) **nghiêng ≥ +5°** và xác nhận trên lát đầu là **mắt ngoài trường**; (4) giới hạn scan range **nền sọ → đỉnh sọ**; (5) **bật OBTCM**, preset theo cân nặng/tuổi + lặp ảnh; (6) ghi **DLP/SSDE**. Che chắn không phải bước thường quy.
+4. **[Cơ chế]** Vì sao thủy tinh thể là cơ quan nguy cơ số 1 và tuyến giáp số 2 trong CT sọ–cổ ở trẻ? Ngưỡng nào cần nhớ?
+   - **Đáp án:** Thủy tinh thể nằm **trong hoặc sát trường chiếu**, sợi **crystallin không có mạch máu, không tái tạo** → đục thể **dưới bao sau**; ICRP xếp là hiệu ứng có ngưỡng **~0,5 Gy**, nhưng nguy cơ đã được báo cáo ở **< 100 mGy**. Tuyến giáp **sát trường**, tập trung iod, mô phân chia nhanh; CT sọ người lớn cho **2,66 mGy** tuyến giáp, trẻ cao hơn tính theo đơn vị mô; **99,8%** ca CT ngực có tuyến giáp trong trường và **76,9%** lấy trọn tuyến — bảo vệ chắc nhất là **không kéo trường xuống cổ**.
+
 ## Bài liên quan chéo
 
 - **937** — Liều CT ở trẻ — SSDE thay CTDIvol, DRL nhi: nền tảng đo và so sánh liều trước khi bàn che chắn.

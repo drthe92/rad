@@ -189,6 +189,19 @@ flowchart TD
 - Nguồn: Yamamoto H et al., *Acta Neurochir* 2025 (PMC12106584), CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân 74 tuổi đặt stent cảnh trong phải, ngày 1 đau đầu dữ dội bên phải. T2 thấy ổ có viền ở thùy thích phải, SPECT ngày 1 "nóng" bán cầu phải và ngày 9 trở về bình thường. Tổn thương là gì, và dấu hiệu nào trên hình chứng minh cơ chế tăng tưới máu thay vì nhồi máu thuyên tắc? (Ảnh: `images/271_chs_MRI-SPECT_PMC12749092.jpg`)
+   - **Đáp án:** Ổ **xuất huyết trong nhu mô thùy thích phải** do tăng tưới máu. **SPECT ngày 1 tăng tưới máu bán cầu cùng bên rồi hết ngày 9** là bằng chứng động học có hồi phục của tăng tưới máu; nhồi máu thuyên tắc sẽ **DWI sáng/ADC giảm** và không tăng tưới máu.
+2. **[Hình ảnh]** ASL ngày 1 sau bóc nội mạc cảnh: 68,8% tăng tín hiệu hai bên, 12,5% tăng một bên, chỉ 9,4% có hội chứng lâm sàng. Một bệnh nhân tăng tín hiệu hai bên nhưng không triệu chứng thì gọi là gì và xử trí ra sao? (Ảnh: `images/271_chs_ASL-CEA_PMC5234294.jpg`)
+   - **Đáp án:** Đó là **hiện tượng tăng tưới máu (HPP)**, **không phải** hội chứng CHS — hình ảnh tăng tưới máu một mình không đủ, phải có triệu chứng mới + trong 30 ngày (Bouri). Không điều trị đặc hiệu: theo dõi huyết áp, lặp ASL; tín hiệu tự hết sau **8–14 ngày**.
+3. **[Hình ảnh]** Cùng bệnh nhân trên, ngày 10 đau đầu đã giảm và huyết áp ổn nhưng mắt phải mờ dần; đèn khe thấy mạch máu nhỏ li ti trên mặt trước mống mắt. Vì sao CHS đã kiểm soát mà mắt vẫn mù, và điều này dạy gì về thứ tự khám? (Ảnh: `images/271_chs_ruoi-mat_PMC12749092.jpg`)
+   - **Đáp án:** **Tân mạch mống mắt (rubeosis iridis)** → glôcôm tân mạch trên mắt đã **thiếu máu mạn (OIS)** từ trước; tái thông làm tăng áp lực tưới máu nhưng mắt đã tổn thương không hồi phục. Phải **khám mắt trước và sau** can thiệp; đau đầu kéo dài **sau khi huyết áp đã ổn** phải soi đèn khe tìm tân mạch.
+4. **[Thực hành]** Ngày 2 sau đặt stent cảnh, bệnh nhân đau đầu dữ dội, huyết áp 178/96 mmHg, CT không cản quang không thấy máu. Việc nào làm **ngay**, việc nào **chờ**?
+   - **Đáp án:** **Hạ huyết áp ngay** (đích < 140/90; nhóm nguy cơ cao < 120/80; tránh SBP > 180) — đây là biện pháp duy nhất có bằng chứng, không chờ đủ bộ xét nghiệm. Song song: CTA kiểm stent, rồi **MRI DWI + FLAIR + SWI + ASL**; CTP/SPECT nếu còn phân vân.
+5. **[Cơ chế]** Vì sao phù do CHS không dừng ở ranh giới lãnh thổ mạch, và vì sao hay vỡ ở hạch nền – thùy thích?
+   - **Đáp án:** Hẹp mạn làm tiểu động mạch giãn tối đa, **mất tự điều hòa** → sau tái thông lưu lượng tỉ lệ với huyết áp. Tăng áp lực mao mạch → vỡ hàng rào máu–não → **dịch giàu protein ra khoảng kẽ** (phù vận mạch: DWI âm, ADC tăng) nên lan qua chất trắng và đường giữa, khác nhồi máu dừng ở lãnh thổ. **Nhánh xuyên sâu** hạch nền–đồi thị ít được bảo vệ bởi giao cảm và vùng chia nước đã giãn tối đa trước mổ nên chịu áp lực trực tiếp.
+
 ## Bài liên quan chéo
 - [270 – Carotid web](../270-carotid-web/lesson.md) (nguyên nhân đột quỵ ở người trẻ; cùng bàn về "hai lòng" trên CTA)
 - [260 – Hẹp động mạch cảnh do xạ](../260-hep-dong-mach-canh-do-xa/lesson.md) (hẹp nặng, can thiệp, nguy cơ tái hẹp)

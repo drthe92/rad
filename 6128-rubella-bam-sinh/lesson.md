@@ -187,6 +187,19 @@ flowchart TD
 - Nguồn ảnh: Sci Rep 2019 (PMC6863812), Fig. 4, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Học sinh 9 tuổi ở vùng chưa có vaccine rubella, đi khám vì nghe kém, không phàn nàn thị lực; đáy mắt có loang lổ sắc tố "muối tiêu" ở cực sau. Vì sao thị lực vẫn tốt, và dấu này khác sẹo do toxo ở đâu? (Ảnh: `images/6128_rubella_Fundus_PMC4262751-F1.jpg`)
+   - **Đáp án:** Tổn thương ở **lớp biểu mô sắc tố võng mạc (RPE)**, không phá tế bào cảm quang → thị lực thường không giảm. Sẹo toxo là **hoại tử có viền sắc tố, giảm thị lực rõ**. Trong loạt 320 học sinh: 29 ca bệnh võng mạc sắc tố, **96,6% thuộc nhóm khiếm thính**, 89,7% hai bên.
+2. **[Hình ảnh]** Bé gái 4 tuổi, "mắt trắng" cả hai bên từ nhỏ, chậm nói, nghe kém. Vì sao đục thủy tinh thể **hai bên** là chìa khóa, và ba việc phải làm ngay? (Ảnh: `images/6128_rubella_Eye_PMC9745697-F1.jpg`)
+   - **Đáp án:** Đục **một bên** nghiêng về **PHPV/PFV hoặc chấn thương**; đục **hai bên** nghiêng về **nguyên nhân toàn thân** (rubella, galactosemia, di truyền). Phải làm: **ABR đo thính lực**, **siêu âm tim** (PDA/hẹp nhánh ĐMP), khám phát triển; **mổ thủy tinh thể sớm** để cứu thị lực, không chờ kết quả huyết thanh.
+3. **[Hình ảnh]** Cùng trẻ CRS nhưng can thiệp ống động mạch: (a) ống thẳng, thành song song, không thắt eo; (b) ống hình nón hẹp dần về phía động mạch phổi. Vì sao CRS cho kiểu "ống", và hệ quả khi can thiệp? (Ảnh: `images/6128_rubella_Angio-PDA_PMC6863812-F4.jpg`)
+   - **Đáp án:** Viêm nội mạc do rubella → thành ống dày, **mất co thắt sau sinh** → ống ngắn, rộng, thẳng (**kiểu tubular/type C**): **16% ở CRS vs 3% ở không CRS** (p = 0,020). Ống rộng–ngắn khó đóng bằng coil/duct occluder chuẩn → phải chọn **dụng cụ lớn hơn (occluder thất)** và dự phòng **tăng áp phổi tồn lưu**.
+4. **[Thực hành]** Sơ sinh đục thủy tinh thể hai bên, mẹ **không nhớ** phát ban khi mang thai. Bộ xét nghiệm/chẩn đoán nào, và vì sao không được loại trừ chỉ vì không có tiền sử?
+   - **Đáp án:** **Rubella IgM** + **RT-PCR** dịch hầu họng, nước tiểu, dịch não tủy, dịch kết mạc; **IgG lặp 3–6–9–12 tháng**; **ABR trước 3 tháng** (không dùng otoacoustic emission đơn thuần), soi đáy mắt, siêu âm tim. **25–50% mẹ nhiễm không triệu chứng** và **65,2%** ca không nhớ nhiễm → không có tiền sử không loại trừ.
+5. **[Cơ chế]** Vì sao tổn thương CRS mang tính **giảm sản đối xứng** thay vì hoại tử ồ ạt, và vì sao điếc có thể tiến triển thêm vài năm?
+   - **Đáp án:** Virus gây **chết tế bào theo chương trình ở tế bào đang phân chia chậm** và ức chế phân bào → cơ quan **thiếu tế bào**: mắt nhỏ, ống ốc giảm sản, hẹp nhánh động mạch phổi. Ngoài ra virus xâm nhập nội mạc mạch nhỏ → thiếu máu **stria vascularis và cơ quan Corti** → điếc tiếp nhận có thể **tiến triển vài năm đầu**, nên phải đo thính lực lặp lại.
+
 ## Bài liên quan chéo
 - [6102 – Nhiễm CMV bào thai](../6102-nhiem-cmv-bao-thai/lesson.md) — vôi hóa quanh não thất, nang dưới nội tủy
 - [6103 – Nhiễm Toxoplasma và Zika bào thai](../6103-nhiem-toxoplasma-va-zika-bao-thai/lesson.md) — vôi hóa rải rác vs ranh giới vỏ–chất trắng
