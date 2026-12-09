@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm phân tầng theo **% chu vi mống mắt còn lại**, so sánh **khâu vs artificial iris**, outcome **IOP, ECD, BCVA, mổ lại, PRO**.
    - **Nguồn:** PMC9542440 (2022); PMC6174745 (2018); PMC8423143 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe cùng một mắt trước và sau single-pass four-throw cho thấy gì, và điều gì KHÔNG được suy ra từ ảnh? (Ảnh: `images/3256_sft-truoc-sau_PMC13235860-Fig1.jpg`)
+   - **Đáp án:** Đồng tử giãn không đều 6,18 mm → tròn, trung tâm 2,59 mm; nhưng đây là khẩu độ giữ bằng chỉ polypropylene, không chứng minh cơ vòng hồi phục hay phản xạ ánh sáng trở lại.
+2. **[Hình ảnh]** Ảnh implant mống mắt thẩm mỹ trước và sau tháo: vì sao không được tư vấn "đổi màu mắt" bằng implant tiền phòng? (Ảnh: `images/3256_cosmetic-implant_PMC10956980-Fig1.jpg`)
+   - **Đáp án:** Implant áp sát mống mắt và góc tiền phòng → bít lỗ bè, viêm mạn, thiếu dinh dưỡng nội mô → phù giác mạc, glôcôm, teo mống mắt toàn bộ nhiều năm sau; có ca phải ghép giác mạc/keratoprosthesis nên đây là chống chỉ định.
+3. **[Thực hành]** Bệnh nhân 1 tuần sau phaco, đồng tử một bên 7 mm, chói nhiều: ba việc phải làm trước khi nghĩ tới mổ?
+   - **Đáp án:** Thử pilocarpin 1–2% (co lại = giãn do thuốc/Adie, không mổ), đo đồng tử chuẩn hóa hai mắt + soi góc tìm PAS, và xác nhận IOP ổn định ≥ 3 tháng, không viêm, đủ mô mống mắt, ECD còn dự trữ.
+4. **[Cơ chế]** Vì sao pilocarpin không làm nhỏ đồng tử trong UZS thật, và vì sao đích khẩu độ là 2,5–3 mm?
+   - **Đáp án:** Cơn tăng nhãn áp 40–65 mmHg làm cơ vòng thiếu máu/teo nên không còn co được; 2,5–3 mm là điểm cân bằng giữa nhiễu xạ (khẩu độ quá nhỏ) và quang sai bậc cao (quá lớn), bằng chứng là Strehl 0,064 → 0,210 và HO RMS 3,41 → 0,38 µm sau SFT.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

@@ -234,6 +234,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **RCT đa trung tâm** so **1.000 vs 5.000 cS** với outcome **nhũ tương, IOP, thị lực và OCT hoàng điểm 12 tháng**.
    - **Nguồn:** DOI 10.1159/000551074 (2026); PMC11051299 (2024).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM tiền đoạn ở mắt bơm dầu: kể ba dấu hiệu và một cạm bẫy khi đếm tổn thương. (Ảnh: `images/3258_hat-dau-tien-phong_UBM_PMC8793062-Fig1.jpg`)
+   - **Đáp án:** Giọt dầu tự do trong tiền phòng, giọt sát mặt sau giác mạc và hyperoleon/ngấm góc; giọt sát nội mô tạo ảnh giả hình kim (ghost image) nên dễ đếm thừa — phải đổi góc đầu dò.
+2. **[Hình ảnh]** So sánh soi gương góc và AS-OCT mặt trước mống mắt: tỷ lệ phát hiện và ý nghĩa tiên lượng? (Ảnh: `images/3258_hat-dau-goc-AS-OCT_PMC11543845-Fig1.jpg`)
+   - **Đáp án:** AS-OCT phát hiện 55,6% so với soi góc 35,6% (OR 13,4 cho hạt ở góc, độ nhạy 87,5%); hạt trên mặt mống mắt liên quan tăng nhãn áp sau mổ (p = 0,027) nên dùng AS-OCT để sàng lọc.
+3. **[Thực hành]** Mắt bơm dầu 11 tháng, IOP 28 mmHg, hạt lấp lánh ở góc dưới: xử trí theo bậc?
+   - **Đáp án:** Thuốc hạ nhãn áp + soi góc tìm dính; nếu không kiểm soát thì lấy dầu + rửa tiền phòng (cân nhắc trao đổi dịch–khí để giảm hạt sót); sau đó theo dõi SOI trên B-scan và OCT hoàng điểm vì glôcôm do dầu có thể tiến triển dù đã lấy dầu.
+4. **[Cơ chế]** Vì sao giọt dầu 1–2 µm lại gây tăng nhãn áp, và vì sao "đã lấy dầu" vẫn còn hạt?
+   - **Đáp án:** 80,8% số giọt có đường kính 1–2 µm, nhỏ hơn lỗ lưới bè nên đi vào đường thoát và bít lại; nhũ tương hóa không hồi phục và 100% mắt vẫn còn hạt trên B-scan khoảng 10 tuần sau lấy dầu.
+
 ## Bài liên quan chéo
 - [3253 – IOL canxi hóa: mờ dần sau phaco dù bao TRONG](../3253-iol-canxi-hoa-sau-phaco/lesson.md)
 - [1416 – Glôcôm do dầu silicon: cơ chế, yếu tố nguy cơ và xử trí](../1416-glaucom-do-dau-silicone/lesson.md)

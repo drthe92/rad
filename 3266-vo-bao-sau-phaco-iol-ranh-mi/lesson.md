@@ -326,6 +326,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **kích thước/vị trí lỗ bao sau + loại IOL + vị trí đặt**, outcome **di lệch, PCO, BCVA 1 năm**.
    - **Nguồn:** PMC13166750 (2026); PMC12446471 (2025); PMC13047016 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép hai mép bao sau trong thì hút–rửa: ảnh nào hyaloid còn, ảnh nào rách, và dấu hiệu nào mang tính động học? (Ảnh: `images/composite_flutter-vs-khong-flutter.jpg`)
+   - **Đáp án:** Trái — mép sắc, rung theo dòng chảy = hyaloid còn (11/11 không cần cắt dịch kính); phải — mép lườn sóng, không rung, có dịch kính trồi = hyaloid rách (9/9 phải cắt dịch kính trước + IOL rãnh thể mi). Chốt là quan sát mép trong 2–3 giây sau khi giảm chân không, không phải hình thái tĩnh.
+2. **[Hình ảnh]** UBM so sánh hai cách đặt IOL: đọc ACD, góc tiền phòng và nêu cái được/cái mất của optic capture. (Ảnh: `images/3266_ubm-ranh-mi-vs-capture_UBM_PMC12707385-Fig2.jpg`)
+   - **Đáp án:** Ca đại diện: rãnh thể mi ACD 2,96 mm, góc 42,2°; optic capture ACD 3,80 mm, góc 50,7–53,4° (trung bình loạt: 3,01 so với 3,60 mm, chênh 0,59 mm). Được: tiền phòng sâu và góc rộng hơn; mất: nghiêng nhiều hơn (1,8°/2,16° so với 0,83°/0,89°), nên không đặt IOL đa tiêu/toric ở rãnh.
+3. **[Thực hành]** Bao sau vỡ trong phaco: ba quyết định phải trả lời theo thứ tự, và việc đầu tiên ngay khi phát hiện?
+   - **Đáp án:** Dừng hút, giảm chân không về 0, hạ bình truyền rồi bơm viscoelastic phân tán; sau đó (1) hyaloid còn hay rách → có cắt dịch kính trước không, (2) vành bao trước còn đủ 360° không → IOL trong túi/optic capture hay rãnh thể mi ba mảnh, (3) mảnh nhân còn trong mắt không → lấy ngay hay theo dõi.
+4. **[Cơ chế]** Vì sao mảnh nhân thường nằm ở 6 giờ và vì sao mảnh nhân nguy hiểm hơn mảnh vỏ?
+   - **Đáp án:** Nhân đặc hơn dịch kính nên chìm xuống cực dưới, khuất sau mống mắt khi bệnh nhân ngồi. Protein crystallin là tự kháng nguyên che giấu → viêm màng bồ đào do thể thủy tinh, tắc bè gây tăng nhãn áp, và nguy cơ bong võng mạc 11,4% sau cắt dịch kính lấy mảnh.
+
 ## Bài liên quan chéo
 
 - [1442 – Mảnh thể thủy tinh sót ở tiền phòng](../1442-manh-the-thuy-tinh-con-sot/lesson.md) (mảnh **vỏ/nhân** trong tiền phòng — phù khu trú, UBM/AS-OCT)

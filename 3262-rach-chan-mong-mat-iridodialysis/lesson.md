@@ -217,6 +217,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh tiến cứu hai chiến lược với kết cục **glare score, thị lực tương phản, biến chứng nội mô**.
    - **Nguồn:** PMC11084487; PMC11900309.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép khuyết khu trú và khuyết lan rộng: mô tả dấu hiệu và giải thích vì sao bờ mống mắt thành dây cung. (Ảnh: `images/composite_iridodialysis_khu-tru_vs_lan-rong.jpg`)
+   - **Đáp án:** Notch đúng vị trí khuyết, bờ tự do của mống mắt tạo dây cung thẳng, vùng bong lộ thể mi sẫm và củng mạc trắng; vì một cung mống mắt bong khỏi thể mi, phần còn dính bị kéo về phía đồng tử.
+2. **[Hình ảnh]** UBM đầu dò 50 MHz ở mắt chấn thương đục: hai dấu hiệu được đánh dấu và chúng đổi kế hoạch mổ thế nào? (Ảnh: `images/3262_iridodialysis_UBM_PMC8357616-Fig2.jpg`)
+   - **Đáp án:** Mũi tên đỏ = iridodialysis (chân mống mắt tách), mũi tên vàng = zonule giãn/đứt; tổn thương zonule gặp ở 55,2% mắt chấn thương, hay ở 3–6 giờ cung → phải chuẩn bị CTR, đổi cách xử lý bao, nguy cơ rơi nhân.
+3. **[Thực hành]** Chấn thương đụng dập, notch 4 giờ cung, chói và nhìn đôi: nêu ba việc phải làm và ngưỡng khâu.
+   - **Đáp án:** Đo nhãn áp hai mắt (thấp → nghĩ khe thể mi), soi góc đủ 4 góc phần tư khi máu tan, UBM/B-scan đánh giá zonule; khâu khi khuyết > 2 giờ cung kèm triệu chứng, ra kim 1,5–2 mm sau rìa, khoảng 2 mối mỗi góc phần tư.
+4. **[Cơ chế]** Vì sao khâu bờ đồng tử không sửa được iridodialysis, và vì sao nhãn áp có thể thấp, bình thường hoặc cao sau cùng một chấn thương?
+   - **Đáp án:** Tổn thương là tách chân mống mắt khỏi thể mi/củng mạc nên chỉ mối khâu chân mống mắt ra củng mạc mới đóng được góc. Nhãn áp thấp khi kèm khe thể mi, cao khi có góc rẽ/dính góc (6,3–8,6% không ổn định sau khâu), bình thường khi thể mi giảm tiết bù trừ.
+
 ## Bài liên quan chéo
 
 - [3256 – Đồng tử giãn cố định sau UZS: pupilloplasty có đáng làm?](../3256-pupilloplasty-sau-uzs/lesson.md)

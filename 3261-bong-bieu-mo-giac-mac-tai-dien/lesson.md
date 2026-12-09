@@ -213,6 +213,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **độ chính xác chẩn đoán** đa trung tâm, so **CET-guided PTK vs fluorescein-guided PTK**, outcome **tái phát 12 tháng**.
    - **Nguồn:** PMC13077718 (2026); PMC12733406 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe + AS-OCT + topography của một mắt: ba dạng hình thái của EBMD và cơ chế từng dạng? (Ảnh: `images/3261_rce_EBMD_SlitLamp-ASOCT_PMC13703213-Fig1.jpg`)
+   - **Đáp án:** Mảng bản đồ do lá màng đáy rộng dưới biểu mô, vân tay do nếp gấp màng đáy song song, chấm do vi nang trong biểu mô; AS-OCT thấy dải tăng hồi âm dưới biểu mô và bề mặt không đều.
+2. **[Hình ảnh]** Bản đồ bề dày biểu mô (CET) so với fluorescein cùng ngày: bản đồ cho thêm thông tin gì và dùng để làm gì? (Ảnh: `images/3261_rce_ASOCT-CET_PMC13077718-Fig2.jpg`)
+   - **Đáp án:** Vùng CET ≥ 60 µm (nền 52–55 µm) lớn hơn vùng nhuộm fluorescein trung vị 9,26 mm² (95% CI 5,87–14,42), nên dùng để lập kế hoạch vùng đốt PTK và tránh đốt thiếu.
+3. **[Thực hành]** Bệnh nhân đau chói mỗi sáng, fluorescein âm: làm gì ngay tại giường để không bỏ sót?
+   - **Đáp án:** Soi ngược sáng + nghiệm pháp quệt tăm bông ẩm (cần ở 84,5% mắt, phát hiện 34 mắt trợt ẩn), hỏi tiền sử xước/phaco, khám mắt đối bên, bờ mi và cảm giác giác mạc.
+4. **[Cơ chế]** Vì sao RCES tái phát đúng một vị trí và đau đúng lúc thức giấc?
+   - **Đáp án:** Mặt phẳng yếu là giữa màng đáy biểu mô và lớp Bowman; sau chấn thương các sợi neo chưa tái lập hoàn chỉnh nên giữ "điểm yếu" vĩnh viễn. Ban đêm biểu mô ngậm nước và mi dính vào biểu mô, khi mở mắt lực kéo bóc cả tấm biểu mô ra.
+
 ## Bài liên quan chéo
 - [3255 – Loét giác mạc hình khiên trong VKC](../3255-vkc-loet-giac-mac-hinh-khien/lesson.md) — **cùng cơ chế "tổn thương cơ học bề mặt"**, nhưng **loét do nhú gai cọ xát**, không phải **khiếm khuyết bám của EBM**; xử trí khác (bóc mảng + màng ối).
 - [3204 – Loét giác mạc do thần kinh dưỡng](../3204-loet-giac-mac-than-kinh/lesson.md) — **chẩn đoán phân biệt bắt buộc**: **không đau**, **giảm cảm giác**, bờ loét cuộn; điều trị **ngược hẳn** RCES.

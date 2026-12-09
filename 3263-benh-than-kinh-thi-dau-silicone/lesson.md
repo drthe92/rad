@@ -201,6 +201,17 @@ flowchart TD
    - **Hướng nghiên cứu:** Registry đa trung tâm ghi **OCT + thị trường + mfERG** theo lịch cố định, so với chụp theo triệu chứng.
    - **Nguồn:** PMC9951486 (2023); PMC13169982 (2026); DOI 10.1016/j.survophthal.2025.08.011 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bản đồ độ dày RNFL và bản đồ lệch GCC trước và sau tháo dầu: vì sao GCL hồi phục còn RNFL thì không? (Ảnh: `images/3263_benh-than-kinh-thi-dau-silicone_OCT_JCM-2021.jpg`)
+   - **Đáp án:** GCL mỏng do lực cơ học/phù thoáng qua nên hồi phục khi hết lực (3–6 tháng); RNFL đã mất sợi trục thật (axon loss) và sợi trục trưởng thành không tái sinh.
+2. **[Hình ảnh]** Ảnh đáy mắt và OCT của mắt bơm dầu mờ trung tâm: vì sao "OCT gần bình thường" không loại trừ bệnh thần kinh thị do dầu? (Ảnh: `images/3263_benh-than-kinh-thi-dau-silicone_OCT_BMC-2023.jpg`)
+   - **Đáp án:** Có mắt mất tới 8 dòng thị lực mà OCT chỉ thay đổi rất kín đáo ở lớp rối ngoài/Henle, thậm chí không đổi lớp trong/ngoài; phải đo thêm RNFL + GCC + thị trường 10-2.
+3. **[Thực hành]** Mắt bơm dầu 4 tháng, võng mạc áp, IOP 16 mmHg, mờ trung tâm: ba bước phân biệt SORVL với glôcôm do dầu?
+   - **Đáp án:** Soi đĩa thị tìm lõm (SORVL thường không lõm), đo thị trường (ám điểm trung tâm/cecocentral thay vì ám điểm cung), chụp OCT RNFL + GCC; nếu là SORVL thì theo dõi và cân nhắc tháo dầu sớm khi võng mạc ổn định, tư vấn trước rằng tổn thương có thể không hồi phục.
+4. **[Cơ chế]** Vì sao dầu silicon vào được thị thần kinh sau mảnh sàng, và vì sao CT dễ bị đọc nhầm?
+   - **Đáp án:** Mảnh sàng không có hàng rào chặt, dầu đi theo chênh áp + chuyển động mắt + đại thực bào ăn giọt dầu; mô bệnh thấy 24% mắt có túi dầu sau mảnh sàng, tới 40% diện cắt. Trên CT dầu tăng đậm độ 59,9–74,2 HU nên dễ bị đọc thành máu tụ/u giao thoa, còn MRI thì giảm tín hiệu nên "im lặng".
+
 ## Bài liên quan chéo
 
 - [3258 – Nhũ tương hóa dầu silicon: hạt dầu ở tiền phòng/góc, hyperoleon](../3258-nhu-tuong-hoa-dau-silicone/lesson.md) *(đã có)*

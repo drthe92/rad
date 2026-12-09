@@ -269,6 +269,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT đa trung tâm so sánh **trab + MMC vs CLASS vs GATT** ở PSS có tổn thương thị thần kinh, phân tầng theo **PCR CMV**, outcome **IOP ≤ 21 không thuốc**, **số cơn tái phát**, **thất bại bọng**, **RNFL**.
    - **Nguồn:** PMC12518586 (2025); PMC12913144 (2026); PMC13357539 (2026); PMC11001245 (2024); PMC13133883 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe với các đốm tròn, đặc, đường kính đều ở mặt sau giác mạc: gọi là gì, gợi ý căn nguyên nào và bằng chứng định lượng? (Ảnh: `images/3257_KP-dong-xu_SlitLamp_PMC8189808-Fig1.jpg`)
+   - **Đáp án:** KP hình đồng xu — gợi ý CMV mạnh nhất, làm tăng khả năng PCR dương với OR 6,01 (p = 0,044); KP chỉ gặp ở 45,38% mắt PSS nên không có KP không loại trừ.
+2. **[Hình ảnh]** Ba lần đo RNFL của cùng một mắt sau cơn nhãn áp 60 mmHg: 132,99 → 67,3 → 60,33 µm. Giải thích và nêu hệ quả thực hành. (Ảnh: `images/3257_RNFL-OCT_PMC5602734-Fig1.jpg`)
+   - **Đáp án:** Ngày 3 RNFL dày giả do phù sợi thần kinh trong cơn, sau đó mỏng thật khi phù hết; vì vậy không đo RNFL trong cơn mà đo lại sau khi hết viêm 3–6 tháng và luôn so mắt bên.
+3. **[Thực hành]** Nam 40 tuổi, một mắt, IOP 48 mmHg, 5 tế bào tiền phòng, KP đồng xu, góc mở, không dính sau. Nêu ba bước tiếp theo theo đúng thứ tự.
+   - **Đáp án:** Hạ nhãn áp tại chỗ ± acetazolamide; chọc tiền phòng PCR CMV/HSV/VZV ngay trong cơn trước khi dùng corticoid mạnh; đếm tế bào nội mô, soi góc/đáy mắt rồi mới quyết định — PCR CMV dương chuyển sang ganciclovir.
+4. **[Cơ chế]** Vì sao PSS có "nhãn áp rất cao nhưng viêm rất nhẹ", và vì sao nhãn áp bình thường giữa các cơn vẫn làm mất thị trường?
+   - **Đáp án:** Viêm khu trú ở lưới bè và nội mô — nơi dòng thủy dịch đi qua toàn bộ — nên một lượng nhỏ tế bào/fibrin đủ tăng sức cản mà không tạo mủ; tổn thương tích lũy theo số cơn (biên độ × số cơn), 26,4% thành glôcôm thứ phát, dao động nền gấp 1,70 lần và 60% mất RNFL 1,40 µm/năm.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

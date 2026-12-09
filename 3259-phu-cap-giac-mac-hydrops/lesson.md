@@ -232,6 +232,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đoàn hệ so sánh **DALK vs PKP** ở mắt đã lành phù cấp, outcome **thủng trong mổ, sống ghép 5 năm, BCVA, loạn thị**.
    - **Nguồn:** PMC12912035 (2026); PMC13229636 (2026); PMC12383977 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ba khung đèn khe và AS-OCT của một mắt phù cấp: mô tả dấu hiệu chính và giải thích vì sao fluorescein âm. (Ảnh: `images/3259_hydrops_SlitLamp_PMC12383977-Fig3.jpg`)
+   - **Đáp án:** Mảng đục trắng–xám khu trú tại đỉnh chóp, bề mặt gồ, AS-OCT có chóp nhô và nhiều khoang giảm hồi âm (khe dịch trong mô đệm); fluorescein âm vì biểu mô còn nguyên, nước nằm trong mô đệm chứ không phải ổ loét.
+2. **[Hình ảnh]** Ảnh một mắt phù cấp có thêm tổn thương thứ hai: đó là gì và vì sao tuyệt đối không chỉ nhỏ corticoid? (Ảnh: `images/3259_nhiem-kem_SlitLamp_PMC11952767-Fig3.jpg`)
+   - **Đáp án:** Thâm nhiễm giác mạc + mủ tiền phòng (hypopyon) = phù cấp kèm viêm giác mạc nhiễm trùng (2,7% ca phù cấp, cả 3 ca đều atopy nặng); corticoid làm nhiễm bùng phát, tăng nguy cơ thủng và che dấu — phải cạo bệnh phẩm, cấy rồi kháng sinh tăng cường.
+3. **[Thực hành]** Bệnh nhân keratoconus đau, mờ một mắt 2 ngày, không mủ: bốn việc phải làm trước khi điều trị nội khoa?
+   - **Đáp án:** Fluorescein + đèn khe tìm thâm nhiễm/hypopyon và Seidel, đo nhãn áp (loại glôcôm góc đóng), AS-OCT/UBM xác nhận rách DM + khe dịch, soi mắt còn lại + bản đồ giác mạc; kèm tư vấn cấm dụi mắt.
+4. **[Cơ chế]** Vì sao phù khu trú đúng đỉnh chóp, và vì sao bề dày 848 → 588 µm sau 4 tuần mà thị lực chỉ từ 1,75 xuống 1,15 logMAR?
+   - **Đáp án:** Đỉnh chóp là nơi giác mạc mỏng nhất và DM chịu ứng suất lớn nhất nên rách tại đó, dịch chỉ vào được quanh lỗ rách; khi phù hết vẫn còn sẹo mô đệm và loạn thị không đều nên thị lực không về bình thường.
+
 ## Bài liên quan chéo
 
 - [3254 – Dải canxi hóa giác mạc](../3254-dai-canxi-hoa-giac-mac/lesson.md) (phù giác mạc mạn là nguyên nhân canxi hóa)

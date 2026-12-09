@@ -223,6 +223,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT **phân tầng theo thể lâm sàng**, outcome **điểm dấu rìa, nốt Trantas, IOP, thời gian đến leo thang**.
    - **Nguồn:** PMC12343550 (2025); PMC12534624 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh đèn khe rìa trên–thái dương: mô tả hai dấu hiệu và giải thích vì sao "nốt trắng" không phải mủ. (Ảnh: `images/3260_limbal-vkc_SlitLamp_PMC10577227-Fig2.jpg`)
+   - **Đáp án:** Nhú rìa và nốt Horner–Trantas; nốt là ổ tụ eosinophil thoái hóa + mảnh xác tế bào biểu mô, không phải bạch cầu đa nhân — không cần kháng sinh, không nặn/chà.
+2. **[Hình ảnh]** Khối sền sệt ở rìa có mạch nuôi, xâm lấn giác mạc: vì sao không được gọi "VKC thôi" rồi theo dõi? (Ảnh: `images/3260_osnn-gia-PEH_SlitLamp-UBM_PMC10880557-Fig1.jpg`)
+   - **Đáp án:** Tổn thương 7–2 giờ, mạch nuôi rõ, xâm lấn giác mạc 3 mm, kèm pseudogerontoxon; tế bào học ấn và mô học xác nhận OSSN chứ không phải PEH lành tính — cần MMC, cắt rộng 4 mm + cryo + màng ối.
+3. **[Thực hành]** Vì sao mọi trẻ VKC phải đo nhãn áp và chụp topography mỗi lần khám, không chỉ khi "nặng"?
+   - **Đáp án:** Trong 1.096 ca VKC có keratoconus 18,43%, glôcôm 10,95% và đục thể thủy tinh do corticoid 11,41%; corticoid chỉ dùng nhẹ–ngắn và phải theo dõi IOP mỗi lần khám.
+4. **[Cơ chế]** Vì sao thể rìa đe dọa thị lực, và "LSCD chức năng" khác LSCD thật ở đâu?
+   - **Đáp án:** Rìa chứa tế bào gốc; viêm mạn làm mất tế bào gốc → kết mạc hóa, tân mạch, LSCD (5,29% ca VKC). LSCD chức năng là viêm làm kết mạc phủ lên giác mạc nhưng tế bào gốc chưa mất hết, nên kháng viêm tích cực có thể hồi phục (ca 15 tuổi: 4 tháng 0,4/0,2, 7 tháng 0,6/0,5), còn ngừng thuốc thì tái phát.
+
 ## Bài liên quan chéo
 - [3255 – Loét giác mạc hình khiên trong VKC](../3255-vkc-loet-giac-mac-hinh-khien/lesson.md) — **cùng bệnh nền**, nhưng **loét khiên** là biến chứng **cơ học ở 1/3 trên**; thể rìa tập trung ở **rìa – tế bào gốc – LSCD**.
 - [1451 – VKC + keratoconus ở trẻ](../1451-vkc-keratoconus-cxl/lesson.md) — **keratoconus 18,43%** trong VKC; **kiểm soát viêm và dụi mắt trước–sau CXL**.

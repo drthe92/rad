@@ -254,6 +254,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT so sánh **3 loại tamponade ± rạch xả**, outcome **áp DM ngày 7, BCVA 3 tháng, IOP, biến chứng**.
    - **Nguồn:** PMC4926564 (2016); PMC12287622 (2025); PMC13422910 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** AS-OCT tiền đoạn sau phaco: mô tả "hai đường" và giải thích vì sao giác mạc đục mà không có mủ. (Ảnh: `images/3264_dmd_AS-OCT_PMC11462704-Fig2.jpg`)
+   - **Đáp án:** Đường tăng hồi âm của mặt sau mô đệm và của DM, ở giữa là khoang giảm hồi âm (dịch); nội mô trên mảnh DM không áp sát mô đệm nên mất tác dụng bơm cục bộ, nước tích ở mặt tiếp giáp làm mô đệm ngậm nước và tán xạ — không có tế bào viêm.
+2. **[Hình ảnh]** Ba thời điểm AS-OCT của một ca DMD 732 µm: đọc hình và nêu tiêu chí khiến ca này phải can thiệp. (Ảnh: `images/3264_bom-khi_AS-OCT_PMC11836178-Fig3.jpg`)
+   - **Đáp án:** (a) DM tách 732 µm ở vùng trung tâm, vượt ngưỡng 300 µm và nằm ở vùng 1 theo HELP nên có chỉ định can thiệp; (b) bóng khí ép DM vào mô đệm (tamponade cơ học); (c) sau 10 ngày DM áp lại, mô đệm mỏng.
+3. **[Thực hành]** Giác mạc vẫn đục 7–10 ngày sau phaco "trơn": bốn việc cần làm trước khi kết luận "phù sẽ tự hết"?
+   - **Đáp án:** Đèn khe + fluorescein/Seidel (loại hở vết mổ), đo IOP, AS-OCT (hoặc UBM nếu quá đục) đo chiều cao, chiều dài, vùng 1–3 và tìm mép cuộn/rách, rồi áp HELP; planar < 1 mm ngoại vi theo dõi (43/43 tự khỏi), non-planar/trung tâm thì bơm khí.
+4. **[Cơ chế]** Vì sao bong DM gây phù đúng vùng DM đã tách, và vì sao đèn khe dễ bỏ sót?
+   - **Đáp án:** Nội mô đi kèm mảnh DM bị tách nên chỉ mất chức năng bơm tại chỗ, nước tích ở mặt tiếp giáp DM–mô đệm; khi mô đệm đã đục thì tán xạ che mất đường DM, chỉ AS-OCT/UBM mới định vị và đo được khoang tách.
+
 ## Bài liên quan chéo
 
 - [3259 – Phù cấp giác mạc trong giác mạc hình chóp](../3259-phu-cap-giac-mac-hydrops/lesson.md) (**rách** DM gây phù cấp — phân biệt với **bong** DM sau mổ)
