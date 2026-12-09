@@ -36875,7 +36875,37 @@
    "sha256": "8a8f72713c7e1e3622c29e930ba7eebd0e78cf149bcd49e0f86ea939d1cff1a7",
    "size": 417428,
    "etag": "dc4dbfc7a649e61a20c13f6b0a3a699b"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_UBM_PMC10697250-F3.jpg": {
+   "sha256": "ce58bd0576ae68a626e88b13cfe3ff7978d36bd091430c8cbc09529fcadd513a",
+   "size": 12761,
+   "etag": "28717b86f81563807cb63421d380ae26"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_UBM_PMC8887914-F2.jpg": {
+   "sha256": "0506511c6d3b443f33a0721e0f5f3140d0186f4dd19e61c478a8590b19640aad",
+   "size": 223577,
+   "etag": "7f449357d809e63287e372cf52ffbf5c"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_UBM_PMC13073484-F1.png": {
+   "sha256": "e6ab44fa1a49576ed134b01b256217e5acf4a3e079fc639d45753f04825bdaad",
+   "size": 601738,
+   "etag": "edddc2b5d315696e9ff5b120e3304ddf"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_UBM_PMC8887914-F3.jpg": {
+   "sha256": "2799d31e508d7dbb511b634856a732e2acfb4ccedc1e5f48bde9861c18d7bfd6",
+   "size": 224102,
+   "etag": "1798154b0ab004fb5b8c26f824dd03c8"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_AS-OCT_PMC11682431-F1.png": {
+   "sha256": "2eeefe61f3521ca9eadccdec976fd8e73bce5a83686839ee0071b05b850272fc",
+   "size": 302186,
+   "etag": "dd382d9e45d6f64af13080875ab6df2b"
+  },
+  "3408-goc-dong-nguyen-phat-va-mong-mat-phang/images/3408_goc-dong_UBM_PMC13073484-F2.png": {
+   "sha256": "e454dd633c973aed94be8cdac4785dd34f7b1b676ea98432dd86ff5d60fb8048",
+   "size": 413812,
+   "etag": "ebcfd41cfaf1423426dc9d73d4e05d84"
   }
  },
- "generated_at": "2026-12-09T17:22:49Z"
+ "generated_at": "2026-12-09T19:48:50Z"
 }

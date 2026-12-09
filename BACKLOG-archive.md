@@ -3116,3 +3116,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-09: flip #9512 → xong; append **#9513** (3466 nanophthalmos/hyperopia cao, đã check_duplicates).
 - 2026-12-09: viết 3466 (nanophthalmos/viễn thị cao — sinh trắc AL/RCS/SFCT, phân biệt RAM–PACD, nguy cơ phaco); verify PASS 9/9, 1507 bài/1507 card; flip 3466, append 3467 (mộng thịt).
 - 3466: 4 ảnh (3 CC BY, 1 CC BY-NC-ND nguyên bản), R2 upload OK; nguồn PMC12584219/13390387/10488421/13821673/13224645/13216057/12583281/13543366/12813183.
+- 2026-12-09: bài **3408** (PACD & plateau iris): **rãnh thể mi xóa ≥ 2 góc AUC 0,969**, **APCP 0,75 vs 0,47 mm**, **CACD 2,44 vs 2,15 mm**; sau LPI **AOD500 90,1→146,2→128,4 µm nhưng TCPD không đổi**, **67% vẫn đóng ≥ 2 góc**; AS-OCT thủ công **Se 56,47–77,78%/Sp 48,94–64,29%**; 6 ảnh CC BY/CC BY-NC/ND/SA.
+- 2026-12-09: flip #9470 → xong; append **#9514** (3455 ICL & góc đóng, đã check_duplicates).
