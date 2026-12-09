@@ -36905,7 +36905,27 @@
    "sha256": "e454dd633c973aed94be8cdac4785dd34f7b1b676ea98432dd86ff5d60fb8048",
    "size": 413812,
    "etag": "ebcfd41cfaf1423426dc9d73d4e05d84"
+  },
+  "3409-glocom-nhan-ap-binh-thuong-va-gia-glocom/images/3409_giao-thoa-band-atrophy_PMC11306754-41433_2024_3187_Fig3_HTML.jpg": {
+   "sha256": "507b5125cf28ab9dbb4250bf2730e12b75a5e06204f04f9eef98726c3f772800",
+   "size": 130846,
+   "etag": "057559903e7b8817ae3f23f9cdabfda3"
+  },
+  "3409-glocom-nhan-ap-binh-thuong-va-gia-glocom/images/3409_ntg-DH_PMC7474082-41598_2020_71183_Fig4_HTML.jpg": {
+   "sha256": "31fed8bf0ec3ed935b58d5bd908be58ed62fa1050456eb1696236f1afe8c7e34",
+   "size": 283353,
+   "etag": "40d43d3958a9d0eb763b9b69b4b9dc78"
+  },
+  "3409-glocom-nhan-ap-binh-thuong-va-gia-glocom/images/3409_ntg-LC-defect_PMC13615988-10384_2026_1371_Fig3_HTML.jpg": {
+   "sha256": "4171f757a3c51d670d7738740d1606ae43bc8f4b35b27b8d60250484c7562b8b",
+   "size": 740387,
+   "etag": "c3f79d2851efaee329178671f73e9ce2"
+  },
+  "3409-glocom-nhan-ap-binh-thuong-va-gia-glocom/images/3409_giao-thoa-binasal-GCIPL_PMC11306754-41433_2024_3187_Fig4_HTML.jpg": {
+   "sha256": "64eb5743338db96ff1805f5fc7b79b576756ff4f1f1f3d4f9e43f957fb2af6b8",
+   "size": 105638,
+   "etag": "59ef1d4f5ba1f3f787bac37e4fbbd3ea"
   }
  },
- "generated_at": "2026-12-09T19:48:50Z"
+ "generated_at": "2026-12-09T21:26:04Z"
 }
