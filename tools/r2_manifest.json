@@ -36840,7 +36840,22 @@
    "sha256": "7240fb9156ae66c7bd23df78448bdc9b6f5d51aa0f43aa2872f43eaf7abfa1b9",
    "size": 647603,
    "etag": "59041dedddd5ac11e0d9b7f88abbd875"
+  },
+  "3465-nep-hac-mac-va-nep-vong-mac/images/3465_nep-hac-mac_SD-OCT_PMC8299424-F2.jpg": {
+   "sha256": "66c4d06ef66a3be25c9853a786072d8246ca047fedebc2a83695f379f930bd4f",
+   "size": 114009,
+   "etag": "1edc171a2c609bc666d2123dd7ff9780"
+  },
+  "3465-nep-hac-mac-va-nep-vong-mac/images/3465_nep-hac-mac_Color-BAF-OCT_PMC7585264-F1.jpg": {
+   "sha256": "909a96da2e7a8cadf08465044efcf237b295888c5e889018a8450c9e06603949",
+   "size": 146371,
+   "etag": "8e6eadc7b970a3f21beb2918dc77ba57"
+  },
+  "3465-nep-hac-mac-va-nep-vong-mac/images/3465_nep-hac-mac_OCT_PMC8343460-F2.jpg": {
+   "sha256": "03b986b319a9cc260682383bc13c5a467a7cf2cd6e2637a314dce30353ed6d3e",
+   "size": 53781,
+   "etag": "7ebb6b7ae2c2aef58711fcfed4743c5f"
   }
  },
- "generated_at": "2026-12-09T13:43:30Z"
+ "generated_at": "2026-12-09T16:39:15Z"
 }
