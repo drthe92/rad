@@ -223,6 +223,17 @@ flowchart TD
    - **Hướng nghiên cứu:** theo dõi dọc nhóm chỉ theo dõi vs chọc hút vs cắt trọn, ghi **tái phát, nhiễm, rò, khô mắt**; xác định tiêu chí "nang cần mô bệnh".
    - **Nguồn:** PMC11020823; PMC10391419; PMC6074379.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Chuỗi MRI của một nang thùy mi phải: T1 fat-sat, T1 fat-sat sau tiêm, T2 fat-sat và các mặt cắt sau tiêm. Nang có tín hiệu thế nào trên T1/T2, vì sao không ngấm thuốc, và ba dấu hiệu chốt "nang nước mắt" là gì? (Ảnh: `images/3319_dacryops_MRI-PMC12819838-Fig13.jpg`)
+   - **Đáp án:** Nang T1 thấp/trung gian, T2 rất cao, chỉ có thể viền thành mỏng sau tiêm vì thành là mô xơ 0,1–0,2 mm, không có mô đệm giàu mạch. Ba dấu chốt: dịch đồng nhất không phần đặc, không ngấm thuốc, không phá xương — kèm lật mi thấy nang dưới kết mạc dọc đường ống tuyến lệ.
+2. **[Hình ảnh]** Hai khối nang vùng hốc mắt trước, cùng "không ngấm thuốc": một nang sáng trên T2 fat-sat, một nang tối. Vì sao khác nhau, và cần thêm chuỗi xung nào để chốt? (Ảnh: `images/composite_dacryops-vs-dermoid.jpg`)
+   - **Đáp án:** Nang sáng là dacryops chứa dịch nước (T2 dài, không mất tín hiệu khi fat-sat); nang tối là nang bì chứa mỡ (T1 sáng, mất tín hiệu trên T2 fat-sat, −100 đến −50 HU). Chốt bằng T1 trước và sau fat-sat + CT đo HU, không dựa vào một chuỗi T2.
+3. **[Thực hành]** Bé gái 6 tuổi có khối mi trên, lật mi thấy nang xanh xám dính bờ tarsus kèm dải xơ ngang và sẹo kết mạc. Chẩn đoán là gì, vì sao dính bờ tarsus quan trọng, và chọn đường mổ nào?
+   - **Đáp án:** Nang ống tuyến Wolfring (dacryops của tuyến lệ phụ). Dính bờ tarsus + dải xơ ngang + sẹo kết mạc phân biệt với nang kết mạc/inclusion cyst. Chọn đường mi vì đường kết mạc rách nang nhiều hơn (p = 0,009) và sụp mi sau mổ nhiều hơn; tái phát đường mi 2/48 (4,2%).
+4. **[Thực hành]** Vì sao không nên chọc hút dacryops "để xem dịch", nhất là ở mắt có sẹo kết mạc lan rộng?
+   - **Đáp án:** Chọc hút làm nang tái đầy, không cho mô học, có thể gây nhiễm/rò; 6 bệnh nhân trong loạt 48 đã chọc hút/chọc kim trước khi chuyển đến và bị tái phát. Ở mắt có sẹo kết mạc toàn bộ, có thể chỉ còn một ống dẫn lạc chỗ (Schirmer 1 mm so với 18 mm), nên can thiệp mù có thể gây khô mắt tuyệt đối.
+
 ## Bài liên quan chéo
 - [424 – Tuyến lệ: viêm vs u](../424-tuyen-le/lesson.md) (gamut tuyến lệ to, IgG4, u tuyến đa dạng)
 - [3230 – Khối tuyến lệ PA/ACC/lymphoma/IgG4](../3230-khoi-tuyen-le/lesson.md) (ADC, wedge sign, xâm lấn xương — phân tầng khối đặc)

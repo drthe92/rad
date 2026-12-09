@@ -278,6 +278,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu tiến cứu theo tuổi, so **tái phát, thị lực, nhược thị, biến chứng**.
    - **Nguồn:** PMID 17822446 (2007); PMID 30348643 (2019); PMC13171844 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân 30 tuổi thấy "bóng đen" mắt phải chỉ khi nằm sấp; sinh hiển vi có nang sắc tố nhỏ ở 6 giờ, di động; UBM cho vách rất mỏng, không hồi âm, không dính. Đây là loại nang nào, vì sao không chọc hút, và xử trí? (Ảnh: `images/3318_iris-cyst_Anh-mat-PMC4745941-Fig1.jpg`)
+   - **Đáp án:** Nang biểu mô sắc tố mống mắt (IPE) tự do — chiếm < 1% nang IPE nguyên phát, đa số đứng yên. Không chọc vì làm vỡ vách, gieo biểu mô thành màng lan tỏa; nang nhỏ, không biến chứng nên theo dõi hàng năm.
+2. **[Hình ảnh]** Mắt phải mờ 1 tuần, góc đóng 7–10 giờ; UBM cho khoang trống âm sau mống mắt đẩy rễ mống mắt ra trước. Nang nằm ở đâu, vì sao gây đóng góc, và can thiệp nào phù hợp? (Ảnh: `images/3318_iris-cyst_Anh-mat-UBM-PMC13171844-Fig1.jpg`)
+   - **Đáp án:** Nang IPE nằm **sau mống mắt**, đẩy rễ mống mắt ra trước làm hẹp/đóng góc thứ phát (dễ bị gọi nhầm là glôcôm góc đóng nguyên phát). Xử trí: cắt nang qua nội soi, giữ mô đệm mống mắt trước; ca gốc ổn định thị lực và nhãn áp sau 3 tháng.
+3. **[Thực hành]** Nang chiếm 2/3 tiền phòng, che trục thị giác, AS-OCT thấy nang chạm nội mô nhưng không vượt mặt phẳng mống mắt. Hai nguy cơ chính là gì, vì sao không chọc hút đơn thuần, và kế hoạch?
+   - **Đáp án:** Nguy cơ mất bù giác mạc do chạm nội mô và glôcôm/đóng góc. Chọc hút đơn thuần dễ tái phát và có thể chuyển thể màng; kế hoạch là cắt bỏ trọn ± sector iridectomy, bảo vệ nội mô, theo dõi ECD + nhãn áp (nếu dùng cồn/5-FU phải bơm viscoelastic bảo vệ nội mô).
+4. **[Cơ chế]** Vì sao nang cấy ghép thứ phát thường lớn dần và có vách dày/hồi âm trong lòng, trong khi nang IPE nguyên phát thường đứng yên, vách mỏng, không hồi âm?
+   - **Đáp án:** Nang cấy ghép là biểu mô bề mặt bị đưa vào mô đệm mống mắt có mạch máu — môi trường thuận lợi cho tăng sinh và tiết dịch vào lòng, nên nang to dần và có thể chứa tế bào thoái hóa/máu. Nang IPE nguyên phát nằm giữa hai lớp biểu mô sắc tố, không có mô đệm mạch nuôi, nên đa số đứng yên và có lòng trống trên UBM.
+
 ## Bài liên quan chéo
 
 - [3317 – Xâm nhập biểu mô vào tiền phòng (epithelial downgrowth): màng sau giác mạc bờ cuộn](../3317-xam-nhap-bieu-mo-vao-tien-phong/lesson.md)

@@ -205,6 +205,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đồng thuận Delphi + nghiên cứu đa trung tâm dùng **cùng máy, cùng giờ, cùng protocol** để tách khác biệt thiết bị khỏi khác biệt bệnh nhân.
    - **Nguồn:** PMC11117033 (2022); DOI 10.1016/j.ajo.2019.08.002 (2019); PMC8213071 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân Fuchs sau DMEK không biến chứng, ngày 8 CCT tăng so với trước mổ, thị lực mờ hơn, nhưng AS-OCT thấy mảnh ghép dính toàn bộ. Đồ thị CCT/thị lực theo thời gian cho thấy điều gì, và đây có phải thất bại tiên phát không? (Ảnh: `images/3313_cct-va-thi-luc-sau-dmek_BIEU-DO_PMC9983850-F2.jpg`)
+   - **Đáp án:** CCT tăng lên đỉnh khoảng ngày 8 rồi giảm dần, thị lực xấu tạm rồi cải thiện từ tháng 1 — đây là phù sau mổ sinh lý, không phải thất bại tiên phát. CCT ngày 8 không tương quan với thị lực 12 tháng (r = 0,04), chỉ CCT tháng 1–12 mới tương quan (r = 0,29–0,49).
+2. **[Hình ảnh]** Mắt ghép nguy cơ cao đỏ nhẹ và mờ dần ở tháng 6–9, nhưng CCT trên máy đo "không tăng rõ". Đồ thị En/DMT so với CCT trước thải ghép giải thích vì sao CCT bình thường vẫn có thể là thải ghép; ngưỡng nào có ý nghĩa tiên lượng? (Ảnh: `images/3313_en-dm-truoc-thai-ghep_BIEU-DO_PMC8282599-F1.jpg`)
+   - **Đáp án:** Nhóm thải ghép có En/DMT tăng rõ trong khi CCT gần như không đổi giữa hai nhóm. En/DMT ≥ 18 µm có HR 6,89 (95% CI 2,03–23,4) và tăng khoảng 5,3 tháng trước chẩn đoán lâm sàng; CCT một mình không phân biệt được (p = 0,7).
+3. **[Thực hành]** CCT "tăng 30 µm" ở lần tái khám, nhưng lần trước đo bằng siêu âm còn lần này đo bằng AS-OCT trên cùng một mắt. Trước khi gọi là thất bại mảnh ghép, bạn làm gì?
+   - **Đáp án:** Không so trực tiếp hai máy: siêu âm và AS-OCT chênh hệ thống 26,42 ± 9,53 µm trên cùng 100 mắt. Đo lại cùng một máy, 2–4 giờ sau khi thức, trung bình ≥ 3 lần, và đặt cạnh nhãn áp + AS-OCT mảnh ghép + ECD + thị lực; chỉ theo dõi tiếp nếu các yếu tố này ổn.
+4. **[Cơ chế]** Vì sao CCT bình thường không loại trừ nội mô kém, trong khi CCT cao cũng không đồng nghĩa mảnh ghép hỏng?
+   - **Đáp án:** ECD đếm số tế bào còn lại, còn CCT đo hệ quả thủy lực; tế bào còn lại có thể to ra và bơm bù, nên 5 năm sau DMEK có ECD 900 mà CCT vẫn 551 µm và giác mạc trong. Ngược lại CCT cao có thể do nhãn áp, dịch mặt phân cách, mảnh ghép DSAEK dày hoặc phù biểu mô, nên phải tách lớp bằng AS-OCT.
+
 ## Bài liên quan chéo
 - [3312 – Đếm tế bào nội mô (ECD) sau ghép: con số nào đáng tin](../3312-dem-te-bao-noi-mo-giac-mac-sau-ghep/lesson.md) (CCT bình thường với ECD thấp; sai số đo)
 - [3311 – Bong mảnh ghép nội mô tái phát sau rebubble](../3311-bong-manh-ghep-tai-phat-sau-rebubble/lesson.md) (CCT tuần 1; giá ECD của rebubble)

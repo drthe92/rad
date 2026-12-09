@@ -195,6 +195,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu chẩn đoán người lớn + thử nghiệm tại thực địa.
    - **Nguồn:** PMC2700877 (2009); PMC5622811 (2017); PMC12781296 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Trẻ 3 tuổi sốt 4 ngày, co giật, hôn mê, lam máu dương *P. falciparum*. Ảnh đáy mắt có xuất huyết trung tâm trắng rải rác, xuất huyết dạng vệt ở hoàng điểm, trắng hoàng điểm nhẹ và một đốm bông. Dấu hiệu nào đặc hiệu cho sốt rét, dấu hiệu nào không, và một xét nghiệm chốt? (Ảnh: `images/3324_malarial-retinopathy_Fundus_Beare2023-F1.jpg`)
+   - **Đáp án:** Đặc hiệu là **trắng võng mạc** và **mạch đổi màu**; không đặc hiệu là xuất huyết (kể cả trung tâm trắng), phù đĩa thị và đốm bông. Chốt bằng soi đáy mắt + lam máu; thêm MR vào định nghĩa lâm sàng nâng độ đặc hiệu chẩn đoán sốt rét thể não từ 61% lên 95%.
+2. **[Hình ảnh]** Cùng bệnh nhi: ảnh đỏ-trắng (red-free) và chụp mạch huỳnh quang (FFA). Vùng giảm huỳnh quang trên FFA tương ứng với gì trên ảnh red-free, và điều đó chứng minh cơ chế nào? (Ảnh: `images/3324_malarial-retinopathy_Fundus-redfree-FFA_Beare2023-F2.jpg`)
+   - **Đáp án:** Vùng **mao mạch không tưới máu (CNP)** trên FFA khớp vị trí với vùng trắng lan rộng trên red-free. Điều này chứng minh trắng võng mạc là **thiếu máu cục bộ lớp trong** do tắc vi mạch bởi sequestration, không phải dịch hay thâm nhiễm; CNP gặp ở 76% trẻ sốt rét thể não.
+3. **[Thực hành]** Trẻ hôn mê sốt tại vùng lưu hành, soi đáy mắt chỉ thấy 1–5 xuất huyết ở **một mắt**, không có trắng võng mạc hay mạch đổi màu. Có tính là bệnh võng mạc do sốt rét không, và thái độ điều trị?
+   - **Đáp án:** Theo đề xuất 2025, trường hợp này tính là **MR âm** — cách làm nâng độ đặc hiệu từ 73,0% lên 88,0% mà không giảm độ nhạy (94,3%). Vẫn phải điều trị sốt rét nặng (artesunate tĩnh mạch), mở rộng chẩn đoán phân biệt nguyên nhân hôn mê và soi lại sau 24–48 giờ.
+4. **[Cơ chế]** Vì sao trắng võng mạc trong sốt rét thể não lại thành nhiều "vá" rời rạc và nằm ở lớp trong, thay vì một vùng lớn theo lãnh thổ động mạch?
+   - **Đáp án:** Sequestration xảy ra ở mao mạch và tiểu tĩnh mạch sau mao mạch — đơn vị rất nhỏ — nên thiếu máu tạo nhiều ổ rời rạc. Mao mạch võng mạc chỉ nuôi lớp trong, nên thiếu máu cục bộ khu trú ở lớp trong; OCT thấy vùng tăng hồi âm lớp trong ở 81% trẻ, không phải dịch dưới võng mạc.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md) (bảng DDx đáy mắt)
 - [453 – Bệnh võng mạc tăng huyết áp và thiếu máu](../453-benh-vong-mac-tang-huyet-ap-va-thieu-mau/lesson.md) (xuất huyết trung tâm trắng, đáy mắt nhạt)

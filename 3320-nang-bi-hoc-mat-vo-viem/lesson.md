@@ -221,6 +221,17 @@ flowchart TD
    - **Hướng nghiên cứu:** so sánh chiến lược **"chụp tất cả" vs "chụp theo dấu hiệu"** với kết cục **tái phát, thời gian mổ, biến chứng, chi phí**.
    - **Nguồn:** PMID 28089745 (DOI 10.1016/j.jaapos.2016.09.023); PMID 33198489 (DOI 10.1177/1120672120964686).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé 4 tuổi có khối góc trên–thái dương trái, không đau; CT trục không cản quang cho khối bầu dục, bờ rõ. Đậm độ của khối là gì, có phá xương không, và ba chẩn đoán phân biệt? (Ảnh: `images/3320_nang-bi-hoc-mat_CT_Cureus-PMC12925083-F1.jpg`)
+   - **Đáp án:** Khối có đậm độ mỡ (âm, tương đương mỡ hốc mắt), bờ rõ, **không phá xương**, nằm ngoài nón góc trên–thái dương — nang bì chưa vỡ. Phân biệt: lipoma (không vỏ), epidermoid (ít mỡ, hạn chế khuếch tán), nang bì vỡ (bờ mất rõ, viêm quanh).
+2. **[Hình ảnh]** Cùng bệnh nhi: CT, T1 không xóa mỡ và T1 fat-sat đặt cạnh nhau. Chuỗi xung nào chốt bản chất mỡ, và nếu khối vẫn sáng sau fat-sat thì nghĩ gì? (Ảnh: `images/composite_nang-bi_mo-T1-T1FS.jpg`)
+   - **Đáp án:** T1 fat-sat là chuỗi chốt: tín hiệu tắt hoàn toàn = mỡ thật (sebum/cholesterol). Nếu vẫn sáng sau fat-sat, nghĩ máu bán cấp/methemoglobin, protein đặc hoặc fat-sat không đều; đối chiếu CT và ảnh trừ.
+3. **[Thực hành]** Bé 3 tuổi sưng đỏ quanh hốc mắt phải, có lỗ da nhỏ vùng trán–thái dương, sốt nhẹ. Vì sao không thể chỉ điều trị "viêm mô tế bào", và cần làm gì?
+   - **Đáp án:** Đây là nang bì trong xương kèm đường rò da bị bội nhiễm; kháng sinh đơn thuần sẽ tái phát vì vỏ biểu mô và đường rò vẫn còn. CT cửa sổ xương thấy khuyết xương + nang đậm độ mỡ + đường rò; điều trị là cắt trọn vỏ nang và rửa kỹ, kháng sinh chỉ khi bội nhiễm.
+4. **[Cơ chế]** Vì sao nang bì vỡ gây viêm hốc mắt dữ dội giống áp-xe nhưng thường không cần kháng sinh?
+   - **Đáp án:** Keratin và sebum tràn vào mô mỡ gây phản ứng hạt do dị vật (đại bào, histiocyte, hoại tử mỡ), không cần vi khuẩn. Cấp tính vài giờ–vài ngày do lượng keratin lớn; mạn tính do rò từng đợt tạo xơ hóa, dính cơ và tiêu xương bờ; kháng sinh chỉ dùng khi có bội nhiễm thật.
+
 ## Bài liên quan chéo
 - [3319 – Nang tuyến lệ (dacryops)](../3319-nang-tuyen-le-dacryops/lesson.md) (nang vùng mi trên, phân biệt mỡ – dịch)
 - [1461 – Áp-xe dưới màng xương hốc mắt ở trẻ](../1461-ap-xe-duoi-mang-xuong-hoc-mat-o-tre/lesson.md) (áp-xe 0–20 HU, viêm xoang, ngưỡng dẫn lưu)

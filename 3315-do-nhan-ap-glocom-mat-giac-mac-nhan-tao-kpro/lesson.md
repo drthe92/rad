@@ -228,6 +228,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT hoặc đoàn hệ đa trung tâm theo **cùng mốc thời gian**, phân tầng theo **loại KPro (có/không cắt dịch kính)**, với kết cục **thị lực, bong võng mạc, viêm nội nhãn, tiến triển glôcôm**.
    - **Nguồn:** PMC5544178 (2017); PMC11892478 (2023); PMC8846611 (2022).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** UBM cắt dọc một mắt có Boston KPro type 1 đang theo dõi glôcôm. Ba cấu trúc trung tâm được chú thích là gì, và vì sao không thể áp phẳng optic bằng Goldmann? (Ảnh: `images/3315_kpro_UBM-xuyen-mat_PMC12585069-F2.jpg`)
+   - **Đáp án:** Trụ quang học KPro, thể thủy tinh nhân tạo phía sau và bản sau của thiết bị; phía góc có mống mắt chạm bản sau cùng PAS/góc đóng. GAT dùng đầu đo 3,06 mm nằm trọn trên PMMA cứng nên lực ấn không truyền vào dịch tiền phòng mà đo độ cứng thiết bị; đây là cơ chế glôcôm do góc đóng/dính góc.
+2. **[Hình ảnh]** Ở mắt KPro, soi đáy mắt ước lượng C/D 0,2 nhưng OCT trục dọc tính C/D 0,6; panel RNFL có mũi tên chỉ bờ sau bị vẽ sai. Lỗi phân đoạn đó làm RNFL dày lên hay mỏng đi, và kết luận đúng là gì? (Ảnh: `images/3315_kpro_OCT-dia-thi-RNFL_PMC6727947-F4.jpg`)
+   - **Đáp án:** Lỗi phân đoạn bờ sau làm RNFL **dày giả**, che lấp teo thần kinh thị. Kết luận: glôcôm có lõm đĩa thị thật bị đánh giá thấp khi chỉ soi đáy mắt qua optic nhỏ và đọc RNFL 2D; phải dùng OCT trục dọc/thể tích 3D (BMO-MRW, MDB) và so chuỗi.
+3. **[Thực hành]** Mắt KPro được ghi "sờ tay bình thường" ở lần khám trước, nay đĩa thị lõm thêm và thị trường xấu đi. Có cần chờ một con số nhãn áp để điều trị không, và bạn làm gì tiếp?
+   - **Đáp án:** Không chờ: mức sờ tay "bình thường" trải từ 18,2 ± 6,1 mmHg và chồng lấn với mức "căng" 34,3 ± 11,0 mmHg, nên không loại trừ tăng nhãn áp. Làm AS-OCT/UBM đánh giá góc, PAS, bản sau và đầu ống van; ảnh đĩa thị + OCT 3D + thị trường; hai lần liên tiếp căng hơn hoặc đĩa thị/thị trường xấu thêm đủ để điều trị hoặc chuyển glôcôm.
+4. **[Cơ chế]** Vì sao glôcôm lại là biến chứng phổ biến nhất sau KPro, dù thiết bị được đặt đúng và mắt "yên"?
+   - **Đáp án:** Bản sau chiếm chỗ trong tiền phòng, đẩy mống mắt ra trước gây PAS và góc đóng tiến triển (73% có PAS hoặc tiếp xúc mống mắt–bản sau; tiền phòng giảm 1,6 mm). Thêm vào đó là viêm mạn với cytokine tăng, corticoid suốt đời và glôcôm có sẵn ở 61–72,9% mắt trước mổ, nên dấu hiệu bên ngoài bình thường không loại trừ bệnh.
+
 ## Bài liên quan chéo
 - [3314 – Đo nhãn áp trên mắt đã ghép giác mạc: máy nào đáng tin, có nên hiệu chỉnh theo CCT](../3314-do-nhan-ap-tren-mat-ghep-giac-mac/lesson.md) (nền tảng vật lý tonometry và sai số theo loại ghép)
 - [3313 – Độ dày giác mạc trung tâm (CCT) sau ghép nội mô](../3313-do-day-giac-mac-trung-tam-sau-ghep-noi-mo/lesson.md) (vì sao CCT bình thường không loại trừ thất bại)

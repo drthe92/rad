@@ -237,6 +237,17 @@ flowchart TD
    - **Hướng nghiên cứu:** thử nghiệm tiến cứu phân tầng theo **nguy cơ rò/khe**, so **viêm nội nhãn, RPM, thị lực**; nghiên cứu cơ chế **màng sau mảnh ghép như hàng rào** trên mô học/AS-OCT.
    - **Nguồn:** PMC6701324 (2019); PMC13369110 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bốn ảnh của cùng một mắt KPro đỏ, đau, mờ 2 ngày: sinh hiển vi, tiền phòng, siêu âm B và AS-OCT. Mô tả dấu hiệu ở ảnh tiền phòng và siêu âm B; ảnh AS-OCT giải thích đường vào nhiễm như thế nào? (Ảnh: `images/3316_kpro-endophthalmitis_Anh-mat-PMC13369110-Fig1.jpg`)
+   - **Đáp án:** Tiền phòng có fibrin đặc lấp quanh trụ; siêu âm B có hồi âm dày trong dịch kính kèm màng (viêm dịch kính). AS-OCT thấy khe giữa mảnh ghép và trụ — đường vào của vi khuẩn — dù nghiệm pháp Seidel âm.
+2. **[Hình ảnh]** Mắt KPro 6 tuần sau mổ có thâm nhiễm sâu trong mảnh ghép, cặn mủ bám trụ optic và viêm dịch kính; cạo giác mạc Gram/KOH âm. Vì sao vẫn phải làm PCR dịch kính, và chẩn đoán khả năng nhất là gì? (Ảnh: `images/3316_kpro-endophthalmitis_Anh-mat-PMC5848353-Fig1.jpg`)
+   - **Đáp án:** Chẩn đoán khả năng nhất là viêm giác mạc–nội nhãn do nấm: nấm mọc chậm, bám thiết bị, và cạo bề mặt không lấy được ổ sâu nên cạo âm không loại trừ. PCR panfungal dịch kính có thể dương; điều trị phải phối hợp tại chỗ + nội nhãn + toàn thân + trong nhu mô.
+3. **[Thực hành]** Mắt KPro đau, thị lực bàn tay, mủ tiền phòng và viêm dịch kính trên B-scan. Trình tự xử trí trong vài giờ đầu là gì?
+   - **Đáp án:** Chọc dịch kính 0,1–0,2 mL để cấy **trước** khi tiêm, rồi tiêm nội nhãn vancomycin 1 mg/0,1 mL + ceftazidime 2,25 mg/0,1 mL (thêm voriconazole nếu nghi nấm). Với thị lực ≤ HM kèm viêm dịch kính, cắt dịch kính trong 24 giờ; nếu melt/Seidel dương hoặc KPro không vững thì tháo KPro + ghép xuyên điều trị.
+4. **[Cơ chế]** Vì sao "bệnh nhân đang nhỏ kháng sinh dự phòng" không được dùng để loại trừ viêm nội nhãn trên mắt KPro?
+   - **Đáp án:** Khe quanh trụ là cửa vào vĩnh viễn, kính tiếp xúc băng là giá thể biofilm, và 44% chủng trong loạt 9 ca đề kháng đúng nhóm kháng sinh đang dùng. Kháng sinh nhỏ liên tục là chuẩn chăm sóc nhưng chưa từng được thử nghiệm có đối chứng; cấy âm cũng có thể do mẫu ít, đã dùng kháng sinh hoặc vi khuẩn mọc chậm.
+
 ## Bài liên quan chéo
 
 - [3315 – Nhãn áp & glôcôm trên mắt KPro: vì sao Goldmann vô hiệu và theo dõi bằng gì](../3315-do-nhan-ap-glocom-mat-giac-mac-nhan-tao-kpro/lesson.md)

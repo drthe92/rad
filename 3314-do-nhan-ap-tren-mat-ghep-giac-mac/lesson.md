@@ -210,6 +210,17 @@ flowchart TD
    - **Hướng nghiên cứu:** đồng thuận **Delphi** + nghiên cứu đa trung tâm dùng **cùng protocol** để tách **khác biệt thiết bị** khỏi **khác biệt bệnh nhân**.
    - **Nguồn:** PMC8870783 (2022); PMC11642321 (2024); PMC10538602 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Biểu đồ Bland–Altman giữa iCare và Goldmann trên 25 mắt sau ghép xuyên cho thấy đường trung bình khoảng +1,3 mmHg và giới hạn 95% rộng. Điều này nói gì về việc dùng iCare, và có thể lấy một hệ số bù cố định không? (Ảnh: `images/3314_do-nhan-ap_PK-GAT-iCare-Corvis_BIEU-DO_PMC11642321-F1.jpg`)
+   - **Đáp án:** GAT cao hơn iCare trung bình 1,26 ± 3,8 mmHg nhưng LoA rất rộng, có ca lệch tới khoảng 11 mmHg — không có hệ số bù cố định. Theo dõi xu hướng bằng cùng một máy, và đo lại bằng GAT khi chênh ≥ 5 mmHg hoặc khi kết quả định đổi hướng điều trị.
+2. **[Hình ảnh]** Cùng 25 mắt PK, một số còn 16–17 chỉ khâu. Panel nào cho thấy chênh lệch IOP tăng theo số chỉ, và vì sao iCare nhạy với chỉ khâu hơn Corvis bIOP? (Ảnh: `images/3314_do-nhan-ap_PK-so-chi-khau-iCare_BIEU-DO_PMC11642321-F2.jpg`)
+   - **Đáp án:** Panel GAT − iCare dốc lên theo số chỉ, còn GAT − Corvis/bIOP gần như nằm ngang. iCare dùng đầu dò nảy va vào bề mặt nên vòng ghép–chủ có chỉ làm biến dạng cục bộ và tăng phương sai; ở mắt còn nhiều chỉ nên ưu tiên GAT hai kinh tuyến hoặc bIOP.
+3. **[Thực hành]** Bệnh nhân có LASIK cũ, DMEK ngày 2–3, mắt mờ, GAT trung tâm 16 mmHg, giác mạc phù. Bạn nghi gì và làm gì trước khi kết luận "nhãn áp an toàn"?
+   - **Đáp án:** Nghi hội chứng dịch mặt phân cách (IFS): khoang dịch dưới vạt làm giác mạc trung tâm "xẹp" nên GAT đọc thấp/normal giả. Làm AS-OCT tìm khoang dịch dưới vạt, đo ngoại vi ngoài vạt bằng Tono-Pen/iCare; không chọc/dẫn lưu chỉ vì "IOP thấp"; trong loạt 6 ca, 5/6 phải nâng vạt.
+4. **[Cơ chế]** Vì sao lấy IOP đo được trừ 3–4 mmHg để "hiệu chỉnh theo CCT" trên mắt ghép có thể nguy hiểm hơn là hữu ích?
+   - **Đáp án:** Công thức hiệu chỉnh được xây trên giác mạc bình thường và chưa được thẩm định trên mảnh ghép; phần lớn nghiên cứu sau PK không thấy CCT ảnh hưởng có ý nghĩa. Trừ hao có thể biến IOP thật 25 mmHg thành 21 mmHg và bỏ điều trị, trong khi nghiên cứu không chứng minh hiệu chỉnh cải thiện kết cục; chỉ nên xem là phân tích độ nhạy khi CCT rất lệch.
+
 ## Bài liên quan chéo
 - [3313 – Độ dày giác mạc trung tâm (CCT) sau ghép nội mô: ngưỡng nào báo thất bại](../3313-do-day-giac-mac-trung-tam-sau-ghep-noi-mo/lesson.md) (CCT, AS-OCT, vì sao CCT bình thường không loại trừ bệnh)
 - [3310 – Tăng nhãn áp do corticoid sau ghép nội mô giác mạc](../3310-tang-nhan-ap-corticoid-sau-ghep-noi-mo-giac-mac/lesson.md) (nguyên nhân tăng IOP phổ biến nhất sau DSEK/DMEK)

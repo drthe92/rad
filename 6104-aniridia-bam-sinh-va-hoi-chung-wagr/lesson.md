@@ -163,6 +163,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 19 tháng, hai mắt "đen", rung giật nhãn cầu từ nhỏ; mắt phải đồng tử 9 mm, không phản ứng ánh sáng, giác mạc 10 × 10 mm. Dấu hiệu chính là gì, ba chẩn đoán phân biệt, và bước tiếp theo ngoài khám mắt? (Ảnh: `images/6104_ca1_mat_AMP-60-9-13093-g003.jpg`)
+   - **Đáp án:** Gần như toàn bộ mống mắt không thấy, đồng tử rất rộng, tiền phòng sâu — aniridia bẩm sinh (thiểu sản mống mắt, không phải mất mô hoàn toàn). Phân biệt coloboma mống mắt (một bên, khuyết khu trú), Axenfeld–Rieger (vòng cung sau giác mạc), chấn thương/viêm dính mống mắt. Bước tiếp: đo nhãn áp dưới gây mê, AS-OCT/UBM góc, OCT hoàng điểm; siêu âm bụng + khám sinh dục/phát triển + CMA/MLPA 11p13.
+2. **[Hình ảnh]** Cùng bệnh nhi, bụng to, tiểu máu, khối hông lưng phải; CT bụng có cản quang. Mô tả khối, chẩn đoán, và vì sao ca này buộc phải tầm soát thận? (Ảnh: `images/6104_ca2_CT_AMP-60-9-13093-g001.jpg`)
+   - **Đáp án:** Khối đặc lớn 11,5 × 10,2 × 10,9 cm ở nửa trên thận phải, ngấm thuốc không đồng nhất, có vùng dịch/hoại tử dạng nang, không vôi hóa — u nguyên bào thận (Wilms). Bệnh nhi có WAGR do mất đoạn toàn bộ WT1, nên aniridia hai bên ở trẻ phải kèm siêu âm bụng định kỳ mỗi 3 tháng đến 5–7 tuổi.
+3. **[Thực hành]** Mắt trái cùng bệnh nhi: đục giác mạc trung tâm, nhãn áp 65 mmHg, không bắt màu fluorescein. Vì sao không làm goniotomy, và chọn phẫu thuật nào?
+   - **Đáp án:** Giác mạc đục che góc nên goniotomy "mù" không phù hợp; goniotomy đơn thuần chỉ thành công dài hạn 0–20%. Chọn phẫu thuật phối hợp trabeculectomy–trabeculotomy (79,9% đạt IOP ≤ 21 mmHg ở 1 năm; ca này đạt 10–15 mmHg) hoặc GDD; tư vấn gia đình trung bình cần 2,8 lần mổ.
+4. **[Cơ chế]** Vì sao aniridia hai bên ở trẻ là bệnh hệ thống phải tầm soát thận, và vì sao nhãn áp bình thường lúc sinh không loại trừ glôcôm?
+   - **Đáp án:** Aniridia do mất đoạn liên tiếp 11p13 gồm PAX6 và WT1 (WAGR) → nguy cơ u nguyên bào thận 45–60%, tuổi trung vị 22 tháng, nên siêu âm bụng mỗi 3 tháng đến 5–7 tuổi. Glôcôm có thể do bất sản góc bẩm sinh hoặc góc đóng tiến triển về sau do gờ mống mắt, nên phải đo nhãn áp lặp lại nhiều lần.
+
 ## Bài liên quan chéo
 - [648 – Hội chứng dễ mắc u nguyên bào thận: BWS, WAGR, Denys–Drash & lịch tầm soát siêu âm](../648-hoi-chung-de-mac-wilms-tam-soat-nephroblastomatosis/lesson.md)
 - [639 – Khối thận đặc ở trẻ: Wilms vs CMN vs RCC](../639-khoi-than-o-tre-wilms-cmn-rcc/lesson.md)

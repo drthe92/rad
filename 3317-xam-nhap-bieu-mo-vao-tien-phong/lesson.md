@@ -245,6 +245,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm ghi **vị trí/kích thước/mức phù** và **chiến lược** → so **giữ nhãn cầu, thị lực, tái phát, nhu cầu PK**.
    - **Nguồn:** PMID 27261941 (2016); PMC11476867 (2024); PMC13103524 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh ghép so sánh hai màng trong tiền phòng: bên trái mỏng, trong, có bờ cuộn; bên phải dày, bờ không đều. Màng nào là xâm nhập biểu mô, dấu hiệu AS-OCT phân biệt là gì, và màng nào không cần cryotherapy? (Ảnh: `images/composite_edg-vs-fibrous-downgrowth.jpg`)
+   - **Đáp án:** Bên trái là EDG: màng mỏng, trong, bờ cuộn, AS-OCT có lớp tăng hồi âm mỏng sát mặt sau giác mạc. Bên phải là xâm nhập xơ: màng dày, bờ không đều, AS-OCT là lớp dày hỗn hợp; xâm nhập xơ **không cần cryotherapy** (laser test âm), chỉ theo dõi và xử lý biến chứng.
+2. **[Hình ảnh]** Bệnh nhân 4 tháng sau đục thể thủy tinh có rách mống mắt + khâu xuyên thành, màng trong trên mống mắt, đã nhỏ prednisolone 2 tuần không đỡ. AS-OCT cho thấy màng ở đâu, vì sao corticoid thất bại, và xác nhận bằng gì trước khi mổ? (Ảnh: `images/3317_epithelial-downgrowth_AS-OCT-PMC11476867-Fig2.jpg`)
+   - **Đáp án:** Màng tăng hồi âm trên **mặt trước mống mắt**, không có màng mặt sau giác mạc — EDG thể màng trên mống mắt, đường vào từ khâu xuyên thành/rách mống mắt. Corticoid thất bại vì đây là biểu mô chứ không phải viêm; xác nhận bằng nghiệm pháp laser diode (màng trắng bợt) trước khi bóc + 5-FU.
+3. **[Thực hành]** Mắt PK 6 tháng xuất hiện màng từ rìa mũi lan tới 70% mảnh ghép, nhãn áp tăng, đã bơm một mũi 5-FU 1 mg/0,1 mL. Vì sao một mũi không đủ và bước tiếp theo là gì?
+   - **Đáp án:** 5-FU chỉ diệt tế bào đang phân chia; tế bào pha nghỉ sống sót nên phải lặp cách 2–3 tuần (ca gốc lặp sau 1 tháng), theo dõi AS-OCT + nhãn áp. Khi màng thoái triển mà còn PAS/mất nội mô, ghép xuyên lại kèm MMC 0,2 mg/mL 3 phút tại vùng PAS để giảm tái hoạt.
+4. **[Cơ chế]** Vì sao màng xâm nhập biểu mô có thể "trong" trên lâm sàng mà vẫn phá mắt theo hai cơ chế song song?
+   - **Đáp án:** Màng biểu mô không sắc tố, không mạch, rất mỏng nên trong; chỉ dày lên hoặc gây phù mới thành mảng trắng. Nó phá lớp nội mô (gây phù không hồi phục) và lan qua góc dính vào lưới bè tạo PAS (gây glôcôm kháng thuốc); vì không phải viêm nên không đáp ứng corticoid.
+
 ## Bài liên quan chéo
 
 - [3316 – Viêm nội nhãn trên mắt có giác mạc nhân tạo Boston KPro: cửa vào vĩnh viễn quanh trụ](../3316-viem-noi-nhan-sau-giac-mac-nhan-tao-kpro/lesson.md)

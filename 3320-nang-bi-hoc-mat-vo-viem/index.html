@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: bd072b58b9d221c42ce2bda01d9ec71fbeaec3b3cb2003ca6582271e08dd9292 -->
+<!-- lesson-sha256: 5b8198e66d511fb720b01ff25a3d6f3a99031cae6299de83bbe940d355f9955e -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -385,7 +385,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Bé 4 tuổi có khối góc trên–thái dương trái, không đau; CT trục không cản quang cho khối bầu dục, bờ rõ. Đậm độ của khối là gì, có phá xương không, và ba chẩn đoán phân biệt?</p><img src="https://img.matcauvong.com/3320-nang-bi-hoc-mat-vo-viem/images/3320_nang-bi-hoc-mat_CT_Cureus-PMC12925083-F1.jpg" alt="Bé 4 tuổi có khối góc trên–thái dương trái, không đau; CT trục không cản quang cho khối bầu dục, bờ rõ. Đậm độ của khối " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Khối có đậm độ mỡ (âm, tương đương mỡ hốc mắt), bờ rõ, không phá xương, nằm ngoài nón góc trên–thái dương — nang bì chưa vỡ. Phân biệt: lipoma (không vỏ), epidermoid (ít mỡ, hạn chế khuếch tán), nang bì vỡ (bờ mất rõ, viêm quanh).</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Cùng bệnh nhi: CT, T1 không xóa mỡ và T1 fat-sat đặt cạnh nhau. Chuỗi xung nào chốt bản chất mỡ, và nếu khối vẫn sáng sau fat-sat thì nghĩ gì?</p><img src="https://img.matcauvong.com/3320-nang-bi-hoc-mat-vo-viem/images/composite_nang-bi_mo-T1-T1FS.jpg" alt="Cùng bệnh nhi: CT, T1 không xóa mỡ và T1 fat-sat đặt cạnh nhau. Chuỗi xung nào chốt bản chất mỡ, và nếu khối vẫn sáng sa" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>T1 fat-sat là chuỗi chốt: tín hiệu tắt hoàn toàn = mỡ thật (sebum/cholesterol). Nếu vẫn sáng sau fat-sat, nghĩ máu bán cấp/methemoglobin, protein đặc hoặc fat-sat không đều; đối chiếu CT và ảnh trừ.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bé 3 tuổi sưng đỏ quanh hốc mắt phải, có lỗ da nhỏ vùng trán–thái dương, sốt nhẹ. Vì sao không thể chỉ điều trị &quot;viêm mô tế bào&quot;, và cần làm gì?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Đây là nang bì trong xương kèm đường rò da bị bội nhiễm; kháng sinh đơn thuần sẽ tái phát vì vỏ biểu mô và đường rò vẫn còn. CT cửa sổ xương thấy khuyết xương + nang đậm độ mỡ + đường rò; điều trị là cắt trọn vỏ nang và rửa kỹ, kháng sinh chỉ khi bội nhiễm.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao nang bì vỡ gây viêm hốc mắt dữ dội giống áp-xe nhưng thường không cần kháng sinh?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Keratin và sebum tràn vào mô mỡ gây phản ứng hạt do dị vật (đại bào, histiocyte, hoại tử mỡ), không cần vi khuẩn. Cấp tính vài giờ–vài ngày do lượng keratin lớn; mạn tính do rò từng đợt tạo xơ hóa, dính cơ và tiêu xương bờ; kháng sinh chỉ dùng khi có bội nhiễm thật.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -416,7 +424,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3320-q1", "3320-q2", "3320-q3", "3320-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){

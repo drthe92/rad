@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: b766ae14907ec4e0671d38ba304aee407895a32467363e90aee696826eb09052 -->
+<!-- lesson-sha256: 9d7391b68ac50ddcbb04d8cd6db0a69a7baffcd0504e8995af77de7eb8d1982a -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -389,7 +389,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Chuỗi MRI của một nang thùy mi phải: T1 fat-sat, T1 fat-sat sau tiêm, T2 fat-sat và các mặt cắt sau tiêm. Nang có tín hiệu thế nào trên T1/T2, vì sao không ngấm thuốc, và ba dấu hiệu chốt &quot;nang nước mắt&quot; là gì?</p><img src="https://img.matcauvong.com/3319-nang-tuyen-le-dacryops/images/3319_dacryops_MRI-PMC12819838-Fig13.jpg" alt="Chuỗi MRI của một nang thùy mi phải: T1 fat-sat, T1 fat-sat sau tiêm, T2 fat-sat và các mặt cắt sau tiêm. Nang có tín hi" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nang T1 thấp/trung gian, T2 rất cao, chỉ có thể viền thành mỏng sau tiêm vì thành là mô xơ 0,1–0,2 mm, không có mô đệm giàu mạch. Ba dấu chốt: dịch đồng nhất không phần đặc, không ngấm thuốc, không phá xương — kèm lật mi thấy nang dưới kết mạc dọc đường ống tuyến lệ.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Hai khối nang vùng hốc mắt trước, cùng &quot;không ngấm thuốc&quot;: một nang sáng trên T2 fat-sat, một nang tối. Vì sao khác nhau, và cần thêm chuỗi xung nào để chốt?</p><img src="https://img.matcauvong.com/3319-nang-tuyen-le-dacryops/images/composite_dacryops-vs-dermoid.jpg" alt="Hai khối nang vùng hốc mắt trước, cùng &quot;không ngấm thuốc&quot;: một nang sáng trên T2 fat-sat, một nang tối. Vì sao khác nhau" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nang sáng là dacryops chứa dịch nước (T2 dài, không mất tín hiệu khi fat-sat); nang tối là nang bì chứa mỡ (T1 sáng, mất tín hiệu trên T2 fat-sat, −100 đến −50 HU). Chốt bằng T1 trước và sau fat-sat + CT đo HU, không dựa vào một chuỗi T2.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Bé gái 6 tuổi có khối mi trên, lật mi thấy nang xanh xám dính bờ tarsus kèm dải xơ ngang và sẹo kết mạc. Chẩn đoán là gì, vì sao dính bờ tarsus quan trọng, và chọn đường mổ nào?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nang ống tuyến Wolfring (dacryops của tuyến lệ phụ). Dính bờ tarsus + dải xơ ngang + sẹo kết mạc phân biệt với nang kết mạc/inclusion cyst. Chọn đường mi vì đường kết mạc rách nang nhiều hơn (p = 0,009) và sụp mi sau mổ nhiều hơn; tái phát đường mi 2/48 (4,2%).</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Vì sao không nên chọc hút dacryops &quot;để xem dịch&quot;, nhất là ở mắt có sẹo kết mạc lan rộng?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Chọc hút làm nang tái đầy, không cho mô học, có thể gây nhiễm/rò; 6 bệnh nhân trong loạt 48 đã chọc hút/chọc kim trước khi chuyển đến và bị tái phát. Ở mắt có sẹo kết mạc toàn bộ, có thể chỉ còn một ống dẫn lạc chỗ (Schirmer 1 mm so với 18 mm), nên can thiệp mù có thể gây khô mắt tuyệt đối.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -420,7 +428,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["3319-q1", "3319-q2", "3319-q3", "3319-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){
