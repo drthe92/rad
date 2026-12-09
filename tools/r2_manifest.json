@@ -36820,7 +36820,27 @@
    "sha256": "ab99becc84b647647218d7d048bbb6d4c822197831bb189d1aa750244bd901bb",
    "size": 78954,
    "etag": "92bf9886161e9e522c323129bfb74f4a"
+  },
+  "3407-gian-mao-mach-hoang-diem-tip-2/images/3407_mactel-2_OCT_PMC12941054-F2-CCBY.jpg": {
+   "sha256": "5636bc0a5dce08403a12161da15902d72ebb0a54eecb3fee185deac6460ac750",
+   "size": 397379,
+   "etag": "1d99715556c891b1baf3ddbf00567406"
+  },
+  "3407-gian-mao-mach-hoang-diem-tip-2/images/3407_mactel-2_FAF_PMC9944556-F3-CCBY.jpg": {
+   "sha256": "9d84ebba01913147960eccb4a272b7375acced2fba1e41c902e641d10c9729b3",
+   "size": 360527,
+   "etag": "f20642ec2c7421ae969acb9f043ff8eb"
+  },
+  "3407-gian-mao-mach-hoang-diem-tip-2/images/3407_mactel-2_Fundus_PMC12941054-F1-CCBY.jpg": {
+   "sha256": "6cf8c646a964f485a543730a05d0d24c777b571ff1517caa6ad359a79e833863",
+   "size": 72225,
+   "etag": "852af531d655e2b564ec3309068b7e5b"
+  },
+  "3407-gian-mao-mach-hoang-diem-tip-2/images/3407_mactel-2_Fundus-OCT_PMC9944556-F5-CCBY.jpg": {
+   "sha256": "7240fb9156ae66c7bd23df78448bdc9b6f5d51aa0f43aa2872f43eaf7abfa1b9",
+   "size": 647603,
+   "etag": "59041dedddd5ac11e0d9b7f88abbd875"
   }
  },
- "generated_at": "2026-12-09T11:35:25Z"
+ "generated_at": "2026-12-09T13:43:30Z"
 }

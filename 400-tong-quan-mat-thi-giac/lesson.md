@@ -752,4 +752,6 @@ certainty: tong-hop-y-van
 
 - [3406 – Bệnh Stargardt & loạn dưỡng hoàng điểm Best: **Stargardt 1/8.000–10.000, > 1.200 biến thể ABCA4, dark choroid ~80%, ICGA teo tối 92% vs 13%, DDAF +0,74 mm²/năm**; **Best 1/10.000, Arden ≤ 1,5 + ERG toàn trường bình thường, CNV 17,3%, MNV trên OCTA tới 65% (đa số không thoát dịch)**; phân biệt **AOFVD, CSCR, PRPH2, que–nón, teo địa lý, HCQ**](../3406-benh-stargardt-va-loan-duong-hoang-diem-best/lesson.md) *(mới — nối 441/489/3402/3405/470)*
 
+- [3407 – Giãn mao mạch hoàng điểm típ 2 (MacTel 2): **hốc trong võng mạc KHÔNG dày + ILM drape + mất EZ thái dương**, CMT **214,1 vs 258,2 µm**; **205 nghiên cứu/11.045 ca**, tăng sinh **12%**, mất EZ **70%**; **5 năm 27% mất ≥10 chữ, 15% ≥15 chữ**; **CNTF 0,075 vs 0,166 mm²**, FDA **3/2025**; phân biệt **CME, tamoxifen, FTMH, CNV**](../3407-gian-mao-mach-hoang-diem-tip-2/lesson.md) *(mới — nối 3401/3400/3402/3406)*
+
 > Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.
