@@ -1,0 +1,12 @@
+# Ảnh — 3410-glocom-tan-mach-toan-canh
+
+| File | Nguồn | Giấy phép (license) | Link gốc |
+|---|---|---|---|
+| `3410_glocom-tan-mach_PMC7942095-IJO-69-525-g003.jpg` | *Indian J Ophthalmol* 2021, Fig. 3 (**PMC7942095**) — (a) tân mạch nhỏ bờ đồng tử ở PDR–NVG; (b) tân mạch **phẳng, phân nhánh, lan toàn mống mắt có rãnh** kiểu OIS; (c) soi góc: **mạch bắc qua củng mạc cựa tỏa trên lưới bè** | **CC BY-NC-SA 4.0** (nguyên bản, không crop/ghép) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7942095/ |
+| `3410_glocom-tan-mach_PMC7942095-IJO-69-525-g004.jpg` | *Indian J Ophthalmol* 2021, Fig. 4 (**PMC7942095**) — 6 panel ba giai đoạn: (a,b) **rubeosis** với NVA/NVI; (c,d) **góc mở + PAS sớm**; (e,f) **góc đóng hoàn toàn + ectropion uveae/teo mống mắt** | **CC BY-NC-SA 4.0** (nguyên bản, không crop/ghép) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7942095/ |
+| `3410_glocom-tan-mach_PMC13224708-12886_2026_4837_Fig1_HTML.jpg` | *BMC Ophthalmol* 2026, Fig. 1 (**PMC13224708**) — (A) **NVG giai đoạn 3** trước điều trị: rubeosis rõ, giác mạc đục; (B) **10 ngày sau** tiêm phối hợp bevacizumab tiền phòng + dịch kính: tân mạch thoái triển, giác mạc trong hơn | **CC BY-NC-ND 4.0** (nguyên bản, không crop/ghép) | https://pmc.ncbi.nlm.nih.gov/articles/PMC13224708/ |
+| `3410_glocom-tan-mach_PMC12749092-CASE25746_figure_3.jpg` | *J Neurosurg Case Lessons* 2025, Fig. 3 (**PMC12749092**) — ngày 10 sau đặt stent động mạch cảnh: **tân mạch mảnh 360° ở bờ đồng tử** (mũi tên vàng), rubeosis iridis trên nền OIS | **CC BY-NC-ND 4.0** (nguyên bản, không crop/ghép) | https://pmc.ncbi.nlm.nih.gov/articles/PMC12749092/ |
+| `3410_glocom-tan-mach_PMC6635404-41598_2019_46514_Fig1_HTML.jpg` | *Sci Rep* 2019, Fig. 1 (**PMC6635404**) — AS-OCTA mống mắt: (A,C) trước tiêm, tín hiệu tân mạch quanh bờ đồng tử dày; (B,D) **7 ngày sau anti-VEGF**, tín hiệu giảm; (G,H) bản đồ mạch màu; (I,J) ảnh đèn khe tương ứng | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC6635404/ |
+| `3410_glocom-tan-mach_PMC4886398-12886_2016_256_Fig1_HTML.jpg` | *BMC Ophthalmol* 2016, Fig. 1 (**PMC4886398**) — UBM đo **độ sâu tiền phòng (ACD)** từ mặt trước thể thủy tinh tới nội mô giác mạc ở mắt CRVO; ca này **ACD 2,18 mm** | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC4886398/ |
+
+Quy tắc: chỉ tải khi giấy phép cho phép. **Hai ảnh CC BY 4.0**, **hai ảnh CC BY-NC-SA 4.0**, **hai ảnh CC BY-NC-ND 4.0**; ảnh ND/SA dùng **nguyên bản**, không crop/kéo giãn/ghép/đổi màu. Không dùng ảnh từ bài không có giấy phép CC rõ ràng.

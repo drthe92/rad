@@ -36925,7 +36925,37 @@
    "sha256": "64eb5743338db96ff1805f5fc7b79b576756ff4f1f1f3d4f9e43f957fb2af6b8",
    "size": 105638,
    "etag": "59ef1d4f5ba1f3f787bac37e4fbbd3ea"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC4886398-12886_2016_256_Fig1_HTML.jpg": {
+   "sha256": "f3abc6f05a5dc762255230694ae62f6d5b301817e1c9a5ad5784b0538190acb7",
+   "size": 40697,
+   "etag": "147732991d786788926df9be9d522f8d"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC7942095-IJO-69-525-g003.jpg": {
+   "sha256": "6536d15861e710371f05562a90a0a1cb1a6ed220e1c3f9af74f8d1acec5610c2",
+   "size": 31774,
+   "etag": "d3feea7b3d6ebf996071597d94c7f2fd"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC6635404-41598_2019_46514_Fig1_HTML.jpg": {
+   "sha256": "63cec211c95645c0906c2c06a7dbc0f7133b670902558fca335f82efee85fe3e",
+   "size": 115212,
+   "etag": "00d2822168b175296962f485d7867482"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC13224708-12886_2026_4837_Fig1_HTML.jpg": {
+   "sha256": "6baaf3f1d07649193e29d0c95098c2ffa508bd2f44cc50d84b875d06914326fc",
+   "size": 74118,
+   "etag": "b9f507530de2cf4899cd2973d4d5b25b"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC7942095-IJO-69-525-g004.jpg": {
+   "sha256": "e32f7d9b75900baccf3ccc6690c7fbfaff3e71b98a2dc2cf1b336c4ed1929f63",
+   "size": 100391,
+   "etag": "029f10e29b1550ba0830975627ec5b7d"
+  },
+  "3410-glocom-tan-mach-toan-canh/images/3410_glocom-tan-mach_PMC12749092-CASE25746_figure_3.jpg": {
+   "sha256": "9670560ea32ffdcc7f04285ae0437486c07c8cc5a70eabbbff506264c52c2c04",
+   "size": 256929,
+   "etag": "a6cf64ebe6015fced0daa42401061b6e"
   }
  },
- "generated_at": "2026-12-09T21:26:04Z"
+ "generated_at": "2026-12-09T23:29:16Z"
 }
