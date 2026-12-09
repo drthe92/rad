@@ -158,6 +158,17 @@ flowchart TD
 
 ---
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh so sánh ba phân tử anti-VEGF: bệnh nhân đái tháo đường có bệnh thận (UACR nền 300 mg/g) cần tiêm nội nhãn lâu dài. Dựa vào cấu trúc phân tử và nửa đời huyết tương trên hình, vì sao ranibizumab được ưu tiên hơn bevacizumab/aflibercept ở người này? (Ảnh: `images/1424_duoc-dong-hoc-he-thong_PMC12271010-Fig1-CCBYNC.jpg`)
+   - **Đáp án:** Ranibizumab là mảnh Fab 48 kDa **không Fc**, nửa đời huyết tương ~0,25 ngày → phơi nhiễm toàn thân thấp nhất; bevacizumab (149 kDa, có Fc, ~21 ngày) và aflibercept (115 kDa, có Fc, ức chế VEGF huyết thanh quá IC50 tới 30 ngày) được FcRn tái chế nên ức chế VEGF toàn thân mạnh và lâu hơn — bất lợi đúng ở nhóm đã có bệnh thận.
+2. **[Hình ảnh]** Sinh thiết cầu thận ở bệnh nhân tiêm aflibercept nội nhãn cho thấy tổn thương vi huyết khối (TMA). Tổn thương này thường xuất hiện sau bao lâu, kèm bộ xét nghiệm nào, và vì sao không được xử lý tại phòng tiêm? (Ảnh: `images/1424_sinh-thiet-TMA_PMC9618189-Fig1-CCBY.jpg`)
+   - **Đáp án:** TMA do thuốc thường xuất hiện muộn **6–11 tháng** sau bắt đầu tiêm; kèm tan máu vi mạch — schistocyte, LDH cao, haptoglobin thấp, tiểu cầu giảm — cùng protein niệu nặng và tăng huyết áp. Đây là biến cố nặng, phải chuyển cấp cứu/thận học và ngừng các yếu tố nguy cơ khác, không tự xử lý tại phòng tiêm.
+3. **[Thực hành]** Sau mũi tiêm, bệnh nhân lo lắng, huyết áp 186/104 mmHg, không triệu chứng; nghỉ 10 phút đo lại vẫn 180/100. Nên làm gì, và điều gì **không** nên làm?
+   - **Đáp án:** Coi là tăng huyết áp do thủ thuật cho tới khi chứng minh khác (tâm thu tăng trung bình 25,7 mmHg lúc tiêm; 13,6% có cơn tăng huyết áp cấp cứu, 6/41 không hồi phục sau 1 giờ): giảm đau/lo lắng, nghỉ và đo lại, xử trí/hội chẩn nếu vẫn ≥ 180/110 trước khi cho về. **Không** đổi phác đồ anti-VEGF chỉ vì một lần đo cao, và **không** cho về ngay khi huyết áp còn cao.
+4. **[Cơ chế]** Vì sao ức chế VEGF toàn thân lại gây protein niệu và TMA, trong khi đoàn hệ 334.663 người không thấy tăng nhồi máu cơ tim/đột quỵ?
+   - **Đáp án:** VEGF do podocyte tiết là yếu tố sống còn của nội mô cầu thận; ức chế VEGF → endotheliosis và vi huyết khối, mất chọn lọc lỗ lọc → protein niệu, giảm eGFR. Đoàn hệ lớn có lực cho biến cố **cấp** (aRR 0,96) nhưng không lấy tổn thương thận/TMA muộn làm tiêu chí, và nhóm nguy cơ cao bị pha loãng trong quần thể chung — nên "an toàn tim mạch cấp ở mức quần thể" không đồng nghĩa "không có tác dụng toàn thân".
+
 ## Bài liên quan chéo
 
 - **1404** — Biến chứng mạn của tiêm anti-VEGF (tăng nhãn áp, teo hoàng điểm, rách RPE): phần **tại mắt**.

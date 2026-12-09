@@ -214,6 +214,17 @@ flowchart TD
 - Nguồn sơ đồ: *BMC Ophthalmology* 2025 (PMC12351889), CC BY-NC-ND 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** OCT hoàng điểm hai mắt trước và 1 tháng sau tiêm đồng thời từ **một lọ** ở bệnh nhân phù hoàng điểm đái tháo đường: độ dày trung tâm thay đổi thế nào, và kết quả này có chứng minh "dùng chung lọ là an toàn" không? (Ảnh: `images/1427_tiem-hai-mat_OCT-bilateral_PMC12589019.jpg`)
+   - **Đáp án:** Trung tâm 655 µm (OD)/639 µm (OS) trước tiêm → 279/263 µm sau 1 tháng, hết nang và dịch dưới võng mạc, thị lực 76/80 chữ. **Không** chứng minh an toàn dùng chung lọ: đây là case series hồi cứu 34 bệnh nhân/102 mũi, một trung tâm, không đối chứng; "không biến chứng nặng" trong 102 mũi không loại trừ nguy cơ nhiễm chung — nguyên tắc vẫn là giảm số lần chọc vào lọ và ưu tiên bơm tiêm đóng sẵn (RR viêm nội nhãn 0,32 so với lọ đa liều).
+2. **[Hình ảnh]** Sơ đồ phối hợp treat-and-extend: mắt phải 4 tuần/mũi, mắt trái 8 tuần/mũi, cả hai còn tiềm năng thị lực tốt. Chọn kiểu nào, và nếu mắt phải vẫn còn dịch thì xử trí ra sao? (Ảnh: `images/1427_tiem-hai-mat_So-do-phoi-hop_PMC12351889.jpg`)
+   - **Đáp án:** **Coordinated TER** — giữ mắt phải 4 tuần, mắt trái 8 tuần, tiêm chung mỗi 8 tuần và tiêm bù mắt phải giữa kỳ (chỉ kéo dài mắt trái khi mắt trái thật sự êm). Nếu mắt phải còn dịch: không hy sinh mắt đang hoạt động để có lịch đẹp — ưu tiên mắt phải, dùng **mixed TER + PRN** cho mắt trái.
+3. **[Thực hành]** Cụ bà 89 tuổi, tiêm aflibercept 8 mg hai mắt cùng ngày; ngày 4 nhìn mờ hai mắt, đau nhẹ, kết mạc yên, tiền phòng 4+ tế bào, dịch kính 2+ tế bào/3+ haze, IOP bình thường. Chẩn đoán, dấu hiệu chốt hướng vô khuẩn, xử trí — và dấu hiệu nào buộc đổi hướng sang nhiễm khuẩn?
+   - **Đáp án:** Viêm nội nhãn **vô khuẩn hai bên** sau aflibercept 8 mg; chốt hướng vô khuẩn = đối xứng hai mắt + kết mạc yên + đau nhẹ. Xử trí corticoid tại chỗ + kháng sinh + liệt thể mi (ca gốc hết trong 4 ngày). Nếu mủ đặc, đau tăng, một mắt nặng hơn rõ → coi là nhiễm khuẩn (có thể từ lọ/lô): cấy **cả hai mắt**, kháng sinh nội nhãn **cả hai mắt**, cách ly lô.
+4. **[Cơ chế]** Vì sao một buổi tiêm hai mắt không thể coi là "hai mũi tiêm rời", và vì sao "69.239 buổi, 0 ca viêm nội nhãn hai bên" chưa đủ để kết luận an toàn?
+   - **Đáp án:** Ba nguồn nguy cơ cộng lại trong **một buổi**: (1) nguy cơ mỗi mắt nhân đôi theo buổi (~0,06–0,16%/buổi), (2) **chia sẻ nguồn nhiễm** (cùng lọ/lô/khay/người tiêm) có thể làm cả hai mắt viêm trong 24–72 giờ = mù hai bên, (3) gấp đôi liều toàn thân trong cùng ngày. Mẫu số 69.239 buổi vẫn chưa đủ để loại trừ biến cố tần suất ~1/100.000; khoảng tin cậy của "0 ca" còn cho phép vài ca/triệu buổi, và ca hai bên đã được báo cáo lẻ tẻ.
+
 ## Bài liên quan chéo
 
 - [1424 – Tăng huyết áp & biến cố tim mạch–thận toàn thân sau tiêm anti-VEGF](../1424-tang-ha-va-bien-co-toan-than-anti-vegf/lesson.md) (liều toàn thân, chọn phân tử theo Fc)
