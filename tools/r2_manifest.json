@@ -36710,7 +36710,27 @@
    "sha256": "9ef35038a8cb2184392800929f219cbd5d9c8d565b7a8661efbe10fdb244d431",
    "size": 162970,
    "etag": "22b174c99de591008fa274d7a52d049a"
+  },
+  "3458-chan-thuong-mat-ho-tre-em-ots-pots-mpots/images/3458_chan-thuong-mat-ho_CT_PMC10759343-F1-CCBY.jpg": {
+   "sha256": "aba8dea7b36b3a10fe5c816932e3ab46f989d37cf091bac1cf735adde2a537a0",
+   "size": 64654,
+   "etag": "754cff69c613043717b6757c6d786203"
+  },
+  "3458-chan-thuong-mat-ho-tre-em-ots-pots-mpots/images/3458_chan-thuong-mat-ho_IOFB-TheThuyTinh_PMC13298824-F1-CCBY.jpg": {
+   "sha256": "8d567ca33158e821a9092dcb21af8b4a5338e6a58cb921b4c23231817b980666",
+   "size": 89457,
+   "etag": "4a61030a952268972c1295223be25eac"
+  },
+  "3458-chan-thuong-mat-ho-tre-em-ots-pots-mpots/images/3458_chan-thuong-mat-ho_IOFB-DayMat_PMC10442986-F1-CCBYNC.jpg": {
+   "sha256": "c4497d2037d870d599cfbca3cf87672f3fc13b561a31f040760a1f716e1f163f",
+   "size": 55984,
+   "etag": "334d65503892126b61981eeb5fa8cc33"
+  },
+  "3458-chan-thuong-mat-ho-tre-em-ots-pots-mpots/images/3458_chan-thuong-mat-ho_GiacMac_PMC10442986-F2-CCBYNC.jpg": {
+   "sha256": "dcda52d4701ff58fd6b9ec24ce7ca5ddf7d27904b160f29c1e346616e03d6341",
+   "size": 142519,
+   "etag": "c8dab41a6d3890d41d59438b86500c8a"
   }
  },
- "generated_at": "2026-12-09T03:20:15Z"
+ "generated_at": "2026-12-09T05:29:14Z"
 }
