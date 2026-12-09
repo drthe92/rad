@@ -186,6 +186,17 @@ flowchart TD
 - Nguồn: J Ophthalmic Inflamm Infect 2024 (PMC11336145) Fig. 3, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh phải: thâm nhiễm trung tâm trắng đục (a) và mủ tiền phòng lắng ngang (b) ở người đeo kính quên tháo khi ngủ 2 đêm, đau 2 ngày. Ba việc phải làm trong giờ đầu và vì sao chưa được dùng corticoid? (Ảnh: `images/composite_loet-giac-mac-6132.jpg`)
+   - **Đáp án:** Bỏ kính; cạo giác mạc nhuộm Gram + cấy (kèm cấy kính/hộp/dung dịch); kháng sinh fortified tobramycin 1,4% + cefazolin 5% mỗi giờ, hẹn khám lại 24 giờ. Chưa corticoid vì còn khuyết biểu mô + mủ tiền phòng: giảm viêm giả tạo nhưng tăng nguy cơ thủng và che dấu đáp ứng.
+2. **[Hình ảnh]** IVCM: bên trái là nang hai vách ~10 µm, bên phải là thể tua. Vì sao hình này có thể dương tính khi cấy âm, và nó đổi xử trí thế nào? (Ảnh: `images/composite_IVCM-nang-vs-the-tuoi.jpg`)
+   - **Đáp án:** IVCM nhìn trực tiếp tế bào amip sống trong mô, không phụ thuộc môi trường nuôi cấy; trong loạt 27 ca, IVCM phát hiện 85% so với cấy 74%. Dương tính cho phép khởi trị sớm PHMB 0,08% ± chlorhexidine 0,02% + cạo biểu mô điều trị (TED), không corticoid; IVCM bổ sung chứ không thay PCR/cấy.
+3. **[Thực hành]** Nam 31 tuổi đeo kính dùng một lần/ngày, đau 24 giờ, thâm nhiễm nhỏ ở rìa, biểu mô còn nguyên, không mủ tiền phòng. Xử trí và mốc theo dõi?
+   - **Đáp án:** Nghĩ CLARE/IK vô khuẩn: ngừng kính, theo dõi 24–48 giờ, không cần kháng sinh thường quy. Scrape/kháng sinh khi thâm nhiễm trung tâm hoặc sâu, biểu mô mất, có hypopyon, hoặc xấu đi/không đáp ứng sau 48 giờ.
+4. **[Cơ chế]** Vì sao Pseudomonas có thể thủng giác mạc trong 24–48 giờ còn Acanthamoeba diễn tiến nhiều tuần, và vì sao vòng thâm nhiễm không đủ chốt amip?
+   - **Đáp án:** Pseudomonas tiết exotoxin A, protease, elastase phá mô đệm rất nhanh; amip xâm nhập dây thần kinh giác mạc và nang hóa trong mô đệm nên tiến triển chậm, đau không tương xứng. Vòng thâm nhiễm là phức hợp kháng nguyên–kháng thể + tế bào viêm ở mô đệm trước, còn gặp trong nấm, HSV, Pythium, dị vật.
+
 ## Bài liên quan chéo
 - [474 – Kháng nấm nội nhãn: chọn thuốc theo loài & kháng sinh đồ](../474-khang-nam-noi-nhan-chon-thuoc-theo-loai/lesson.md) (nấm giác mạc/nội nhãn)
 - [6131 – Kính scleral trong bệnh bề mặt nhãn cầu nặng](../6131-kinh-scleral-benh-be-mat-nhan-cau/lesson.md)

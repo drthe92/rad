@@ -207,6 +207,17 @@ flowchart TD
 - **Nguồn ảnh:** Cureus 2025 (PMC12481467), CC BY 4.0 — bệnh nhân **người lớn có đục thể thủy tinh bẩm sinh**, không phải trẻ nhỏ; dùng để minh họa **cơ chế sau YAG**.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Cùng một mắt trẻ 12 tuổi, hai thời điểm: (a) võng mạc gấp nếp, bờ phân giới; (b) võng mạc áp kèm vòng phản quang của đai. Vì sao đai đơn thuần thất bại và (b) đã làm gì? (Ảnh: `images/6210_bong-vong-mac_PPV-SO_PMC12659836-f1.jpg`)
+   - **Đáp án:** (a) là bong tồn tại sau đai: đai chỉ ép thành nhãn cầu, không giải phóng co kéo đáy dịch kính/dialysis sát ora. (b) đã cắt dịch kính + dầu silicone → võng mạc áp; trong loạt 348 mắt, đai đơn thuần có thành công sơ phát thấp nhất (59,4%).
+2. **[Hình ảnh]** MRI T2 ở bé 1 tháng, nhãn cầu trái nhỏ, đồng tử trắng: dải giảm tín hiệu hình chữ V đỉnh về đĩa thị, kèm dây xơ từ mặt sau thể thủy tinh. Chẩn đoán và vì sao không vội gọi retinoblastoma? (Ảnh: `images/6210_bong-vong-mac_MRI_PMC12687664-f1.jpg`)
+   - **Đáp án:** PFV với bong võng mạc toàn bộ (bong co kéo/thanh dịch, không có lỗ). RB có khối đặc + vôi hóa thô và không có dây xơ từ đĩa tới bao sau; ca này không vôi hóa, có dây xơ + nhãn cầu nhỏ. Trước mổ: B-scan 10 MHz, CT nếu cần loại trừ vôi hóa, đo AL.
+3. **[Thực hành]** Trẻ aphakia sau mổ đục thể thủy tinh bẩm sinh, PCO dày, không soi được vùng ngoại vi, nghi bong võng mạc. Thứ tự làm gì trước khi nghĩ đến YAG bao sau?
+   - **Đáp án:** Khám dưới mê + soi đáy mắt 360° có ấn sclera và UBM 35–50 MHz để tìm dialysis sát ora; B-scan 10 MHz ± Doppler trả lời có bong/PVR (B-scan không thấy lỗ 0,2–0,5 mm). Không YAG khi chưa loại trừ bong: YAG trên mắt đang bong làm bong nặng thêm.
+4. **[Cơ chế]** Vì sao lỗ rách sau mổ đục thể thủy tinh ở trẻ lại nằm sát ora serrata, và vì sao nguy cơ vẫn còn sau nhiều năm?
+   - **Đáp án:** Đáy dịch kính bám 360° qua ora (rộng 2–4 mm phía sau, 1–2 mm phía trước ora); mổ lấy thể thủy tinh + mở bao sau + cắt dịch kính trước làm dịch kính di động, PVD sớm, lực kéo dồn vào vòng bám này → dialysis/lỗ sát ora. Nhãn cầu lớn từ ~16,5–17 mm lên ~23 mm kéo giãn vùng ora–đáy dịch kính suốt thời thơ ấu, nên một nửa số trẻ còn nguy cơ ở năm thứ 8.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

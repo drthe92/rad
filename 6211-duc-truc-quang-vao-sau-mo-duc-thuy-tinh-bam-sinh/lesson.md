@@ -210,6 +210,17 @@ flowchart TD
 - **Nguồn ảnh:** Front Pediatr 2023 (PMC10130455), CC BY 4.0, nguyên bản (giữ nhãn A–G).
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Hai mặt cắt UBM: bên trái có đường tăng âm liên tục, mảnh ngay dưới mống mắt; bên phải echo không đều, xen giảm âm trong vùng bao. Hai thể VAO này khác nhau thế nào và quyết định xử trí ra sao? (Ảnh: `images/composite_vao_ubm.jpg`)
+   - **Đáp án:** Trái là VAO xơ màng (màng collagen); phải là tái sinh vỏ (khối tế bào/ngọc). Xơ màng mỏng → YAG bao sau; tái sinh vỏ/khối đặc → cắt dịch kính trước + bóc màng, vì YAG trên khối tế bào dễ tái phát 23–30%.
+2. **[Hình ảnh]** (a) khối trắng lấm tấm sau IOL che trục quang; (b) sau khi hút khối, lộ lỗ mở bao sau ~2 mm. Vì sao tế bào lách được ra trục quang và đây là thể VAO nào? (Ảnh: `images/6211_vao_Slitlamp_PMC11338403-f2.jpg`)
+   - **Đáp án:** VAO tăng sinh (ngọc Elschnig): lỗ PCCC quá nhỏ nên IOL không ép sát bao, tạo khe cho tế bào biểu mô thể thủy tinh từ xích đạo di chuyển ra trục quang. Xử trí YAG mở rộng vùng trục quang, theo dõi tái phát; ngọc tái sinh nhanh → mổ lại + cắt dịch kính trước.
+3. **[Thực hành]** Bé 5 tuổi, màng trắng mỏng sau IOL, hợp tác kém, không có dấu hiệu bong võng mạc. Kế hoạch YAG cần chuẩn bị gì và theo dõi gì ngay sau thủ thuật?
+   - **Đáp án:** Xác định mặt phẳng IOL trước (đèn khe khe sáng hẹp/AS-OCT) để không bắn vào thân IOL; YAG dưới an thần/gây mê (ví dụ dexmedetomidine 3 µg/kg đường mũi) với 1,0–2,0 mJ/xung, trung bình ~78 xung. Sau YAG đo nhãn áp sau 1 giờ (tăng thoáng qua 15%) và khám đáy mắt; dặn mờ lại khám ngay vì tái phát 23–30%.
+4. **[Cơ chế]** Vì sao gọi là đục trục quang (VAO) chứ không phải đục bao sau, và vì sao cắt bao sau mà không cắt dịch kính trước vẫn đục tới 60%?
+   - **Đáp án:** Ở trẻ, tế bào biểu mô thể thủy tinh còn ở xích đạo di chuyển theo màng hyaloid trước hoặc bề mặt IOL chứ không chỉ theo bao sau, nên mờ vẫn xảy ra dù đã mở bao. Màng hyaloid trước là giàn giáo thứ hai; bỏ bao mà giữ giàn giáo thì tế bào vẫn có đường ra trục quang.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

@@ -210,6 +210,17 @@ flowchart TD
 - Nguồn ảnh: *Cureus* 2026, **PMC12863709**, CC BY 4.0.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** MRI T2 hốc mắt của bé gái 9 tuổi đau đầu 3 tuần: vòng dịch sáng dày quanh dây thị hai bên, số đo 5,01/5,87 mm và 5,01/8,02 mm. Đo ở đâu, ngưỡng cho tuổi này và chẩn đoán? (Ảnh: `images/6194_iih-tre_MRI_PMC11458882-g002-ONSD-CCBY.jpg`)
+   - **Đáp án:** Đo đường kính ngoài–ngoài của vòng dịch sáng, 5 mm sau cực sau nhãn cầu; trẻ > 1 tuổi ngưỡng là 4,5 mm (không áp ngưỡng người lớn 5,6 mm). Các số đo đều vượt → giãn vỏ dây thị, phù hợp IIH; nhưng chẩn đoán vẫn là áp lực mở vượt ngưỡng tuổi + loại trừ nguyên nhân.
+2. **[Hình ảnh]** MRV của bé trai 13 tuổi béo, đau đầu + ù tai mạch đập: hẹp hai bên xoang tĩnh mạch ngang, bờ nhẵn, không có khuyết thuốc trong lòng. Đây là nguyên nhân hay hệ quả, và khi nào can thiệp? (Ảnh: `images/6194_iih-tre_MRV_PMC11458882-g001-CCBY.jpg`)
+   - **Đáp án:** Là hệ quả chèn ép của áp lực nội sọ cao: hẹp gặp 93% ở 11–17 tuổi, 67% ở < 11 tuổi, 96% ở người lớn. Chỉ can thiệp (stent xoang) khi thị lực bị đe dọa và thất bại điều trị nội; chưa có ngưỡng % hẹp chuẩn hóa cho trẻ.
+3. **[Thực hành]** Bé 8 tháng, thóp căng, nôn, không có phù gai; MRI chỉ giãn vỏ dây thị nhẹ. Vì sao không được loại IIH, và ngưỡng áp lực mở của lứa tuổi này?
+   - **Đáp án:** Ở trẻ < 36 tháng, 49,0% ca IIH không có phù gai và dấu hiệu hay gặp nhất là thóp căng (67,7%); ngưỡng áp lực mở rất thấp (sơ sinh > 7,6; nhũ nhi > 8,2; trẻ nhỏ > 9,5 cm H₂O). Phải chọc dò đo áp lực mở sau khi MRI đã loại trừ khối choán chỗ/giãn não thất.
+4. **[Cơ chế]** Vì sao IIH làm giãn vỏ dây thị và dẹt cực sau nhãn cầu nhưng não thất lại nhỏ/khe chứ không giãn?
+   - **Đáp án:** Khoang dưới nhện quanh dây thị thông trực tiếp với nội sọ; vỏ dây thị là khoang dịch tuân thủ cao nên căng ra, áp lực truyền dọc vỏ tới củng mạc sau làm dẹt cực sau. IIH không gây tắc dòng dịch não tủy nên không ứ não thất — não thất giãn là dấu hiệu nghĩ tắc nghẽn, không phải IIH.
+
 ## Bài liên quan chéo
 - [1777 – Rò dịch não tủy nền sọ tự phát](../1777-ro-dich-nao-tuy-nen-so-truoc-tu-phat/lesson.md) (IIH là cơ chế; vá mà không hạ áp lực → tái rò)
 - [433 – Phù đĩa thị vs drusen](../433-phu-dia-thi-drusen/lesson.md) (phù thật vs giả phù, ONSD)

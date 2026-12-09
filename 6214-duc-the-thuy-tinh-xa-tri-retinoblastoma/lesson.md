@@ -177,6 +177,17 @@ flowchart TD
 - **Nguồn ảnh:** *Eur Radiol* 2026, **PMC12953368**, Fig. 5 (A–F), **CC BY 4.0** — minh họa **xâm lấn tiền đoạn/thần kinh thị**, không phải ca đục thể thủy tinh đơn thuần.
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 3 tuổi RB đã điều trị, mờ trục quang, đèn khe chỉ thấy đục thể thủy tinh và không thấy đáy mắt; MRI T1 sau tiêm có ảnh trừ. Ngoài đục thể thủy tinh còn thấy gì, và vì sao chưa được mổ? (Ảnh: `images/6214_duc-the-thuy-tinh-xa-tri_MRI_PMC12953368-f5.jpg`)
+   - **Đáp án:** Có ngấm thuốc ở tiền đoạn/thể mi, xâm lấn màng bồ đào lớn và bất thường thần kinh thị sau lá sàng — RB còn hoạt động/xâm lấn; đục thể thủy tinh chỉ là lớp che. Mổ lúc này không cải thiện thị lực và làm chậm điều trị u; phải điều trị u trước, chỉ mổ khi u ổn định.
+2. **[Hình ảnh]** CT contour thấu kính trên các lát từ trên xuống dưới ở trẻ RB. Vì sao phải contour toàn bộ thấu kính và ghi Dmax, và vì sao không dùng CT để chẩn đoán/phân độ đục? (Ảnh: `images/6214_duc-the-thuy-tinh-xa-tri_CT_PMC13315199-f5.jpg`)
+   - **Đáp án:** Thấu kính không đối xứng cầu nên Dmax có thể ở mép trên/dưới mà lát giữa bỏ sót; cần Dmax + Dmean + số phân liều + suất liều mới so được với ngưỡng 0,5 Gy (ICRP). Đục do nước làm giảm đậm, không có ngưỡng HU phân độ; CT còn không được khuyến cáo cho RB vì thêm liều xạ và phân giải mô mềm kém.
+3. **[Thực hành]** Bé gái 4 tuổi RB một bên đã xạ toàn nhãn cầu 3 năm, nay PSC độ 2–3 ở trục quang, đáy mắt không quan sát được. Trước khi đặt lịch phaco, phải làm gì?
+   - **Đáp án:** Siêu âm tần số cao trước, MRI hốc mắt có cản quang khi siêu âm không kết luận hoặc nghi xâm lấn (± EUA) để loại tái phát u và bong võng mạc. Chỉ mổ khi u ổn định (thường ≥ 6 tháng–nhiều năm sau điều trị cuối) và đục thực sự giải thích mất thị lực.
+4. **[Cơ chế]** Vì sao đục do xạ điển hình là dưới bao sau (PSC) và có thời gian tiềm tàng 2–10 năm? Vì sao chia phân liều làm giảm nguy cơ?
+   - **Đáp án:** Tia ion hóa gây đứt DNA ở tế bào biểu mô vùng mầm; tế bào biệt hóa lệch, sợi dị dạng trôi ra sau dọc bao và tích tụ ở cực sau — nơi bao mỏng nhất và đúng trục quang, nên đám mờ nhỏ cũng gây chói. Đây là phản ứng xác định tích lũy qua nhiều chu kỳ tế bào; phân liều cho tế bào thời gian sửa chữa giữa các lần chiếu nên giảm cả tần suất lẫn tốc độ.
+
 ## Bài liên quan chéo
 - [6213 – Đục thể thủy tinh do chấn thương ở trẻ](../6213-duc-thuy-tinh-chan-thuong-tre/lesson.md)
 - [6211 – Đục trục quang (VAO) sau mổ đục thể thủy tinh bẩm sinh](../6211-duc-truc-quang-vao-sau-mo-duc-thuy-tinh-bam-sinh/lesson.md)

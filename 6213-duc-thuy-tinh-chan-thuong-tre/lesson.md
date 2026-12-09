@@ -199,6 +199,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai 9 tuổi sau khi đập búa vào khung xe đạp: vạt rách giác mạc xuyên toàn bộ và một nốt trong thể thủy tinh. Cần chụp gì trước mổ, vì sao không MRI, và thái độ với dị vật kim loại trong thể thủy tinh? (Ảnh: `images/6213_duc-thuy-tinh-chan-thuong_Slitlamp_PMC13298824-f1.jpg`)
+   - **Đáp án:** CT hốc mắt không cản quang (lát 1,0–1,5 mm, axial + coronal) để xác nhận dị vật và loại mảnh hậu đoạn, rồi B-scan khi nhãn cầu đã kín. Không MRI khi chưa loại trừ kim loại vì từ trường làm dị vật di chuyển. Kim loại trong thể thủy tinh gần như luôn phải lấy vì đục tiến triển + siderosis; ca này phaco hút nhân + lấy dị vật + IOL thì đầu, ra viện thị lực 1,0.
+2. **[Hình ảnh]** Scheimpflug trước mổ ở bé gái 8 tuổi đục thể thủy tinh sau chấn thương kín: chất nhân phồng ra qua lỗ bao sau, bờ bao quanh lỗ tăng đậm. Dấu này tên gì, đổi kế hoạch mổ thế nào? (Ảnh: `images/6213_duc-thuy-tinh-chan-thuong_Scheimpflug_PMC8837344-f2.jpg`)
+   - **Đáp án:** Dấu sinking lens-matter = rách bao sau từ trước (21,3% mắt đục do chấn thương kín; Scheimpflug Se 70%/Sp 89,18%). Không hydrodissection vì dễ đẩy nhân vào dịch kính; hút nhân nhẹ nhàng, đục bao sau + cắt dịch kính trước, cân nhắc IOL rãnh thể mi/optic capture và chuẩn bị máy cắt dịch kính.
+3. **[Thực hành]** Trẻ đập mắt, tiền phòng nông bất đối xứng, nghi vỡ nhãn cầu nhưng CT hốc mắt bình thường. Kết luận và xử trí?
+   - **Đáp án:** CT âm không loại trừ vỡ nhãn cầu: độ nhạy gộp chỉ 77% và 33,3% mắt xuyên thấu có CT hoàn toàn bình thường. Khám dưới mê đánh giá toàn bộ, khâu củng mạc–giác mạc trong 24 giờ khi có chỉ định; chỉ B-scan sau khi nhãn cầu đã kín.
+4. **[Cơ chế]** Vì sao thể thủy tinh đục do chấn thương lại giảm đậm trên CT, và vì sao CT không dùng để chẩn đoán đục?
+   - **Đáp án:** Nước vào sợi thủy tinh thể làm giảm độ đậm (hypoattenuating), trong khi thể thủy tinh bình thường ~74–79 HU ở 70 keV và dịch kính ~0 HU. CT trả lời vỡ nhãn cầu, dị vật, trật thể thủy tinh — không có ngưỡng HU để phân độ đục; đèn khe/Scheimpflug mới là chuẩn.
+
 ## Bài liên quan chéo
 
 - [6210 – Bong võng mạc ở trẻ sau mổ đục thể thủy tinh bẩm sinh](../6210-bong-vong-mac-sau-mo-duc-thuy-tinh-bam-sinh/lesson.md)

@@ -181,6 +181,17 @@ flowchart TD
 
 </details>
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Ảnh một mắt aniridia PAX6: tân mạch nông lan từ rìa vào, pannus đục dày và vôi hóa trung tâm. Ba dấu hiệu này chốt AAK độ mấy (Lagali), và vì sao ghép nội mô (DSEK) là sai hướng ở mắt này? (Ảnh: `images/6106_aak-do4_LSCD_OphthalmolTher_PMC12006658-Fig1.jpg`)
+   - **Đáp án:** AAK độ 4 (Lagali) — tân mạch từ rìa + pannus đục + vôi hóa là chuỗi conjunctivalization → xơ hóa của LSCD do PAX6. Giác mạc dày 600–1.000 µm nhưng mật độ nội mô bình thường hoặc cao, tức không phải phù nội mô; DSEK chỉ sống 75% ở 1 năm và 25% ở 2 năm trong aniridia.
+2. **[Hình ảnh]** Trong ca AAK độ 3, đèn 25G đặt ở pars plana và tắt đèn hiển vi. Kỹ thuật này giải quyết khó khăn gì, và vì sao vẫn phải nhuộm bao? (Ảnh: `images/6106_ca1_mo-chandelier_TherAdvOphthalmol_PMC11605765-Fig3.jpg`)
+   - **Đáp án:** Đèn chandelier chiếu ngược qua nhân (retroillumination) để thấy bao trước và mảnh nhân khi giác mạc đục che mất hình ảnh trực tiếp; nhuộm bao bằng trypan blue/ICG vì bao xơ mỏng < 8 µm, dễ rách, và không còn hình ảnh đỏ đồng tử (không mống mắt). Thị lực ca này 20/2000 → 20/200 sau 3 tuần.
+3. **[Thực hành]** Trẻ aniridia 12 tuổi, nhãn áp đo 28 mmHg, CCT 780 µm, gai thị và OCT RNFL bình thường, chưa làm được thị trường. Bước tiếp theo hợp lý nhất là gì?
+   - **Đáp án:** Coi đây là nhãn áp có khả năng đọc cao giả: đo lại bằng áp kế khác, đối chiếu gai thị/OCT RNFL, làm thị trường khi hợp tác; không leo thang thuốc hay mổ chỉ vì một con số, vì giác mạc AAK dày 600–1.000 µm làm áp kế tiếp xúc đọc cao.
+4. **[Cơ chế]** Vì sao ở AAK giác mạc dày lên tới ~1 mm mà nội mô vẫn bình thường, và vì sao mổ đục thể thủy tinh ở trẻ lại làm AAK nặng thêm?
+   - **Đáp án:** AAK là thiếu hụt tế bào gốc vùng rìa do đơn bội PAX6: biểu mô kết mạc phủ lên giác mạc, pannus xơ và viêm mạn làm dày, trong khi nội mô không hỏng (giả thuyết giác mạc không hoàn tất mỏng hóa bào thai). Phẫu thuật nội nhãn là yếu tố đẩy nhanh LSCD và làm nặng glaucoma, nên cataract nhẹ ở trẻ không mổ.
+
 ## Bài liên quan chéo
 - [6104 – Aniridia bẩm sinh & hội chứng WAGR: gen 11p13, glaucoma, AAK & tầm soát Wilms](../6104-aniridia-bam-sinh-va-hoi-chung-wagr/lesson.md)
 - [648 – Hội chứng dễ mắc u nguyên bào thận: BWS, WAGR, Denys–Drash & lịch tầm soát siêu âm](../648-hoi-chung-de-mac-wilms-tam-soat-nephroblastomatosis/lesson.md)

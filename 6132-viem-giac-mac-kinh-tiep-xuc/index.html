@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- lesson-sha256: d0862d0c8b3e0321d8c482c453cf7431709764179eddc1b46d78ea4c2fea6340 -->
+<!-- lesson-sha256: ac9f0bded02b1229e7292831c02fd0537ff21229dc49463be54d23f51eb1768b -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -314,7 +314,15 @@
 <blockquote>
 <p>Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.</p>
 </blockquote>
-
+<section class="on-tap" id="on-tap">
+<details class="on-tap-box"><summary>Tự kiểm tra (4 câu)</summary>
+<p class="on-tap-lead">Trả lời ra giấy/trả lời miệng trước khi mở đáp án. Muốn chấm điểm và ôn cách quãng (1–3–7–14–30 ngày)? <a href="/review.html">Mở trang ôn tập</a>.</p>
+<ol class="on-tap-list">
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">Ảnh phải: thâm nhiễm trung tâm trắng đục (a) và mủ tiền phòng lắng ngang (b) ở người đeo kính quên tháo khi ngủ 2 đêm, đau 2 ngày. Ba việc phải làm trong giờ đầu và vì sao chưa được dùng corticoid?</p><img src="https://img.matcauvong.com/6132-viem-giac-mac-kinh-tiep-xuc/images/composite_loet-giac-mac-6132.jpg" alt="Ảnh phải: thâm nhiễm trung tâm trắng đục (a) và mủ tiền phòng lắng ngang (b) ở người đeo kính quên tháo khi ngủ 2 đêm, đ" loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Bỏ kính; cạo giác mạc nhuộm Gram + cấy (kèm cấy kính/hộp/dung dịch); kháng sinh fortified tobramycin 1,4% + cefazolin 5% mỗi giờ, hẹn khám lại 24 giờ. Chưa corticoid vì còn khuyết biểu mô + mủ tiền phòng: giảm viêm giả tạo nhưng tăng nguy cơ thủng và che dấu đáp ứng.</p></details></li>
+<li><span class="on-tap-tag">Hình ảnh</span><p class="on-tap-q">IVCM: bên trái là nang hai vách ~10 µm, bên phải là thể tua. Vì sao hình này có thể dương tính khi cấy âm, và nó đổi xử trí thế nào?</p><img src="https://img.matcauvong.com/6132-viem-giac-mac-kinh-tiep-xuc/images/composite_IVCM-nang-vs-the-tuoi.jpg" alt="IVCM: bên trái là nang hai vách ~10 µm, bên phải là thể tua. Vì sao hình này có thể dương tính khi cấy âm, và nó đổi xử " loading="lazy" decoding="async"><details class="on-tap-a"><summary>Hiện đáp án</summary><p>IVCM nhìn trực tiếp tế bào amip sống trong mô, không phụ thuộc môi trường nuôi cấy; trong loạt 27 ca, IVCM phát hiện 85% so với cấy 74%. Dương tính cho phép khởi trị sớm PHMB 0,08% ± chlorhexidine 0,02% + cạo biểu mô điều trị (TED), không corticoid; IVCM bổ sung chứ không thay PCR/cấy.</p></details></li>
+<li><span class="on-tap-tag">Thực hành</span><p class="on-tap-q">Nam 31 tuổi đeo kính dùng một lần/ngày, đau 24 giờ, thâm nhiễm nhỏ ở rìa, biểu mô còn nguyên, không mủ tiền phòng. Xử trí và mốc theo dõi?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Nghĩ CLARE/IK vô khuẩn: ngừng kính, theo dõi 24–48 giờ, không cần kháng sinh thường quy. Scrape/kháng sinh khi thâm nhiễm trung tâm hoặc sâu, biểu mô mất, có hypopyon, hoặc xấu đi/không đáp ứng sau 48 giờ.</p></details></li>
+<li><span class="on-tap-tag">Cơ chế</span><p class="on-tap-q">Vì sao Pseudomonas có thể thủng giác mạc trong 24–48 giờ còn Acanthamoeba diễn tiến nhiều tuần, và vì sao vòng thâm nhiễm không đủ chốt amip?</p><details class="on-tap-a"><summary>Hiện đáp án</summary><p>Pseudomonas tiết exotoxin A, protease, elastase phá mô đệm rất nhanh; amip xâm nhập dây thần kinh giác mạc và nang hóa trong mô đệm nên tiến triển chậm, đau không tương xứng. Vòng thâm nhiễm là phức hợp kháng nguyên–kháng thể + tế bào viêm ở mô đệm trước, còn gặp trong nấm, HSV, Pythium, dị vật.</p></details></li>
+</ol></details></section>
   </article>
   <aside class="note">
     <strong>Lưu ý:</strong> bài học tổng hợp từ y văn mở, dùng để học và tra cứu — không thay thế
@@ -345,7 +353,17 @@
   chk.addEventListener('change',function(){var o=get();if(chk.checked)o[uid]=1;else delete o[uid];set(o);paint(chk.checked);});
 })();
 </script>
-
+<script>
+(function(){
+  var ids=["6132-q1", "6132-q2", "6132-q3", "6132-q4"], K='rad-review', st;
+  try{ st=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ st={}; }
+  var n=new Date(); n.setDate(n.getDate()+1);
+  var d=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();
+  var ch=false;
+  for(var i=0;i<ids.length;i++){ if(!st[ids[i]]){ st[ids[i]]={r:0,i:0,d:d,l:0}; ch=true; } }
+  if(ch){ try{ localStorage.setItem(K,JSON.stringify(st)); }catch(e){} }
+})();
+</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to"><button class="x" type="button" aria-label="Đóng">×</button><a class="orig" href="#" target="_blank" rel="noopener" aria-label="Mở ảnh gốc ở tab mới">Mở ảnh gốc ↗</a><img alt="" draggable="false"><div class="cap"></div></div>
 <script>
 (function(){
