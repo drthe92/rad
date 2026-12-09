@@ -36665,7 +36665,42 @@
    "sha256": "cb1c766c69fc39492897b15a4a31c820d556913664fd23474396ed87d7728d86",
    "size": 197148,
    "etag": "614e75ceed82bc94f3e257c4267d87ba"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_Bitot_KetMac_PMC3936686-F2-CCBYNC.jpg": {
+   "sha256": "c916d58afccc376387ca9909035a709649c46cd405737114164346ea8dcb1e74",
+   "size": 31963,
+   "etag": "04a0fa7ed0235dee207cb1ee2b10c1c1"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_TreEm_AnhMat_PMC12948459-F1-CCBYNCND.jpg": {
+   "sha256": "bd1b87a8e301992d2998d42d6971a70ed39c844e830aa6d6b6617fa614fe4d41",
+   "size": 88215,
+   "etag": "c13f6ee240aa5c77f55de4dcbbfd5e2f"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_Keratomalacia_GiacMac_PMC3936686-F6-CCBYNC.jpg": {
+   "sha256": "7cc01a31e91aef463cd8fc3485af1925248e0c8b0b676d32be61154cd67c7a8c",
+   "size": 92533,
+   "etag": "29ebc9a16ba33eee8d02b47f4ecdde2c"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_DiaThi_PMC12948459-F2-CCBYNCND.jpg": {
+   "sha256": "e66eaf70de278cb2dc4178fd5c3d9d09b9362ea99a8ceb1adcc81c68733dd90c",
+   "size": 100727,
+   "etag": "c19cbc138b6c03ed774b756cdf1b61ca"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_gia-RP_OCT_PMC12441006-F2-CCBY.jpg": {
+   "sha256": "8c1622516f300ff663d1b138d94f196104fad9f18c30fb05159758b225bf515f",
+   "size": 135183,
+   "etag": "7183c8ac7ca5e1a14617f5cb24ebc3f5"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_AS-OCT_PMC11417524-F3-CCBY.jpg": {
+   "sha256": "9089313eaa04b56e2b876b18fd27163caf119fea84ee75318336732186f92f48",
+   "size": 288408,
+   "etag": "4593071e02f24a42a48df648b7338e83"
+  },
+  "3454-kho-mat-thieu-vitamin-a-va-nhuyen-giac-mac/images/3454_kho-mat_AS-OCT_PMC11417524-F1-CCBY.jpg": {
+   "sha256": "25333ddfe321e710e3247ee8491aaaaf5245a4e6347051bca6aac00d171dd5b2",
+   "size": 930839,
+   "etag": "3c92a1711426e0be93d45b146f50eb7b"
   }
  },
- "generated_at": "2026-12-08T23:32:09Z"
+ "generated_at": "2026-12-09T01:38:20Z"
 }
