@@ -3103,3 +3103,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - Viết mới 3458: OTS/POTS/MPOTS trên 110 trẻ, zone I–III, CT 1 mm & cấm MRI khi nghi kim loại; 4 ảnh CC BY/CC BY-NC (PMC10759343, PMC10442986, PMC13298824); mục 7 + 4 câu ôn tập. Flip 9512 → xong; append 3460 (dị vật hữu cơ) đã check_duplicates.
 - 2026-12-09: bài 3460 (dị vật nội nhãn hữu cơ ở trẻ) — 484 trẻ viêm nội nhãn 24,0%; gỗ cấp −252,77 HU → mạn 79–213 HU; nấm 24 giờ–6 tháng; 5 ảnh CC BY 4.0 + 1 composite.
 - 2026-12-09: flip #9513 → xong; append #9514 (3462 ophthalmia nodosa do lông sâu róm, đã check_duplicates).
+- 2026-12-09 · **3462** (ophthalmia nodosa do lông sâu róm ở trẻ): 434/3.082.727 (0,014%); 544 mắt xuyên nội nhãn 3,5%; lông trong nhu mô 14,7% → 23,75% di chuyển; AS-OCT âm tính/IVCM thấy gai; 7 ảnh + 1 composite (CC BY 4.0 ×5, CC BY-NC-SA ×2, CC BY-NC-ND ×1).
+- Flip #9514 → xong; append #9523 (ID 3463, Parinaud oculoglandular — đã check_duplicates).

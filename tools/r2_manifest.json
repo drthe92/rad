@@ -36760,7 +36760,47 @@
    "sha256": "3e903c6fcf05bdf9d58df7e83c96423d84bcc08369b953e292a44de4720e7d4f",
    "size": 63827,
    "etag": "847912c3340611d8dbb490e1430695fa"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_LayLong_PMC8081091-F2-CCBYNCSA.jpg": {
+   "sha256": "2688c189de7da4698ef422f77bb9294c11117a607d915531207d8dbffa8fbaeb",
+   "size": 29768,
+   "etag": "2a8fad78c421d807aabbea1381e8ad07"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_TienPhong_PMC8081091-F1-CCBYNCSA.jpg": {
+   "sha256": "461ddce569f3f7dbcae949e4612d28dd85c4fee23904b2070a8423688b07c1cb",
+   "size": 38129,
+   "etag": "360819d84d2287f1820cfd5a65a8fad0"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_KinhHienVi_PMC12535803-F5-CCBY.jpg": {
+   "sha256": "e69e473b68d5e887a20b01f3cff660d861d638d2306ae0c77da9e93ee95263c5",
+   "size": 58638,
+   "etag": "edbc0d943cac0c82da3ce477bc447226"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_VongMac_PMC12535803-F2-CCBY.jpg": {
+   "sha256": "6a085fa3e9c08871f1c540d88f22a7a531c691212108d4d574625b2ccc82d6aa",
+   "size": 85334,
+   "etag": "46dbf9623b08843829e5d688d8e012a0"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_SauRom_PMC12535803-F3-CCBY.jpg": {
+   "sha256": "290140572b246f631747005e98d071e277e59b98a645e407d24e03e368c249ac",
+   "size": 89294,
+   "etag": "85ba6693b8122fe1322d3fbe8aba5e03"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_DayMat_PMC12535803-F1-CCBY.jpg": {
+   "sha256": "6ff9f9cccc9a2a31b99ae316fca1163dbb1f25ccf6ee9edf592611e3cbd036c8",
+   "size": 98672,
+   "etag": "cf6d3ff42ecae438922b47fb8eb7e02c"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/composite_setae_long-di-chuyen-toi-vong-mac.jpg": {
+   "sha256": "9775761690bde71ff35e202f36a0334f597c2574ca076ee293640096c7f7cc6f",
+   "size": 112532,
+   "etag": "94b3bd3aaafa87bfc891dc6ddf1429e0"
+  },
+  "3462-ophthalmia-nodosa-long-sau-rom-tre/images/3462_ophthalmia-nodosa_AS-OCT_PMC12813141-F2-CCBYNCND.jpg": {
+   "sha256": "80573b78152410320915a77bb35051ef3b1669c81357e0f27187dfe640d70956",
+   "size": 272143,
+   "etag": "ea736e692d5d48a7c9748ea937decf1a"
   }
  },
- "generated_at": "2026-12-09T07:34:53Z"
+ "generated_at": "2026-12-09T09:28:13Z"
 }
