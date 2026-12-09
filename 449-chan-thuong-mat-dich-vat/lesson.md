@@ -11,7 +11,7 @@ certainty: tong-hop-y-van
 
 **Tags:** `pattern:vo-nhan-cau` `pattern:mat-the-tich` `pattern:be-cung-mac-gian-doan` `pattern:khi-noi-nhan` `pattern:di-vat-noi-nhan` `pattern:xuat-huyet-dich-kinh` `pattern:tien-phong-bat-doi-xung` `pattern:chan-thuong-mat` `vung:mat` `vung:nhan-cau-hoc-mat` `vung:hoc-mat` `protocol:CT-hoc-mat-1mm` `protocol:MPR` `score:OTS` `score:CT-OGI` `incidentaloma:khong`
 
-**Mức chắc chắn (certainty):** tổng hợp y văn (literature synthesis) — dựng từ **1 tổng quan hệ thống + phân tích gộp 9 nghiên cứu/917 mắt** (*J Med Life* 2025, **PMC11891614**, CC BY 4.0), **1 hồi cứu 1.120 mắt** dựng thang điểm CT 0–10 (*BMC Ophthalmol* 2024, **PMC10759343**, CC BY 4.0), **1 nghiên cứu 190 nhãn cầu** đối chiếu mổ (*Saudi J Ophthalmol* 2025, **PMC12240278**, CC BY-NC-SA 4.0), **1 phân tích 200 bệnh nhân** về giá trị tiên lượng (*J Ophthalmol* 2022, **PMC9458393**, CC BY 4.0), **2 bài tổng quan** về phân loại BETT + xử trí (*Clin Ophthalmol* 2022, **PMC9379121**, CC BY-NC 4.0; *Eye (Lond)* 2024, **PMC11543839**, CC BY 4.0) và **1 pictorial essay CT hốc mắt chấn thương** (*Insights Imaging* 2022, **PMC8755868**, CC BY 4.0). Nhóm **không có bệnh nhân của mình**; chỗ chưa đủ chắc ghi "chưa rõ". **Không ghi tên tác giả** — attribution dùng tạp chí + năm + PMCID.
+**Mức chắc chắn (certainty):** tổng hợp y văn (literature synthesis) — dựng từ **1 tổng quan hệ thống + phân tích gộp 9 nghiên cứu/917 mắt** (*J Med Life* 2025, **PMC11891614**, CC BY 4.0), **1 hồi cứu 1.120 mắt** dựng thang điểm CT 0–10 (*BMC Ophthalmol* 2024, **PMC10759343**, CC BY 4.0), **1 nghiên cứu 190 nhãn cầu** đối chiếu mổ (*Saudi J Ophthalmol* 2025, **PMC12240278**, CC BY-NC-SA 4.0), **1 phân tích 200 bệnh nhân** về giá trị tiên lượng (*J Ophthalmol* 2022, **PMC9458393**, CC BY 4.0), **2 bài tổng quan** về phân loại BETT + xử trí (*Clin Ophthalmol* 2022, **PMC9379121**, CC BY-NC 4.0; *Eye (Lond)* 2024, **PMC11543839**, CC BY 4.0) và **1 pictorial essay CT hốc mắt chấn thương** (*Insights Imaging* 2022, **PMC8755868**, CC BY 4.0). **Nâng cấp 12/2026** bổ sung **bảng OTS gốc + xác suất thị lực 6 tháng** (*Indian J Ophthalmol* 2025, **PMC12178410**, CC BY-NC-SA 4.0), **30 mắt đối chiếu CT–OTS** (*Diagnostics* 2025, **PMC11988872**, CC BY 4.0), **rOTS 311 ca** (*BMJ Open Ophthalmol* 2025, **PMC12359408**, CC BY-NC 4.0), **thời điểm khâu** (*Clin Ophthalmol* 2026, **PMC13826268**, CC BY-NC 4.0), **cắt dịch kính sớm** (*Clin Ophthalmol* 2024, **PMC11216607**, CC BY-NC 4.0), **protocol IOFB/MRI** (*J Clin Med* 2021, **PMC8123265**, CC BY 4.0; *Front Ophthalmol* 2024, **PMC11402607**, CC BY 4.0) và **ảnh lâm sàng rách rìa** (*Am J Ophthalmol Case Rep* 2024, **PMC11488439**, CC BY-NC 4.0). Nhóm **không có bệnh nhân của mình**; chỗ chưa đủ chắc ghi "chưa rõ". **Không ghi tên tác giả** — attribution dùng tạp chí + năm + PMCID.
 
 > **Câu chốt:** CT **rất đặc hiệu nhưng không nhạy**: gộp 917 mắt cho **độ nhạy 77%** (KTC 95% 72–81) và **độ đặc hiệu 94%** (92–96), **AUC 0,91** (PMC11891614). Ba con số phải thuộc: **(1)** **"mất thể tích + bờ củng mạc gián đoạn" và "xuất huyết dịch kính" đặc hiệu > 98%** cho chấn thương hở (PMC9379121); **(2)** **20%** ca vỡ nhãn cầu chỉ có **một dấu** trên CT (11/54, PMC12240278) — nên **CT âm tính không loại trừ**; **(3)** thang CT **0–10**: điểm **0** → **89,7%** đạt thị lực ≥ 0,3; điểm **10** → **64,5%** phải **múc nội nhãn** (PMC10759343). Cạm bẫy hay gặp nhất: **khí nội nhãn giả** (khí do phẫu thuật/bơm gas) và **dị vật nằm trên mặt nhãn cầu** bị đọc thành xuyên nhãn cầu.
 
@@ -23,6 +23,9 @@ certainty: tong-hop-y-van
 
 - **Vỡ (rupture)** do **vật tù đập** (bóng, nắm đấm, chấn thương thể thao): nhãn áp vọt lên rồi **vỡ từ trong ra (inside-out)** ở điểm yếu nhất — thường **sau chỗ bám cơ trực**, nơi không nhìn thấy khi khám bàn ngoài.
 - **Rách (laceration)** do **vật sắc/đạn** xuyên **từ ngoài vào (outside-in)**; nếu có **một đường vào, không có đường ra** = **xuyên (penetrating)**; **có cả đường vào và đường ra** = **xuyên thủng (perforating)**; có **dị vật nội nhãn (IOFB)** là thể riêng (Hình 1, sơ đồ BETT).
+
+![Rách rìa giác mạc có phòi mống mắt trước và sau khâu](images/449_AnhMat_rach-ria-phoi-mong-mat_PMC11488439-F2-CCBYNC.jpg)
+*Chân dung lâm sàng của cùng một cơ chế "outside-in": (a) **rách rìa dưới** (mũi tên đen) với **mống mắt phòi ra** — mô sẫm màu nhô qua vết rách là **dấu chứng minh chấn thương hở**, không cần chờ CT; (b) sau khi **đẩy mống mắt vào** và khâu **nylon 10–0** kín nước. Đây là lý do **không được đè ép/đo nhãn áp** trước mổ: mỗi lần ấn là một lần đẩy thêm nội nhãn ra. Nguồn: Am J Ophthalmol Case Rep 2024 (PMC11488439), CC BY-NC 4.0, nguyên bản.*
 
 ### 1.2 TẠI SAO nhãn cầu "xẹp" — cơ học của một quả cầu đầy dịch
 
@@ -148,12 +151,62 @@ flowchart TD
   I -->|Khong| K[Tinh thang CT A+P+G va OTS de tien luong]
 ```
 
-### 4.3 Xử trí cấp (điều phối với nhãn khoa)
+### 4.3 Đối chiếu CT với OTS — CT nói gì về tiên lượng khi không đo được thị lực
+
+- **30 mắt thủng nhãn cầu** (PMC11988872): CT chỉ **dương tính 66,7%**; **1/3 (10/30) không có dấu nào**. Hai dấu hay gặp nhất là **bờ củng mạc không đều (53,3%)** và **tiền phòng lệch (53,3%)**; **mất thể tích (20%)**, **xuất huyết dịch kính (16,7%)**, **lệch thể thủy tinh (10%)**, **khí nội nhãn (10%)**.
+- **Càng nhiều dấu CT, OTS càng thấp**: tương quan **r = −0,644** (p < 0,001); OTS trung bình **80,0** khi **0 dấu**, **72,7** khi **< 3 dấu**, **59,7** khi **≥ 3 dấu**; **100%** ca **≥ 3 dấu** rơi vào **OTS II**. Số dấu cũng tương quan với **chiều dài vết rách** (r = 0,600; p < 0,001) (PMC11988872).
+- **123 mắt** (PMC12220044): **bờ củng mạc nặng/biến dạng nhãn cầu** OR **1,36** (p = 0,006), **đậm độ dịch kính bất thường** OR **1,70** (p < 0,001), **≥ 3 dấu** OR **6,82** (p = 0,001) cho **OTS I–II**; **không có dấu nào** làm **giảm** khả năng OTS nặng (OR **0,05**).
+- **Ứng dụng:** ở bệnh nhân **hôn mê/đặt nội khí quản/không hợp tác** — khi **không đo được thị lực và RAPD**, số dấu CT là **đại diện thô** cho độ nặng; nhưng **không thay OTS** vì OTS cần **thị lực đầu vào** — hai thang **bổ sung**, không thay thế.
+
+![Bốn dấu CT trên cùng một khung: tiền phòng nông, mất thể tích, lệch thể thủy tinh và CT âm tính](images/composite_449_bon-dau-hieu-CT_PMC11988872.jpg)
+*Bốn mức độ của cùng một bệnh: (1) **tiền phòng nông/mất cân xứng** (mũi tên); (2) **mất thể tích nhãn cầu** — nhãn cầu méo, dẹt mặt trước; (3) **lệch thể thủy tinh** ra sau; (4) **CT hoàn toàn âm tính** ở một ca thủng giác mạc đã xác nhận — minh họa đúng con số **1/3 ca không có dấu**. Nguồn: Diagnostics 2025 (PMC11988872), CC BY 4.0; ảnh ghép letterbox, không crop.*
+
+### 4.4 Thang điểm chấn thương mắt OTS (Kuhn 2002) — điểm thô và xác suất 6 tháng
+
+**Bảng 4.4a — Điểm thô** (tái lập nguyên văn, PMC12178410):
+
+| Yếu tố | Điểm thô |
+|---|---|
+| Thị lực đầu vào **NLP** (không thấy sáng) | **60** |
+| **LP–HM** (thấy sáng – đếm ngón tay) | **70** |
+| **1/200–19/200** | **80** |
+| **20/200–20/50** | **90** |
+| **≥ 20/40** | **100** |
+| **Vỡ nhãn cầu (rupture)** | **−23** |
+| **Viêm nội nhãn** | **−17** |
+| **Xuyên thủng (perforating)** | **−14** |
+| **Bong võng mạc** | **−11** |
+| **RAPD** (khiếm khuyết phản xạ đồng tử hướng tâm) | **−10** |
+
+**Bảng 4.4b — Xác suất thị lực cuối ở 6 tháng (%) theo nhóm OTS** (Kuhn 2002, qua PMC12178410):
+
+| Thị lực 6 tháng | OTS 1 (0–44) | OTS 2 (45–65) | OTS 3 (66–80) | OTS 4 (81–91) | OTS 5 (92–100) |
+|---|---|---|---|---|---|
+| **NLP** | **73** | 28 | 2 | 1 | 0 |
+| **LP/HM** | 17 | 26 | 11 | 2 | 1 |
+| **1/200–19/200** | 7 | 18 | 15 | 2 | 2 |
+| **20/200–20/50** | 2 | 13 | 28 | 21 | 5 |
+| **≥ 20/40** | 1 | 15 | 44 | **74** | **92** |
+
+**Hai ví dụ tính tại giường:**
+- **Ca A:** thị lực **HM** (70), **vỡ nhãn cầu** (−23), **bong võng mạc** (−11), **RAPD** (−10) → **26 điểm = OTS 1** → nguy cơ **NLP 73%**; tư vấn **thận trọng**, nhưng **không múc nhãn cầu sớm** (xem dưới).
+- **Ca B:** thị lực **20/200–20/50** (90), **xuyên không biến chứng** (0) → **90 điểm = OTS 4** → **74%** đạt **≥ 20/40**.
+
+**Bốn giới hạn phải nói khi trích OTS:**
+1. **OTS cần dữ kiện có thể chưa có lúc nhập viện** — bong võng mạc và viêm nội nhãn nhiều khi chỉ xác định **sau** (PMC12359408).
+2. **Hiệu lực chỉ trung bình khi áp dụng ngoài quần thể gốc**: 150 mắt Ấn Độ cho tương quan **r = 0,53** (p < 0,001) (PMC12178410).
+3. **Mắt OTS I–II vẫn hồi phục hơn NLP**: **26%** (OTS I) và **73%** (OTS II) cải thiện **trên NLP** (PMC11543839) — nên **không quyết định múc nhãn cầu** dựa trên thang điểm.
+4. **rOTS 2025** thêm **tổn thương mi** và bỏ bong võng mạc/viêm nội nhãn: **C = 0,867**, nhóm nặng **OR 45,06** cho thị lực ≤ 20/200 — nhưng **chưa ngoại kiểm, không có trẻ em** (PMC12359408).
+
+### 4.5 Xử trí cấp (điều phối với nhãn khoa)
 
 - **Khâu chính trong 12–24 giờ** — chậm làm tăng **viêm nội nhãn** và **xuất huyết hắc mạc** (PMC9379121).
-- **Kháng sinh toàn thân** (**cephalosporin thế hệ 3**, ví dụ ceftazidime **50 mg/kg**, tối đa **2 g**) + **uốn ván**; **IOFB hữu cơ/đất** → cân nhắc **kháng nấm** (PMC9379121).
-- **Cắt dịch kính trong 4–7 ngày** làm giảm **PVR** sau chấn thương; **không có thuốc nào thay thế** (PMC11543839).
-- **Tư vấn tiên lượng bằng số:** điểm CT **0** → **89,7%** thị lực ≥ 0,3; điểm **10** → **64,5%** múc nội nhãn (PMC10759343); **nhãn cầu xẹp/đảo lộn** trên CT làm **HR 47,72** (6,13–371,62) cho thị lực xấu, **tổn thương ống thị giác/dây thị giác HR 21,62** (4,73–98,78) (PMC9458393).
+- **Thời điểm khâu — bằng chứng hai chiều, đọc đúng:** hồi cứu cho thấy **trễ > 24 giờ** làm tăng **viêm nội nhãn** và giảm thị lực; có dữ liệu **trễ > 12 giờ** đã xấu hơn (PMC11543839). Ngược lại, **38 mắt** tại một trung tâm chấn thương: khâu **cùng ngày 68,4%**, **28,9%** khâu **> 24 giờ từ lúc chấn thương** (trung vị **497 phút** từ khám tới mổ), **không** liên quan thị lực 12 tháng (p = 0,79) (PMC13826268). **Cách hiểu đúng:** không có RCT; **24 giờ là mốc quy ước**, **không phải ngưỡng sinh học**; dữ liệu ủng hộ **"sớm nhất có thể"** và **không biện minh** cho chính sách hẹn khâu **sau 24 giờ**, nhưng **khâu ban đêm trong điều kiện thiếu người** không được chứng minh là tốt hơn.
+- **Kháng sinh dự phòng — phân biệt "toàn thân" và "nội nhãn":** **toàn thân** dùng rộng rãi nhưng **không có bằng chứng tiến cứu** giảm viêm nội nhãn (nghiên cứu tiến cứu duy nhất phù hợp với **không lợi ích**, giới hạn trên của **giảm nguy cơ tuyệt đối 6,1%**); **ciprofloxacin uống không thua kém** kháng sinh tĩnh mạch (PMC11543839). **Nội nhãn (tiêm mắt) tại lúc khâu có bằng chứng mạnh hơn**: gộp **3 RCT**, **gentamicin nội nhãn** đưa viêm nội nhãn từ **6% → 0%** (PMC11543839) — nhưng phải **võng mạc áp** trước khi tiêm.
+- **IOFB — định vị và cấm MRI:** CT hốc mắt **không cản quang** phát hiện IOFB tới **95%**; **B-scan chỉ ~52%** và **phải rất nhẹ tay**; **MRI chống chỉ định** khi nghi **kim loại** vì từ trường **kéo dị vật, rách thêm võng mạc** (PMC11402607). Gắp IOFB **trong 24 giờ** đi kèm khâu: viêm nội nhãn sau mổ **3,70%** (PMC11402607); **kim loại sắt/đồng** gây **nhiễm sắt/nhiễm đồng** nếu để lâu (PMC8123265).
+- **Cắt dịch kính — sớm thắng muộn khi có tổn thương võng mạc:** gộp **11 nghiên cứu** (235 mắt sớm vs 211 mắt muộn), cắt dịch kính **≤ 7 ngày** so với **8–14 ngày**: võng mạc áp **91% vs 76%**, **PVR 9% vs 41%**, **OR áp võng mạc 3,42** (1,34–8,72), **OR thị lực ≥ 5/200 = 2,4** (PMC11216607). Không có thuốc nào thay thế phẫu thuật (PMC11543839).
+- **Không múc nhãn cầu để "phòng" viêm giao cảm:** viêm giao cảm **0,06–0,19%**; so sánh khâu chính vs múc nhãn cầu **không chứng minh** múc phòng được bệnh — ước tính phải **múc ~323 mắt** mới ngăn **1 ca**, trong khi **múc nhãn cầu làm mất cơ hội hồi phục** (PMC11543839).
+- **Tư vấn tiên lượng bằng số:** điểm CT **0** → **89,7%** thị lực ≥ 0,3; điểm **10** → **64,5%** múc nội nhãn (PMC10759343); **nhãn cầu xẹp/đảo lộn** trên CT làm **HR 47,72** (6,13–371,62) cho thị lực xấu, **tổn thương ống thị giác/dây thị giác HR 21,62** (4,73–98,78) (PMC9458393); kèm **OTS** theo bảng 4.4b.
 
 ## 5. Biến thể bình thường và cạm bẫy
 
@@ -218,6 +271,26 @@ flowchart TD
 - Nguồn ảnh: Saudi J Ophthalmol 2025, Fig. 9 (PMC12240278), CC BY-NC-SA 4.0.
 </details>
 
+## 7. Câu hỏi nghiên cứu & điểm chưa đồng thuận (tính đến 12/2026)
+
+1. **[Tranh cãi] Ở người chấn thương mắt hở, khâu trong ≤ 12 giờ có giảm viêm nội nhãn và cải thiện thị lực 6 tháng so với 12–24 giờ không?**
+   - **Đã biết:** hồi cứu cho thấy trễ **> 24 giờ** tăng viêm nội nhãn, và có dữ liệu **> 12 giờ** đã xấu hơn (PMC11543839); nhưng loạt **38 mắt** không thấy liên quan giữa thời gian tới mổ và thị lực 12 tháng (p = 0,79) (PMC13826268).
+   - **Chưa rõ:** ngưỡng thật là **12 hay 24 giờ**, lợi ích của mổ đêm, và liệu hiệu ứng có khác theo **zone/OTS**.
+   - **Hướng nghiên cứu:** registry đa trung tâm với thời gian là **biến liên tục**, hiệu chỉnh theo OTS và zone; RCT khó khả thi.
+   - **Nguồn:** PMC11543839; PMC13826268.
+
+2. **[Khoảng trống] Khi bệnh nhân hôn mê/không khám được, CT âm tính có đủ loại trừ chấn thương hở — và CT lặp 24 giờ có tăng phát hiện không?**
+   - **Đã biết:** gộp 917 mắt: **sens 77%, spec 94%** (PMC11891614); **33,3%** ca thủng có CT **không dấu** (PMC11988872); NPV thấp (**52%**) trong loạt "occult" (dẫn trong PMC11891614).
+   - **Chưa rõ:** ngưỡng **ACD lệch 0,4 mm** hay **2 mm**, giá trị của **đo thể tích tự động/AI**, và lợi ích của **CT lặp** khi lâm sàng xấu đi.
+   - **Hướng nghiên cứu:** nghiên cứu độ chính xác chẩn đoán tiến cứu, chuẩn tham chiếu là **thăm dò mổ**, báo cáo cả NPV theo zone.
+   - **Nguồn:** PMC11891614; PMC11988872; PMC12220044.
+
+3. **[Khác biệt thực hành] Cấp cứu nên dùng OTS, rOTS hay POTS để tư vấn — và có nên tiêm kháng sinh nội nhãn dự phòng thường quy?**
+   - **Đã biết:** OTS cần **bong võng mạc/viêm nội nhãn** có thể chưa biết lúc nhập viện; rOTS (**C = 0,867**) thêm **tổn thương mi** nhưng **chưa ngoại kiểm** và **không có trẻ em** (PMC12359408); **gentamicin nội nhãn** giảm viêm nội nhãn **6% → 0%** trong gộp 3 RCT nhưng **ít được dùng** (PMC11543839).
+   - **Chưa rõ:** hiệu lực ngoại kiểm của rOTS/POTS, **độc tính hoàng điểm** của gentamicin, và đầu ra **chức năng** (không chỉ nhiễm trùng) của kháng sinh nội nhãn.
+   - **Hướng nghiên cứu:** ngoại kiểm đa quốc gia cho rOTS/POTS; RCT kháng sinh nội nhãn với **thị lực 6 tháng** làm đầu ra chính.
+   - **Nguồn:** PMC12359408; PMC11543839.
+
 ## Câu hỏi ôn tập
 
 1. **[Hình ảnh]** CT ngang hai nhãn cầu: mắt phải nhỏ hơn, bờ không đều. Đây là dấu gì, vì sao chứng minh chấn thương hở, và ba việc tuyệt đối không làm? (Ảnh: `images/449_CT_mat-the-tich_PMC12240278.jpg`)
@@ -245,7 +318,9 @@ flowchart TD
 - `449_CT_cung-mac-gian-doan_PMC8755868.jpg`, `449_CT_IOFB-va-gia-vat_PMC8755868.jpg` — *Insights Imaging* 2022 (**PMC8755868**), CC BY 4.0.
 - `449_CT_diem-APG_PMC10759343.jpg` — *BMC Ophthalmol* 2024 (**PMC10759343**), CC BY 4.0.
 - `449_CT_gia-khi_PMC12240278.jpg`, `449_CT_mat-the-tich_PMC12240278.jpg` — *Saudi J Ophthalmol* 2025 (**PMC12240278**), CC BY-NC-SA 4.0.
-- Không tạo composite mới: ảnh mới thuộc **5 bài, 4 loại giấy phép** (có **BY-NC-SA** và **BY-NC-ND**) → ghép sẽ tạo tác phẩm phái sinh trái điều kiện **ND** và làm mất chú giải gốc. Chi tiết từng ảnh trong `images/CREDITS.md`.
+- `composite_449_bon-dau-hieu-CT_PMC11988872.jpg` — *Diagnostics* 2025 (**PMC11988872**), CC BY 4.0; ghép **4 hình cùng một bài** bằng `tools/make_composite.py` (letterbox, giữ aspect).
+- `449_AnhMat_rach-ria-phoi-mong-mat_PMC11488439-F2-CCBYNC.jpg` — *Am J Ophthalmol Case Rep* 2024 (**PMC11488439**), CC BY-NC 4.0 (nguyên bản).
+- **Không ghép ảnh khác nguồn**: các ảnh cũ thuộc **5 bài, 4 loại giấy phép** (có **BY-NC-SA** và **BY-NC-ND**) → không tạo tác phẩm phái sinh trái điều kiện **ND**. Chi tiết từng ảnh trong `images/CREDITS.md`.
 - AuntMinnie: chỉ dẫn link, không tải.
 
 > Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.

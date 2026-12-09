@@ -36700,7 +36700,17 @@
    "sha256": "25333ddfe321e710e3247ee8491aaaaf5245a4e6347051bca6aac00d171dd5b2",
    "size": 930839,
    "etag": "3c92a1711426e0be93d45b146f50eb7b"
+  },
+  "449-chan-thuong-mat-dich-vat/images/composite_449_bon-dau-hieu-CT_PMC11988872.jpg": {
+   "sha256": "81a7b7b1698a9e0030c1ff52400ffc90d96aea5ce48d0cbda7f2770e82f87786",
+   "size": 135789,
+   "etag": "b0d2a3fea52296d09a44579a3908a211"
+  },
+  "449-chan-thuong-mat-dich-vat/images/449_AnhMat_rach-ria-phoi-mong-mat_PMC11488439-F2-CCBYNC.jpg": {
+   "sha256": "9ef35038a8cb2184392800929f219cbd5d9c8d565b7a8661efbe10fdb244d431",
+   "size": 162970,
+   "etag": "22b174c99de591008fa274d7a52d049a"
   }
  },
- "generated_at": "2026-12-09T01:38:20Z"
+ "generated_at": "2026-12-09T03:20:15Z"
 }

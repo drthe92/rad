@@ -13,5 +13,15 @@
 - IOFB hình thái: *Graefes Arch Clin Exp Ophthalmol* 2026. doi:10.1007/s00417-025-07106-y — PMCID **PMC13197236**, CC BY 4.0. (Kim loại/từ tính **82%**, **20,49 mg**, **4,02 × 1,40 × 0,93 mm**, đục kim **56,4%**.)
 - AuntMinnie Case of the Day: https://www.auntminnie.com — paywall, **chỉ dẫn link, không tải**.
 
+## Bổ sung lượt nâng cấp 2026-12-09 (OTS, thời điểm khâu, IOFB/MRI)
+- Bảng điểm OTS gốc + **xác suất thị lực 6 tháng**, hiệu lực trên 150 mắt Ấn Độ (**r = 0,53**): *Indian J Ophthalmol* 2025. doi:10.4103/IJO.IJO_2737_24 — PMCID **PMC12178410**, CC BY-NC-SA 4.0.
+- **30 mắt thủng nhãn cầu** đối chiếu CT–OTS (CT dương **66,7%**; **1/3 không dấu**; **r = −0,644**; **≥ 3 dấu → 100% OTS II**; Fig. 2–5): *Diagnostics* 2025. doi:10.3390/diagnostics15070830 — PMCID **PMC11988872**, CC BY 4.0.
+- **rOTS** trên 311 ca (C = **0,867**; nhóm nặng **OR 45,06**; chưa ngoại kiểm, không có trẻ em): *BMJ Open Ophthalmol* 2025. doi:10.1136/bmjophth-2025-002265 — PMCID **PMC12359408**, CC BY-NC 4.0.
+- **Thời điểm khâu**: 38 mắt, trung vị **497 phút** từ khám tới mổ, **28,9%** khâu > 24 giờ từ lúc chấn thương, không liên quan thị lực 12 tháng (p = 0,79): *Clin Ophthalmol* 2026 — PMCID **PMC13826268**, CC BY-NC 4.0.
+- **Cắt dịch kính sớm ≤ 7 ngày vs 8–14 ngày** (11 nghiên cứu; áp võng mạc **91% vs 76%**, PVR **9% vs 41%**, OR **3,42**): *Clin Ophthalmol* 2024 — PMCID **PMC11216607**, CC BY-NC 4.0.
+- **Protocol IOFB**: CT phát hiện tới **95%**, B-scan **52%**, **MRI chống chỉ định** khi nghi kim loại; viêm nội nhãn **3,70%** khi gắp trong 24 giờ: *Front Ophthalmol* 2024 — PMCID **PMC11402607**, CC BY 4.0.
+- **Dị vật nội nhãn — chẩn đoán và chiến lược lấy** (kim loại **76,9%**, hậu đoạn **57,7%**, yếu tố tiên lượng xấu): *J Clin Med* 2021. doi:10.3390/jcm10091861 — PMCID **PMC8123265**, CC BY 4.0.
+- **Ảnh lâm sàng rách rìa + phòi mống mắt** (Fig. 2a–b): *Am J Ophthalmol Case Rep* 2024. doi:10.1016/j.ajoc.2024.102185 — PMCID **PMC11488439**, CC BY-NC 4.0.
+
 ## Tham khảo chéo trong repo
 - 400 (tổng quan Mắt), 401 (phương thức CĐHA mắt), 410 (giải phẫu hốc mắt), 411 (siêu âm B-scan), 420 (chấn thương hốc mắt/OCS), 429 (độ trục nhãn cầu), 445 (bong võng mạc), 1484 (bong hắc mạc sau mổ).
