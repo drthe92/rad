@@ -3114,3 +3114,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-09: flip #9469 → xong; append #9512 (3465 nếp hắc mạc vs nếp võng mạc, đã check_duplicates).
 - 2026-12-09: bài **3465** (nếp hắc mạc vs nếp võng mạc): ba kiểu nếp **530/230/107 µm**, SD-OCT **46/47/10%** vs ảnh **26/19/1%**, một bên **56%**, vô căn **14–15%**, hạ áp **< 6,5 mmHg**, **89% ≥ 20/30**; 3 ảnh CC BY 4.0/CC BY-NC 3.0/4.0; verify PASS 9/9 trên worktree sạch.
 - 2026-12-09: flip #9512 → xong; append **#9513** (3466 nanophthalmos/hyperopia cao, đã check_duplicates).
+- 2026-12-09: viết 3466 (nanophthalmos/viễn thị cao — sinh trắc AL/RCS/SFCT, phân biệt RAM–PACD, nguy cơ phaco); verify PASS 9/9, 1507 bài/1507 card; flip 3466, append 3467 (mộng thịt).
+- 3466: 4 ảnh (3 CC BY, 1 CC BY-NC-ND nguyên bản), R2 upload OK; nguồn PMC12584219/13390387/10488421/13821673/13224645/13216057/12583281/13543366/12813183.

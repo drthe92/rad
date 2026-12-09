@@ -36855,7 +36855,27 @@
    "sha256": "03b986b319a9cc260682383bc13c5a467a7cf2cd6e2637a314dce30353ed6d3e",
    "size": 53781,
    "etag": "7ebb6b7ae2c2aef58711fcfed4743c5f"
+  },
+  "3466-nanophthalmos-va-vien-thi-cao-truc-nhan-cau-ngan/images/3466_nanophthalmos_SS-OCT_PMC10488421-F3.jpg": {
+   "sha256": "1f1d06d810c5ead58ec2bffb7ea337f6f35d97aa32f1b4e422709a21a4b7de34",
+   "size": 60961,
+   "etag": "4f815d662bb6d65ef0fbb21a4930d86e"
+  },
+  "3466-nanophthalmos-va-vien-thi-cao-truc-nhan-cau-ngan/images/3466_nanophthalmos_Scheimpflug_PMC10488421-F2.jpg": {
+   "sha256": "7d0cc8d693a9213df4c9a63f0484f897dddbfb00e514843c8cd66c95d228a145",
+   "size": 17874,
+   "etag": "27cfab1b0a572f837d4862c9eab58cbd"
+  },
+  "3466-nanophthalmos-va-vien-thi-cao-truc-nhan-cau-ngan/images/3466_nanophthalmos_UBM_PMC13543366-F4.webp": {
+   "sha256": "dbc1b3056adf7118e95b6332f462471f5c221012351d9d0ee53841c23beac59d",
+   "size": 41470,
+   "etag": "57c842d2640831608b934622e6fb54b9"
+  },
+  "3466-nanophthalmos-va-vien-thi-cao-truc-nhan-cau-ngan/images/3466_nanophthalmos_OCT_PMC12813183-F1.jpg": {
+   "sha256": "8a8f72713c7e1e3622c29e930ba7eebd0e78cf149bcd49e0f86ea939d1cff1a7",
+   "size": 417428,
+   "etag": "dc4dbfc7a649e61a20c13f6b0a3a699b"
   }
  },
- "generated_at": "2026-12-09T16:39:15Z"
+ "generated_at": "2026-12-09T17:22:49Z"
 }
