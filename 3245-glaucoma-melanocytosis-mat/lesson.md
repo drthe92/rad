@@ -228,6 +228,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry đa trung tâm về phẫu thuật glôcôm sau cắt u hắc mạc, có phân tích tái phát/di căn.
    - **Nguồn:** PMC11981570; PMC12082992.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 44 tuổi, mờ mắt phải 3 tháng, IOP 52 mmHg, mảng sắc tố xanh xám quanh mắt phải từ nhỏ; ảnh đoạn trước + soi góc. Mô tả hai dấu hiệu chính, ba chẩn đoán phân biệt cho "góc đầy sắc tố một bên", và dấu hiệu nào **chốt** nguyên nhân nền? (Ảnh: `images/3245_glaucoma-melanocytosis_SlitLamp-Gonio_PMC12083371.jpg`)
+   - **Đáp án:** Mống mắt **sẫm màu hơn với mammillation**, mất cấu trúc hốc; soi góc: **sắc tố dày ở dải bè, góc mở, không khối, có Sampaolesi line**. Phân biệt **melanocytosis (melanomalytic)**, **PDS/glôcôm sắc tố** (hai bên, Krukenberg, khuyết xuyên sáng), **melanoma mống mắt/ring melanoma**, và melanocytoma hoại tử. Chốt: sắc tố **củng mạc/mammillation cùng bên + một bên + không khối trên UBM** — nhưng vẫn phải loại trừ ring melanoma.
+2. **[Hình ảnh]** Nữ 44 tuổi, nhãn áp không kiểm soát, chỉ thấy "sắc tố ở góc"; UBM cho hình dưới, FNAB lần đầu không kết luận. UBM cho thấy gì, vì sao FNAB có thể âm, và bước tiếp theo? (Ảnh: `images/3245_glaucoma-melanocytosis_UBM_PMC12082992.jpg`)
+   - **Đáp án:** **Khối không phẳng, bờ không đều ở mống mắt, chèn vào góc tiền phòng**; thể mi kế cận dày, tăng phản xạ → u **xâm lấn thể mi**. FNAB âm vì tế bào **chứa đầy sắc tố che nhân** và mẫu ít. Bước tiếp: **cắt u tại chỗ (iridocyclectomy) ± phaco** thay vì chỉ điều trị nhãn áp — ca gốc IOP bình thường trong **8 tháng**, không tái phát ở 2 năm.
+3. **[Thực hành]** Một mắt glôcôm, góc "hơi sắc tố", IOP 54 mmHg dù 3 thuốc; mắt bên sắc tố nhẹ hơn. Mức sắc tố có dự đoán được nhãn áp không, và **trước khi đặt stent góc** bắt buộc làm gì?
+   - **Đáp án:** **Không tương quan**: trong 194 bệnh nhân ODM, sắc tố góc lan rộng ở gần như tất cả nhưng **không có liên hệ nhất quán** giữa mức sắc tố và tăng nhãn áp — "góc đen ≠ glôcôm" và "góc hơi sắc tố vẫn glôcôm nặng". Trước stent/MIGS phải **soi góc 360° hai mắt + UBM 35–50 MHz** để loại **khối/ring melanoma** (chẩn đoán muộn trung bình **30 tháng**, **> 50%** đã được điều trị "glôcôm" trước đó) — vì tế bào u có thể nằm trong lưới bè xa u nguyên phát, đặt stent khi chưa loại trừ u là **gieo tế bào vào đường thoát**.
+4. **[Cơ chế]** Vì sao melanin trong góc làm **giảm khả năng thoát dịch** mạnh hơn "chỉ nhuộm màu góc", và vì sao **nhãn áp tăng từng đợt** khi có u rỉ sắc tố?
+   - **Đáp án:** Melanin bị **đại thực bào** nuốt; đại thực bào no melanin to ra, **bám mặt bè và nằm trong khoang gian bè**, một phần tế bào nội mô bè cũng thực bào rồi bong → **tắc cơ học**, và **facility of outflow giảm rõ rệt** (đo in vivo và in vitro). Khi có u (melanocytoma/u hoại tử), sắc tố được **rỉ từng đợt** → mỗi đợt làm bít bè và gây tăng IOP từng cơn; tổn thương bè có thể **cố định** nên sau cắt u vẫn cần thuốc/van dẫn lưu.
+
 ## Bài liên quan chéo
 
 - [3235 – Melanocytosis mắt – hắc mạc & Nevus of Ota: nền sắc tố che melanoma](../3235-melanocytosis-mat-hac-mac-nevus-of-ota/lesson.md)

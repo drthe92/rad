@@ -273,6 +273,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT **phaco sớm vs theo dõi** ở PXF **có đục nhẹ**, outcome **chuyển glôcôm, IOP, số thuốc, biến chứng zonule/IOL, chất lượng sống**, thời gian theo dõi **≥ 5 năm**.
    - **Nguồn:** DOI 10.1186/s12886-021-01970-y (2021); DOI 10.1016/j.ophtha.2026.04.010 (2026); DOI 10.1038/s41433-022-02271-4 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 72 tuổi, IOP 18 mmHg hai mắt, CDR 0,6/0,55; sau giãn đồng tử thấy bờ đồng tử như ảnh. Dấu hiệu nào quyết định chẩn đoán, và vì sao IOP 18 mmHg **không** cho phép hẹn khám 1 năm? (Ảnh: `images/3234_PXF-bo-dong-tu_PMC10442753-Fig3.jpg`)
+   - **Đáp án:** Vảy **trắng xám dạng bột ở bờ đồng tử, bờ nham nhở** ("moth-eaten") = PXF. Trong đoàn hệ 485 mắt, **87,3%** mắt glôcôm PXF **chưa từng** ghi nhận tăng nhãn áp, và PXF có dao động IOP rộng hơn POAG với đỉnh ngoài giờ khám → phải theo dõi bằng **đĩa thị + OCT + thị trường**, không bằng một con số IOP.
+2. **[Hình ảnh]** OCT pRNFL/BMO-MRW ở mắt PXF nằm trong dải xanh theo tuổi, mắt bên cũng có PXF. Kết luận được gì và có nên "xuất viện" không? (Ảnh: `images/3234_PXF-RNFL-OCT_PMC12983886-Fig3.jpg`)
+   - **Đáp án:** **Chưa có bằng chứng tổn thương thần kinh thị**, nhưng đây chỉ là **mốc nền** — không xuất viện, vì PXF là bệnh tiến triển và mắt bên đã mỏng hơn chứng trên OCT (PMC12983886). Lặp **OCT + HVF sau 6–12 tháng cùng máy**; mỏng thêm **≥ 5–10 µm** hoặc thị trường đổi → chuyển chuyên gia.
+3. **[Thực hành]** Mắt PXF **không** tăng nhãn áp, đĩa thị/OCT/HVF bình thường: có nên kê thuốc hoặc SLT dự phòng? Khi nào thì điều trị, và khoảng theo dõi theo mức nguy cơ?
+   - **Đáp án:** **Không có bằng chứng** cho hạ IOP dự phòng → theo dõi: nguy cơ thấp **12 tháng**, trung bình **6 tháng**, cao **3–6 tháng/lần**. Điều trị khi **OHTN trên nền PXF** (chuyển glôcôm **55,1% vs 27,6%** sau 8,7 năm, RR 2,0) hoặc đã PEXG — và đừng hứa "SLT là xong" vì SLT 360° chỉ thành công **41,9%** sau 12 tháng, PXF làm giảm hiệu quả (CE −0,69).
+4. **[Cơ chế]** Vì sao ở **cùng một mức IOP**, đĩa thị của mắt PXF tổn thương nhiều hơn mắt POAG?
+   - **Đáp án:** PXF gây **hai tầng tổn thương bè** — tắc cơ học khe bè bởi vật liệu + sắc tố, và **loạn dưỡng chất nền** làm bè xơ hóa, mất đàn hồi — kèm stress oxy hóa và thiếu máu vi mô. Hệ quả là **elastosis lamina cribrosa** và giảm tưới máu hậu nhãn cầu, nên sợi trục mất dù áp lực "bình thường"; vì thế chẩn đoán dựa trên **đĩa thị + OCT + thị trường**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

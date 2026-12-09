@@ -271,6 +271,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **thử nghiệm pha II** ngẫu nhiên hóa **IVMP đơn thuần vs IVMP + PLEX sớm** ở ICI-ON độ 3–4, outcome **BCVA logMAR + MD/PSD + RNFL** ở 3 và 6 tháng; kèm **nghiên cứu chi phí–hiệu quả** của xét nghiệm kháng thể đầu tay.
    - **Nguồn:** PMC7648547 (2020); PMC13361132 (2026); PMC13372972 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bé trai u nguyên bào thần kinh đệm đang dùng nivolumab, mờ mắt hai bên nặng dần, phù đĩa thị hai bên; ảnh B là T1 sau gadolinium. Mô tả B, vì sao **không** gọi là "u lan theo dây thị", và xử trí đầu tay? (Ảnh: `images/3240_viem-than-kinh-thi-do-thuoc-uc-che-mien-dich_MRI-thi-than-kinh_PMC6262382.jpg`)
+   - **Đáp án:** **Ngấm thuốc hai dây thị kèm dày** trên T1 sau gadolinium = **viêm thần kinh thị hai bên**. U lan theo dây (perineural spread) tạo **khối/dày không đều liên tục từ ổ u**, thường **một bên**, có hủy xương/xâm lấn mô mỡ; ở đây tổn thương **đối xứng theo trục, không khối** → bệnh hệ thống do thuốc. Xử trí: **ngừng nivolumab + methylprednisolone IV 1 g/ngày × 5 ngày**; ca gốc hồi phục **20/20 hai mắt sau 1 tuần**.
+2. **[Hình ảnh]** Nữ 60 tuổi melanoma di căn, nivolumab liều 7 được 3 tuần thì mờ mắt + đau khi liếc; **MRI não và dây thị sau gadolinium KHÔNG ngấm**; ảnh đáy mắt trước/sau điều trị. Mô tả trước điều trị, MRI âm có loại trừ ICI-ON, và kết quả phác đồ? (Ảnh: `images/3240_viem-than-kinh-thi-do-thuoc-uc-che-mien-dich_day-mat-truoc-sau_PMC12517236.jpg`)
+   - **Đáp án:** **Phù đĩa thị hai bên (papillitis)**, bờ mờ, mất viền thần kinh–võng mạc; sau điều trị bờ rõ hơn nhưng **đĩa nhợt/teo**. **MRI âm không loại trừ** ICI-ON (viêm nhẹ, chụp quá sớm/muộn, lát 5 mm bỏ qua dây thị 3–4 mm). Phác đồ **IVMP 1 g/ngày × 5 ngày** → 20/40–20/30, rồi **prednisone 1 mg/kg taper 4 tuần** → **20/20 hai mắt**.
+3. **[Thực hành]** Bệnh nhân đã dùng nivolumab **1 năm**, nay mờ mắt một bên. Đồng nghiệp nói "quá muộn để do thuốc". Đúng hay sai, và trước khi tăng ức chế miễn dịch phải làm gì?
+   - **Đáp án:** **Sai** — mô hình **"wear-out"** (β > 1 ở cả 5 thuốc): nguy cơ **tích lũy tăng** theo thời gian phơi nhiễm, trung vị tới khởi phát nivolumab **109,5 ngày** nhưng đuôi kéo **> 1.000 ngày**; ICI-ON cũng **không bắt buộc hai bên**. Trước khi leo thang: **MOG-IgG/AQP4-IgG, RPR/TPHA, HIV, IGRA, HBV/HCV, B12/folate, CRP/VS**, và **tế bào học dịch não tủy** nếu nghi di căn màng não — nhưng **không trì hoãn corticoid** nếu lâm sàng điển hình.
+4. **[Cơ chế]** Vì sao mắt được coi là "đặc quyền miễn dịch" mà **dây thị thần kinh** lại là nơi hay bị ICI tấn công nhất?
+   - **Đáp án:** **~92% tế bào RPE** biểu hiện **PD-L1 mạnh**, tạo "lá chắn" cho võng mạc; **thị thần kinh biểu hiện PD-L1 rất thấp** → khi tế bào T tự phản ứng đã vượt hàng rào máu–thần kinh thì dây thị gần như không còn phanh. Cytokine (IFN-γ, CXCL10/IP-10, IL-6, IL-17, TNF-α) làm **hở hàng rào máu–thần kinh**, gadolinium vào khoảng ngoại bào → **ngấm trên T1 fat-sat**; đây cũng là lý do tổn thương hay gặp ở dây thị, màng bồ đào, cơ hốc mắt hơn ở võng mạc.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

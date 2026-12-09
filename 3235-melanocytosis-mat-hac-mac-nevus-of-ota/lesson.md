@@ -231,6 +231,17 @@ Không tồn tại RADS hay score được hội đồng thống nhất cho mela
    - **Hướng nghiên cứu:** nghiên cứu độ chính xác chẩn đoán, đối chiếu mô bệnh học sau cắt nhãn cầu.
    - **Nguồn:** PMID 24139152 (DOI 10.1016/j.ophtha.2013.08.030); PMC9837000.
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Người 30 tuổi có mảng sắc tố phẳng, không sờ nổi, không mất khi ấn kính ở da quanh hốc mắt phải, đậm lên gần đây; củng mạc ngoài cùng bên cũng sẫm màu. Chẩn đoán và **ba việc khám bắt buộc** tiếp theo? (Ảnh: `images/3235_nevus-ota_Da-Mat_PMC9837000.jpg`)
+   - **Đáp án:** **Melanocytosis mắt–da (Nevus of Ota)** — tế bào hắc tố bẩm sinh lạc chỗ theo da V1–V2; màu xanh xám là **hiệu ứng Tyndall**, không phải khối u. Phải làm: (1) **soi đáy mắt giãn đồng tử hai bên**; (2) **EDI/SS-OCT + B-scan đo hắc mạc, so hai mắt**; (3) **gonioscopy + nhãn áp** — vì nguy cơ melanoma hắc mạc suốt đời **1/400**, và khi có melanoma thì di căn gấp đôi.
+2. **[Hình ảnh]** Fundus/NIR mắt phải tối hơn rõ rệt và trên OCT **ranh giới hắc mạc–củng mạc không thấy ở mắt bệnh** nhưng thấy ở mắt lành. Vì sao **không có khối** mà vẫn phải theo dõi, và **ba dấu hiệu** nào sẽ khiến bạn gọi melanoma? (Ảnh: `images/3235_nevus-ota_OCT-EDI_PMC9837000.jpg`)
+   - **Đáp án:** Cái dày lên là **mô kẽ quanh mạch (+51%, p = 0,01**; tỉ lệ mô kẽ/hắc mạc **66% vs 54%**), không phải mạch máu, nên **không có "khối" để đo** — phải dùng **bất đối xứng** (chênh > 20–25% so mắt bên) và **thay đổi theo thời gian**. Ba dấu hiệu gọi melanoma: dày **≥ 2 mm** hoặc tăng **≥ 0,5 mm** giữa hai lần đo, **dịch dưới võng mạc**, **sắc tố cam/bờ mất nhẵn** (thêm: triệu chứng mới).
+3. **[Thực hành]** Bệnh nhân Nevus of Ota đã laser làm nhạt da, hỏi "vậy có cần khám mắt định kỳ nữa không?" và trên FAF vùng sắc tố cho tín hiệu **tối**. Trả lời thế nào?
+   - **Đáp án:** **Vẫn phải khám** — laser chỉ làm nhạt **da**, không thay đổi hắc mạc/củng mạc, nguy cơ melanoma **giữ nguyên** (khuyến nghị khám **2 lần/năm**). **FAF tối không đồng nghĩa teo RPE**: sắc tố hắc mạc phía dưới che tín hiệu lipofuscin → phải đọc kèm **OCT** trước khi kết luận thoái hóa.
+4. **[Cơ chế]** Vì sao melanoma mọc trên nền melanocytosis di căn nhiều hơn melanoma trên mắt bình thường, dù kích thước u lúc chẩn đoán không lớn hơn?
+   - **Đáp án:** Vì **nhiều tế bào hắc tố hơn = nhiều "nguyên liệu" cho đột biến**: phân tích tiến hóa gen cho thấy đột biến **Gq (PLCB4)** xuất hiện sớm trong vùng melanocytosis, còn **mất BAP1** xuất hiện muộn trong tế bào u. Kết quả trên **7.872 mắt**: ODM ở **3%**, **RR di căn 1,6**, Kaplan–Meier **27% vs 15%** (5 năm) và **48% vs 24%** (10 năm); nghiên cứu ghép cặp xác nhận **HR 1,99**.
+
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [448 – Gamut khối hắc mạc](../448-u-hac-mac/lesson.md)

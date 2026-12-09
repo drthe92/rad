@@ -250,6 +250,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **sàng lọc – can thiệp** so **UBM thường quy + theo dõi 12 tháng** với **theo dõi lâm sàng đơn thuần**, outcome **phát hiện UGH/PDS sớm, IOP, thị trường, chi phí mỗi ca phát hiện**; kèm **đăng ký quốc gia** theo dõi ICL dài hạn.
    - **Nguồn:** PMC11452535 (2024); PMC11052560 (2024); PMC13014881 (2026); PMC12534635 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 24 tuổi, 6 tháng sau đặt toric ICL hai mắt, mờ mắt phải đột ngột, IOP 40 mmHg, đã điều trị bảo tồn nhưng tái phát; tiền phòng như ảnh. Mô tả tổn thương, ba chẩn đoán phân biệt, và vì sao "chỉ nhỏ thuốc hạ áp" là chưa đủ? (Ảnh: `images/3238_ugh-icl_hyphema-SlitLamp_PMC11420483-Fig1.jpg`)
+   - **Đáp án:** **Cục máu vùng đồng tử + hyphema ~3 mm ở vùng dưới**, không giả mủ. Phân biệt **UGH do ICL cọ xát**, **hyphema do chấn thương nhẹ**, **vỡ nang thể mi** (loại viêm nội nhãn vì diễn tiến 6 tháng, không giả mủ). Thuốc chỉ che triệu chứng: máu và sắc tố **bít bè** gây tăng IOP từng đợt; phải **UBM tìm nguyên nhân cơ học** — ca gốc **tháo ICL + rửa tiền phòng**, IOP ổn định.
+2. **[Hình ảnh]** Nữ 41 tuổi có ICL hai mắt **và đa xơ cứng**, đau đỏ hai mắt 2 tuần, nhiều năm mang nhãn "viêm màng bồ đào + glôcôm"; UBM 360° cho hình dưới. Cơ chế bộ ba triệu chứng, vì sao "viêm do MS" là bẫy, và bước tiếp theo? (Ảnh: `images/3238_ugh-icl_ciliary-cyst-UBM_PMC11452535-Fig4.jpg`)
+   - **Đáp án:** **Nang thể mi thò vào rãnh** đẩy **haptic ICL vào thể mi** → cọ xát mống mắt → viêm + hyphema + tăng IOP = **UGH** (đây là ca UGH do ICL đầu tiên được công bố). Bẫy: có MS nên mọi đợt viêm bị quy cho tự miễn, còn **corticoid kéo dài** vừa tăng IOP vừa che nguyên nhân cơ học. Bước tiếp: **UBM 360° ghi giờ/kích thước nang + gonioscopy**, cân nhắc **chỉnh vị trí hoặc tháo ICL** khi cọ xát tái diễn.
+3. **[Thực hành]** Một mắt sau ICL có **vault 2,23 mm** (trong "khoảng đích" 250–750 µm) và gonioscopy có sắc tố, IOP 25–29 mmHg trên 2 thuốc. Vault đẹp có loại trừ UGH/PDS không, và làm gì trước khi kết luận?
+   - **Đáp án:** **Không** — vault **không đại diện cho vị trí haptic**: ca này vault 2,23/2,22 mm mà UBM thấy **ICL tiếp xúc trực tiếp mặt sau mống mắt hai bên**, gonioscopy góc **mở** với sắc tố nặng → **PDS thứ phát/glôcôm sắc tố**, không phải góc đóng. Phải **gonioscopy hai mắt + UBM 360° mô tả haptic theo giờ**, và điều trị gốc là loại bỏ cọ xát (chỉnh vị trí/tháo ICL) ± phẫu thuật glôcôm, không LPI.
+4. **[Cơ chế]** Vì sao UGH do ICL xuất hiện **muộn (2 tháng – 15 năm)** và IOP lại **tăng từng đợt rồi tự về**?
+   - **Đáp án:** ICL có thể **xoay, trượt, thay đổi vault** theo thời gian, **nang thể mi to dần** đẩy haptic, và mắt cận thị cao lớn tuổi làm đổi tương quan tiền phòng → cọ xát **lặp lại** chứ không liên tục. Mỗi đợt cọ xát giải phóng hồng cầu + hạt sắc tố; **đại thực bào mang sắc tố** bít bè gây tăng IOP, rồi bè tự làm sạch nên IOP về — chính vì vậy bệnh nhân bị chẩn đoán nhầm nhiều lần, và hậu quả mạn là **PAS, glôcôm thứ phát, CME**.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

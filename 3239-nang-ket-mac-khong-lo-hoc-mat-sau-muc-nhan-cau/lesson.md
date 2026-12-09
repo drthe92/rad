@@ -249,6 +249,17 @@ flowchart TD
    - **Hướng nghiên cứu:** registry hốc mắt không nhãn cầu, phân tầng theo có/không độn.
    - **Nguồn:** PMC10959544 (2024); PMC7093450 (2020).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 29 tuổi, evisceration + độn acrylic 20 mm sau chấn thương; 20 tháng sau khó đeo kính giả, **không lộ độn**; CT và mô bệnh như ảnh ghép. Nang nằm ở đâu so với độn, vì sao có ổ **tăng tỷ trọng** trong nang, và xử trí? (Ảnh: `images/3239_nang-ket-mac-khong-lo_CT-mo-benh_PMC8136331.jpg`)
+   - **Đáp án:** Nang **ngay TRƯỚC độn**, không lộ củng mạc/độn; ổ tăng tỷ trọng là **chất tiết đặc trong lòng nang** (mô bệnh: biểu mô lát tầng không tế bào hình đài + chất nhầy). Chẩn đoán **nang biểu mô kết mạc (inclusion cyst)** do mảnh kết mạc bị cấy vào sâu khi đóng thì đầu; xử trí **cắt trọn dưới gây mê**, không cần chất xơ hóa — không tái phát 6 tháng.
+2. **[Hình ảnh]** Bé trai 5 tuổi sau múc nhãn cầu vì retinoblastoma, **DFG thì hai** 1 năm trước, nay lồi mi nhanh, hở mi; B-scan như ảnh. Mô tả tổn thương, vì sao **không chọc hút ngay**, và nguy cơ sau cắt? (Ảnh: `images/3239_nang-ket-mac-khong-lo_US_PMC12025870.jpg`)
+   - **Đáp án:** B-scan: **nang vỏ mỏng phản âm cao**, lòng **hồi âm thấp có echo lấm tấm**, đường kính **26,7 mm** (tăng từ **23,6 mm trong 2 tháng**). Nang trong mảnh ghép mỡ–bì, do biểu mô kết mạc bị chôn ở bờ ghép; ở ca gốc mổ bị **trì hoãn vì thủy đậu** nên nang tiếp tục lớn — chọc hút không giải quyết được biểu mô tiết dịch. Sau **cắt trọn** bệnh nhi vẫn **PESS dai dẳng** → phải có kế hoạch **bảo tồn niêm mạc + tăng thể tích**.
+3. **[Thực hành]** Đồng nghiệp nói "nang kết mạc hốc mắt gặp 11% sau múc nhãn cầu". Đúng hay sai, và với nang **nhỏ, trước độn, có triệu chứng** ở người lớn thì chọn gì?
+   - **Đáp án:** **Sai vì gộp nhóm**: **2% (7/347)** sau độn HA, **3% (5/149)** khi đặt độn thì hai (cả 5 xuất hiện **2–14 tháng**, **4/5 phải mổ thêm**), **0–7%** trong tổng quan; con số **11%** là sau **mảnh ghép mỡ–bì**. Với nang **trước, nhỏ, thành mỏng** → **chọc hút + TCA 10–20%** (gộp **14/14** ca không tái phát, theo dõi 4–33 tháng); chỉ **cắt trọn ± marsupialization** khi thất bại hoặc nang sâu/lớn.
+4. **[Cơ chế]** Vì sao một nang "lành tính" lại có thể **choán toàn hốc mắt**, và vì sao **cắt "sạch"** đôi khi làm hốc mắt co rút nặng hơn?
+   - **Đáp án:** Biểu mô kết mạc bị chôn tiết dịch liên tục vào **khoang kín không có đường dẫn lưu**; áp lực tăng chậm làm **thành nang giãn** thay vì vỡ → nang khổng lồ, đẩy độn/kính giả ra trước. Cắt trọn lấy đi **nhiều kết mạc**, làm thiếu niêm mạc → **co rút cùng đồ/PESS** (ca DFG ở trẻ cắt nang xong vẫn PESS) — nên kế hoạch phải gồm **bảo tồn niêm mạc** và **vá/tăng thể tích** nếu cần.
+
 ## Bài liên quan chéo
 
 - [3229 – Hội chứng hốc mắt sau múc nhãn cầu (PESS): thiếu thể tích, không phải khối](../3229-hoi-chung-hoc-mat-sau-muc-nhan-cau/lesson.md)

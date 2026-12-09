@@ -247,6 +247,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu triển khai so sánh **khám theo lịch nhãn** với **khám theo triệu chứng + Amsler**, đầu ra **tỷ lệ phát hiện, mất thị lực, thời gian gián đoạn thuốc**.
    - **Nguồn:** PMC11401776 (2024); PMC13023833 (2026).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 64 tuổi, ung thư niệu mạc FGFR3, erdafitinib 8 mg/ngày; sau 1 tháng nhìn mờ nhẹ. OCT trước – sau 1 tháng – 2 tháng sau ngừng như ảnh. Dịch nằm ở lớp nào, **dấu hiệu nào xuất hiện trước dịch**, và có nên ngừng vĩnh viễn? (Ảnh: `images/3243_doc-tinh-mat-FGFR_OCT-som_PMC11401776.jpg`)
+   - **Đáp án:** Dịch **giữa RPE và IZ**; dấu hiệu sớm nhất là **EZ/IZ dày, tăng phản xạ kiểu "bút dạ quang"**, đo **EZ–đỉnh RPE tăng: 36 → 71 µm (OD), 34 → 85 µm (OS)**. Ngừng thuốc → OCT về nền; dùng lại **6 mg** vẫn **tái phát sau 2 tháng** → **ngừng vĩnh viễn**. Không corticoid, không anti-VEGF; không gọi CSCR vì **hai bên, không dày hắc mạc, FA không rỉ**.
+2. **[Hình ảnh]** Cùng phác đồ erdafitinib: bệnh nhân đỏ, cộm, chảy nước mắt hai bên, mắt phải đau nhiều; fluorescein như ảnh. Tổn thương nào **đe dọa thị lực cấp** hơn cả dịch dưới võng mạc, và xử trí/dùng lại thuốc ra sao? (Ảnh: `images/3243_doc-tinh-mat-FGFR_Giac-mac-PUK_PMC11152229.jpg`)
+   - **Đáp án:** **Loét ngoại vi giác mạc (PUK)** mắt phải (bắt màu hình liềm) + **bắt màu biểu mô lan rộng** mắt trái — độc tính **đoạn trước** trên nền bệnh võng mạc không triệu chứng; đây **không phải "khô mắt" đơn thuần**. Xử trí **dexamethasone + sodium hyaluronate**, PUK ngừng tiến triển sau 1 tuần; khi dùng lại: **dexamethasone liều thấp + cyclosporine A + nước mắt nhân tạo**, theo dõi sát.
+3. **[Thực hành]** Nam 69 tuổi dùng erdafitinib **20 tháng**, hai mắt đục nhanh, thể thủy tinh **trắng, phồng**, tiền phòng nông. Vì sao không phải "đục tuổi già", nguy cơ cấp tính là gì, và xử trí?
+   - **Đáp án:** Đục **hai bên, tiến triển vài tháng đến 20 tháng, trắng/phồng** — do FGFRi ảnh hưởng tế bào biểu mô thể thủy tinh, không phải tiến triển nhiều năm. Thể thủy tinh phồng đẩy mống mắt ra trước → **góc đóng cấp, IOP tăng nhanh** (cấp cứu). Phải **đo IOP + AS-OCT** và **mổ thể thủy tinh cấp**, điều trị góc đóng — không chờ "đục chín".
+4. **[Cơ chế]** Vì sao tổn thương võng mạc do **FGFRi** gần như trùng với **MEKAR**, và vì sao "canxi hóa giác mạc" là **bẫy danh pháp**?
+   - **Đáp án:** **FGFR1–4 nằm thượng nguồn RAS/RAF/MEK/ERK**, nên ức chế FGFR **chặn gián tiếp MEK** → cùng kiểu **bơm RPE suy**, dịch giữa RPE–IZ, hai bên, FA không rỉ. **Canxi hóa**: phân tích FAERS FGFR-TKI **không** ghi nhận canxi hóa/band keratopathy; tín hiệu mới là **mỏng giác mạc** (3 báo cáo, ROR 447,48) cùng loét giác mạc. Canxi hóa do FGFRi trong y văn là **calcinosis cutis ở da**, gắn với tăng phosphate — gặp band keratopathy phải tìm bệnh thận mạn/tăng calci máu trước.
+
 ## Bài liên quan chéo
 
 - [3242 – Bệnh võng mạc do thuốc ức chế MEK (MEKAR)](../3242-benh-vong-mac-do-thuoc-uc-che-mek/lesson.md) — cùng phổ dịch dưới võng mạc, khác đích phân tử.

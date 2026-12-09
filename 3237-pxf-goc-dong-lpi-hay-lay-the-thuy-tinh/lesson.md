@@ -251,6 +251,17 @@ flowchart TD
    - **Hướng nghiên cứu:** RCT **phaco ± GSL ± MIGS** ở PXF + góc đóng, outcome **IOP không thuốc 12–24 tháng, số giờ PAS còn lại, biến chứng tiền phòng, glôcôm ác tính**; kèm phân tích **chi phí–hiệu quả**.
    - **Nguồn:** DOI 10.1038/s41598-025-04489-0 (2025); PMC12013297 (2025); PMC8094223 (2021).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nam 74 tuổi, IOP 22 mmHg, đồng tử chỉ giãn 4 mm; đèn khe thấy vật liệu dạng sợi trên **bao trước thể thủy tinh** và bờ đồng tử. Cần khám thêm gì để biết nguy cơ **góc đóng**, và dấu hiệu nào quyết định kế hoạch mổ? (Ảnh: `images/3237_pxf-bao-truoc_AnteriorSegment_PMC13355278-Fig1.jpg`)
+   - **Đáp án:** Chẩn đoán **PXF**; cần **gonioscopy** (sắc tố, PAS), **AS-OCT** (ACD, lens vault, AOD500) và **sinh trắc** (độ dày thể thủy tinh), khám cả mắt bên. Quyết định: **ACD ≤ 2,2 mm**, thể thủy tinh **≥ 5,2 mm** hoặc đục ảnh hưởng thị lực → **phaco + CTR**; nếu góc hẹp chưa PAS và chưa có chỉ định phaco → **LPI thử + đánh giá lại 4–6 tuần**.
+2. **[Hình ảnh]** Mắt giả thể thủy tinh PXF, **hai lỗ LPI đều thông** mà IOP vẫn 65 mmHg, tiền phòng nông; UBM cho hình dưới. Vì sao LPI vô hiệu ở đây và bước tiếp theo? (Ảnh: `images/3237_soemmering-UBM_PMC12967798-Fig4.jpg`)
+   - **Đáp án:** Cơ chế **không phải pupillary block**: **vòng Soemmering 360°** (cấu trúc tăng âm áp mặt sau mống mắt) cùng zonule lỏng đẩy phức hợp mống mắt–bao–IOL ra trước, nên LPI không thể mở góc. Hạ áp nội khoa tối đa, **không làm thêm LPI**, xử lý nguyên nhân cơ học — trong ca gốc **chọc hút dịch kính hóa lỏng qua pars plana** làm tiền phòng sâu ngay.
+3. **[Thực hành]** PXF + góc đóng **appositional, chưa có PAS**, thể thủy tinh chưa có chỉ định mổ: chọn LPI trước hay lấy thể thủy tinh ngay? Theo dõi và ngưỡng chuyển hướng?
+   - **Đáp án:** **Thử LPI** rồi đánh giá lại **gonioscopy + AS-OCT sau 4–6 tuần** — nhưng đừng kỳ vọng nhiều: ở thể phối hợp góc chỉ mở **7,4 ± 2,8°** (so với **12,7°** ở PACG) và kiểm soát IOP bền chỉ **38,1%** so với **72,4%**. Nếu góc mở **< 10°**, PAS tiến triển hoặc IOP không đạt đích → **phaco ± GSL/CTR**; nhớ phaco ở PXF tăng **đứt zonule RR 6,7** và **trật IOL muộn RR 7,3**.
+4. **[Cơ chế]** Vì sao ở PXF + góc đóng, "mở được góc" không đồng nghĩa "hạ được nhãn áp"?
+   - **Đáp án:** Vì có **ba tầng**: thể thủy tinh **dày 5,28 mm** và **ACD 1,88 mm** đẩy mống mắt ra trước (động cơ cơ học), **bè củng mạc đã hỏng sẵn** do vật liệu PXF + sắc tố bít khe bè, và **PAS** đã tổ chức hóa thì LPI không mở được. Mở góc chỉ giải quyết tầng chênh áp; phần bè đã xơ vẫn cản thoát dịch — nên thể phối hợp mất thị trường **−2,9 dB/năm** và **62,9%** có biến chứng nặng sau 36 tháng.
+
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)

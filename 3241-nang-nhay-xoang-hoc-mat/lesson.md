@@ -214,6 +214,17 @@ flowchart TD
    - **Hướng nghiên cứu:** nghiên cứu **đoàn hệ hồi cứu** với **thời gian từ triệu chứng đến mổ**, liều/thời gian corticoid, **thị lực 3–6 tháng**, phân tầng theo **mức chèn thị thần kinh** trên MRI.
    - **Nguồn:** PMC12342703 (2025); PMC11806644 (2025); PMC10009821 (2023).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Nữ 28 tuổi, khối mi trên trong 2 năm nay to + đau + lồi mắt phải; tiền sử **mổ xoang nội soi 12 năm trước**; CT trục và coronal như ảnh. Mô tả khối và bờ xương thành trong, ba chẩn đoán phân biệt, và vì sao **chọc hút qua hốc mắt** là sai hướng? (Ảnh: `images/3241_nang-nhay-xoang-hoc-mat_CT_PMC7054188.jpg`)
+   - **Đáp án:** Khối **3,8 × 2,8 cm** lấp xoang sàng + trán phải, **liên tục vào hốc mắt**, thành trong **mỏng/tái tạo**, nhãn cầu lệch ra ngoài (lồi mắt 21 mm so với 17 mm). Phân biệt **nang nhầy xoang**, **u xoang (papilloma đảo ngược/ung thư)**, **mucopyocele** (thêm nang bì nếu có mỡ). Chọc qua hốc mắt **không mở được lỗ thông → tái phát**, đưa kim qua mô mỡ có thể gây **nhiễm**, và nguy hiểm nếu là meningoencephalocele → điều trị đúng là **mở thông qua nội soi**.
+2. **[Hình ảnh]** Nữ 67 tuổi, mờ mắt trái 7 ngày, không đau; được chẩn đoán "thiếu máu thị sau nhãn cầu" và dùng corticoid, thị lực tăng tạm rồi giảm lại; CT/MRI như ảnh. Tổn thương ở đâu, chèn gì, vì sao corticoid làm chẩn đoán khó hơn, và ngưỡng thời gian can thiệp? (Ảnh: `images/3241_nang-nhay-xoang-hoc-mat_CT-MRI_PMC12342703.jpg`)
+   - **Đáp án:** Khối mờ **xoang bướm hai bên + sàng sau**, **tiêu thành bên trái**, chèn **cơ trực ngoài và thị thần kinh trái** ở đỉnh; MRI **T2 rất cao**, không phần đặc ngấm → **nang nhầy xoang bướm**. Corticoid giảm phù → thị lực **tạm cải thiện**, che mất **chèn cơ học**. Chậm **≥ 7–10 ngày** thì thị lực **hiếm khi hồi phục** → **giải ép cấp**, không chờ "thử đáp ứng".
+3. **[Thực hành]** Nang nhầy xoang trán–sàng **không triệu chứng, không chèn thị giác** ở người lớn tuổi có bệnh nền nặng: theo dõi được không? Và khi đã mổ, tỷ lệ tái phát cùng cách xử trí tái phát?
+   - **Đáp án:** **Có thể theo dõi** với CT/MRI định kỳ nhưng **không được bỏ**, vì nang vẫn **tiêu xương** và có thể nhiễm; ngưỡng can thiệp dựa trên **triệu chứng + tốc độ lớn + vị trí sát thị thần kinh**, không có ngưỡng mm thống nhất. Sau mổ: **89,1%** chỉ cần nội soi, **10,9%** phối hợp đường mở, **tái phát 15,2% (7/46)** sau ≥ 5 năm → tái phát nhiều lần/xoang trán biến dạng thì **cắt một phần vỏ nang + tái tạo** (hoặc Draf III).
+4. **[Cơ chế]** Vì sao một tổn thương **lành tính về mô học** lại **tiêu xương** và trông "xâm lấn" như ung thư trên phim?
+   - **Đáp án:** Lỗ thông xoang bị bít hoàn toàn → dịch vẫn tiết vào **khoang kín**, áp lực tăng dần, kèm **cytokine viêm (collagenase, prostaglandin)** kích thích **hủy xương do hủy cốt bào** và **tái tạo xương ở bờ** → xương mỏng như **vỏ trứng nhưng còn liên tục**. **Lamina papyracea** (mỏng < 1 mm) là điểm yếu nhất nên **69%** ca đứt thành trong; bờ nhẵn + liên tục với xoang mờ giúp phân biệt với u (bờ nham nhở + phần đặc ngấm).
+
 ## Bài liên quan chéo
 - [3239 – Nang kết mạc khổng lồ trong hốc mắt sau múc nhãn cầu](../3239-nang-ket-mac-khong-lo-hoc-mat-sau-muc-nhan-cau/lesson.md) — cùng "khối dịch + kính giả tụt", khác **không thông xoang**.
 - [1515 – Theo dõi hốc mắt sau múc nhãn cầu: khối đặc là tái phát u](../1515-theo-doi-hoc-mat-sau-muc-nhan-cau/lesson.md).

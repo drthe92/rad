@@ -255,6 +255,17 @@ flowchart TD
    - **Hướng nghiên cứu:** **nghiên cứu triển khai** so sánh sàng lọc chủ động vs khám theo triệu chứng, outcome **tỷ lệ phát hiện, mất thị lực, thời gian gián đoạn thuốc, chi phí**.
    - **Nguồn:** PMC11067803 (2024); PMC12574812 (2025).
 
+## Câu hỏi ôn tập
+
+1. **[Hình ảnh]** Bệnh nhân dùng binimetinib 2 tuần, OCT có bong thanh dịch hoàng điểm, FAG "không rỉ", OCT-A không đổi. Dịch nằm ở lớp nào, vì sao **FA không rỉ** mà vẫn có dịch, và có nên tiêm anti-VEGF? (Ảnh: `images/3242_benh-vong-mac-MEK_OCT-FA_PMC9918243.jpg`)
+   - **Đáp án:** Dịch **giữa RPE và dải interdigitation zone (IZ)**, võng mạc thần kinh phía trên liên tục, **không nang trong võng mạc**. FA không rỉ vì dịch hình thành do **bơm nước transepithelial của RPE suy**, không do thoát huyết tương; fluorescein không qua junction RPE còn kín — chỉ thấy **pooling trong RPED**. **Không anti-VEGF** khi **OCT-A không có CNV**: thuốc không sửa được bơm RPE.
+2. **[Hình ảnh]** Ảnh màu có vùng vàng–cam gồ, FAF tăng, NIR giảm phản xạ; en face OCT tại lớp RPE cho các **chấm giảm phản xạ nhỏ**; 6 giờ sau dịch tiêu và các chấm thoái triển. Các chấm đó là gì và chúng nói gì về cơ chế? (Ảnh: `images/3242_benh-vong-mac-MEK_OCT-enface_PMC8078124.jpg`)
+   - **Đáp án:** Đó là **punctate subretinal deposits (PSD)** — chấm giảm phản xạ trên en face OCT, **đẩy EZ/IZ ra trước**, có đuôi tăng truyền sáng. Chúng **dao động cùng dịch và mất sau 6 giờ** → tổn thương **RPE khu trú, hồi phục**, không phải di căn/drusen; đây là lý do một OCT bình thường sau cơn mờ **không loại trừ** MEKAR.
+3. **[Thực hành]** Ngày thứ 3 của phác đồ ba thuốc có binimetinib, bệnh nhân thấy "quả bóng màu be" chớp qua mắt, OCT hai bên có SRD. Có phải ngừng **cả ba** thuốc vĩnh viễn? Theo dõi thế nào, và ngoại lệ nào bắt buộc ngừng vĩnh viễn?
+   - **Đáp án:** **Không ngừng vĩnh viễn vì MEKAR**: đây là độ 2 theo triệu chứng → bảng xử trí là **tiếp tục thuốc, OCT lại 2–4 tuần**; ở ca gốc bác sĩ **ngắt encorafenib + binimetinib 1 tuần** theo hướng dẫn nhà sản xuất, dịch tiêu, sau đó tiếp tục **doublet không có binimetinib** — không corticoid, không anti-VEGF. Khi dùng lại có thể **tái phát** → giảm liều/ngắt nhịp (1 tuần uống/1 tuần nghỉ). Ngoại lệ: **RVO** (0,5% so với 0,1% dân số chung) → **ngừng vĩnh viễn**, và anti-VEGF chỉ khi **có CNV**.
+4. **[Cơ chế]** Vì sao MEKAR **hầu như không triệu chứng** dù tới **90%** bệnh nhân có dịch dưới võng mạc khi chủ động chụp OCT?
+   - **Đáp án:** Dịch **ngoài hoàng điểm** không làm mờ thị lực trung tâm; dịch ở hoàng điểm nhưng **mỏng và tự tiêu nhanh** (có ca tiêu trong **6 giờ** rồi tái lập) chỉ gây **chớp sáng/quầng thoáng qua**. Vì vậy "incidence" trong thử nghiệm (BEACON **0,9%**) là **tần suất phát hiện**, không phải tần suất bệnh — đừng trích số thấp để nói MEKAR hiếm.
+
 ## Bài liên quan chéo
 
 - [3240 – Viêm thần kinh thị do thuốc ức chế miễn dịch (ICI-ON)](../3240-viem-than-kinh-thi-do-thuoc-uc-che-mien-dich/lesson.md) — cùng mô hình "thuốc ung thư – mắt", khác cơ chế (tự miễn vs độc RPE).
