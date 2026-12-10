@@ -37155,7 +37155,32 @@
    "sha256": "3973944d65e6bb58e930a6e50b5c973c31ffb830aa35a4e6d248bdeb8d5c8117",
    "size": 289023,
    "etag": "ef5a0ac3e8ac50449fea29cec4aff3b5"
+  },
+  "3476-benh-giac-mac-do-xa-tri/images/3476_radiation-keratopathy_isodose_PMC3691838-F1.jpg": {
+   "sha256": "81e31ea5c65a4528006b9e9d34bf6a6aabc1f8019696c051e2b7c008bc5f8491",
+   "size": 87608,
+   "etag": "82530d9b8cbd691066f8b9dc537341ec"
+  },
+  "3476-benh-giac-mac-do-xa-tri/images/3476_radiation-keratopathy_fluorescein_PMC12752743-F3.jpg": {
+   "sha256": "2e5a4ea17ca05f7726eb5ee39e8ddbfe7a5f8e0335f4d5a5c6bfa20ec0964c25",
+   "size": 63885,
+   "etag": "81961a5d9e7986de232207f6f11fa3d5"
+  },
+  "3476-benh-giac-mac-do-xa-tri/images/3476_radiation-keratopathy_IVCM_PMC3691838-F3.jpg": {
+   "sha256": "3b20f523efb5ba8ff801e6706d203d363f5a530150d7b9410716bd69585af2b4",
+   "size": 188130,
+   "etag": "7d45ceac94d0ec4630f8c35fa82570fc"
+  },
+  "3476-benh-giac-mac-do-xa-tri/images/3476_radiation-keratopathy_phan-do-LSCD_PMC11779701-F1.jpg": {
+   "sha256": "6a2cf49602bdb14a19656bffdaf267d65292d2a3594fc0f75f894ab11c02495b",
+   "size": 126843,
+   "etag": "733ee9771cb3a63b888306d39ed003b7"
+  },
+  "3476-benh-giac-mac-do-xa-tri/images/3476_radiation-keratopathy_ket-mac_PMC12752743-F2.jpg": {
+   "sha256": "b8f8d3047dc1beadcf4efa52c3e6b3e97ca7a47f33043aa460bacd02d2854832",
+   "size": 93385,
+   "etag": "bdfbce921b41151914ae541f1690f082"
   }
  },
- "generated_at": "2026-12-10T11:36:00Z"
+ "generated_at": "2026-12-10T13:49:03Z"
 }
