@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rad.matcauvong.com/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://rad.matcauvong.com/about.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://rad.matcauvong.com/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rad.matcauvong.com/about.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://rad.matcauvong.com/001-tong-quan-he-nguc/</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/010-giai-phau-nguc-cat-lop/</loc><lastmod>2026-10-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/011-tieu-thuy-phoi/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -129,7 +129,7 @@
   <url><loc>https://rad.matcauvong.com/142-can-thiep-giam-the-tich-gan-pld/</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/1420-ap-xe-gan-klebsiella-va-viem-noi-nhan/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/1421-nhan-thuc-sau-doc-than-kinh-mtx/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rad.matcauvong.com/1422-hvkp-khong-o-gan-va-di-can-an/</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/1422-hvkp-khong-o-gan-va-di-can-an/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/1423-doc-tinh-methotrexate-noi-tuy/</loc><lastmod>2026-10-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/1424-tang-ha-va-bien-co-toan-than-anti-vegf/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/1425-viem-noi-nhan-sau-tiem-noi-nhan/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -726,7 +726,7 @@
   <url><loc>https://rad.matcauvong.com/268-benh-tuy-do-xa-tri/</loc><lastmod>2026-10-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/269-xa-lai-tuy-song/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/270-carotid-web/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rad.matcauvong.com/271-hoi-chung-tang-tuoi-mau-nao/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/271-hoi-chung-tang-tuoi-mau-nao/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/272-sarcoma-xuong-so-do-xa/</loc><lastmod>2026-11-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/274-thieu-mau-mat-ois/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/275-dong-kinh-sau-tai-thong-canh/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -1035,6 +1035,7 @@
   <url><loc>https://rad.matcauvong.com/3409-glocom-nhan-ap-binh-thuong-va-gia-glocom/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/341-khop-cot-song/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/3410-glocom-tan-mach-toan-canh/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/3411-glocom-bam-sinh-nguyen-phat/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/3451-irvan-viem-mach-vong-mac-kem-phinh-mach/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/3452-benh-eales-viem-tinh-mach-vong-mac-ngoai-vi/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/3453-viem-mach-vong-mac-bang-gia/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -1266,7 +1267,7 @@
   <url><loc>https://rad.matcauvong.com/6100-cham-soc-va-cai-ong-mo-khi-quan-tre/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6101-xep-phoi-tai-dien-mot-ben-tre-bpd-tbm/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6102-nhiem-cmv-bao-thai/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rad.matcauvong.com/6103-nhiem-toxoplasma-va-zika-bao-thai/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/6103-nhiem-toxoplasma-va-zika-bao-thai/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6104-aniridia-bam-sinh-va-hoi-chung-wagr/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6105-hoai-tu-xuong-o-tre-dieu-tri-ALL/</loc><lastmod>2026-10-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6106-benh-giac-mac-do-aniridia-dieu-tri-va-phuc-hoi-be-mat/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -1292,7 +1293,7 @@
   <url><loc>https://rad.matcauvong.com/6124-nhiem-trung-lien-quan-ong-mo-khi-quan-o-tre/</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6126-plastic-bronchitis-ba-nhay-phe-quan-tre/</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6127-giang-mai-bam-sinh-xuong/</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rad.matcauvong.com/6128-rubella-bam-sinh/</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/6128-rubella-bam-sinh/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6129-dot-nhiet-phoi-o-tre-khi-khong-mo-duoc/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/613-viem-tieu-phe-quan-nhi/</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/6130-viem-phoi-do-thuoc-tre-sarcoma/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -1500,7 +1501,7 @@
   <url><loc>https://rad.matcauvong.com/940-dot-nhiet-nhan-giap-doc-aftn-rfa-vs-i131/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/941-dot-tuyen-can-giap/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/942-ro-dong-mach-chu-nieu-quan/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://rad.matcauvong.com/9420-bao-ve-thuy-tinh-the-tuyen-giap-ct-tre/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rad.matcauvong.com/9420-bao-ve-thuy-tinh-the-tuyen-giap-ct-tre/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/9421-cbct-non-nha-khoa-chinh-nha-tre/</loc><lastmod>2026-11-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/9422-bo-che-chan-chi-xquang-tre/</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rad.matcauvong.com/9424-chup-lai-xquang-tre-ti-le-nguyen-nhan-giam/</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

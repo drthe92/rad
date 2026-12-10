@@ -36955,7 +36955,42 @@
    "sha256": "9670560ea32ffdcc7f04285ae0437486c07c8cc5a70eabbbff506264c52c2c04",
    "size": 256929,
    "etag": "a6cf64ebe6015fced0daa42401061b6e"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_ASOCT-Haab_Fig1_PMC11168535.jpg": {
+   "sha256": "9ffb3ac8512aea3047fb2271a64195762eb6c200e4f5836da2c5713c5521b604",
+   "size": 42620,
+   "etag": "9863425246df1d94b802b005799cee1f"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_Buphthalmos_F4_PMC11146270.jpg": {
+   "sha256": "f73b16f5740e47f228dd06e42fd9d23f6e8c7bc47874a958418b59ba64b3f1fd",
+   "size": 76393,
+   "etag": "449e9515eb0b4bbe8bfc611f03fab568"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/composite_truoc-sau-mo.jpg": {
+   "sha256": "7b555fd4e22376e93de159904dee4fa5fffc7aa1dabbf9a33bdb996756ba865c",
+   "size": 62718,
+   "etag": "d665c37c5e48cd0a25948f9c95d825c8"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_TruocMo_F6_PMC11146270.jpg": {
+   "sha256": "3d0df1d9d882fe307063d5fc4044a194b724b052398bd0d0008cd604a644c0c2",
+   "size": 65184,
+   "etag": "96f6fe149b64fc2f7825b5a28ba7e1f0"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_UBM_Fig2_PMC10994995.jpg": {
+   "sha256": "e4f1969cfdfd0f44df8cad74e6eab2b00101967013002bae06c142dacf5e3575",
+   "size": 123139,
+   "etag": "9f3c7f9cfe6603d3bc6d8706622d7668"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_SauMo_F7_PMC11146270.jpg": {
+   "sha256": "65a8ed682b2a8e909004e7365995480d2237ecfd46f7b3c9ac6733568963d3b9",
+   "size": 77573,
+   "etag": "7ec5401b6c506feccc5b6424ba309bcf"
+  },
+  "3411-glocom-bam-sinh-nguyen-phat/images/3411_pcg_Megalocornea-Haab_F1_PMC13043168.jpg": {
+   "sha256": "855e69c724cdd690d28b00ddd8537bb35f0662fc8d1efdd822c3fec6b25671c2",
+   "size": 156350,
+   "etag": "9a6d9e4b38535f1f41767a3e84fbe9a2"
   }
  },
- "generated_at": "2026-12-09T23:29:16Z"
+ "generated_at": "2026-12-10T01:29:16Z"
 }

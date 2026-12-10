@@ -27,6 +27,7 @@ certainty: tong-hop-y-van
 ## Bảng so sánh phân biệt bắt buộc (Mắt & thị giác)
 | Mẫu hình (pattern) | Vị trí (location) | Gamut chính (DDx) | Phân biệt nhanh | Bài chi tiết |
 |---|---|---|---|---|
+| **Trẻ < 1 tuổi: mắt to + giác mạc mờ + chảy nước mắt/sợ sáng** | Giác mạc – góc tiền phòng – củng mạc – đĩa thị (cornea / AC angle / sclera / disc) | **PCG (buphthalmos) · megalocornea · chấn thương forceps · Peters · sclerocornea · CHED · PFV/CFPM · Sturge–Weber · cận thị trục dài** | **HCD > 12 mm + AL dài + rạn Haab NGANG + góc mở nhưng Schlemm hẹp = PCG**; UBM **ACD 3,77 vs 2,82 mm**, mống mắt **0,35 vs 0,44 mm**, bám ra trước **86,4%**; AS-OCT **DM–PDL 80 vs 36 µm**, "hai gò" **92%**; forceps = rạn **DỌC một bên**; megalocornea = **trong, HCD to nhưng IOP/AL bình thường** | [3411](../3411-glocom-bam-sinh-nguyen-phat/lesson.md), [416](../416-di-tat-tien-phong-o-tre/lesson.md), [414](../414-glaucoma-va-nhan-cau-nho-o-pfv/lesson.md), [1450](../1450-glaucom-sau-xa-tri-o-tre/lesson.md) |
 | Cơ phì đại chừa gân | Hốc mắt (orbit) | Graves (TED) | Thân cơ to, gân bình thường | [421](../421-loi-mat-Graves/lesson.md) |
 | Cơ phì đại cả gân | Hốc mắt | Viêm giả u (pseudotumor), cellulitis | Cả gân + đau + đáp ứng steroid | 422 |
 | Vỡ sàn + kẹt cơ | Hốc mắt | Blow-out, trapdoor trẻ em | Giọt lệ (teardrop), nhìn đôi dọc | [420](../420-vo-san-hoc-mat/lesson.md) |
