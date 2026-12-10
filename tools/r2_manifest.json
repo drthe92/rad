@@ -37040,7 +37040,42 @@
    "sha256": "049e408c01522fc963ae442635a48a43b687563aa9caeed4b5123b1f07fa1156",
    "size": 88984,
    "etag": "3fcb8a371469c1d5b8ae1ada34b60a55"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_Gia-SupMi_Fig2_PMC3690751.jpg": {
+   "sha256": "1656a9246f09e051548b75963d3c3dd0a040f8c5d866f83ae3a261910f3fdf3b",
+   "size": 49730,
+   "etag": "65a6971bea23d84f4810d39354e970ca"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/composite_AT-ATW.jpg": {
+   "sha256": "640be86011d2ee1cf68d53fbb7e04afee807e274bcc20fca0a24677e832c697e",
+   "size": 78649,
+   "etag": "063cea3bbc519a4a22562a357a672e06"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_Mo-UTZ_Fig1_PMC8102293.jpg": {
+   "sha256": "a5d81e95897e8a586ce13328257f3e9b17c744f4a15107418aa38d3643b48a60",
+   "size": 74591,
+   "etag": "266b8e1953793784368cf3f683c73d6d"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_TruocSau_Fig3_PMC12901962.jpg": {
+   "sha256": "2fd91aafcff54d94dca3c2a69c9776436020763f6338977a1504479bf9e7a75e",
+   "size": 214439,
+   "etag": "772556fadd49b9cdadbe116817e93770"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_GiaiPhau_Fig6_PMC3713284.jpg": {
+   "sha256": "0d3aa54ce22bbec3e1e83bd3d22cc084a38fbf8e718afd0b475f99ad37753ac3",
+   "size": 53809,
+   "etag": "de235bdbc60bdbbb3351452da60e5084"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_Blepharochalasis_Fig2_PMC8399824.jpg": {
+   "sha256": "68318e05d4f59f090a82b2fab1516d2adb330772c6ae29d02ee3972a1cb9dffd",
+   "size": 207104,
+   "etag": "d06647c4fc9ea6979fecaf2ad20caf5e"
+  },
+  "3473-sup-mi-mac-phai-can-mac/images/3473_sup-mi_Clinical-HCL_Fig1_PMC3690751.jpg": {
+   "sha256": "60e72eece86aee76f418141706723127bd2a1b43c19c3a54db344ee98f6a3a70",
+   "size": 56666,
+   "etag": "ffa8906db8459545dd809f512bac7310"
   }
  },
- "generated_at": "2026-12-10T03:33:30Z"
+ "generated_at": "2026-12-10T05:38:51Z"
 }
