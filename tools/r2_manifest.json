@@ -37230,7 +37230,27 @@
    "sha256": "17facf2c09ae197647772690e1af515f1d3a7ee9ac8643e67160157218b66b0f",
    "size": 127501,
    "etag": "220a059a5d2ddac239fa47bc5d58f654"
+  },
+  "3420-viem-hac-vong-mac-toxoplasma/images/3420_viem-hac-vong-mac-toxoplasma_Fundus-OCT_PMC7706934-F5-CCBY.jpg": {
+   "sha256": "b69c000046f5dc0923bfbbf1bd9473b99e766d84a3acbf2d2da647f115fadb54",
+   "size": 30322,
+   "etag": "62b1f8f2245d2d477d2cb8e771dac39e"
+  },
+  "3420-viem-hac-vong-mac-toxoplasma/images/3420_viem-hac-vong-mac-toxoplasma_Fundus-active-scar_PMC13676675-F1-CCBY.jpg": {
+   "sha256": "bf70570496206b3ca9fa9fd7f5aeedeaa6b59c92a08ab1222fb4820543ecaf74",
+   "size": 531683,
+   "etag": "675e18f4f3f51724cdffcf31ddf5539e"
+  },
+  "3420-viem-hac-vong-mac-toxoplasma/images/3420_viem-hac-vong-mac-toxoplasma_OCT-PORT_PMC12204666-F4-CCBYNCSA.jpg": {
+   "sha256": "1fb997e4cfa0c5ec8c9bf19dcb6717395bc33b683e7b35d0f054439dbe6b9078",
+   "size": 88769,
+   "etag": "cd150e6e29485168644f0fdce9d1e5f9"
+  },
+  "3420-viem-hac-vong-mac-toxoplasma/images/3420_viem-hac-vong-mac-toxoplasma_Fundus-FA-OCT_PMC7706934-F2-CCBY.jpg": {
+   "sha256": "4ff20d7ae55b3b54dcebab2c28f1f39f5009345176c77ad38ae590da0cbbdf5a",
+   "size": 52920,
+   "etag": "c5b135b0be0375ae0e6e1213a704a058"
   }
  },
- "generated_at": "2026-12-10T17:39:55Z"
+ "generated_at": "2026-12-10T19:22:48Z"
 }

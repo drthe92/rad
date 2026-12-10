@@ -3152,3 +3152,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-10: flip #9517 → xong; append #9526/3480 đục thể thủy tinh bẩm sinh.
 - 2026-12-10 · bài **3414 HSV/VZV keratitis** (mắt/giác mạc): 6 ảnh CC BY 4.0/CC BY-NC 4.0, mục 7 + câu hỏi ôn tập, verify PASS 9/9, 1519 bài/1519 card.
 - 2026-12-10 · flip 9476 → xong; append gap **9527/3482** (herpes tái phát sau ghép giác mạc, đã check_duplicates).
+- 2026-12-10 — viết **3420** (viêm hắc–võng mạc do Toxoplasma): 4 ảnh CC BY 4.0/CC BY-NC-SA (PMC7706934 F2/F5, PMC13676675 F1, PMC12204666 F4), ma trận 7 hàng, mục 7 + 4 câu ôn; mục 3470 (drusen) gộp vào 433 vì trùng nội dung; append gap 3485 (dengue retinopathy).
