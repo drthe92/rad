@@ -36990,7 +36990,57 @@
    "sha256": "855e69c724cdd690d28b00ddd8537bb35f0662fc8d1efdd822c3fec6b25671c2",
    "size": 156350,
    "etag": "9a6d9e4b38535f1f41767a3e84fbe9a2"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_Clinical-SauMo_F4_PMC4828926.jpg": {
+   "sha256": "f7389d9eb8a865abceff6c050ad4368c2c01ff0af2163cbb240fcea6cf24bb38",
+   "size": 73243,
+   "etag": "fb9e767fd5531f67b03dadafe0ba1175"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_CFEOM1_Fig1_PMC9688911.jpg": {
+   "sha256": "7e6115599d612769eca50537be0b7dfa67cb7df78459c3a58f8b3fc099e40903",
+   "size": 62929,
+   "etag": "d799641ad8fe0cd8bdeb1e61ab3806c7"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_Clinical-TruocMo_F1_PMC4828926.jpg": {
+   "sha256": "43d6de95164a8bb8b48fafb845792b565c57a0275bb8ff5b5fc9247b882c72b1",
+   "size": 76638,
+   "etag": "026c670e8d7d94c45a23b4a3593e38bf"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_MarcusGunn-SauSling_Fig3_PMC9931369.jpg": {
+   "sha256": "1c0071ae86f5087eb4ad96a50f302cdd1a383c9ef6b5bde03bb20eb40f0820b0",
+   "size": 102419,
+   "etag": "6472baa14069831447c2e6676bf23fa2"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_MarcusGunn-Jaw_Fig2_PMC9931369.jpg": {
+   "sha256": "25989944e9892b6f8ee67785eeaf3adde1ad9547d6504d1739139ced3473b67e",
+   "size": 82717,
+   "etag": "335e92372abcf51792bd562fb8692f16"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_Histology_Fig2_PMC12997596.jpg": {
+   "sha256": "5af0abf0808b337f8aa72acec78e7a1cfe9b3573412d9d6ac8420d1ac1cd7c7d",
+   "size": 340114,
+   "etag": "f4a637e18252c4856ec5298abf1fd08d"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_MarcusGunn_Fig1_PMC9931369.jpg": {
+   "sha256": "a47f343119b12d19087dc8c2713bb762620e65ab661699a0cf39bc40fb7ad173",
+   "size": 74597,
+   "etag": "262059660a689eada4f41c0cc3ae66b0"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_Myasthenia_Fig1_PMC5343208.jpg": {
+   "sha256": "08980fda4cfc4c30db690b2c6c65fdcea5d853490ad3f8051cbc059128c29ffe",
+   "size": 13101,
+   "etag": "eea327adc106da682a64e9fdf16e4ebf"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/3472_sup-mi_UBM_Fig3_PMC5859591.jpg": {
+   "sha256": "bf04f6e8ad68c27a10e766e907dc9826350bd6c86e78c31d81cc06c522092038",
+   "size": 31455,
+   "etag": "b0be1c81298d404f35e09fdb7d620bae"
+  },
+  "3472-sup-mi-bam-sinh-o-tre/images/composite_truoc-sau-sling.jpg": {
+   "sha256": "049e408c01522fc963ae442635a48a43b687563aa9caeed4b5123b1f07fa1156",
+   "size": 88984,
+   "etag": "3fcb8a371469c1d5b8ae1ada34b60a55"
   }
  },
- "generated_at": "2026-12-10T01:29:16Z"
+ "generated_at": "2026-12-10T03:33:30Z"
 }
