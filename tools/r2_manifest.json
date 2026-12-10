@@ -37135,7 +37135,27 @@
    "sha256": "37f242a5cfef7ef2165abd7837b294060b6b5a17df39b9b5de1a775ef7002489",
    "size": 90326,
    "etag": "94ceb8de8839a76fd4642b046d130cdb"
+  },
+  "3413-loan-duong-noi-mo-giac-mac-fuchs/images/3413_fuchs-scheimpflug-3-dau-hieu_scheimpflug_PMC11871603-F2-CCBY.jpg": {
+   "sha256": "85c53ea7a4c9c3e801d0c6d987e8d19a73ccc50fa8b3a58b83aa33337575c974",
+   "size": 166317,
+   "etag": "81e8c498ff1ac0e2a857106fde6016fb"
+  },
+  "3413-loan-duong-noi-mo-giac-mac-fuchs/images/3413_fuchs-guttae-vs-dsp_phase-contrast_PMC13221728-F2-CCBYNCND.jpg": {
+   "sha256": "62d2bcc4890825f2a3c27b3d4e1c71dba467a766a272f82c9600d3e9f23222ea",
+   "size": 306154,
+   "etag": "41d5ca52bb459586564e2b8552d8e373"
+  },
+  "3413-loan-duong-noi-mo-giac-mac-fuchs/images/3413_fuchs-guttae-ngoai-vi-trung-tam_histology_PMC13031840-F1-CCBY.jpg": {
+   "sha256": "142c2a39d6f322b5e93e98ed8f1d07e45ebdbee6ba875af10e20ee1bc7a16dc9",
+   "size": 249076,
+   "etag": "1c0bcf062f11f725920e94eca1b6cc87"
+  },
+  "3413-loan-duong-noi-mo-giac-mac-fuchs/images/3413_fuchs-phan-bo-guttae_histology_PMC13031840-F8-CCBY.jpg": {
+   "sha256": "3973944d65e6bb58e930a6e50b5c973c31ffb830aa35a4e6d248bdeb8d5c8117",
+   "size": 289023,
+   "etag": "ef5a0ac3e8ac50449fea29cec4aff3b5"
   }
  },
- "generated_at": "2026-12-10T09:36:47Z"
+ "generated_at": "2026-12-10T11:36:00Z"
 }
