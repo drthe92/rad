@@ -37270,7 +37270,22 @@
    "sha256": "d99955648d09038abf5acfd34cdf9b27cd1cad5cd7d9655ef47edb51693c85c3",
    "size": 59827,
    "etag": "c3001675a6a985dba842ae01b600b479"
+  },
+  "3483-vat-lasik-bong-muon/images/3483_vat-lasik-bong-muon_SlitLamp-ASOCT_BMCOphthalmol-4477.jpg": {
+   "sha256": "da2017a6726ed229a9f947c613fe5ce7add4621a6a2e4414ab7d0ced886a46df",
+   "size": 172820,
+   "etag": "d69f01485eb5f82151b7d5ef60e19e05"
+  },
+  "3483-vat-lasik-bong-muon/images/3483_vat-lasik-bong-muon_Pentacam-ASOCT_AJOCaseRep-e102180.jpg": {
+   "sha256": "7ccf9933b7744b86749d3d65335d13b4737a590158ac4e3717c6aaf1a477f35c",
+   "size": 328586,
+   "etag": "8a30f723e88cdb5c6d3d1a8571ff3755"
+  },
+  "3483-vat-lasik-bong-muon/images/3483_vat-lasik-bong-muon_SlitLamp-Topography_AJOCaseRep-e101270.jpg": {
+   "sha256": "7cbb4375b61a0c91449053aeeeab56e95b2ae0ecfa66ca32d36c696e005b4880",
+   "size": 727714,
+   "etag": "74d3fe3276fc19094d00f15648cf7edb"
   }
  },
- "generated_at": "2026-12-10T21:31:26Z"
+ "generated_at": "2026-12-10T23:16:12Z"
 }
