@@ -37180,7 +37180,27 @@
    "sha256": "b8f8d3047dc1beadcf4efa52c3e6b3e97ca7a47f33043aa460bacd02d2854832",
    "size": 93385,
    "etag": "bdfbce921b41151914ae541f1690f082"
+  },
+  "3478-dau-giac-mac-thanh-kinh-sau-phau-thuat/images/3478_corneal-neuropathic-pain_khao-sat-dieu-tri_PMC12579013-F2.jpg": {
+   "sha256": "326a1c19ec176a5c458b11c162aab27d48b40af111f0d26b44f613af419da206",
+   "size": 35664,
+   "etag": "997154e9ab36b4220e4c4e881eb4ec59"
+  },
+  "3478-dau-giac-mac-thanh-kinh-sau-phau-thuat/images/3478_corneal-neuropathic-pain_IVCM-microneuroma_PMC12078480-F4.jpg": {
+   "sha256": "5c74016b8fed213d9577018123adf01c358468cb6089144fcb8f5b76c3bf7a47",
+   "size": 55029,
+   "etag": "e32cbd0f85c7d163675261764f99afae"
+  },
+  "3478-dau-giac-mac-thanh-kinh-sau-phau-thuat/images/3478_corneal-neuropathic-pain_IVCM-nhom_PMC7686270-F1.jpg": {
+   "sha256": "0578201cc0250589438813984485cca12f9e8e0bfc10f826186f5136deda5519",
+   "size": 321391,
+   "etag": "1a84483b94a9777e59971a72ccd947ea"
+  },
+  "3478-dau-giac-mac-thanh-kinh-sau-phau-thuat/images/3478_corneal-neuropathic-pain_IVCM-neuroma_PMC12229060-F1.jpg": {
+   "sha256": "07c46735fce619ed8f6e7aaf7c897dbf1e88565a44f778ca8197fcbba1baa413",
+   "size": 40490,
+   "etag": "830fac54bb84a64297daa292091b6ce1"
   }
  },
- "generated_at": "2026-12-10T13:49:03Z"
+ "generated_at": "2026-12-10T15:40:43Z"
 }
