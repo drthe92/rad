@@ -37100,7 +37100,42 @@
    "sha256": "c224fa7ffe4b350812cbf3440f6a0b75400816f32c2f1233e62bbf2233e99598",
    "size": 154924,
    "etag": "bc129a983c082eb647678988c811b35a"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/composite_3412_PMD-vs-KC.jpg": {
+   "sha256": "cc7b6f1b7b60ebecf030cb1fb84bbaeca01840531e762f1e76d132e06a2eb735",
+   "size": 128158,
+   "etag": "6360340886d348e2195296694cce8f8b"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_PMD-Thinning_PMC12923473-F3.jpg": {
+   "sha256": "6d24bc80be290fbf1e7ad65b1c75149a4700b421e05a1eac82e68f74e6d612e3",
+   "size": 62493,
+   "etag": "78e9a2ae8c932ed6410f3d1fa7b4e2fd"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_Epithelial-Maps_PMC11856637-F3.jpg": {
+   "sha256": "c79e868ca34b825ea42e23a0bb9909a759c11926de874267e917527f35ee85d7",
+   "size": 224588,
+   "etag": "6368a9011cd4559b3b8274af69af4c6f"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_BelinABCD_PMC7856970-F1.jpg": {
+   "sha256": "fa57009fc932b8acb273ac395dc8edacd6f3c2611027fe65c509e622c98bd176",
+   "size": 32510,
+   "etag": "6c06b818adcc5961380608cda8f02904"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_PMD-CrabClaw_PMC12923473-F2.jpg": {
+   "sha256": "836863114921790e53f8806d2a0516f7142d94c9e2fed72db14bcc3a07dd87d2",
+   "size": 149047,
+   "etag": "b038f7e7324cb95b87c4680bc8f215eb"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_PMD-Case_PMC12554061-F1.jpg": {
+   "sha256": "c65e8fd4ede754e6fe8a44b75f85ac5965874165eb1b2fd18e6e9726edacce26",
+   "size": 36340,
+   "etag": "e8a3ae387a1cadf9b1235a8e9205ad3c"
+  },
+  "3412-giac-mac-hinh-chop-va-thoai-hoa-ria-trong/images/3412_keratoconus_AS-OCT-Epithelial_PMC11856637-F1.jpg": {
+   "sha256": "37f242a5cfef7ef2165abd7837b294060b6b5a17df39b9b5de1a775ef7002489",
+   "size": 90326,
+   "etag": "94ceb8de8839a76fd4642b046d130cdb"
   }
  },
- "generated_at": "2026-12-10T07:25:25Z"
+ "generated_at": "2026-12-10T09:36:47Z"
 }
