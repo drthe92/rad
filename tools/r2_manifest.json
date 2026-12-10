@@ -37250,7 +37250,27 @@
    "sha256": "4ff20d7ae55b3b54dcebab2c28f1f39f5009345176c77ad38ae590da0cbbdf5a",
    "size": 52920,
    "etag": "c5b135b0be0375ae0e6e1213a704a058"
+  },
+  "3415-bien-chung-sau-phau-thuat-khuc-xa-giac-mac/images/3415_dlk-sot-lenticule_SlitLamp_Medicine-e42095.jpg": {
+   "sha256": "5750e8d5f89070397d4c497b568c2514da53409465aaeec1751d654d000554ea",
+   "size": 38044,
+   "etag": "c0d3d4b182cec921e4f49d9387c77715"
+  },
+  "3415-bien-chung-sau-phau-thuat-khuc-xa-giac-mac/images/3415_ifs-smile_Densitometry_Cureus-36832.jpg": {
+   "sha256": "d82baeb76f82b27fd8513298aa49ab708a7a2887768c59d6a1d480e3c7da5f3f",
+   "size": 78416,
+   "etag": "a1ce2ad15c8474f0eac502e3249df8fa"
+  },
+  "3415-bien-chung-sau-phau-thuat-khuc-xa-giac-mac/images/3415_epithelial-ingrowth_SlitLamp-ASOCT_JCM-15-06928.jpg": {
+   "sha256": "f63e88af32bef9f2d35aaf814d30da623e0e26a5df967ce8da4981be003404f0",
+   "size": 88418,
+   "etag": "eb24766f32c1488cd3572b3d211ddc2d"
+  },
+  "3415-bien-chung-sau-phau-thuat-khuc-xa-giac-mac/images/3415_post-lasik-ectasia_Topography_JOPH-3011668.jpg": {
+   "sha256": "d99955648d09038abf5acfd34cdf9b27cd1cad5cd7d9655ef47edb51693c85c3",
+   "size": 59827,
+   "etag": "c3001675a6a985dba842ae01b600b479"
   }
  },
- "generated_at": "2026-12-10T19:22:48Z"
+ "generated_at": "2026-12-10T21:31:26Z"
 }
