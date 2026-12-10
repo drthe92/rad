@@ -37200,7 +37200,37 @@
    "sha256": "07c46735fce619ed8f6e7aaf7c897dbf1e88565a44f778ca8197fcbba1baa413",
    "size": 40490,
    "etag": "830fac54bb84a64297daa292091b6ce1"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_hsv-endothelial-plaque_AS-OCT-SlitLamp_Sage-1449336.jpg": {
+   "sha256": "3c7f744389b7af6e51511cc00ab109b81a46b18ab9ade91cfc391e216f7d9e5b",
+   "size": 52864,
+   "etag": "e9a4681d876b81228d595d15504f478a"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_hsv-dendrite-fluorescein_SlitLamp_Diagnostics-2267.jpg": {
+   "sha256": "7c7cab59fd3dcbf9b66bb8a7016bc2eba860c43136a1f6184b0b6ce97040505a",
+   "size": 58501,
+   "etag": "61229ddadd2bdcedc5bae8ba5cfcce4c"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_hsv-ghost-dendrite_SlitLamp_Cureus-61079.jpg": {
+   "sha256": "a0877b978aa80f7c5602f98c2f4192392debcd27bb00e7cd46cc06b5dc2a339d",
+   "size": 59450,
+   "etag": "98ff9ac18da9fb23f504c277ad45d75e"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_hsv-geographic_SlitLamp_Cureus-61079.jpg": {
+   "sha256": "aad4139de07cefdd514056940db63956cf674ed8ba01a0e3bcd16065f2bc0025",
+   "size": 40291,
+   "etag": "0a8dcdc78f9cc48b5566ebb79c5ad7e0"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_vzv-pseudodendrite_SlitLamp_Medicine-e41030.jpg": {
+   "sha256": "7847a9beee608fdce62586a5da9a3a60b5625be2abbd42fd60fb1a546a52d5ea",
+   "size": 131268,
+   "etag": "cf8ac00b26866b05506c4ade68edb0d0"
+  },
+  "3414-viem-giac-mac-herpes/images/3414_hsv-disciform_SlitLamp_Cureus-116202.jpg": {
+   "sha256": "17facf2c09ae197647772690e1af515f1d3a7ee9ac8643e67160157218b66b0f",
+   "size": 127501,
+   "etag": "220a059a5d2ddac239fa47bc5d58f654"
   }
  },
- "generated_at": "2026-12-10T15:40:43Z"
+ "generated_at": "2026-12-10T17:39:55Z"
 }

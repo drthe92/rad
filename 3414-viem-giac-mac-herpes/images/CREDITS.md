@@ -1,0 +1,12 @@
+# Ảnh — 3414-viem-giac-mac-herpes
+
+| File | Nguồn | Giấy phép (license) | Link gốc |
+|---|---|---|---|
+| `3414_hsv-geographic_SlitLamp_Cureus-61079.jpg` | *Cureus* 2024, Fig. 1 — **loét địa lý**: mảng bắt fluorescein lớn ở **11 giờ và 7 giờ**, kích thước **4 × 3,5 mm**, bờ khía, mắt phải; ba khung là các lần chụp/nhuộm khác nhau của cùng tổn thương (nguyên bản 3 khung của bài) | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11196212/ |
+| `3414_hsv-ghost-dendrite_SlitLamp_Cureus-61079.jpg` | *Cureus* 2024, Fig. 2 — **bóng ma đuôi gai (ghost dendrites)** ở mắt trái: vết mờ dạng nhánh dưới biểu mô, kèm một mụn nước nhỏ; **fluorescein âm** — tổn thương đã liền, không còn hoạt động | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11196212/ |
+| `3414_hsv-dendrite-fluorescein_SlitLamp_Diagnostics-2267.jpg` | *Diagnostics* 2024, Fig. 1 — **(a)** đuôi gai nhỏ ở trung tâm giác mạc sau CXL (đèn khe trắng); **(b)** cùng tổn thương nhuộm fluorescein dưới ánh sáng xanh cobalt: đáy loét bắt màu, bờ phồng | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11506186/ |
+| `3414_hsv-disciform_SlitLamp_Cureus-116202.jpg` | *Cureus* 2026, Fig. 1 — **viêm nội mô thể đĩa (disciform)**: phù nhu mô trung tâm hình tròn, nếp gấp Descemet nan hoa (**a**: đèn khe; **b**: hồi chiếu — vùng phù được khoanh nét đứt) | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC13662667/ |
+| `3414_vzv-pseudodendrite_SlitLamp_Medicine-e41030.jpg` | *Medicine (Baltimore)* 2024, Fig. 2 — **giả đuôi gai do VZV (HZO)**: mảng biểu mô nổi, bờ nhẵn, **không có bóng tận cùng**, bắt fluorescein ít; kèm tổn thương dạng chấm quanh | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC11688080/ |
+| `3414_hsv-endothelial-plaque_AS-OCT-SlitLamp_Sage-1449336.jpg` | *Ther Adv Ophthalmol* 2026, Fig. 3 — **HSK có mảng sau nội mô**: **(A)** AS-OCT đo bề dày giác mạc (**875 / 719 / 697 / 543 µm**) và thấy đường phân cách giữa nội mô và mảng; **(B)** IVCM nhu mô: lưới nguyên bào sợi tăng phản xạ, không thấy tác nhân lạ; **dùng nguyên bản, không cắt/ghép** (CC BY-NC) | **CC BY-NC 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC13219806/ |
+
+Quy tắc: chỉ tải khi giấy phép cho phép. **CC BY 4.0** tải nguyên bản, ghi công đầy đủ (tên bài, tạp chí, năm, PMCID, license). **CC BY-NC 4.0** dùng **nguyên bản**, không cắt/ghép, phi thương mại. Không dùng ảnh từ bài không rõ giấy phép hoặc ảnh của bên thứ ba (ví dụ ảnh AAO/EyeRounds trong các bài tổng quan).
