@@ -37075,7 +37075,32 @@
    "sha256": "60e72eece86aee76f418141706723127bd2a1b43c19c3a54db344ee98f6a3a70",
    "size": 56666,
    "etag": "ffa8906db8459545dd809f512bac7310"
+  },
+  "3474-sup-mi-mat-da-muc-nhan-cau/images/3474_sup-mi_Phenylephrine-CMuller_Fig2_PMC2629698.jpg": {
+   "sha256": "837b30293d442b987f4fae0328a6c338bc96a17e5116e872118247fa1a20ed98",
+   "size": 100768,
+   "etag": "7a8529056a9d7464605d576d3747f823"
+  },
+  "3474-sup-mi-mat-da-muc-nhan-cau/images/3474_sup-mi_Rotatory-Displacement_Fig2_PMC9325822.jpg": {
+   "sha256": "06fb7fa470ebfdb82ae48f91d52c4375657ce0689f7bd915f013a27941e69f00",
+   "size": 48549,
+   "etag": "50df89ca2b5c3f6ee5f241e886433b0a"
+  },
+  "3474-sup-mi-mat-da-muc-nhan-cau/images/3474_sup-mi_PostEvisceration_Fig4_PMC9325822.jpg": {
+   "sha256": "d1a9249a192ee20dce9aeaa5c662fc2e5e2d3fa473d0983b91e7d441cba3548d",
+   "size": 98381,
+   "etag": "84c148e0ef49b0c879023b2f32136e2d"
+  },
+  "3474-sup-mi-mat-da-muc-nhan-cau/images/3474_sup-mi_PESS-Clinical_Fig1_PMC9325822.jpg": {
+   "sha256": "0c69bbe0f8f0052e8f3fafe3a55ece0c411880defcf91d779f2bc67218301cfb",
+   "size": 95164,
+   "etag": "18be9695c02dad234949bca96ee1b5a4"
+  },
+  "3474-sup-mi-mat-da-muc-nhan-cau/images/3474_sup-mi_Ptosis-TruocSau_Fig6_PMC8354770.jpg": {
+   "sha256": "c224fa7ffe4b350812cbf3440f6a0b75400816f32c2f1233e62bbf2233e99598",
+   "size": 154924,
+   "etag": "bc129a983c082eb647678988c811b35a"
   }
  },
- "generated_at": "2026-12-10T05:38:51Z"
+ "generated_at": "2026-12-10T07:25:25Z"
 }
