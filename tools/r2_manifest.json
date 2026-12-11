@@ -37510,7 +37510,27 @@
    "sha256": "9cf5eaaeece4e26d254928edf08a63b5d58858f3490b580346f8878bf8de7960",
    "size": 176295,
    "etag": "dbe854457b08402d0d13d0a9eed8ad0d"
+  },
+  "3496-heerfordt-waldenstrom-va-sarcoid-than-kinh-mat/images/3496_heerfordt_PET-CT_PMC13193630-fig2.jpg": {
+   "sha256": "a9d6382f7c9b57dac94460a2be0f9b1b8073fc484cab092b72255e8f135ccd96",
+   "size": 99961,
+   "etag": "f8aa21bb0e8d6a67ab383c9307b473bf"
+  },
+  "3496-heerfordt-waldenstrom-va-sarcoid-than-kinh-mat/images/3496_heerfordt_MRI_PMC13193630-fig1.jpg": {
+   "sha256": "e4d4c429748d752e9f214a7128090928d6df2099d1a845aa7277145e680d11e2",
+   "size": 73169,
+   "etag": "dafc0b37065d569a1408567b8b722273"
+  },
+  "3496-heerfordt-waldenstrom-va-sarcoid-than-kinh-mat/images/3496_heerfordt_ColorPhoto_PMC10628801-fig6.jpg": {
+   "sha256": "9a52abf73a6ec9907435b83863da16f400646896651fe05699d4883013a43084",
+   "size": 496416,
+   "etag": "8b9ef279c7b6b9751fa3b8de5e912818"
+  },
+  "3496-heerfordt-waldenstrom-va-sarcoid-than-kinh-mat/images/3496_neurosarcoid_MRI_PMC12664804-fig3.jpg": {
+   "sha256": "c28d2197781109ffe6e61f577081f9d2eaded87cddd5195d2f02a9ca3ba9ccd1",
+   "size": 305479,
+   "etag": "fedd9446ba16155e557b276c854e07e1"
   }
  },
- "generated_at": "2026-12-11T17:26:41Z"
+ "generated_at": "2026-12-11T19:25:01Z"
 }

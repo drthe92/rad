@@ -3185,3 +3185,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 2026-12-11 | Nâng cấp 400 (hàng DDx + link), README; BACKLOG flip 9537→xong, append 3495 scrub typhus (check_duplicates OK).
 ## 2026-12-11 — 3421 viêm màng bồ đào do sarcoidosis
 - Viết 3421 (IWOS 2019, 6 ảnh CC BY 4.0, mục 7 + 4 câu ôn); verify PASS 9/9 (1531 bài/1531 card); push OK lần 1; flip 9483, append 3496 Heerfordt.
+- 2026-12-11: viết 3496 (Heerfordt–Waldenström & sarcoid thần kinh–mắt), 4 ảnh (3 CC BY-NC-ND, 1 CC BY), verify 9/9; flip 3496 → xong.
+- 2026-12-11: append 3497 (Foster Kennedy) sau check_duplicates.
