@@ -37285,7 +37285,22 @@
    "sha256": "7cbb4375b61a0c91449053aeeeab56e95b2ae0ecfa66ca32d36c696e005b4880",
    "size": 727714,
    "etag": "74d3fe3276fc19094d00f15648cf7edb"
+  },
+  "3484-duc-the-thuy-tinh-va-iol-sau-lasik/images/3484_sinh-trac-iol-sau-lasik_BlandAltman-SimK-TK_JCM2026-F2.png": {
+   "sha256": "ae9b8c08db5f5658bd1e0209e320d94b5d44f7fb6fe72fd9f9d0699617911dfe",
+   "size": 177223,
+   "etag": "aafaa857eb559cd80ef088410faeb27b"
+  },
+  "3484-duc-the-thuy-tinh-va-iol-sau-lasik/images/3484_sinh-trac-iol-sau-lasik_So-do-vung-mo_PMC9248133-F6.png": {
+   "sha256": "257c0b7fe5d7cb7f18cfc69e0f244fbb379677d904c75fa94040aa736e01cfda",
+   "size": 147819,
+   "etag": "3793cc6e0a1c0cd5f9cd0822635a9781"
+  },
+  "3484-duc-the-thuy-tinh-va-iol-sau-lasik/images/3484_sinh-trac-iol-sau-lasik_Ban-do-tang-phang_Pentacam_PMC9248133-F1.png": {
+   "sha256": "ae2c08801d381f6cd95aa3ca481de48b9ca6020694b2b45e5ed44b51c5d59336",
+   "size": 1423236,
+   "etag": "1208ba79c7edade65d78df8dec9c4bad"
   }
  },
- "generated_at": "2026-12-10T23:16:12Z"
+ "generated_at": "2026-12-11T01:32:42Z"
 }

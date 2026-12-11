@@ -3159,3 +3159,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - Viết 3415 (biến chứng sau LASIK/SMILE/PRK: DLK, IFS, mô biểu mô trong khe, giãn phình, haze) — 4 ảnh CC BY 4.0, mục 7 + 4 câu ôn tập; flip 9477, thêm gap 3483 (bong vạt muộn).
 - 2026-12-10 — bài **3483** (vạt LASIK bong muộn): khe vạt **2,4%** độ bền; bong **0,05%**/65.344 mắt FS, **0,012%**/66 mắt; **100% ≥ 20/40**, **70,3% 20/20**; tái đặt < 24 giờ; 3 ảnh CC BY-NC-ND.
 - 2026-12-10 — verify PASS 9/9 (1522 bài/1522 card, parity 0); flip #9528 → xong; append #9529 (3484, IOL sau LASIK).
+- 2026-12-11 — bài **3484** (IOL ở mắt đã LASIK cận thị): SimK−TK **+0,61 D** (LoA +0,10→+1,12) ở 932 mắt, RK **−0,13 D**; no-history 83 mắt PE **−0,83/−1,00 D**, **32,5/34,9%** trong ±0,5 D; 3 ảnh CC BY 4.0 (PMC13763622 F2; PMC9248133 F1/F6).
+- 2026-12-11 — verify PASS 9/9; flip #9529 → xong; append #9531 (**3486**, toric IOL sau LASIK — đã check_duplicates); ID 3485 đã thuộc dengue nên dùng 3486.
