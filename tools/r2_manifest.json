@@ -37430,7 +37430,32 @@
    "sha256": "e6c1d13b10f91e745fe6638a11fd4081eba9a4b2e4be01effcfc5233a93445f6",
    "size": 92435,
    "etag": "80093cfd0e36be5ae6738380651d1481"
+  },
+  "3419-viem-mang-bao-dao-lao/images/3419_tuberculoma_SS-OCT-OJO-2019-fig2.jpg": {
+   "sha256": "12fb1f9e790fc1beebfe28950363bc8e6b004389fd9b84baa6cce218b27bb525",
+   "size": 49812,
+   "etag": "5feb5215aca5cc444cf5e1ca6e354321"
+  },
+  "3419-viem-mang-bao-dao-lao/images/3419_slc_Mau-IJO-2020-fig2.jpg": {
+   "sha256": "399b6601dc484dfe64a42af611c15eb749681ea795963d1d61788249839a277f",
+   "size": 27883,
+   "etag": "8701885055e1884627a425e284568775"
+  },
+  "3419-viem-mang-bao-dao-lao/images/3419_viem-mach_FA-IJO-2020-fig8.jpg": {
+   "sha256": "abffd3eb3b0be1ead0577a08827eff5ae3bc8f6176c7b9af7e358976b255f26e",
+   "size": 16828,
+   "etag": "7332bf37b1ca6f80296d627d62cd5ff3"
+  },
+  "3419-viem-mang-bao-dao-lao/images/3419_tuberculoma_OCT-IJO-2020-fig4.jpg": {
+   "sha256": "b8263a8386facc34082231658dc1f76a1981029167939d298676b88fa01a309b",
+   "size": 41097,
+   "etag": "4c69ae16bba76f736adb27a0599eb9e8"
+  },
+  "3419-viem-mang-bao-dao-lao/images/3419_slc_ICGA-IJO-2020-fig9.jpg": {
+   "sha256": "39351c732c1a834c7883c6eb081270fb41c33eee292aae0b59b00c954998d0eb",
+   "size": 51090,
+   "etag": "c00d53a8d23b6b948f6b788af53d4f58"
   }
  },
- "generated_at": "2026-12-11T11:22:34Z"
+ "generated_at": "2026-12-11T13:33:10Z"
 }
