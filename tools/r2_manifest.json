@@ -37455,7 +37455,32 @@
    "sha256": "39351c732c1a834c7883c6eb081270fb41c33eee292aae0b59b00c954998d0eb",
    "size": 51090,
    "etag": "c00d53a8d23b6b948f6b788af53d4f58"
+  },
+  "3494-benh-vong-mac-sot-xuat-huyet-dengue/images/3494_foveolitis_Mau-IJO-2015-fig1.jpg": {
+   "sha256": "f152f7c8ff5f3cfc790113f75e3aee81e208bd7259f5409d7c54d3abedd40fbc",
+   "size": 31615,
+   "etag": "9f097ab53fbda6a54da18c337cab980b"
+  },
+  "3494-benh-vong-mac-sot-xuat-huyet-dengue/images/3494_vasculitis_OCT-OJO-2023-fig2.jpg": {
+   "sha256": "007719606ce73a7a05314740d4a0d0e926d4a498263fc2514a4e022feafa16b7",
+   "size": 77485,
+   "etag": "df4ed7a535c35585066bf3290ddd4f33"
+  },
+  "3494-benh-vong-mac-sot-xuat-huyet-dengue/images/3494_foveolitis_OCT-12w-IJO-2015-fig5.jpg": {
+   "sha256": "63c9181efec01a7de6ab00fef149f8eabf0002702c8c76250ffa99ea715e77c5",
+   "size": 42267,
+   "etag": "4ea26bd93bec5811ce624411c35c3869"
+  },
+  "3494-benh-vong-mac-sot-xuat-huyet-dengue/images/3494_vasculitis_Mau-OJO-2023-fig1.jpg": {
+   "sha256": "4d2929b4e1d43ce8a3473af8390cb54e185b7270f73ed3650e61aa6a47cdf482",
+   "size": 52809,
+   "etag": "4db5c6f2331d2d6aef7120dbf00e464c"
+  },
+  "3494-benh-vong-mac-sot-xuat-huyet-dengue/images/3494_foveolitis_OCT-IJO-2015-fig3.jpg": {
+   "sha256": "baed2043ffb07f620d10c05a2ffbb64b95fee2866ea6756093fc601b8381d680",
+   "size": 50666,
+   "etag": "bab69b648ae618a597081305f15ccea4"
   }
  },
- "generated_at": "2026-12-11T13:33:10Z"
+ "generated_at": "2026-12-11T15:28:54Z"
 }

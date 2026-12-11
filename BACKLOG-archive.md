@@ -3179,3 +3179,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-11 — viết **3490** (bệnh mắt do cGVHD): NIH 2014 Schirmer **≤5 mm** nhưng bỏ khỏi thang độ nặng; ICCGVHD **0–11** (chắc chắn **≥8 / ≥6**); 68 mắt Schirmer trung vị **2 mm**, **32%** tiến triển, **16%** PED, **9%** mỏng–thủng, **13%** LSCD, **OR 2,73/2,62**; bệnh mắt trung vị **9 tháng**, **25%** sau ngừng ức chế miễn dịch; tacrolimus **55% vs 23%**, scleral **20/40 → 20/25**; 4 ảnh CC BY / CC BY-NC-SA, R2 4/4.
 - Flip #9535 → xong; append #9536 (**3491**, CMV retinitis sau ghép tế bào gốc — đã check_duplicates); verify PASS 9/9, parity 0.
 - 2026-12-11 — 3419 viêm màng bồ đào do lao (COTS): 5 ảnh CC BY-NC-SA 4.0 (PMC7690544, PMC6380144); verify 9/9; append 3494 Dengue.
+2026-12-11 | 3494 dengue retinopathy: 5 ảnh CC BY-NC-SA (PMC4463561, PMC10062082); gộp 1.394 ca maculopathy 6%/hemorrhage 8%; verify chờ.
+2026-12-11 | Nâng cấp 400 (hàng DDx + link), README; BACKLOG flip 9537→xong, append 3495 scrub typhus (check_duplicates OK).
