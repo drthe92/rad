@@ -1,0 +1,19 @@
+# Nguồn gốc — 3497-hoi-chung-foster-kennedy
+
+> Hội chứng Foster Kennedy (teo thị một bên + phù gai đối bên + mất khứu giác) do u màng não rãnh khứu giác/thùy trán. Quét nguồn 2026-12-11 theo Europe PMC (`OPEN_ACCESS:Y`), doi chiếu PMCID/DOI trước khi dùng.
+
+| # | Nguồn | Tiêu đề / Ca | Link gốc | Giấy phép ảnh | Tải về? (đường dẫn / lý do không tải) |
+|---|---|---|---|---|---|
+| 1 | Europe PMC / Case Reports in Ophthalmological Medicine (Wiley) | Ueno Y, Honda S. *Optical Coherence Tomography Findings in the Optic Disc Before and After Removal of Brain Tumor in a Case of Foster Kennedy Syndrome.* 2026;2026:7654342 — **PMC13150685**, DOI 10.1155/crop/7654342. Ca u màng não thùy trán 7 × 6 × 4,5 cm; ONH **647/335 → 360/279 µm**. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13150685/ | **CC BY 4.0** | `images/3497_phu-gai-teo-thi_Fundus-OCT-PMC13150685-F1.jpg`, `images/3497_u-mang-nao_MRI-PMC13150685-F3.jpg`, `images/3497_sau-mo_OCT-PMC13150685-F4.jpg` |
+| 2 | Europe PMC / Romanian Journal of Ophthalmology | Pinzon RT và cộng sự. *Foster Kennedy Syndrome from Frontal Lobe Meningioma: A Rare Case Report.* 2025;69(2):271–274 — **PMC12277997**, DOI 10.22336/rjo.2025.43. Nữ 59 tuổi, mất khứu giác + thay đổi hành vi. | https://pmc.ncbi.nlm.nih.gov/articles/PMC12277997/ | **CC BY 4.0** | `images/3497_phu-gai-teo-thi_Fundus-PMC12277997-F1.jpg` |
+| 3 | Europe PMC / Diagnostics (MDPI) | *Diagnostic Role of Multimodal Imaging in Optic Disc Diseases.* 2026 — **PMC13512194**, DOI 10.3390/diagnostics16162591. Fig. 5: pseudo-Foster–Kennedy (ảnh màu + FA). | https://pmc.ncbi.nlm.nih.gov/articles/PMC13512194/ | **CC BY 4.0** | `images/3497_gia-FKS_Fundus-FA-PMC13512194-F5.jpg` |
+| 4 | Europe PMC / American Journal of Case Reports | *Atypical Foster Kennedy Syndrome With Orbital Apex Involvement Secondary to Intracranial Meningiomatosis: A Case Report.* 2026 — **PMC13621878**, DOI 10.12659/AJCR.953495. Nam 43 tuổi, phù gai do **tắc xoang dọc trên**; proptosis OD 26 mm / OS 29 mm. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13621878/ | **CC BY-NC-ND 4.0** | không tải (ND — không ghép/cắt; chỉ đọc số liệu) |
+| 5 | Europe PMC / Frontiers in Oncology | *Resection of Olfactory Groove Meningiomas Through Unilateral vs. Bilateral Approaches: A Systematic Review and Meta-Analysis.* 2020 — **PMC7642686**, DOI 10.3389/fonc.2020.560706. Gộp 1.005 ca: mất khứu giác 54,1/48,5%; GTR 94,6/90,9%; cải thiện thị lực 55,9/70,3%. | https://pmc.ncbi.nlm.nih.gov/articles/PMC7642686/ | CC BY (chỉ bảng số liệu) | không tải ảnh |
+| 6 | Europe PMC / Acta Neurochirurgica | *Characteristics of optic canal invasion in the large midline non-tuberculum sellae anterior skull base meningiomas and the surgical outcomes.* 2025 — **PMC11787263**, DOI 10.1007/s00701-025-06446-2. 24 ca, OCI 91,7%, cải thiện thị lực 71,1%. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11787263/ | CC BY-NC-ND 4.0 | không tải ảnh |
+| 7 | Europe PMC / Journal of Clinical Medicine (MDPI) | *Anterior Midline Skull Base Meningiomas: A Systematic Review of Resection Rates, Functional Outcomes, and Perioperative Complications Following Contemporary Endoscopic Endonasal Approach.* 2026 — **PMC13301445**. 35 nghiên cứu/1.866 ca: EEA vs TCA. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13301445/ | CC BY 4.0 | không tải ảnh |
+| 8 | Europe PMC / Pan African Medical Journal | *[Pseudo-Foster Kennedy Syndrome secondary to idiopathic intracranial hypertension: a case report].* 2025 — **PMC13225174**, DOI 10.11604/pamj.2025.52.137.46908. Nữ 75 tuổi, áp lực mở 34 cmH₂O. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13225174/ | dẫn link | không tải ảnh |
+
+## Ghi chú giấy phép
+- 4 ảnh dùng trong bài là **CC BY 4.0** — giữ **nguyên bản**, không crop/kéo giãn; ghi nguồn + DOI/PMCID ở `images/CREDITS.md`.
+- PMC13621878 là **CC BY-NC-ND 4.0** → chỉ trích số liệu, **không** tải/ghép ảnh.
+- Không dùng ảnh từ Radiopaedia/AuntMinnie (không cần thiết — đã đủ ảnh CC BY cùng chủ đề).

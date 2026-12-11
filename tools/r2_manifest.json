@@ -37530,7 +37530,32 @@
    "sha256": "c28d2197781109ffe6e61f577081f9d2eaded87cddd5195d2f02a9ca3ba9ccd1",
    "size": 305479,
    "etag": "fedd9446ba16155e557b276c854e07e1"
+  },
+  "3497-hoi-chung-foster-kennedy/images/3497_phu-gai-teo-thi_Fundus-PMC12277997-F1.jpg": {
+   "sha256": "09dd234d7b26db4f5b4a02beadfa9eb3cdc38c93a6717e1d03f71597b2611149",
+   "size": 64433,
+   "etag": "93e3439535a59a735fdf7c29bc5ad9fc"
+  },
+  "3497-hoi-chung-foster-kennedy/images/3497_sau-mo_OCT-PMC13150685-F4.jpg": {
+   "sha256": "512d9581f17f91da05d0fbd67ec716f555bf070f6febe778ec73041cfd741ce1",
+   "size": 96953,
+   "etag": "797f2023552d6e2040916b7ff906da53"
+  },
+  "3497-hoi-chung-foster-kennedy/images/3497_u-mang-nao_MRI-PMC13150685-F3.jpg": {
+   "sha256": "eba90002360f43b202f253d93d7b01a52874876582e875e72fc60af0f45e0de8",
+   "size": 63854,
+   "etag": "a5326949e6b5ef735c72157d4f3c0bf8"
+  },
+  "3497-hoi-chung-foster-kennedy/images/3497_phu-gai-teo-thi_Fundus-OCT-PMC13150685-F1.jpg": {
+   "sha256": "cef2e8a95c0ebd96a284634fd4037a1393902c64ae817d44b0f93e13706f0a68",
+   "size": 98226,
+   "etag": "2c721ac87e756ab65f3ac0723157eb61"
+  },
+  "3497-hoi-chung-foster-kennedy/images/3497_gia-FKS_Fundus-FA-PMC13512194-F5.jpg": {
+   "sha256": "49bd3056b3509dc94fecef18539b3e5bcf1e734089b9128d96a344fb0e880f8c",
+   "size": 281985,
+   "etag": "bcbf3740c549eb17a0b39d766e6976c1"
   }
  },
- "generated_at": "2026-12-11T19:25:01Z"
+ "generated_at": "2026-12-11T21:27:05Z"
 }
