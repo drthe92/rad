@@ -37410,7 +37410,27 @@
    "sha256": "487389fdcadb4eefb96189c8887d162495d8ff5fd5c282b15742f185f6b8583d",
    "size": 287077,
    "etag": "ad8ccfadcaac0530963bbd4c47f3ab8b"
+  },
+  "3490-benh-mat-gvhd-man/images/3490_gvhd-man_SlitLamp_FrontMed2023-Fig2.jpg": {
+   "sha256": "77c785e984b7978f6341b3d73424ed09130c4774b31e22f27f8a22ee653b74e7",
+   "size": 125511,
+   "etag": "984ab47f4d0e40ed5d24cb830c5c28a2"
+  },
+  "3490-benh-mat-gvhd-man/images/3490_gvhd-man_Dieu-tri_FrontMed2023-Fig5.jpg": {
+   "sha256": "02fe5401ff88635bf9ee003f9a56941e5d252c0846e8d72c3004ea7943fa2ccf",
+   "size": 109267,
+   "etag": "e4e9a01b4ce4b99137e2e96d7613835e"
+  },
+  "3490-benh-mat-gvhd-man/images/3490_gvhd-man_Schirmer_IJO2023-Fig1.jpg": {
+   "sha256": "387b425c95ef8c57c5f3c53277bef69b6647b27521a61be0e3c69c08834e8909",
+   "size": 80915,
+   "etag": "475ae5048dbfb627920af3419c6ae0db"
+  },
+  "3490-benh-mat-gvhd-man/images/3490_gvhd-man_SlitLamp_IJO2023-Fig3.jpg": {
+   "sha256": "e6c1d13b10f91e745fe6638a11fd4081eba9a4b2e4be01effcfc5233a93445f6",
+   "size": 92435,
+   "etag": "80093cfd0e36be5ae6738380651d1481"
   }
  },
- "generated_at": "2026-12-11T09:22:56Z"
+ "generated_at": "2026-12-11T11:22:34Z"
 }
