@@ -37480,7 +37480,37 @@
    "sha256": "baed2043ffb07f620d10c05a2ffbb64b95fee2866ea6756093fc601b8381d680",
    "size": 50666,
    "etag": "bab69b648ae618a597081305f15ccea4"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_candlewax_ColorFundus_Medicina2022-fig3.jpg": {
+   "sha256": "df1b1abb72bbee360e8921fd2f3999d3560648aa773fb01941234b66306f9c97",
+   "size": 160077,
+   "etag": "1b3b3f26615338489f65c6fcfd7990e9"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_granuloma_ICGA_Medicina2022-fig9.jpg": {
+   "sha256": "49aca57092a3d30d2d7c90a7bd9d22c15d08cb62607abe7adccce63e83e7227e",
+   "size": 127218,
+   "etag": "6ff26088e5f906e427470041ab66af91"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_hilar_HRCT-PET_Medicina2022-fig12.jpg": {
+   "sha256": "2ff4be64c84005ce76c48c5ae30029e34a97b62b821d5b0e0509c549531ec623",
+   "size": 78061,
+   "etag": "5a90db3aa22961d6419d5854f73b49db"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_muttonfat_ColorFundus_Medicina2022-fig2.jpg": {
+   "sha256": "784d376e8e7c031be68f5e4c420d0ce8f8d713d3b93899a556c004e94937dca1",
+   "size": 64089,
+   "etag": "c8aeb620246cf947013d747350c75ae1"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_peripapillary_ColorFundus-FAF-OCT_IntJRetinaVitreous2022-fig1.jpg": {
+   "sha256": "543afe5f83d3f24853c81f226fea02eb6681450057c15abbac4267a3ef9795b8",
+   "size": 130633,
+   "etag": "3a7dbdcaa446a40af3d370fd1c7d9c67"
+  },
+  "3421-viem-mang-bao-dao-sarcoidosis/images/3421_granuloma_OCT_Medicina2022-fig10.jpg": {
+   "sha256": "9cf5eaaeece4e26d254928edf08a63b5d58858f3490b580346f8878bf8de7960",
+   "size": 176295,
+   "etag": "dbe854457b08402d0d13d0a9eed8ad0d"
   }
  },
- "generated_at": "2026-12-11T15:28:54Z"
+ "generated_at": "2026-12-11T17:26:41Z"
 }
