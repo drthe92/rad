@@ -37300,7 +37300,32 @@
    "sha256": "ae2c08801d381f6cd95aa3ca481de48b9ca6020694b2b45e5ed44b51c5d59336",
    "size": 1423236,
    "etag": "1208ba79c7edade65d78df8dec9c4bad"
+  },
+  "3486-toric-iol-va-loan-thi-khong-deu-sau-lasik/images/3486_toric-iol-sau-lasik_So-do-vung_PMC12802219-F1.jpg": {
+   "sha256": "c530ccdfd7a31806098b34678b6fda0c85b73a2cf78084e5a4afbc4bdf024620",
+   "size": 61263,
+   "etag": "2985f1532ce3d40e1068109b338312d3"
+  },
+  "3486-toric-iol-va-loan-thi-khong-deu-sau-lasik/images/3486_toric-iol-sau-lasik_Double-angle_PMC11970278-F1.jpg": {
+   "sha256": "005298cabbe1370b3ed87694a72cd442c41c7c797b16d9622da34277dc0108a8",
+   "size": 96318,
+   "etag": "4407a54aedfa792cf5d0e9c9678be0c8"
+  },
+  "3486-toric-iol-va-loan-thi-khong-deu-sau-lasik/images/3486_toric-iol-sau-lasik_Double-angle_PMC10057716-F2.jpg": {
+   "sha256": "0155290c378338178e1093b09fb95a2b48472cb006d2d9615a5596c67b0d0e94",
+   "size": 66243,
+   "etag": "6e93583c90de55e5c9453fc00ac46d63"
+  },
+  "3486-toric-iol-va-loan-thi-khong-deu-sau-lasik/images/3486_toric-iol-sau-lasik_Bieu-do_PMC10057716-F4.jpg": {
+   "sha256": "292d646517bedd5363f8ed4fd43f163a9ce357506d1f74c3d7dff2d678fe137c",
+   "size": 43503,
+   "etag": "0db509b8da264dc03634846c5ec1ef78"
+  },
+  "3486-toric-iol-va-loan-thi-khong-deu-sau-lasik/images/3486_toric-iol-sau-lasik_Ban-do-giac-mac_PMC7210554-F1.jpg": {
+   "sha256": "3da5d5a0a0d385a88b442e1ff5ef9cac0d7867e9f370b0dc43de6010a9e59e2f",
+   "size": 200602,
+   "etag": "9ce1bcd1754a3d4255f1a98ff4c80055"
   }
  },
- "generated_at": "2026-12-11T01:32:42Z"
+ "generated_at": "2026-12-11T03:25:43Z"
 }
