@@ -37370,7 +37370,47 @@
    "sha256": "5178a3a27438eb14e330f84a1ed48903e59b0122eb9d3fae2ab69e5dca840144",
    "size": 85847,
    "etag": "22fd9f0b987c67dc02a5829b5fa22421"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_lscd_AS-OCT_IJO-2017-fig3.jpg": {
+   "sha256": "2de37c2ec5d12f3662c4faa8f8d44877afe9715c29dafd5ad9f11bbd9a0a8118",
+   "size": 55021,
+   "etag": "05d7b41464464fb62d9b9a72cb2959b6"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_slet_AS-OCT_IJO-2019-fig2.jpg": {
+   "sha256": "2757110a3be43ab8c5b0297c9842ca7be03eead251d940ceb0e00ca65b25c852",
+   "size": 63900,
+   "etag": "7ff48dba496e0731b4f2770057078bca"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_lscd_Sinh-hien_Biology-2023-fig3.jpg": {
+   "sha256": "4e7f9d20db0a11f415839b51e487c4583801ee04a5151982301376c3e7343ef8",
+   "size": 162719,
+   "etag": "7ab6f562895de73f93188d8c494f32f1"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_lscd_Phan-do_So-do-CC0.png": {
+   "sha256": "f7e897f9229b36b5ee46843fa39db305532acbc6fac3fbd41f896267573d37a8",
+   "size": 106794,
+   "etag": "57ebbf8ed87bb045e6a25045778d9e67"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_lscd_AS-OCT_IJO-2017-fig6.jpg": {
+   "sha256": "a68b31485edd317516a7c50fe7fede5effcabbf6fdb745fc19178c96b2c7bccc",
+   "size": 64581,
+   "etag": "7781df7b129c57da2ff00c99a97d8cd1"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_slet_Sinh-hien_IJO-2019-fig1.jpg": {
+   "sha256": "1619a33e58280c06ea9180fdf504b79ae1d510fc5be9fdc868b046820fd6dfc3",
+   "size": 45422,
+   "etag": "80f6ed1d64a80b6fee7e208353c95182"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_lscd_Sinh-hien_Biology-2023-fig2.jpg": {
+   "sha256": "7b1b3c30f7f7f6bf62c6034db0558bf3f9d18177170eb25e8cbe50cddd7c35d2",
+   "size": 90241,
+   "etag": "d6eeec8f39da404ea986ebfd128559e8"
+  },
+  "3418-thieu-te-bao-goc-vung-ria-va-ket-mac-seo/images/3418_sjs_Mat-sau_OphthalmolTher-2023-fig2.jpg": {
+   "sha256": "487389fdcadb4eefb96189c8887d162495d8ff5fd5c282b15742f185f6b8583d",
+   "size": 287077,
+   "etag": "ad8ccfadcaac0530963bbd4c47f3ab8b"
   }
  },
- "generated_at": "2026-12-11T07:21:30Z"
+ "generated_at": "2026-12-11T09:22:56Z"
 }
