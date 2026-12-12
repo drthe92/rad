@@ -37655,7 +37655,42 @@
    "sha256": "f9796891aaff9f130b5f6df23e6e7ae472c30359a1f1396e7c810c1a5926f67c",
    "size": 46528,
    "etag": "8e72af177960cee9c5ae3f1ce7872f2d"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_snowballs-FA_AJOC2019-fig3.jpg": {
+   "sha256": "5fc8970967b3ba84aded83efd12672cd53823b05bbfd028bbaa69e408076833d",
+   "size": 242420,
+   "etag": "d54ce45647e1af44fd5c7da3315cf7ee"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_disc-edema_ColorFundus_TherAdvOphthalmol2021-fig7.jpg": {
+   "sha256": "1bc1fa903473e94c86ae674510e119504b075d102871c0785a4fd0c170e907ea",
+   "size": 49102,
+   "etag": "4c0bd737a6cd231287798355af57b5f1"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_tenosynovitis_US_EurJRheumatol2022-fig1.jpg": {
+   "sha256": "b39093ee8c738130d6de6bb178499298518221d7231d40221c3366c407253d34",
+   "size": 85295,
+   "etag": "d7e4b65890c530b98578090ca53d7eae"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_hand-erosions_XR_FrontPediatr2019-fig2.jpg": {
+   "sha256": "8339130c614a0f028d614ce1ac51c9003c76780aac7a8aa5b3e5206f49e653fd",
+   "size": 118937,
+   "etag": "d4da65979815791beb595d8628664920"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_papillitis-FA_JMedCaseRep2023-fig6.jpg": {
+   "sha256": "14159ce5d4d66476c81bed5fe6d59e80fa21004ec638c9a9e62664e66a7b05cb",
+   "size": 142581,
+   "etag": "df330bcb77e3eacf02ea52cc2db0d010"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_rash-histology_KJPediatr2016-fig1.jpg": {
+   "sha256": "384356f1e53ef8cec2cfeb9b7c50f3e4a33ea79b2608b0dce583c58249258669",
+   "size": 329724,
+   "etag": "79af661f3b72f90627c49cf8c0694d2a"
+  },
+  "3459-hoi-chung-blau/images/3459_blau_chorioretinal-scars_UWF_TherAdvOphthalmol2021-fig6.jpg": {
+   "sha256": "98d745a73bf3d54fea0f34f7e038e4e03f1ac1bd337cd94f72b3ef3fffaad58a",
+   "size": 58098,
+   "etag": "7024fc99280ad5c6fb70226137b3b761"
   }
  },
- "generated_at": "2026-12-12T05:31:31Z"
+ "generated_at": "2026-12-12T07:42:22Z"
 }
