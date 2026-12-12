@@ -37915,7 +37915,32 @@
    "sha256": "cf33c2c87bdad813a3cceb629f91c2b93345ed86e53f244843f179c3829d8bd0",
    "size": 321611,
    "etag": "9ea3eabcaa78c1a2f89a6b0a38ce03a1"
+  },
+  "3499-viem-giac-mac-kinh-ap-trong/images/3499_acanthamoeba-ring_SlitLamp_PMC11336145-Fig2.jpg": {
+   "sha256": "004e3b413ec5ac16c67bfb847f380fc74912baa3fdc9cb64215b9508c8737bc2",
+   "size": 39802,
+   "etag": "6bbb3619c415d5cb1332581b11af098a"
+  },
+  "3499-viem-giac-mac-kinh-ap-trong/images/3499_clpu_SlitLamp_PMC5423374.jpg": {
+   "sha256": "c0d7575ed937fa9852e3a292954a1ac35c333505667b4d8f667597a7f8b25e4a",
+   "size": 32997,
+   "etag": "5514c525a977c5d5463f9a14cb826305"
+  },
+  "3499-viem-giac-mac-kinh-ap-trong/images/3499_as-oct-bao-day_AS-OCT-IVCM_PMC13219806-Fig2.jpg": {
+   "sha256": "c635f8d81dfd7cce217b53d76115fcf64573cb2d0e87ff13a0fca2a7d1180f82",
+   "size": 77817,
+   "etag": "52957662d0e7dd4feec084083212b782"
+  },
+  "3499-viem-giac-mac-kinh-ap-trong/images/3499_serratia-abscess_AnhSang-ASOCT-IVCM_PMC13553508-Fig1.webp": {
+   "sha256": "7b585c214c7156a311054eded7463ad0a95c4412415e677710c7e0020cc03358",
+   "size": 159598,
+   "etag": "fecea9007aa67032bf620b16ebae5ac6"
+  },
+  "3499-viem-giac-mac-kinh-ap-trong/images/3499_vk-bacterial_SlitLamp_PMC11336145-Fig3.jpg": {
+   "sha256": "c3f8d1a692cfb9a17e7ff82fe08059781060d188a3d3aabd8b20eedb0b5a950e",
+   "size": 61583,
+   "etag": "9b1368b4578a9e5a30138670d093532d"
   }
  },
- "generated_at": "2026-12-12T21:41:47Z"
+ "generated_at": "2026-12-12T23:30:51Z"
 }
