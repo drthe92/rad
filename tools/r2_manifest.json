@@ -37720,7 +37720,47 @@
    "sha256": "9f4a4da815a4bcb9d193ac965ddc58986c59cb2144e3397ee9c8b4b4d30b19ad",
    "size": 68626,
    "etag": "8185ed3a4009bf44f243e399e5d23d8b"
+  },
+  "3425-liet-day-than-kinh-van-nhan-III-IV-VI/images/3425_liet-day-III_CTA_Cureus-PMC12697314.jpg": {
+   "sha256": "f9d5c8480712e63a53a1cb43e35b2f0888b2149bf3ec94e7e5e4fa3b9a9d4f23",
+   "size": 80016,
+   "etag": "7603a8db7dc692358824f94c41064520"
+  },
+  "3425-liet-day-than-kinh-van-nhan-III-IV-VI/images/3425_liet-day-IV_MRI_SciRep-PMC12749226.jpg": {
+   "sha256": "49b008406d9d11b531fb330d44cc0b0844f5bfc2b88efc9fccfcef0929f76c65",
+   "size": 158859,
+   "etag": "ed3bb4cfb58d4ca652bd6ecedb936f8f"
+  },
+  "3506-benh-than-kinh-thi-do-ethambutol/images/3506_benh-than-kinh-thi-do-ethambutol_thi-truong-hai-mat_PMC13613185.webp": {
+   "sha256": "b2e5bb7ccac9f940b0dd0ed7e266cd55a967d089cb9447c595b87ab4be77f0e5",
+   "size": 92640,
+   "etag": "37a63e658561ae11ba94e7ecf78d007f"
+  },
+  "3425-liet-day-than-kinh-van-nhan-III-IV-VI/images/3425_liet-day-III_Clinical_BMCOphthalmol-PMC13011660.jpg": {
+   "sha256": "a99026bdc2f029d7d9cdb7620327aef3da6b7572667710744c0d39dd19c125a4",
+   "size": 75769,
+   "etag": "553dabb0f2f44bedaec9712727eba43b"
+  },
+  "3425-liet-day-than-kinh-van-nhan-III-IV-VI/images/3425_liet-day-III-IV-VI_Triage_FrontNeurol-PMC13756056.jpg": {
+   "sha256": "cddf7b31f6933deba6ac34483ef3a021c8c25d02af53699cf46a8c81466cb0ca",
+   "size": 191836,
+   "etag": "4acc6e46612d513365621d922e55c149"
+  },
+  "3506-benh-than-kinh-thi-do-ethambutol/images/3506_benh-than-kinh-thi-do-ethambutol_day-mat-binh-thuong_PMC13613185.webp": {
+   "sha256": "8f1f8ce426cbf5d9b76ef4d5daaa3a3618303d8b530ac31886be2db906470142",
+   "size": 44252,
+   "etag": "69af3bef8c9d348341760bf9fe38a8ed"
+  },
+  "3506-benh-than-kinh-thi-do-ethambutol/images/3506_benh-than-kinh-thi-do-ethambutol_thi-luc-theo-tuoi_PMC12178413.jpg": {
+   "sha256": "cfd4fc2c449edf7ade59288e7d44d00a007c164eaeed0c62884b5a58fbd7e83c",
+   "size": 19966,
+   "etag": "00f69f5a43450d70c7b250021deb1eda"
+  },
+  "3506-benh-than-kinh-thi-do-ethambutol/images/3506_benh-than-kinh-thi-do-ethambutol_RNFL-va-thi-luc_PMC12178413.jpg": {
+   "sha256": "0e9b94089862bb3a240cbfec86b50356df3e1902d8adee6c0d3aadf807999ac1",
+   "size": 19057,
+   "etag": "fddbe807be232acf0449231ebc506546"
   }
  },
- "generated_at": "2026-12-12T09:23:55Z"
+ "generated_at": "2026-12-12T11:07:29Z"
 }

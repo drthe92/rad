@@ -3206,3 +3206,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - **2026-12-12** — 3459 Blau: 7 ảnh (5 bài PMC, CC BY/BY-NC/BY-NC-ND), 9/9 cổng PASS; append 3461 giang mai bẩm sinh (check_duplicates 0).
 - **2026-12-12** — 3423 Birdshot & serpiginous: 6 ảnh/4 bài PMC (CC BY/BY-NC-SA/BY-NC-ND), HDD trên ICGA > đốm đáy mắt, TB-SLC bùng phát nghịch lý 2–4 tuần; verify PASS 9/9.
 - 2026-12-12: flip #9485 (3423) → xong; append #9614 → **3507 hắc mạc do tăng huyết áp ác tính** (đã check_duplicates); R2 upload 6 ảnh.
+- 2026-12-12: viết bài 3425 (liệt dây III/IV/VI — phân tầng CTA/MRA, quy tắc đồng tử, ngưỡng MRI cơ chéo trên); 4 ảnh CC BY/CC BY-NC-ND.
+- 2026-12-12: flip #9487 → xong; append #9615 (CCDD, ID 3510) đã check_duplicates.
