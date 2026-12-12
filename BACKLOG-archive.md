@@ -3219,3 +3219,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-12 — append #9539 (3509 AAON) sau check_duplicates; flip #9488 → xong.
 - 2026-12-12: viết **3508** (MION) — 6 ảnh (2 bài nguồn), 9/9 PASS; nguồn chính PMC13795409 + PMC13167053.
 - Cập nhật bảng DDx 400, README, hub; flip #9660; thêm #9701 (3511, ethylene glycol–mắt).
+- 2026-12-12 — **3427 Tolosa–Hunt & OAS**: 5 ảnh + 1 composite (CC BY 4.0), 6 ca ICHD-3, tái phát 23%/456 ca; flip #9489 → xong.
+- 2026-12-12 — append **#9541 (3512 Knosp)** sau check_duplicates; cập nhật bảng DDx 400 + README.

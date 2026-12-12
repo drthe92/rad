@@ -37815,7 +37815,52 @@
    "sha256": "99413cb728a62d1de5cebd1cc28980fa27542b0bc98b9917f5b94d482de3f266",
    "size": 390166,
    "etag": "5b9863ad99e424c5db7722b903134adf"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_tolosa-hunt-dinh-hoc-mat_MRI-T1C_PMC12662155-f3.jpg": {
+   "sha256": "56a9c7d9a72f6ab4f781208de240fef011f8a3156017f144a06081487c613303",
+   "size": 72080,
+   "etag": "6242431bed0b396a4532e93d03c40ce0"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_ro-dong-mach-xoang-hang_MRI-TOF_PMC12589849-f1.jpg": {
+   "sha256": "bc0d7135214b2c40a3c2493bb33dacc91dbf56f1d5f8a3d93dee32a9b1522787",
+   "size": 49950,
+   "etag": "6208755469c087ef2161725b988f268b"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427-di-can-nen-so_MRI-T1C_PMC13388196-f2.jpg": {
+   "sha256": "394d39c227a2f3d0245601345c1a18b778f7a9f039507135f1d85e15cbe970b1",
+   "size": 94380,
+   "etag": "be66cb91973d02846ae1653aa656ca80"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_viem-mang-nao-day_MRI-T1C_PMC13423202-f1.jpg": {
+   "sha256": "b88f817f7f3cb6f06792fe727746ff0bdd7457ce7db57962c7502b54720dce64",
+   "size": 82054,
+   "etag": "4e8db5c12e0f66b33b68ef5b7b261920"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_tolosa-hunt_MRI-T2_PMC11211914-f1.jpg": {
+   "sha256": "38ec414fc5a234762ed5d1ab494d7536e44f0cf91f4e0325ee2c267c1f5f1510",
+   "size": 69541,
+   "etag": "23bdd65ac36b6f8c3b0bdfe1735dd8a2"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_nam-xam-lan_CT-MRI_PMC11817293-f5.jpg": {
+   "sha256": "f21b3ae42797b45f34ba328321a87e34073efa463b29487196419f5755fed16c",
+   "size": 92892,
+   "etag": "3838eec78b286d965db2d2b31c7f6e24"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_tolosa-hunt_lam-sang_PMC11211914-f3.jpg": {
+   "sha256": "59d09b788d0c009891bdc063c3acc569496eeb4884ba13fdae2492446192ba89",
+   "size": 150148,
+   "etag": "3f63814a89116fa96f0ce0ca9d4b723e"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/3427_tolosa-hunt_MRI-T1C_PMC11211914-f2.jpg": {
+   "sha256": "957e81c2f1054c6b3e2e82ab22aaaabbf3c4dfdc26d42d2acac44dbad0e43e8b",
+   "size": 51306,
+   "etag": "33bd457098530fd0586aad6a8f2bddd9"
+  },
+  "3427-tolosa-hunt-va-hc-dinh-hoc-mat-khe-o-mat-tren/images/composite_3427_xoang-hang-bat-chuoc.jpg": {
+   "sha256": "df2fa682d1590817df03f9af5b714d90f53e37aef112c50c1d618f8e6adfa0c5",
+   "size": 108499,
+   "etag": "a402c87705228d6dff3e3ba4280d29db"
   }
  },
- "generated_at": "2026-12-12T15:43:04Z"
+ "generated_at": "2026-12-12T17:41:50Z"
 }
