@@ -3192,3 +3192,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-11: append 3497 (Foster Kennedy) sau check_duplicates.
 2026-12-11 · 3497 Foster Kennedy (FKS) — 5 ảnh CC BY (PMC13150685/12277997/13512194), verify PASS 9/9, push OK; flip #9543, append #9544 (PION 3498).
 - 2026-12-11 — viết **3498 PION** (mù không đau sau mổ lớn + đĩa bình thường; DWI↑/ADC↓ sau lá sàng; 4 ảnh + 1 composite CC BY/CC BY-NC-SA). Verify PASS; flip #9544; append #9552 → **3499 sclopetaria** (đã check_duplicates).
+2026-12-12 · **3440 viêm thần kinh thị theo kháng thể MS/AQP4/MOG** — ngấm dài >50% (MOG 23–88%, AQP4 50–79%), perineuritis, pRNFL 117,5 µm (Sp 92,9/Se 71,1), teo mạn AQP4 −11,7/MOG −11,2 µm; 3 ảnh (2 CC BY, 1 CC BY-NC-ND); verify PASS 9/9 (1535 bài/1535 card); flip #9486.
+- 2026-12-12: append #9554 → **3505 OSSN** (đã check_duplicates); R2 upload 3 ảnh.

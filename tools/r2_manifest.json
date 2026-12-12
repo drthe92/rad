@@ -37580,7 +37580,22 @@
    "sha256": "ca0b2e776e05d54396654e367835ef34b343e8c64c757e9cccbc5697634dd741",
    "size": 57926,
    "etag": "f190ef77294d1d59d6f0735293ec1822"
+  },
+  "3440-viem-thi-thanh-kinh-khang-the-ms-aqp4-mog/images/3440_dinh-vi-duong-thi-giac_MRI-PMC11306565-F1-CCBY.jpg": {
+   "sha256": "a4e138a7573dc8bac84ce2eff3625676e4b4727392847d2c964fbcc039dfd69d",
+   "size": 59226,
+   "etag": "6edf7b9501cf6eeb2a50fda3aee98136"
+  },
+  "3440-viem-thi-thanh-kinh-khang-the-ms-aqp4-mog/images/3440_MOG-ON-lam-sang_MRI-OCT-PMC11306565-F2-CCBY.jpg": {
+   "sha256": "788912e6403bc02bb0403307d062cc7f12394206df88ca5d4e38e31f7d5d9940",
+   "size": 124935,
+   "etag": "ec661f5d7d8e3c9c44079c46e07df39f"
+  },
+  "3440-viem-thi-thanh-kinh-khang-the-ms-aqp4-mog/images/3440_pRNFL-117-5_OCT-PMC12794538-F2-CCBYNCND.jpg": {
+   "sha256": "c1613185b9d5ad42da7747c8e347b0dcedf514daf8282f74a26fbffb620ecd70",
+   "size": 93966,
+   "etag": "c664317fc49b4073d170e740df8dba8e"
   }
  },
- "generated_at": "2026-12-11T23:29:11Z"
+ "generated_at": "2026-12-12T01:30:19Z"
 }
