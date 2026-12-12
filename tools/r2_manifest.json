@@ -37630,7 +37630,32 @@
    "sha256": "6c016e17ea764a203cbb035ec7d0a0fce7948bd81566f233384e7288b99c252e",
    "size": 110829,
    "etag": "4105fa8f0447388b2f56cd5fe6af3ab5"
+  },
+  "3422-viem-mang-bao-dau-trung-gian-pars-planitis/images/3422_snowballs-hazy-fundus_IndJOphthalmol2010-F1-CCBY.jpg": {
+   "sha256": "6f3cf2ea86d75bd4704818e1a6ff33fd587f13a2d189fde3d5e65a77f9f95662",
+   "size": 85403,
+   "etag": "85c2a11ed009452f03381384e4532a6d"
+  },
+  "3422-viem-mang-bao-dau-trung-gian-pars-planitis/images/3422_snowballs-UWFA_TherAdvOphthalmol2021-F2-CCBYNC.jpg": {
+   "sha256": "9621fb1bf6a84882bd8d72bc21f984471bbcfbb7c254a3c97b2e9af70c6eb0c4",
+   "size": 59670,
+   "etag": "e351163cfed9beabeec17627be5aa920"
+  },
+  "3422-viem-mang-bao-dau-trung-gian-pars-planitis/images/3422_snowballs-fundus_MEAJO2017-F1-CCBYNCSA.jpg": {
+   "sha256": "2d5bf5d867c70a804d3ca1990d280a20e0bbe18820ec6cc1260c1ead83265970",
+   "size": 42305,
+   "etag": "bd632bb582188c9e8aae7b7022037358"
+  },
+  "3422-viem-mang-bao-dau-trung-gian-pars-planitis/images/composite_snowballs-cme.jpg": {
+   "sha256": "da01f2dd03aa04f9f82863847baae8f127db8d98a698e6ca6585fcfcd7d589b1",
+   "size": 97121,
+   "etag": "78606b00bae13825dcd369b8ef6ea525"
+  },
+  "3422-viem-mang-bao-dau-trung-gian-pars-planitis/images/3422_cme_OCT_MEAJO2017-F3-CCBYNCSA.jpg": {
+   "sha256": "f9796891aaff9f130b5f6df23e6e7ae472c30359a1f1396e7c810c1a5926f67c",
+   "size": 46528,
+   "etag": "8e72af177960cee9c5ae3f1ce7872f2d"
   }
  },
- "generated_at": "2026-12-12T03:27:30Z"
+ "generated_at": "2026-12-12T05:31:31Z"
 }
