@@ -37785,7 +37785,37 @@
    "sha256": "21772f8476702674676d1b8106645e23920568b1792aac9a0ed4cf45d7023f32",
    "size": 186323,
    "etag": "c0ab1f802d5bfcc0ace73eb55c4c3589"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/3508_benh-than-kinh-thi-do-ngoc-methanol_CT-so-nao_PMC13527635-f1.webp": {
+   "sha256": "215cd54e8c440b07aef27df0e79a3e645b31eb8817faafb524f7f912b1065c7a",
+   "size": 36054,
+   "etag": "15b0061e430515aa84c6e290f161557b"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/3508_benh-than-kinh-thi-do-ngoc-methanol_MRI-DWI-ADC_PMC13527635-f3.webp": {
+   "sha256": "cdfbbc2c5235b8d0009d6b01ee7764cfd413f30e94c151a0f9dbc800b38b5f62",
+   "size": 39534,
+   "etag": "814b67806cf3d2b495651fef7f8496ac"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/3508_benh-than-kinh-thi-do-ngoc-methanol_MRI-T2-FLAIR_PMC13527635-f2.webp": {
+   "sha256": "abb404638af139a79bd831c0aa70e4e4d5cf1674bf170adc9de246ac2510921b",
+   "size": 50702,
+   "etag": "22701bf32d15b12ecf93fdea165a25b7"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/composite_3508_nao-putamen.jpg": {
+   "sha256": "d81976ebe5dd363ddfb83c7b40a02d6bf358801fe241074b9dffa947c356347e",
+   "size": 109757,
+   "etag": "7ecca0a782c13612e21842d12e85138b"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/3508_benh-than-kinh-thi-do-ngoc-methanol_day-mat_PMC12515726-f2.jpg": {
+   "sha256": "f436c3113ab32dd326eddd0e639f04545b69f1fa30c6a4e0270ad4ad87044d14",
+   "size": 378008,
+   "etag": "d71796629c238b0339d886fdbe689877"
+  },
+  "3508-benh-than-kinh-thi-do-ngoc-methanol/images/3508_benh-than-kinh-thi-do-ngoc-methanol_OCT-RNFL_PMC12515726-f3.jpg": {
+   "sha256": "99413cb728a62d1de5cebd1cc28980fa27542b0bc98b9917f5b94d482de3f266",
+   "size": 390166,
+   "etag": "5b9863ad99e424c5db7722b903134adf"
   }
  },
- "generated_at": "2026-12-12T13:34:10Z"
+ "generated_at": "2026-12-12T15:43:04Z"
 }
