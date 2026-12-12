@@ -37760,7 +37760,32 @@
    "sha256": "0e9b94089862bb3a240cbfec86b50356df3e1902d8adee6c0d3aadf807999ac1",
    "size": 19057,
    "etag": "fddbe807be232acf0449231ebc506546"
+  },
+  "3426-hoi-chung-horner-o-nguoi-lon/images/3426_hoi-chung-horner_Anh-sang_PMC5398733-fig1.jpg": {
+   "sha256": "3c3b7246dc587055c5f3584c096ee767a6b826ded5e603566f51015ed9acea53",
+   "size": 101438,
+   "etag": "2ad3d207d7fed117a44111ed481ded56"
+  },
+  "3426-hoi-chung-horner-o-nguoi-lon/images/3426_hoi-chung-horner_CTA_PMC12701542-fig2.jpg": {
+   "sha256": "6985891f10f8a3cc9a89a51c8e10b168f1a91956ef82d5768e1f4fbed7485f16",
+   "size": 52300,
+   "etag": "175aedb4b4f1c72ab24bfe0754c1bda9"
+  },
+  "3426-hoi-chung-horner-o-nguoi-lon/images/3426_hoi-chung-horner_MRI-DWI_PMC10010825-fig1.jpg": {
+   "sha256": "3baf788283ee778d543b5b938319945ef50536b7b2ba75a443ab5381efc4f9a8",
+   "size": 67448,
+   "etag": "9fefe4d0a9801421394fac59cd4139e1"
+  },
+  "3426-hoi-chung-horner-o-nguoi-lon/images/3426_hoi-chung-horner_CT-nguc_PMC13419905-fig1.jpg": {
+   "sha256": "09c309e986d1db4d4875a727e91c0b76a8e9190205e233df3e716ab9150752b5",
+   "size": 36013,
+   "etag": "784e88606ea46a8baa51c2f1fa94703e"
+  },
+  "3426-hoi-chung-horner-o-nguoi-lon/images/3426_hoi-chung-horner_Apraclonidine_PMC5398733-fig6.jpg": {
+   "sha256": "21772f8476702674676d1b8106645e23920568b1792aac9a0ed4cf45d7023f32",
+   "size": 186323,
+   "etag": "c0ab1f802d5bfcc0ace73eb55c4c3589"
   }
  },
- "generated_at": "2026-12-12T11:07:29Z"
+ "generated_at": "2026-12-12T13:34:10Z"
 }

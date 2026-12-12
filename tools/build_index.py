@@ -290,6 +290,7 @@ CLASSIFY_4D = {
     "1959": "vuspk",     # TMA sau sinh: HELLP – aHUS – TTP (sản khoa – hồi sức)
     "3113": "thankinh",  # túi phình liên quan dòng chảy/intranidal trong AVM não ở trẻ
     "3131": "dauco",     # hội chứng Horner ở trẻ — đường giao cảm cổ–trung thất (đầu cổ)
+    "3426": "mat",       # hội chứng Horner ở người lớn — tam chứng mắt + mạch cảnh (mắt)
     "3842": "msk",       # chèn ép thần kinh mác chung tại cổ xương mác
     "3843": "msk",       # đau thần kinh thẹn & chèn ép ống Alcock (thần kinh ngoại biên – sàn chậu)
     "3844": "msk",       # dị vật sót trong mô mềm chi (gỗ, gai, kính, nhựa)
