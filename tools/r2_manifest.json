@@ -37595,7 +37595,42 @@
    "sha256": "c1613185b9d5ad42da7747c8e347b0dcedf514daf8282f74a26fbffb620ecd70",
    "size": 93966,
    "etag": "c664317fc49b4073d170e740df8dba8e"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_hai-ben_MRI-PMC12270863-F1-CCBY.jpg": {
+   "sha256": "28e70ccc5d018e472707d504e993ca2f594b968f4b71a2197a2acffad4f40211",
+   "size": 55955,
+   "etag": "0712d04be33a7bcb6e52b4e7d1054053"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/composite_tram-track-doughnut.jpg": {
+   "sha256": "65c86fc1265d909a1450989a06d5c0e17f14e6c49705c2e85094ba6daaca1fc7",
+   "size": 58585,
+   "etag": "218cd16ac6ba20677f98c48c9b81f0eb"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_ON-vs-OPN_MRI-PMC7880123-F1-CCBY.jpg": {
+   "sha256": "6a197fbac0e274a5651046a62fad7cae13cf2eaf0ff79f53656711ce5934538e",
+   "size": 84812,
+   "etag": "e4f2708b0f1986c887dcc479e7d8d9ac"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_tram-track_MRI-PMC12863709-F3-CCBY.jpg": {
+   "sha256": "afcdf5e76a4b8f5c6b6cfeef06f1a27997c2688947e398b31d3480c3856806f4",
+   "size": 106212,
+   "etag": "9430161ef48d490dd72a0603172797e3"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_doughnut_MRI-PMC12863709-F4-CCBY.jpg": {
+   "sha256": "dd093f3d1e5e8a47dc990123b9a837a99f62cf1c72489090e0c7e3c0793922b0",
+   "size": 87242,
+   "etag": "f44ab8474a44b7a516d87c31077500d5"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_IgG4-dien-thi_MRI-PMC7880123-F3-CCBY.jpg": {
+   "sha256": "a13e7a5a99abf44414fec6eafe64e5ba1916761149e9527212aa9ca550399d19",
+   "size": 82190,
+   "etag": "f6fe053af87b2348433db7cc5af12dfc"
+  },
+  "3428-viem-bao-than-kinh-thi-opn/images/3428_giam-ngam-sau-dieu-tri_MRI-PMC13668065-F1-CCBYNC.jpg": {
+   "sha256": "6c016e17ea764a203cbb035ec7d0a0fce7948bd81566f233384e7288b99c252e",
+   "size": 110829,
+   "etag": "4105fa8f0447388b2f56cd5fe6af3ab5"
   }
  },
- "generated_at": "2026-12-12T01:30:19Z"
+ "generated_at": "2026-12-12T03:27:30Z"
 }
