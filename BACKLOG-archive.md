@@ -3208,3 +3208,7 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-12: flip #9485 (3423) → xong; append #9614 → **3507 hắc mạc do tăng huyết áp ác tính** (đã check_duplicates); R2 upload 6 ảnh.
 - 2026-12-12: viết bài 3425 (liệt dây III/IV/VI — phân tầng CTA/MRA, quy tắc đồng tử, ngưỡng MRI cơ chéo trên); 4 ảnh CC BY/CC BY-NC-ND.
 - 2026-12-12: flip #9487 → xong; append #9615 (CCDD, ID 3510) đã check_duplicates.
+
+## 2026-12-12 — worker rad-backlog
+- 3506 EON ethambutol: viết bài + 4 ảnh CC BY/CC BY-NC-SA; flip #9540 → xong; append #9660 (3508 methanol) sau check_duplicates.
+- Ghi chú chồng lượt: 3240 (ICI-ON) đã được lượt khác commit lúc 2026-11-20 21:33; worker này **không sửa** 3240, chỉ viết 3506.
