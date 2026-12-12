@@ -37860,7 +37860,37 @@
    "sha256": "df2fa682d1590817df03f9af5b714d90f53e37aef112c50c1d618f8e6adfa0c5",
    "size": 108499,
    "etag": "a402c87705228d6dff3e3ba4280d29db"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/3429_sarcoma-co-van-hoc-mat_MRI_PMC11669659-F4.jpg": {
+   "sha256": "c0500de330d303db0b5d17484524728329016b1abf3f561661a99094189a7904",
+   "size": 100241,
+   "etag": "9c75d91ece2c2df16e8ea2f8a97aad12"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/3429_sarcoma-co-van-hoc-mat_MRI_PMC3975940-F3.jpg": {
+   "sha256": "7b522c1653d8c430f94f3591b70c4d69e590560ea29c64f18e4ef8cd350f95c7",
+   "size": 78821,
+   "etag": "7a955b1e1b537a8d07218aa3c805acbf"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/3429_sarcoma-co-van-hoc-mat_CT-MRI_PMC11669659-F1.jpg": {
+   "sha256": "c1ced78d7f98b32c0cefa36f5f7ac63c1bc348ba0644ed64a3776dd1df6b882b",
+   "size": 68681,
+   "etag": "a1559ccfaf45de4dc6be8358a8925d77"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/3429_sarcoma-co-van-hoc-mat_MRI_PMC10027795-F3.jpg": {
+   "sha256": "3e35f59d1c46de51e6c320fb1f01067095acc0e5c5462f746606bf1a18ab4c7e",
+   "size": 114538,
+   "etag": "4f8529dc4c4e28892c975a6f5dbfbb63"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/3429_sarcoma-co-van-hoc-mat_MRI_PMC10027795-F13.jpg": {
+   "sha256": "985c8fc790e0e33454d5e697e3d621e638299667bfd4082e37a7826982a550dd",
+   "size": 112237,
+   "etag": "90fb2518396356691552f27700213d9f"
+  },
+  "3429-sarcoma-co-van-hoc-mat-o-tre/images/composite_3429_xuong-bi-an-mon.jpg": {
+   "sha256": "bc8341ffa9e1975441281d117c04605e8a5a9814b211aff9bf8fddf4de765367",
+   "size": 157853,
+   "etag": "b4198e48c2b60e1bf26c804398324ec8"
   }
  },
- "generated_at": "2026-12-12T17:41:50Z"
+ "generated_at": "2026-12-12T19:27:24Z"
 }
