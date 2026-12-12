@@ -37690,7 +37690,37 @@
    "sha256": "98d745a73bf3d54fea0f34f7e038e4e03f1ac1bd337cd94f72b3ef3fffaad58a",
    "size": 58098,
    "etag": "7024fc99280ad5c6fb70226137b3b761"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_serpiginous-FAF-ICGA_SJO2026-fig14.webp": {
+   "sha256": "359df1873c228ce31361cd67a1a2b2c4f3dfa79087c0947b798aee272a1dbf1c",
+   "size": 45308,
+   "etag": "f3e7474124e906eaae480c9a8174b684"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_serpiginous-active-edge-OCTA_IJO2019-fig4.jpg": {
+   "sha256": "4e3eda6aaa4195e1610aef776a0c86abf3efd9cc4cb527c879fd0fd8e5c651f6",
+   "size": 45779,
+   "etag": "4f91deb8cb5b475d1770d1aa252ce47e"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_serpiginous-variants_IJO2019-fig1.jpg": {
+   "sha256": "365368781c721b2629dc88fb1895d88d90629a60dbbeea326a2c040b4a28dfcb",
+   "size": 52242,
+   "etag": "4a314af7f1ea05875998780125c9762d"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_birdshot-lesions_CFP_JCM2022-fig1.jpg": {
+   "sha256": "93377a02614860ac3cb2b39d45649baa60a8df14c5de6907200fe48c8f8eb86b",
+   "size": 124504,
+   "etag": "d777d3281540c794b5a14a1d2accdcdf"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_tb-slc-FAF_TVST2025-fig1.jpg": {
+   "sha256": "92cb89f56ccd70998d9af125b452c4ea80aeb1c7209d318dc08f189150caea7e",
+   "size": 193769,
+   "etag": "49556a5c28e1883bac9da9da8b45b36e"
+  },
+  "3423-birdshot-va-serpiginous-choroiditis/images/3423_birdshot-late-FA-ICGA_JCM2022-fig4.jpg": {
+   "sha256": "9f4a4da815a4bcb9d193ac965ddc58986c59cb2144e3397ee9c8b4b4d30b19ad",
+   "size": 68626,
+   "etag": "8185ed3a4009bf44f243e399e5d23d8b"
   }
  },
- "generated_at": "2026-12-12T07:42:22Z"
+ "generated_at": "2026-12-12T09:23:55Z"
 }
