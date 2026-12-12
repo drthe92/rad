@@ -37890,7 +37890,32 @@
    "sha256": "bc8341ffa9e1975441281d117c04605e8a5a9814b211aff9bf8fddf4de765367",
    "size": 157853,
    "etag": "b4198e48c2b60e1bf26c804398324ec8"
+  },
+  "3467-mong-thit-va-mong-thit-gia/images/3467_gia-mong-thit_Den-khe_Diagnostics-2022-fig2.jpg": {
+   "sha256": "b1962b0c2d0634f61a64574af5940c23ae13c40d109b82bdd447617f601ee9b5",
+   "size": 83138,
+   "etag": "6378bfca5cbb95d79731d25d1ed9f68c"
+  },
+  "3467-mong-thit-va-mong-thit-gia/images/3467_mong-thit-vs-gia_Den-khe-ASOCT_Diagnostics-2022-fig1.jpg": {
+   "sha256": "4d0046178d22031a3b41a4dbaf31e868f6f2b14a551e9f13b9bf5a55be2d157c",
+   "size": 108696,
+   "etag": "08957189cdedd1b0711fe029a60086fa"
+  },
+  "3467-mong-thit-va-mong-thit-gia/images/3467_mong-thit-tai-phat_AS-OCT_TVST-2026-fig1.jpg": {
+   "sha256": "77ab981039a1673bd38bcb29b1755e9e58f8e9e1f5630e65a26bf89b201e48f1",
+   "size": 112698,
+   "etag": "a52af2b69a14fc1c301fa83138a5586b"
+  },
+  "3467-mong-thit-va-mong-thit-gia/images/3467_mong-thit-sau-mo_AS-OCT_BMCO-2026-fig3.jpg": {
+   "sha256": "c43d16a7a1a740137cda19b0e1e65559a89cb4dd45334f10d023a575909055bf",
+   "size": 194010,
+   "etag": "9bd6f5d5feaf70cdd884c9889cf2de6e"
+  },
+  "3467-mong-thit-va-mong-thit-gia/images/3467_mong-thit-tai-phat_Mau-BMCO-2026-fig1.jpg": {
+   "sha256": "cf33c2c87bdad813a3cceb629f91c2b93345ed86e53f244843f179c3829d8bd0",
+   "size": 321611,
+   "etag": "9ea3eabcaa78c1a2f89a6b0a38ce03a1"
   }
  },
- "generated_at": "2026-12-12T19:27:24Z"
+ "generated_at": "2026-12-12T21:41:47Z"
 }
