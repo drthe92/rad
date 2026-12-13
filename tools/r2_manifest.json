@@ -38125,7 +38125,32 @@
    "sha256": "477614e93a23ca960828457f5568cae885e97586e09d1c160b9a01c69d4b12ed",
    "size": 128196,
    "etag": "dd0107374e72dbdbfa3965574b56edd6"
+  },
+  "3434-di-can-hoc-mat-va-lom-mat-nghich-ly/images/3434_di-can-hoc-mat_CT_PMC12523831-F1.jpg": {
+   "sha256": "1edc7438d9d2ff9b255ebc60a92f22b38619ea2849348bcd44817404099dd81a",
+   "size": 50369,
+   "etag": "23de25c71ba198ed1476e42132187f6b"
+  },
+  "3434-di-can-hoc-mat-va-lom-mat-nghich-ly/images/3434_di-can-hoc-mat_MRI_PMC12002727-F2.jpg": {
+   "sha256": "69ddecd34c68009e77fdca629989a76d24cec0348d6193c699fc304bb4b8ad21",
+   "size": 43638,
+   "etag": "00d2ddcd9895e8ae7d0db3dbc770563a"
+  },
+  "3434-di-can-hoc-mat-va-lom-mat-nghich-ly/images/3434_di-can-hoc-mat_MRI_PMC13171307-F17.jpg": {
+   "sha256": "6043d3d37afe1b114ece59b524aec09d602c020ac7e67771782be6c855ecb675",
+   "size": 99057,
+   "etag": "01424d2e6bbe64af01c269d74867f342"
+  },
+  "3434-di-can-hoc-mat-va-lom-mat-nghich-ly/images/3434_di-can-hoc-mat_Clinical_PMC7850410-F1.jpg": {
+   "sha256": "b7fd71f9cc82717fc2e7af2122bf13af6e137d0c5fa5cc2497d2432948aa606c",
+   "size": 182698,
+   "etag": "b07eea145206e487b1bbc4a93f3657fc"
+  },
+  "3434-di-can-hoc-mat-va-lom-mat-nghich-ly/images/3434_di-can-hoc-mat_MRI-PET_PMC7850410-F2.jpg": {
+   "sha256": "032ee3eb008c1122d76de2a03b37c3ac1d55d00abda0ff08978300b028ac6fea",
+   "size": 131049,
+   "etag": "60e0c5601d058bc9810f52f982397053"
   }
  },
- "generated_at": "2026-12-13T13:40:41Z"
+ "generated_at": "2026-12-13T15:39:10Z"
 }
