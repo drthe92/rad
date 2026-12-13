@@ -38215,7 +38215,27 @@
    "sha256": "4dc8c611f242d3b849f4834c4cf163003d542e3ab5a0d1b74f04e31a358b160b",
    "size": 181151,
    "etag": "453b47233138942719d4e0f22d0fa586"
+  },
+  "3525-carcinoma-te-bao-merkel-mi/images/3525_carcinoma-te-bao-merkel-mi_PETCT_PMC10835335-F2.jpg": {
+   "sha256": "fafe47b8b4e2431f9d3de40f9926b6e8e4626f025b257331accd5d8627f18439",
+   "size": 60294,
+   "etag": "29b8e33894b7bd95384f25f380363771"
+  },
+  "3525-carcinoma-te-bao-merkel-mi/images/3525_carcinoma-te-bao-merkel-mi_CT-MRI_PMC10835335-F1.jpg": {
+   "sha256": "d37b6afee7d937d4030a1bc41b214805dc5479adddc03bc7a2171e378a3511a8",
+   "size": 85112,
+   "etag": "3f05978b99763dbec9b2bb85e37bb0b3"
+  },
+  "3525-carcinoma-te-bao-merkel-mi/images/3525_carcinoma-te-bao-merkel-mi_AnhLamSang_CRO-F1.jpg": {
+   "sha256": "8edf8b5d34cbfb68457706b81b51b91978ddcc91f5d7aa70073546eacb371d59",
+   "size": 149304,
+   "etag": "e65d17c9d7a826dc39338fd752e49364"
+  },
+  "3525-carcinoma-te-bao-merkel-mi/images/3525_carcinoma-te-bao-merkel-mi_MRI_ecancer-F2.jpg": {
+   "sha256": "06b9e1471606ad2f38f9ed8da1bebd3cb17a705bff699418ac260f0edf4f0187",
+   "size": 63040,
+   "etag": "b49bf2f49e09c02469427548fdd56689"
   }
  },
- "generated_at": "2026-12-13T19:44:06Z"
+ "generated_at": "2026-12-13T21:24:23Z"
 }
