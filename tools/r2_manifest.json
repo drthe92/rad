@@ -38070,7 +38070,42 @@
    "sha256": "8428ce5c0d0be68508ce6e28ef78642c4d6c990ac465c2502926afd7aeaed6d8",
    "size": 57403,
    "etag": "7a8432e43a1c50e3b45465012f76e909"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_MRI_PMC11841963-F1.jpg": {
+   "sha256": "f3fa9d790b63c9b541bfa4ed5541c2ec56f83f045a1468f7efd06e243fd21720",
+   "size": 72778,
+   "etag": "f03d4b4c215a83b173bda668cdd2d4f4"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_HPE_PMC12507159-F2.jpg": {
+   "sha256": "8c38cd2124c4c22996714e150f6bb1477aa84c41472af70434952cd8935c84bf",
+   "size": 68625,
+   "etag": "cd42542d6e854f18d1df1c3cad414de0"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_LamSang-MRI_PMC12507159-F1.jpg": {
+   "sha256": "da73e9bfb29f3db16aa1a526500985a2e980b84427dc42254fcefb9004a5732f",
+   "size": 114379,
+   "etag": "61a8007bd0e6a0db1c91b6d8bed7dbb9"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_CT_PMC12582472-F3.jpg": {
+   "sha256": "de36c8d520f715f4fe4c8175db0d4aa0d50e0e5fc84cc8e93a47263539732135",
+   "size": 159676,
+   "etag": "f67b28ace3f6f9c18e356eade1b28348"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_CT-MRI_PMC13614751-F4.webp": {
+   "sha256": "6347ad82481c00be5bf3379a1ddd0933fac70f5c46a9c1938b4c8a3bca1a2608",
+   "size": 76830,
+   "etag": "5ed51c03a3240a5bfe83e8f2f00cb0fe"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_MRI_PMC11841963-F2.jpg": {
+   "sha256": "8d84532468b93d493572d707431783006f9aaa25c5b2b9f93845af72626b733c",
+   "size": 92375,
+   "etag": "da96fa67e118da878618474340637677"
+  },
+  "3432-benh-hoc-mat-lien-quan-igg4/images/3432_igg4-rod_DoThi_PMC12582472-F2.jpg": {
+   "sha256": "37f3e30b072fd6fd0f87682eeeea310172b9eadba2af7875c0dd3c77a89e4870",
+   "size": 80578,
+   "etag": "bdf2edd516af6389fc8e318c1ff65417"
   }
  },
- "generated_at": "2026-12-13T09:36:23Z"
+ "generated_at": "2026-12-13T11:30:35Z"
 }
