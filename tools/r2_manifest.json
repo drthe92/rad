@@ -37940,7 +37940,27 @@
    "sha256": "c3f8d1a692cfb9a17e7ff82fe08059781060d188a3d3aabd8b20eedb0b5a950e",
    "size": 61583,
    "etag": "9b1368b4578a9e5a30138670d093532d"
+  },
+  "3502-ortho-k-o-tre-lech-tam-nhiem-trung/images/3502_ortho-k_lens-binding_BanDo_PMC13431219-Fig5.jpg": {
+   "sha256": "5bdd7216d537115fdc56e1dd228b889419180b8aacb3d801bdf24fd1d7c64929",
+   "size": 89793,
+   "etag": "74b962c899024ffe654d109db3710ff1"
+  },
+  "3502-ortho-k-o-tre-lech-tam-nhiem-trung/images/3502_ortho-k_viem-giac-mac_SlitLamp_PMC11491801-Fig5.jpg": {
+   "sha256": "60abb37cbb752722f3b9408356847b2352570ac84be406c8892f0eb89046c245",
+   "size": 134929,
+   "etag": "0f19342811b104cb2fec6aad62ee5bb8"
+  },
+  "3502-ortho-k-o-tre-lech-tam-nhiem-trung/images/3502_ortho-k_bieu-mo_AS-OCT_PMC13102347-Fig1.jpg": {
+   "sha256": "8c0498412da0aba70e01920bb3ced254be622e2e7c9843bccff47e1f6e13bbfa",
+   "size": 59473,
+   "etag": "31965777b420ef442efdf60607fc2d3f"
+  },
+  "3502-ortho-k-o-tre-lech-tam-nhiem-trung/images/3502_ortho-k_lech-tam_BanDo-bieu-mo_PMC10630116-Fig3.jpg": {
+   "sha256": "6a6e1eb20b250aca17406c5b0759b5bc9d72e51f1049995b540442335f6f276f",
+   "size": 174153,
+   "etag": "3d34ec528756f7bb87e8a4beb87231e7"
   }
  },
- "generated_at": "2026-12-12T23:30:51Z"
+ "generated_at": "2026-12-13T01:23:32Z"
 }
