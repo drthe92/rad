@@ -37960,7 +37960,22 @@
    "sha256": "6a6e1eb20b250aca17406c5b0759b5bc9d72e51f1049995b540442335f6f276f",
    "size": 174153,
    "etag": "3d34ec528756f7bb87e8a4beb87231e7"
+  },
+  "3521-gian-giac-mac-sau-ortho-k/images/3521_ortho-k_mat-sau_Do-cong_PMC13005484-Fig2.jpg": {
+   "sha256": "074cb0169ace3025046aadc94c8a4fbbabc789e7f494102a43d4e44bedc98248",
+   "size": 61492,
+   "etag": "545f8a7a1dc0a739844ef0c1fb0abc71"
+  },
+  "3521-gian-giac-mac-sau-ortho-k/images/3521_ortho-k_bieu-mo_AS-OCT_PMC6155449-Fig2.jpg": {
+   "sha256": "4f95ec1d8135cd6c154b270440a5403af3b70177bd9113d2212a29c60f32fc93",
+   "size": 80014,
+   "etag": "85fd603eb0fbfa307e7f886738dd7401"
+  },
+  "3521-gian-giac-mac-sau-ortho-k/images/3521_keratoconus_bieu-mo_AS-OCT_PMC11856637-Fig3.jpg": {
+   "sha256": "c79e868ca34b825ea42e23a0bb9909a759c11926de874267e917527f35ee85d7",
+   "size": 224588,
+   "etag": "6368a9011cd4559b3b8274af69af4c6f"
   }
  },
- "generated_at": "2026-12-13T01:23:32Z"
+ "generated_at": "2026-12-13T03:25:27Z"
 }
