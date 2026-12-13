@@ -38150,7 +38150,42 @@
    "sha256": "032ee3eb008c1122d76de2a03b37c3ac1d55d00abda0ff08978300b028ac6fea",
    "size": 131049,
    "etag": "60e0c5601d058bc9810f52f982397053"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_CT-MRI_PMC11370110-F1.jpg": {
+   "sha256": "2c90339a1afd524d139ca99ac316d570cbda61fe151c7b9731d9e5b4c73ae189",
+   "size": 93284,
+   "etag": "5e0ecf9857abeb4242590fc8b4a12b48"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_MRI-CT_PMC10362103-F1.jpg": {
+   "sha256": "7e4cbf9e250b779bc74bdf1a7d2c7f7c74a05fe12d09eda6eac84f5efd8e098b",
+   "size": 144386,
+   "etag": "45bfcde9522b13937d25f542e55f659c"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_Clinical_PMC10276333-F1.jpg": {
+   "sha256": "da7a369efd8b87f78830373adf5482f2ae9ac2d18e9a913cff06ab6310e2a88f",
+   "size": 134611,
+   "etag": "3cfd03b65c992e18067b9fbcb409b57f"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_CT_PMC9821601-F1.jpg": {
+   "sha256": "d45df82ff8ea09968259f82be104738f1211e9a7bbe93a4fd08e75d2449529ef",
+   "size": 157276,
+   "etag": "8549c9948e7b2e40c305f4683f5cc126"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_CT-MRI_PMC12065499-F2.jpg": {
+   "sha256": "c96c42703115507653317f47c58d56e867f7db33622c65478ace4a035f2f3cbe",
+   "size": 84563,
+   "etag": "c58cddb2528673177b0db9277f795d62"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_Clinical-CT_PMC7778613-F1.jpg": {
+   "sha256": "89ef33cb5087c1f99c0ff7235963d89fe079b39f6a6a51ffdc0dbfa47f6137b1",
+   "size": 220627,
+   "etag": "b09e46f093e3ec4cc5fd226303d509fe"
+  },
+  "3515-u-mang-nao-canh-buom-xam-lan-hoc-mat/images/3515_u-mang-nao-canh-buom_Thi-truong-OCT_PMC9821601-F2.jpg": {
+   "sha256": "f114cb83500215b63e5b11c7af8c1b6acfb03aff429de13ba4ab57380140d55a",
+   "size": 169042,
+   "etag": "a5adc1661809fe5fd03d52a163632e46"
   }
  },
- "generated_at": "2026-12-13T15:39:10Z"
+ "generated_at": "2026-12-13T17:39:53Z"
 }
