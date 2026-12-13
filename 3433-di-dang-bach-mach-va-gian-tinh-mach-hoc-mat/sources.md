@@ -1,0 +1,24 @@
+# Nguồn gốc — 3433 Dị dạng bạch mạch và giãn tĩnh mạch hốc mắt
+
+> Quét ngày 13/12/2026. Chỉ tải ảnh từ bài **open access**; số liệu lấy từ toàn văn (không chỉ abstract). Ảnh dẫn link khi không có giấy phép rõ.
+
+| # | Nguồn | Tiêu đề / Ca | Link gốc | Giấy phép ảnh | Tải về? (đường dẫn / lý do không tải) |
+|---|---|---|---|---|---|
+| 1 | Europe PMC / PMC (Indian J Ophthalmol) | Singh M và cộng sự — *Non-image-guided injection of bleomycin to treat orbital-adnexal lymphatic malformations* (2026), 51 ca: thể nang, kết quả, tăng sắc tố | https://pmc.ncbi.nlm.nih.gov/articles/PMC13614750/ | CC BY-NC-ND 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 2 | Europe PMC / PMC (Oman J Ophthalmol) | *The efficacy and safety of bleomycin injection as the primary management of orbital venolymphatic malformations: a systematic review* (2025): giảm lồi mắt, tái phát, biến chứng | https://pmc.ncbi.nlm.nih.gov/articles/PMC12604720/ | CC BY-NC-SA 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 3 | Europe PMC / PMC (Invest Ophthalmol Vis Sci) | *A Signature of Typical MRI Features and Time-Intensity Curve Achieves Accurate Diagnosis of Distensible Orbital Venous Malformation* (2025), 116 bệnh nhân: mức dịch–dịch, peak-like leading edge, AUC | https://pmc.ncbi.nlm.nih.gov/articles/PMC12707329/ | CC BY-NC-ND 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 4 | Europe PMC / PMC (J Neurosurg Case Lessons) | Pichayawat C và cộng sự — *Acute unilateral orbital varix thrombosis in preexisting bilateral orbital varices* (2023): varix huyết khối, CT đa thì, Valsalva | https://pmc.ncbi.nlm.nih.gov/articles/PMC10550533/ | CC BY-NC-ND 4.0 | `images/3433_varix_CT_PMC10550533-F2.jpg` |
+| 5 | Europe PMC / PMC (Korean J Ophthalmol) | Woo YJ và cộng sự — *Orbital Lymphangioma: Characteristics and Treatment Outcomes of 12 Cases* (2017): dịch tễ, điều trị, tái phát, mất thị lực | https://pmc.ncbi.nlm.nih.gov/articles/PMC5469922/ | CC BY-NC 3.0 | `images/3433_lymphangioma_MRI_PMC5469922-F3.jpg` |
+| 6 | Europe PMC / PMC (Cureus) | Kummari S và cộng sự — *Orbital Lymphangioma in an Adolescent Male: A Case Report and Review of Literature* (2024): MRI T1/T2/FLAIR/GRE, mức dịch–dịch, bleomycin | https://pmc.ncbi.nlm.nih.gov/articles/PMC11683745/ | CC BY 4.0 | `images/3433_lymphangioma_MRI_PMC11683745-F2.jpg` |
+| 7 | Europe PMC / PMC (Radiol Case Rep) | Bouallou M và cộng sự — *Orbital lymphangioma mimicking cellulitis: Diagnostic contribution of MRI and successful management with bleomycin sclerotherapy* (2026): ca 11 tuổi, CT/MRI, 3 lần bleomycin | https://pmc.ncbi.nlm.nih.gov/articles/PMC13262156/ | CC BY 4.0 | `images/3433_lymphangioma_CT-MRI_PMC13262156-F3.jpg` |
+| 8 | Europe PMC / PMC (Innov Surg Sci) | Tourbier C và cộng sự — *Comprehensive interdisciplinary treatment of an orbital lymphatic-venous malformation* (2025): phân loại ISSVA 2025, phối hợp sclerotherapy + debulking | https://pmc.ncbi.nlm.nih.gov/articles/PMC13591103/ | CC BY 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 9 | Europe PMC / PMC (Surg Neurol Int) | *Orbital varices: Epidemiology, clinical presentation, and treatment outcomes – A scoping review* (2024): quan sát, Gamma Knife 71,4%, biến chứng | https://pmc.ncbi.nlm.nih.gov/articles/PMC11302133/ | CC BY-NC-SA 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 10 | Europe PMC / PMC (Taiwan J Ophthalmol) | *Classification, diagnosis, and management of orbital venous-lymphatic malformations: Current state-of-the-art* (2025): PIK3CA/PI3K–mTOR, điều trị | https://pmc.ncbi.nlm.nih.gov/articles/PMC11981563/ | CC BY-NC-SA 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 11 | Europe PMC / PMC (Surg Neurol Int) | *Thrombosed orbital varix of the inferior ophthalmic vein* (2023): varix **0–1,3%** khối hốc mắt, điều trị nội khoa | https://pmc.ncbi.nlm.nih.gov/articles/PMC10316230/ | CC BY-NC-SA 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 12 | Europe PMC / PMC (Case Rep Ophthalmol) | *Intermittent Orbital Pain due to Hemodynamic Collapse of an Orbital Varix* (2023): đau theo tư thế do varix xẹp, can thiệp ngoài hốc mắt | https://pmc.ncbi.nlm.nih.gov/articles/PMC10601828/ | CC BY-NC 4.0 — **không tải ảnh** | chỉ trích số liệu |
+| 13 | Europe PMC / PMC (Arq Bras Oftalmol) | *Treatment of orbital lymphatic malformation with oral sirolimus: a case report* (2022): trẻ 10 tuổi tái phát sau sclerotherapy, đáp ứng sirolimus | https://pmc.ncbi.nlm.nih.gov/articles/PMC11606521/ | CC BY 4.0 — **không tải ảnh** | chỉ trích số liệu |
+
+## Ghi chú giấy phép
+- Ảnh **CC BY-NC-ND 4.0** (PMC10550533) giữ **nguyên bản tuyệt đối** — không cắt, không ghép composite, không đổi màu; chỉ đổi tên file theo quy ước `NNN_slug_Modality_SourceID`.
+- Ảnh **CC BY-NC 3.0** (PMC5469922) dùng cho mục đích giáo dục phi thương mại, ghi nguồn đầy đủ.
+- Bài không open access hoặc có giấy phép hạn chế **chỉ trích số liệu**, không dùng ảnh.

@@ -38105,7 +38105,27 @@
    "sha256": "37f3e30b072fd6fd0f87682eeeea310172b9eadba2af7875c0dd3c77a89e4870",
    "size": 80578,
    "etag": "bdf2edd516af6389fc8e318c1ff65417"
+  },
+  "3433-di-dang-bach-mach-va-gian-tinh-mach-hoc-mat/images/3433_lymphangioma_CT-MRI_PMC13262156-F3.jpg": {
+   "sha256": "346080b95f3cbde228cd8aab134adc73b9ea1f67231d524be99d0f7176a0706d",
+   "size": 110868,
+   "etag": "9c2b72fdff68387e7dbf49e871dcd26c"
+  },
+  "3433-di-dang-bach-mach-va-gian-tinh-mach-hoc-mat/images/3433_lymphangioma_MRI_PMC11683745-F2.jpg": {
+   "sha256": "304b7820249052323de88799f7c69932801623d93864bdeb7581c24345589a94",
+   "size": 81256,
+   "etag": "b71a4818d467040c193eaab0008ea84b"
+  },
+  "3433-di-dang-bach-mach-va-gian-tinh-mach-hoc-mat/images/3433_varix_CT_PMC10550533-F2.jpg": {
+   "sha256": "9b3dbfad529a974cf5bcfa3c1deec23f4911aca053daa50cbba9558ef472ad2a",
+   "size": 160072,
+   "etag": "65263f665ae85a57851f417ea2653505"
+  },
+  "3433-di-dang-bach-mach-va-gian-tinh-mach-hoc-mat/images/3433_lymphangioma_MRI_PMC5469922-F3.jpg": {
+   "sha256": "477614e93a23ca960828457f5568cae885e97586e09d1c160b9a01c69d4b12ed",
+   "size": 128196,
+   "etag": "dd0107374e72dbdbfa3965574b56edd6"
   }
  },
- "generated_at": "2026-12-13T11:30:35Z"
+ "generated_at": "2026-12-13T13:40:41Z"
 }
