@@ -38040,7 +38040,37 @@
    "sha256": "7a9026b011f414d0d02d3d6b8537d55992dc4c5d4a720e0a155019daf4775542",
    "size": 56690,
    "etag": "c54bd8d0aef1b3b06ee43c86ea13bcbe"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_LoMat_PMC11406907-F2.jpg": {
+   "sha256": "84ec10d8cd3123235fa59ca34737bbba006c77a7b58e5da5d0e77a24f40612fd",
+   "size": 125881,
+   "etag": "1b4ccf04ba19cca7f234489974ed7960"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_CT_PMC7463766-F2.jpg": {
+   "sha256": "de374c89791c89b4bd3ae481921ee36fcf0dbc2a2d194e565daa3e1c00aeafa2",
+   "size": 80097,
+   "etag": "b891eb1a6e0acbb7854db642879a4dd5"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_KetMac_PMC11406907-F1.jpg": {
+   "sha256": "9c87106364aacc2ce3987d51cc7489138179ab888db5113bdd041bfbc8090d24",
+   "size": 93957,
+   "etag": "2a8f355c96e633754486602659e408ee"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_MRI-ADC_PMC13320191-F2.jpg": {
+   "sha256": "86d84a3677de8dec0e106e9d5b9ad7fd32af51b7053951330417ffb3e5f0f8ca",
+   "size": 64261,
+   "etag": "1418fbd3e6310eaa751ecb08169346bf"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_MRI-ADC_PMC13320191-F4.jpg": {
+   "sha256": "b1410dc8b32ba6f41b8be199f97fbad1c07eaa8898ba21d10c4e485601643380",
+   "size": 118623,
+   "etag": "772e0a710da7a474d09b511f6804dc24"
+  },
+  "3431-u-lympho-phan-phu-mat/images/3431_u-lympho-phan-phu-mat_AS-OCT_PMC10049989-F5.jpg": {
+   "sha256": "8428ce5c0d0be68508ce6e28ef78642c4d6c990ac465c2502926afd7aeaed6d8",
+   "size": 57403,
+   "etag": "7a8432e43a1c50e3b45465012f76e909"
   }
  },
- "generated_at": "2026-12-13T07:32:05Z"
+ "generated_at": "2026-12-13T09:36:23Z"
 }
