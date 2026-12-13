@@ -37975,7 +37975,37 @@
    "sha256": "c79e868ca34b825ea42e23a0bb9909a759c11926de874267e917527f35ee85d7",
    "size": 224588,
    "etag": "6368a9011cd4559b3b8274af69af4c6f"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/composite_3430_pha-xuong-vs-xuong-nguyen.jpg": {
+   "sha256": "b3edff4473bc1467e256cae9dfa45e145d35102a20ed7c744367b205bf122719",
+   "size": 69467,
+   "etag": "8aff4ca59acbb9a28a695c224a42b471"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/3430_di-can-hoc-mat_MRI_PMC11893699-F28.jpg": {
+   "sha256": "cb5d21d2a845d8aba0d502bd8a21dcfdf73f67ccce6988aba580fb2f0b3fe18c",
+   "size": 72649,
+   "etag": "e00d5d00ea3bba4920ddb87ddaaf50f3"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/3430_di-can-hoc-mat_CT_PMC11893699-F27.jpg": {
+   "sha256": "63e3079f8eccc5ade7795375d1352546973368d5ed7b963f762bc2be84a99296",
+   "size": 101766,
+   "etag": "3a1508bc87cf17ecd0f949c731520e98"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/3430_di-can-hoc-mat_CT_PMC11893699-F30.jpg": {
+   "sha256": "d3e96070b5ac9c9ffa0311de8d32415d8a675740019732494a923bad1670c40b",
+   "size": 112965,
+   "etag": "f189e28e64c34d2bf418c9ab594e03f3"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/3430_di-can-hoc-mat_MRI_PMC11893699-F29.jpg": {
+   "sha256": "cf7b2572059c41ee11e677534df21e557b2313f6d2b7b81c0f896f96b6bec24f",
+   "size": 156185,
+   "etag": "ced2f9c49bfbed43115fd05a85bcc119"
+  },
+  "3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/images/3430_di-can-hoc-mat_Clinical-CT-MRI-US_PMC6739015-F1.jpg": {
+   "sha256": "d70ec2ef3ede0a0bd7b4316fe81b6326a353bd999530ab4fdb33c45094d59e39",
+   "size": 129776,
+   "etag": "19ca5cdb85a1813029a202f1cfa5a364"
   }
  },
- "generated_at": "2026-12-13T03:25:27Z"
+ "generated_at": "2026-12-13T05:35:04Z"
 }

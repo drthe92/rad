@@ -821,4 +821,6 @@ certainty: tong-hop-y-van
 
 - [3498 – Bệnh thần kinh thị thiếu máu sau phẫu thuật (PION): **mù KHÔNG đau sau mổ lớn + đĩa thị BÌNH THƯỜNG** — ION sau mổ tim gộp **1,50/10.000** (11 nghiên cứu / 6.471.577 ca), sau cột sống **0,087%**; **89,1% hai bên**, **40,8% mắt NLP**; **DWI tăng + ADC giảm** ở đoạn sau lá sàng (ADC **25–35**), **STIR bình thường**; **không có thuốc** — không corticoid trừ khi nghi GCA; phân biệt **mù vỏ não, CRAO, AION, chèn ép hốc mắt**](../3498-pion-mu-khong-dau-sau-mo-lon/lesson.md) *(mới — nối 435/430/433/3236/3240)*
 
+- [3430 – Di căn hốc mắt do u nguyên bào thần kinh vs sarcoma tủy ở trẻ: **cùng thành hốc mắt sau–ngoài nhưng hành vi xương ngược nhau** — uNBTK **phá xương + phản ứng màng xương dạng tua** (**di căn hốc mắt ~25%**, **~30% đã có lúc chẩn đoán**, **~8% khởi phát bằng triệu chứng mắt**, **< 2 tuổi**, **hai bên ~½**, ban tím **72,7%**), sarcoma tủy **bao quanh mà xương còn nguyên** (**1,4% AML**, trẻ **10–25%**, tuổi TB **~8**, hốc mắt **10%**); **ADC thấp ở cả hai**, "MS" INRGSS ≠ myeloid sarcoma; **INRGSS L1/L2/M/MS**](../3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/lesson.md) *(mới — nối 3429/1514/1461/422/412)*
+
 > Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.
