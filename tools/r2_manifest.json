@@ -38005,7 +38005,42 @@
    "sha256": "d70ec2ef3ede0a0bd7b4316fe81b6326a353bd999530ab4fdb33c45094d59e39",
    "size": 129776,
    "etag": "19ca5cdb85a1813029a202f1cfa5a364"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_PMC13804179-ijms-27-10501-g001.webp": {
+   "sha256": "61705eab9bd18603b64ef639809a05fcf9c48118432d8028a5ec2403188bdf6e",
+   "size": 74626,
+   "etag": "2bc7c48ec9bb67b120353f4e5b9fc90b"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_MRI_PMC6923963-F6.jpg": {
+   "sha256": "2bbc77677795616d07aef9b31a593182477c609a024fcaf49d49cf7e54d246e9",
+   "size": 101377,
+   "etag": "9ddf67653f5fdcf9a758531b5d39aa91"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_CT-MRI_PMC13005970-F1.jpg": {
+   "sha256": "c74318648856031d0e896179f5ac31d75c99743f0898022d2172274e9f6d3660",
+   "size": 137965,
+   "etag": "eea379f19f52995aa74ac0b6b0dfea00"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_MRI_PMC13747255-F1.webp": {
+   "sha256": "52073aa205559f8fb51ec477b678aa375ebb08f4315324caceb039f230f4a537",
+   "size": 86338,
+   "etag": "f405b133cb4325977b0422b648ecde1a"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_MRI_PMC6923963-F4.jpg": {
+   "sha256": "0d9e94562e1726e2e968c2eed5dec5983e9e50696802bc24e9a6f4e93117154c",
+   "size": 105085,
+   "etag": "30923ee0faad4752e49c967a27c477c0"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_CT3D_PMC6923963-F3.jpg": {
+   "sha256": "592f667ab4dee327288ef77f82e819f213c1a44d7b9185b65895c86b4e53a024",
+   "size": 66951,
+   "etag": "4b12494947aab41dfb9409caeb9a970e"
+  },
+  "3469-lch-hoc-mat-o-tre/images/3469_lch-hoc-mat_PMC13559810-gr1.webp": {
+   "sha256": "7a9026b011f414d0d02d3d6b8537d55992dc4c5d4a720e0a155019daf4775542",
+   "size": 56690,
+   "etag": "c54bd8d0aef1b3b06ee43c86ea13bcbe"
   }
  },
- "generated_at": "2026-12-13T05:35:04Z"
+ "generated_at": "2026-12-13T07:32:05Z"
 }
