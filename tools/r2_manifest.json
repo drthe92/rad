@@ -38235,7 +38235,22 @@
    "sha256": "06b9e1471606ad2f38f9ed8da1bebd3cb17a705bff699418ac260f0edf4f0187",
    "size": 63040,
    "etag": "b49bf2f49e09c02469427548fdd56689"
+  },
+  "3436-rb-phan-giai-doan-nguy-co-cao-mri-the-ba-ben/images/3436_RB-xam-lan-hac-mac_CE-T1_PMC12953368-F3-CCBY.jpg": {
+   "sha256": "6bcf936a79bd4f9a62e1fab83877b738befbd18f4ed4772cfad82f94d8315047",
+   "size": 44436,
+   "etag": "f1e29bfa72404f32044e4480e551a0fc"
+  },
+  "3436-rb-phan-giai-doan-nguy-co-cao-mri-the-ba-ben/images/3436_RB-xam-lan-day-mat_CE-T1_PMC12953368-F5-CCBY.jpg": {
+   "sha256": "a5068a2470c384dda30b506a4388cde10ccce93ef988c4bb1d7d40becfed2054",
+   "size": 131182,
+   "etag": "776dcafc349e691a2da71a8e00b53394"
+  },
+  "3436-rb-phan-giai-doan-nguy-co-cao-mri-the-ba-ben/images/3436_RB-the-ba-ben_MRI-sag_PMC12953368-F6-CCBY.jpg": {
+   "sha256": "28dc36f064c53e7fd2459d060c1b795b1293c6942bf4b608c1357a46118246f0",
+   "size": 88795,
+   "etag": "3ddbfd1d325021f87e30dc875e3fb0c4"
   }
  },
- "generated_at": "2026-12-13T21:24:23Z"
+ "generated_at": "2026-12-13T23:18:47Z"
 }
