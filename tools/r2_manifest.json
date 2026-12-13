@@ -38185,7 +38185,37 @@
    "sha256": "f114cb83500215b63e5b11c7af8c1b6acfb03aff429de13ba4ab57380140d55a",
    "size": 169042,
    "etag": "a5adc1661809fe5fd03d52a163632e46"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_MRI_PMC13016426-F2.jpg": {
+   "sha256": "d612d23f25eb1e411e45f41ea59cfc983b221b550012eb49ed4b314dc38e86c3",
+   "size": 83811,
+   "etag": "68d28e87fcaa1c1a68d6632417476970"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_CT-MRI_PMC12515059-F2.jpg": {
+   "sha256": "19484f03669b250c95b8fbec57d883f8d6f2de06f2ee3f22aba346b6ed3ba400",
+   "size": 127023,
+   "etag": "1134c813d83625b66fef4566438bef52"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_MRI_PMC10050156-F2.jpg": {
+   "sha256": "ab62b5889418a7e4c646badd84ba0f0590f14e0671a2c561be5b0df3b6965627",
+   "size": 82083,
+   "etag": "0fce6d22cb6e41d016689b627273718f"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_CT_PMC8201354-F1.jpg": {
+   "sha256": "2793016227423ac9f5c84208d2d953acc227eb59c726241dad485fa6b3a01179",
+   "size": 98096,
+   "etag": "ade35a385d8164cb502ad46c913cc78a"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_CT_PMC10919982-F2.jpg": {
+   "sha256": "d2a1b5fe986c67dc39239f7a6a6fc7111dbb542cad211e1fe35eb5566759609a",
+   "size": 161998,
+   "etag": "781cf5c9d817162696ad11da099f514e"
+  },
+  "3435-bcc-scc-mi-xam-lan-hoc-mat/images/3435_bcc-scc-mi-xam-lan-hoc-mat_CT_PMC10919982-F1.jpg": {
+   "sha256": "4dc8c611f242d3b849f4834c4cf163003d542e3ab5a0d1b74f04e31a358b160b",
+   "size": 181151,
+   "etag": "453b47233138942719d4e0f22d0fa586"
   }
  },
- "generated_at": "2026-12-13T17:39:53Z"
+ "generated_at": "2026-12-13T19:44:06Z"
 }
