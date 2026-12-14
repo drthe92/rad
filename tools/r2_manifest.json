@@ -38310,7 +38310,27 @@
    "sha256": "c90de797b87ea6aba70c72fd7608b0bcf62731c8d660d177538a680c979186df",
    "size": 163287,
    "etag": "6b88f9d010fc9454811808e1cd4a7705"
+  },
+  "3438-u-nguyen-bao-mach-mau-vong-mac-vhl/images/3438_rh_UWF-FA_OphthalmolSci-2025-f2.jpg": {
+   "sha256": "3df25b5fc1a4742ca4307d5c20f88de6a67c706fead30542fe05edf4d5560756",
+   "size": 326549,
+   "etag": "9b3a7ad7f844e68842c1663a5172301c"
+  },
+  "3438-u-nguyen-bao-mach-mau-vong-mac-vhl/images/3438_rh_SmallRH-OCTA_TVST-2024-f1.jpg": {
+   "sha256": "6837cc3b4c1f242dcf16236d6bd80f3f9d7777323ff6006b02919d1e9e68ca09",
+   "size": 364002,
+   "etag": "06b8b3f2aaef62432aa52201e3334020"
+  },
+  "3438-u-nguyen-bao-mach-mau-vong-mac-vhl/images/3438_rh_Juxtapapillary_OphthalmolSci-2025-f4.jpg": {
+   "sha256": "3f95d7c5efb9eb946309b9ef44300873b41d0c8cb3ba1fee84877f7a745ef047",
+   "size": 667965,
+   "etag": "f066c24e5396be1d6dae69c17dd7b5a0"
+  },
+  "3438-u-nguyen-bao-mach-mau-vong-mac-vhl/images/3438_rh_Fundus-FA_Frontiers-2026-f4.jpg": {
+   "sha256": "07b26e8e60257296a4b68179fb77ddd99bea2d7e7e98080d41c9aa78f6b13b91",
+   "size": 69510,
+   "etag": "9579a1a1e0dc12c0b524110646c9a60d"
   }
  },
- "generated_at": "2026-12-14T03:28:36Z"
+ "generated_at": "2026-12-14T05:32:11Z"
 }

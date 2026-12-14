@@ -3273,3 +3273,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-14: viết **3540** (ung thư thứ hai sau RB) — 3 ảnh CC BY-NC-ND (PMC13147667 F11; PMC13254966 F1–2, đã R2); verify PASS 9/9 (1560 bài/1560 card, parity 0). Nguồn chính: Kleinerman 2005 (SIR 19), Wong 1997 (liều–đáp ứng), PMC8001190, PMC7606265, IJROBP 2005.
 - 2026-12-14: BACKLOG flip #9566 → xong; sửa ID trùng 9505 → 9567 (hàng 3443); append 1 gap mắt #9568 (3541 sarcoma hốc mắt người lớn).
 - 2026-12-14 — Viết **3437** (u máu hắc mạc khu trú/lan tỏa + Sturge–Weber; 8 ảnh + 1 composite, 4 nguồn CC BY + 1 CC BY-NC-ND); flip 9499, append 9569 (OSSN 3488).
+- 2026-12-14 — Viết **3438** (RH & VHL; 4 ảnh: 2 CC BY + 2 CC BY-NC-ND nguyên hình, không composite); flip 9500 → xong; append 9570 (3530 VHL–thai kỳ).
