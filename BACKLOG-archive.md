@@ -3275,3 +3275,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-14: BACKLOG flip #9566 → xong; sửa ID trùng 9505 → 9567 (hàng 3443); append 1 gap mắt #9568 (3541 sarcoma hốc mắt người lớn).
 - 2026-12-14 — Viết **3437** (u máu hắc mạc khu trú/lan tỏa + Sturge–Weber; 8 ảnh + 1 composite, 4 nguồn CC BY + 1 CC BY-NC-ND); flip 9499, append 9569 (OSSN 3488).
 - 2026-12-14 — Viết **3438** (RH & VHL; 4 ảnh: 2 CC BY + 2 CC BY-NC-ND nguyên hình, không composite); flip 9500 → xong; append 9570 (3530 VHL–thai kỳ).
+- 2026-12-14 — Viết **3439** (melanocytoma đĩa thị & u sao bào võng mạc/TSC; 5 ảnh: 2 CC BY-NC, 2 CC BY-NC-SA, 1 CC BY-NC-ND nguyên hình, không composite); flip 9501 → xong; append 9571 (3531 mảng myelin lớp sợi thần kinh).
+- 2026-12-14 — 3439: số liệu chốt — FA/ICGA tối = chặn huỳnh quang (OCTA có mạch), MD/VFI theo diện tích MẤT mạch (p=0,01/0,003) không theo diện tích u (p=0,09); Pichi OCT 500 µm; verify PASS 9/9 (1563 bài/1563 card).

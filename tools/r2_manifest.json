@@ -38330,7 +38330,32 @@
    "sha256": "07b26e8e60257296a4b68179fb77ddd99bea2d7e7e98080d41c9aa78f6b13b91",
    "size": 69510,
    "etag": "9579a1a1e0dc12c0b524110646c9a60d"
+  },
+  "3439-khoi-u-vung-dia-thi-melanocytoma-va-hamartoma-sao-bao/images/3439_rah_hai-mat_Fundus-FAF-OCT_IJO-2025-f2.jpg": {
+   "sha256": "70114e02b734b3f46d5191ede9e26cd6cbcaf69b2f41f7c372a22dbc52e10a30",
+   "size": 46861,
+   "etag": "8cb3f356cae16dd50cc2d549894be360"
+  },
+  "3439-khoi-u-vung-dia-thi-melanocytoma-va-hamartoma-sao-bao/images/3439_ddx_Fundus-OCT_TJO-2026-f3.jpg": {
+   "sha256": "7be41056f4e976365f3eb09e78d2b6ab4174064bb1bfb708690425a836cc1096",
+   "size": 73572,
+   "etag": "eca8fbf83603f5304bcd41bef36b9200"
+  },
+  "3439-khoi-u-vung-dia-thi-melanocytoma-va-hamartoma-sao-bao/images/3439_odm_FA-ICGA-OCTA_BJO-2023-f3.jpg": {
+   "sha256": "df8205ebbfa8e58d4ad3e749b05b3e45dc4a152de13398ef7fdd101402f7b791",
+   "size": 84240,
+   "etag": "823b489e08c3f45782de0634266995fd"
+  },
+  "3439-khoi-u-vung-dia-thi-melanocytoma-va-hamartoma-sao-bao/images/3439_rah_Fundus-FAF-OCT-Bscan_IJO-2025-f1.jpg": {
+   "sha256": "f0b3aa72b852f665b240b776bdaffaa1dbf551362b69b79a59b8675e250642e0",
+   "size": 55764,
+   "etag": "7afbee18751a3c9f58cfc0c6ef3994ff"
+  },
+  "3439-khoi-u-vung-dia-thi-melanocytoma-va-hamartoma-sao-bao/images/3439_odm_OCTA-VF_BJO-2023-f5.jpg": {
+   "sha256": "6402dd21404a083dce40744ba80974f9bdb77bfcb836b5ed34b350c148147947",
+   "size": 82442,
+   "etag": "a4aa589f2c92f56108b51462a99291aa"
   }
  },
- "generated_at": "2026-12-14T05:32:11Z"
+ "generated_at": "2026-12-14T07:36:32Z"
 }
