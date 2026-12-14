@@ -38470,7 +38470,52 @@
    "sha256": "437fa31d5c41a51dfa820bae4cd4053482c07db0e26bf2e6ecd3b4c08468fd87",
    "size": 92351,
    "etag": "15dec17c29d0d0382c95a65775eeba9c"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-roth-retinoschisis_Fundus_PMC10912762-F2-CCBY.jpg": {
+   "sha256": "263b3f65ede3d88d9aa72c9bd2e033703d312837c2cb6cdc561872cec5eec080",
+   "size": 85213,
+   "etag": "af05874f4a7a215bc6e5861cef74f94f"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-hinh-anh-da-co-so_FundusOCT_PMC7541327-F1-CCBY.jpg": {
+   "sha256": "7f332a7274b114325764fedf70f9d9a1449c6897602a451362ffa2a01f1bbc52",
+   "size": 78760,
+   "etag": "d68d8c3cae22998e290a9acaca84d161"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-mri-t2star-va-day-mat_MRI_PMC13035751-F1-CCBY.jpg": {
+   "sha256": "80b9e9cc5188a539ca8af5e2d7722925e223b138cab2c3ee537ad5ecd57db754",
+   "size": 106400,
+   "etag": "e43a5960fb12fb5c68642deb7b113c3a"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-nep-vong-mac_Fundus_PMC10912762-F3-CCBY.jpg": {
+   "sha256": "b3a591cff189f6856c6179f6fddaf40d5fc85ada5294b5e47a767f6493e73ec4",
+   "size": 116331,
+   "etag": "d2433c90ae45ad686589c51f42b392c4"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-roth-da-tang_Fundus_PMC13172391-F1-CCBY.jpg": {
+   "sha256": "c4e383566a4f592cd656592a1f56e95f613cdb3e01554907b39ecfa95c84f9a0",
+   "size": 116928,
+   "etag": "1a03e2f0597a48a060462dd7eba763f0"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-mri-swi_MRI_PMC13035751-F2-CCBY.jpg": {
+   "sha256": "f28836f3b9174f202e7892254b0c1687a499101ac0600e178e81a6b2d425d1aa",
+   "size": 63761,
+   "etag": "fa687af079539727d634795b72bcf5cd"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-mri-gre_MRI_PMC7912837-F1-CCBY.jpg": {
+   "sha256": "f9e583f7edd725bde98a99082b0f2e7c817141533298789d23ba6adacc9e3e62",
+   "size": 39380,
+   "etag": "15b05979f5904da63bfaec551f796580"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-ct-sdh_CT_PMC13172391-F4-CCBY.jpg": {
+   "sha256": "fbd1cbd3978b0a064c022dd8714fb89ab500ddcfc6fe5b7b4eb586d6f8b78783",
+   "size": 84896,
+   "etag": "d14d3b4f4de9a191c88e99c749a95351"
+  },
+  "3444-xuat-huyet-vong-mac-va-chan-thuong-so-nao-bao-hanh-o-tre/images/3444_aht-sdh-va-dwi_MRI_PMC7912837-F2-CCBY.jpg": {
+   "sha256": "203ea7e67e4847c16ae451959959fa68e364479efc42ceda4939e99d37832128",
+   "size": 59810,
+   "etag": "b0dae2fd7c5d13314534bf171377a75d"
   }
  },
- "generated_at": "2026-12-14T17:23:30Z"
+ "generated_at": "2026-12-14T19:30:33Z"
 }

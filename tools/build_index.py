@@ -199,6 +199,7 @@ CLASSIFY_4D = {
     "3856": "tim",     # rò nhĩ trái – thực quản sau đốt rung nhĩ (tim – can thiệp điện sinh lý)
     "3445": "mat",     # hội chứng Terson – xuất huyết nội nhãn sau xuất huyết dưới nhện (mắt – thần kinh nhãn khoa/võng mạc)
     "3443": "mat",     # gãy sàn hốc mắt kiểu trapdoor / white-eyed blowout ở trẻ em (mắt – hốc mắt/chấn thương nhi)
+    "3444": "mat",     # xuất huyết võng mạc trong chấn thương đầu do bạo hành ở trẻ nhũ nhi (AHT)
     "3305": "mat",     # TINU – viêm ống thận mô kẽ + viêm màng bồ đào (mắt – thận; ưu tiên tab Mắt theo AGENTS)
     "3307": "mat",     # CMV-AU – thể PSS-like/Fuchs-like, endothelitis (mắt – tiền phòng)
     "3314": "mat",     # Đo nhãn áp trên mắt ghép giác mạc (GAT/DCT/Tono-Pen/iCare; IFS)
