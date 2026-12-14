@@ -38390,7 +38390,37 @@
    "sha256": "c73c6ca0def8f71ceb034468b95d5943245675bf9bfc4817a0aac25e99e36f84",
    "size": 47314,
    "etag": "d3a68facde7e394a31c20f4aa4b170b4"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/3442_IOFB-MRI_BMC-PMC11346195-F3-CCBYNCND.jpg": {
+   "sha256": "d256e531ab97d8072b78a89aac57538fd267a0478cd5e77b54dd08cda705971e",
+   "size": 78405,
+   "etag": "f055366347ee37346c3ed3c279ab4f03"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/3442_IOFB-go_US-vs-CT-PMC11128014-F7-CCBY.jpg": {
+   "sha256": "f3d4d1ba7f8ce8296c76019a3021db3f0d686c56f1a82d7b803d8ea197165d37",
+   "size": 77100,
+   "etag": "ba55c807b1d184130b6f9fc858ce1746"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/3442_nhiem-sat-the-thuy-tinh_Den-khe-PMC10924439-F1-CCBY.jpg": {
+   "sha256": "79f03b41106209cde9f88e876a356efc8b0b2810b4f67b764433bcb12bc2300a",
+   "size": 101723,
+   "etag": "93b870b6979599a6a3e3c73a2e826d14"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/3442_IOFB-CT-am_CT-PMC10924439-F4-CCBY.jpg": {
+   "sha256": "6dccae9e921eaa7cc7d9d4a7c7ff0ece52d9ce30762b44bcc5ac1e1810044758",
+   "size": 57737,
+   "etag": "1ecb1970c94a16dfca8cfbabffd8902f"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/composite_IOFB_CT-duong-vs-am.jpg": {
+   "sha256": "928d2f74fad75ce81fb8a29479b0377059ab81ec22df7a82f371d6c09e0a3f33",
+   "size": 104835,
+   "etag": "f369ce4d062310cb5a0d3e7eab9cc21f"
+  },
+  "3442-di-vat-noi-nhan-va-nhiem-sat-nhan-cau/images/3442_IOFB-kim-loai_CT-PMC10924439-F2-CCBY.jpg": {
+   "sha256": "e876b356dc9500978736c7796a2da326303f4830adb16e4fcebecb8ef1cb13c1",
+   "size": 58654,
+   "etag": "24acd5a15b816c19703a0a213b111cfe"
   }
  },
- "generated_at": "2026-12-14T11:23:29Z"
+ "generated_at": "2026-12-14T13:33:51Z"
 }
