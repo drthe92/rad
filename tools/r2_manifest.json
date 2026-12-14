@@ -38250,7 +38250,22 @@
    "sha256": "28dc36f064c53e7fd2459d060c1b795b1293c6942bf4b608c1357a46118246f0",
    "size": 88795,
    "etag": "3ddbfd1d325021f87e30dc875e3fb0c4"
+  },
+  "3540-ung-thu-thu-hai-sau-retinoblastoma/images/3540_ung-thu-thu-hai-sau-retinoblastoma_MRI-xuong-dui_PMC13254966-F2.jpg": {
+   "sha256": "cac77f1c579747742b8320dd922f8868025f6eb75b04a1130f78e9510fed2db5",
+   "size": 93235,
+   "etag": "68fc5867639858b4e743b64350ddec68"
+  },
+  "3540-ung-thu-thu-hai-sau-retinoblastoma/images/3540_ung-thu-thu-hai-sau-retinoblastoma_XR-xuong-dui_PMC13254966-F1.jpg": {
+   "sha256": "6c9bc0e39b8eed9cd161dc9ba962dd9c4cb855150f520d5cd642bf526fd2f0d1",
+   "size": 62582,
+   "etag": "dfa5f44ffc2f48523c2428b7ca136615"
+  },
+  "3540-ung-thu-thu-hai-sau-retinoblastoma/images/3540_ung-thu-thu-hai-sau-retinoblastoma_MRI-xoang_PMC13147667-F11.jpg": {
+   "sha256": "54cb072f23c158358e0c26f465d638d2da3e6a5eb8526f1507a8c589baf219dd",
+   "size": 53563,
+   "etag": "3328389a93850b1c6b1c8d3ffc11bc58"
   }
  },
- "generated_at": "2026-12-13T23:18:47Z"
+ "generated_at": "2026-12-14T01:34:23Z"
 }
