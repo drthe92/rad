@@ -197,6 +197,7 @@ CLASSIFY_4D = {
     "3138": "dauco",   # hoại tử xương hàm dưới sau xạ trị (hàm mặt – đầu cổ)
     "3143": "vuspk",   # mất xương do ức chế buồng trứng + AI ở phụ nữ tiền mãn kinh (DXA/AIBL)
     "3856": "tim",     # rò nhĩ trái – thực quản sau đốt rung nhĩ (tim – can thiệp điện sinh lý)
+    "3445": "mat",     # hội chứng Terson – xuất huyết nội nhãn sau xuất huyết dưới nhện (mắt – thần kinh nhãn khoa/võng mạc)
     "3305": "mat",     # TINU – viêm ống thận mô kẽ + viêm màng bồ đào (mắt – thận; ưu tiên tab Mắt theo AGENTS)
     "3307": "mat",     # CMV-AU – thể PSS-like/Fuchs-like, endothelitis (mắt – tiền phòng)
     "3314": "mat",     # Đo nhãn áp trên mắt ghép giác mạc (GAT/DCT/Tono-Pen/iCare; IFS)

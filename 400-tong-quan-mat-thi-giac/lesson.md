@@ -842,4 +842,6 @@ certainty: tong-hop-y-van
 
 - [3430 – Di căn hốc mắt do u nguyên bào thần kinh vs sarcoma tủy ở trẻ: **cùng thành hốc mắt sau–ngoài nhưng hành vi xương ngược nhau** — uNBTK **phá xương + phản ứng màng xương dạng tua** (**di căn hốc mắt ~25%**, **~30% đã có lúc chẩn đoán**, **~8% khởi phát bằng triệu chứng mắt**, **< 2 tuổi**, **hai bên ~½**, ban tím **72,7%**), sarcoma tủy **bao quanh mà xương còn nguyên** (**1,4% AML**, trẻ **10–25%**, tuổi TB **~8**, hốc mắt **10%**); **ADC thấp ở cả hai**, "MS" INRGSS ≠ myeloid sarcoma; **INRGSS L1/L2/M/MS**](../3430-di-can-hoc-mat-nguyen-bao-than-kinh-va-sarcoma-tuy/lesson.md) *(mới — nối 3429/1514/1461/422/412)*
 
+- [3445 – Hội chứng Terson: xuất huyết nội nhãn sau xuất huyết dưới nhện: **tiến cứu 13% vs hồi cứu 3%**; **CT nhạy 42–60%**; **bề dày sau cực +1 mm OR 13,74**, ngưỡng **−1,295 + 0,0637 × tuổi**, **AUC 0,901**; **ICP 40 vs 15 cmH₂O**; **40% không triệu chứng**; **tự tiêu 40%**, PPV **17 → 80 chữ ETDRS**](../3445-hoi-chung-terson-xuat-huyet-noi-nhan-sau-xuat-huyet-duoi-nhen/lesson.md) *(mới — nối 453/1505/1457/3401/1467)*
+
 > Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.

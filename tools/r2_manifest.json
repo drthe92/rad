@@ -38375,7 +38375,22 @@
    "sha256": "3c8beca33d8f9894abede0b3de79a6cedaaa5808ecdd16b026e4f8b153315c86",
    "size": 171862,
    "etag": "1033fe8c961709b062d631b2ae3597fa"
+  },
+  "3445-hoi-chung-terson-xuat-huyet-noi-nhan-sau-xuat-huyet-duoi-nhen/images/3445_terson_Bscan-Fundus-OCT_Biomedicines-2024-Fig1.jpg": {
+   "sha256": "f335192ab85a5c6e12543facdf4cc3889cbbcbae4035b41bdb745c239d880181",
+   "size": 52179,
+   "etag": "048e1c9348568ae692eec950179e6476"
+  },
+  "3445-hoi-chung-terson-xuat-huyet-noi-nhan-sau-xuat-huyet-duoi-nhen/images/3445_terson_day-mat_SUI-2024-Fig3.jpg": {
+   "sha256": "9402857ebd8d094c18252d2ac328cd7f119a0a852b5bacefa9b9fd2818a23113",
+   "size": 46297,
+   "etag": "acb66dcd9b193d352f62207ce3366706"
+  },
+  "3445-hoi-chung-terson-xuat-huyet-noi-nhan-sau-xuat-huyet-duoi-nhen/images/3445_terson_CT_Cureus-2025-Fig1.jpg": {
+   "sha256": "c73c6ca0def8f71ceb034468b95d5943245675bf9bfc4817a0aac25e99e36f84",
+   "size": 47314,
+   "etag": "d3a68facde7e394a31c20f4aa4b170b4"
   }
  },
- "generated_at": "2026-12-14T09:35:57Z"
+ "generated_at": "2026-12-14T11:23:29Z"
 }
