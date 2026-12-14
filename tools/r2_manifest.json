@@ -38515,7 +38515,42 @@
    "sha256": "203ea7e67e4847c16ae451959959fa68e364479efc42ceda4939e99d37832128",
    "size": 59810,
    "etag": "b0dae2fd7c5d13314534bf171377a75d"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_us-mri-tien-san_MRI_PMC7496228-F1-CCBY40.jpg": {
+   "sha256": "08b9518e8fa6da02a0ca6c9c5e66990dd98c7060111b2807148159feb00061f4",
+   "size": 71116,
+   "etag": "a7d3c0cc3135092e8a627827188448b4"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_mri-tuyen-yen-lac-cho_MRI_PMC3872571-F5-CCBYNCSA30.jpg": {
+   "sha256": "261a8f56f1ca90b09d99cb85c9e15fd20328d3d52c5e6ed52179c1aa5021721e",
+   "size": 56951,
+   "etag": "229be0f5f3f4b2b50471610eb555a3e8"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_mri-septum-polymicrogyria_MRI_PMC3976455-F4-CCBY20.jpg": {
+   "sha256": "6a147175f0f407927af56759151da81362c2d2f7cc1a304c5fadd81714b35d2d",
+   "size": 165213,
+   "etag": "d1726e8588a2538084b829b28d809c56"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_oct-prnfl-onh_OCT_PMC10965976-F1-CCBY40.jpg": {
+   "sha256": "ba28cae313f58b6f69ab9cccf505047d21f6c8f9ad9d229e1705835d2469fa74",
+   "size": 158583,
+   "etag": "3c9a5590cfb1f783a7b0d65a06401a7a"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_fundus-double-ring_Fundus_PMC3976455-F2-CCBY20.jpg": {
+   "sha256": "6f3bd58c66142076bd08bde7d60e14d517805edf52cecb9427574133cd06bc66",
+   "size": 72480,
+   "etag": "eb4826387a6a60476e9ae1f68cd63bd4"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_mri-sod-da-co-quan_MRI_PMC10407208-F2-CCBY40.jpg": {
+   "sha256": "4751184c599df775bfce9d926f9607ca458aef17982bfcea751bf3c0a5b5144a",
+   "size": 98108,
+   "etag": "23c5f4fe1de1e25a231730cde8171b1c"
+  },
+  "3446-thieu-san-day-than-kinh-thi-loan-san-vach-thi/images/3446_mri-mong-pituitary-stalk_MRI_PMC7854310-F2-CCBY30.jpg": {
+   "sha256": "54655fedd5d0ecf72b9a17aa1142677c5b50da86b7f20acefe7586db3c49759a",
+   "size": 112710,
+   "etag": "c54c1e5fcd7e0d905d2babc5929d26fb"
   }
  },
- "generated_at": "2026-12-14T19:30:33Z"
+ "generated_at": "2026-12-14T21:25:58Z"
 }

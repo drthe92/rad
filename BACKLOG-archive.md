@@ -3294,3 +3294,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-14: viết 3443 (trapdoor/white-eyed blowout trẻ em) — 5 ảnh CC BY-NC-ND/CC BY-NC/CC BY, verify PASS 9/9, push OK; flip 9567 → xong.
 - 2026-12-14: append khoảng trống 3528 (mắt hột/trachoma) vào bảng hàng chờ (check_duplicates OK).
 - 2026-12-14: worker viết bài 3444 (AHT–xuất huyết võng mạc, 9 ảnh CC BY 4.0, verify/push); 3505 gộp trùng 453; append gap 3527 leukemic retinopathy.
+- 2026-12-14: viết 3446 (ONH/SOD) — 7 ảnh CC BY/CC BY-NC-SA, mục 7 + câu hỏi ôn tập; verify/push.
+- 2026-12-14: flip #9508 (3446) → xong; append 3529 (pemphigoid màng niêm mạc mắt) — đã check_duplicates.
