@@ -197,6 +197,7 @@ flowchart TD
 - [1708 – Gãy lồi cầu xương hàm dưới ở trẻ](../1708-gay-loi-cau-xuong-ham-duoi-o-tre/lesson.md) — gãy tầng dưới cùng cơ chế ngã cằm.
 - [1703 – Dính khớp thái dương–hàm bẩm sinh](../1703-dinh-khop-thai-duong-ham-bam-sinh/lesson.md) — hạn chế há mạn, không chấn thương.
 - [420 – Vỡ sàn hốc mắt & hội chứng khoang](../420-vo-san-hoc-mat/lesson.md) — thể chỉ có sàn, không mất lồi gò má.
+- [3443 – Gãy sàn hốc mắt kiểu trapdoor/white-eyed blowout ở trẻ](../3443-gay-san-hoc-mat-trapdoor-o-tre/lesson.md) — chuyên sâu thể kẹt cơ cần mổ < 24 giờ.
 - [010 – Giải phẫu ngực cắt lớp & biến thể](../010-giai-phau-nguc-cat-lop/lesson.md) — nguyên lý ALARA khi chụp trẻ (tham chiếu liều).
 
 ## Ảnh

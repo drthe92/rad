@@ -38445,7 +38445,32 @@
    "sha256": "3b745bda22929f7cebf8cc387bf9bbf57584849b2563ace4c9b3d1b9a03e17fc",
    "size": 125358,
    "etag": "a2f2ac873cbaf143071b98f174f70570"
+  },
+  "3443-gay-san-hoc-mat-trapdoor-o-tre/images/3443_thanh-trong_CT_PMC12490165-Fig2.jpg": {
+   "sha256": "9c39b65aeb75219aa2a84671ca4da7fa63ed601a890ba3be3a74be26eec1a9f2",
+   "size": 61829,
+   "etag": "0190ceb0af899818c8007d5efe61b39f"
+  },
+  "3443-gay-san-hoc-mat-trapdoor-o-tre/images/3443_OCR_co-che_PMC7783186-Fig6.jpg": {
+   "sha256": "e5b5e11e2764c38a280a48b9b48e9a6ef1d2fdef11496d0b9f5417ae0d28d119",
+   "size": 148157,
+   "etag": "981492ae29dc6694af94315e3e10216c"
+  },
+  "3443-gay-san-hoc-mat-trapdoor-o-tre/images/3443_trapdoor_CT_PMC13290039-Fig1.jpg": {
+   "sha256": "917e20f46fd05389014d6adaad1e8eaaaf1dd06c4dbfd84965723a33b51a4875",
+   "size": 57490,
+   "etag": "9c555b56c8437d70d8fc6c0b22d988e4"
+  },
+  "3443-gay-san-hoc-mat-trapdoor-o-tre/images/3443_trapdoor_CT_PMC11785544-Fig1.jpg": {
+   "sha256": "4938d3d7c503853a8737ed0125f9df44822f6f8fa5372e154fb6de8a6a6e4310",
+   "size": 89557,
+   "etag": "a573396f4f92478c53b9131fece984de"
+  },
+  "3443-gay-san-hoc-mat-trapdoor-o-tre/images/3443_mat-trang_anh-PMC6559398-Fig1.jpg": {
+   "sha256": "437fa31d5c41a51dfa820bae4cd4053482c07db0e26bf2e6ecd3b4c08468fd87",
+   "size": 92351,
+   "etag": "15dec17c29d0d0382c95a65775eeba9c"
   }
  },
- "generated_at": "2026-12-14T15:31:09Z"
+ "generated_at": "2026-12-14T17:23:30Z"
 }
