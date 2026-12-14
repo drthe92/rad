@@ -38265,7 +38265,52 @@
    "sha256": "54cb072f23c158358e0c26f465d638d2da3e6a5eb8526f1507a8c589baf219dd",
    "size": 53563,
    "etag": "3328389a93850b1c6b1c8d3ffc11bc58"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_cch_MRI-T1T2_PMC13486989-Fig3-CCBYNCND.jpg": {
+   "sha256": "bdb1a32cd43d94aa9e1db9f22f414b6f45d8088d495b32fb80f1203286271010",
+   "size": 94164,
+   "etag": "892741e7703ea354a29275b44b0de373"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_cch_ICGA-FA_PMC10995022-Fig1-CCBY.jpg": {
+   "sha256": "73169835da8a6dbee9f36e5c92c4134d885f8c3f0e2412668ddde5c3e2179e3e",
+   "size": 68746,
+   "etag": "ae05ecba7b8bf1b23848e788e7a1941f"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_cch_widefield-FAF_PMC13726008-Fig1-CCBY.webp": {
+   "sha256": "d7dd6206fc36b5bd049e4f96db7e43c26b5a1dad003d8110544a18c6f9a39967",
+   "size": 99698,
+   "etag": "84ecfa260aa8793fbff6dbaee4d69810"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_dch_SDOCT_PMC12524537-Fig1-CCBY.jpg": {
+   "sha256": "668dd86b8ae18925335557ff6da1be363cb9e393990f6592d957e6c6258728a4",
+   "size": 96342,
+   "etag": "ed8c4bf4346b4f1da173c82ab6ebba85"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_sws_MRI-FLAIR_PMC13066755-Fig1-CCBY.jpg": {
+   "sha256": "5dad0fee8899e253164185a3812f3a2d738f37d16b21f27a7a231522dbcfb26a",
+   "size": 25813,
+   "etag": "3981608872c5a30cc740f76bbe2602b3"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_cch_OCTA_PMC10995022-Fig3-CCBY.jpg": {
+   "sha256": "031cf64bdd074790768f88a5392e758f6014b34b3c56265d7c05160862fc71a8",
+   "size": 132468,
+   "etag": "c70a8b6585eb868102ba42c4cc1983f2"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_sws_CTV_PMC13066755-Fig2-CCBY.jpg": {
+   "sha256": "45c48e9c9eac0834475d408e5eff941c143dc4c00b02e339cd96a260b300fc14",
+   "size": 29021,
+   "etag": "216b8ac0063e506f4343646729e357a8"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/3437_cch_OCT_PMC10995022-Fig2-CCBY.jpg": {
+   "sha256": "b7d7a2eb3183c522db2997b939b79aee504ba8b72e25968545da200acb66fc53",
+   "size": 95848,
+   "etag": "b06087034033918aa376755ed6f5ee21"
+  },
+  "3437-u-mau-hac-mac-sturge-weber/images/composite_cch-vs-dch.jpg": {
+   "sha256": "c90de797b87ea6aba70c72fd7608b0bcf62731c8d660d177538a680c979186df",
+   "size": 163287,
+   "etag": "6b88f9d010fc9454811808e1cd4a7705"
   }
  },
- "generated_at": "2026-12-14T01:34:23Z"
+ "generated_at": "2026-12-14T03:28:36Z"
 }
