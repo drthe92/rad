@@ -38420,7 +38420,32 @@
    "sha256": "e876b356dc9500978736c7796a2da326303f4830adb16e4fcebecb8ef1cb13c1",
    "size": 58654,
    "etag": "24acd5a15b816c19703a0a213b111cfe"
+  },
+  "3495-benh-mat-do-sot-mo-scrub-typhus/images/3495_soi-mo_fundus-phu-dia-thi_PMC8979387-Fig2.jpg": {
+   "sha256": "376283d55817560f3806d1b777ec0774510a11d532c388f0644cb2e1db3eb44c",
+   "size": 45222,
+   "etag": "cbdf43e55ca17b6da95e4bedd168adfe"
+  },
+  "3495-benh-mat-do-sot-mo-scrub-typhus/images/3495_soi-mo_fundus-OCT_PMC7690479-Fig1.jpg": {
+   "sha256": "e231480eb77d650fabaec2cc4f3a6d7e6ddcaaffe30d75d9b7cb78213b68f9f2",
+   "size": 49959,
+   "etag": "364e234cb52b61b853d294687132cb8d"
+  },
+  "3495-benh-mat-do-sot-mo-scrub-typhus/images/3495_soi-mo_fundus-dia-thi-lanh_PMC8979387-Fig3.jpg": {
+   "sha256": "81d0a227de73317a93c7eeab1b3e4ec4cd4bc4b90a05ed418dbbaaa8ed0acb1c",
+   "size": 46945,
+   "etag": "9d4a30fc6d753db0c2e3248a67a210b6"
+  },
+  "3495-benh-mat-do-sot-mo-scrub-typhus/images/3495_soi-mo_eschar_PMC10225563-Fig1.jpg": {
+   "sha256": "bf195757a112ac150bfaf0bb15a40283fb9effceee687336b56d6e99db675ecb",
+   "size": 62890,
+   "etag": "b885704a9d2a69121439cdac64ecb7aa"
+  },
+  "3495-benh-mat-do-sot-mo-scrub-typhus/images/3495_soi-mo_fundus-OCT-FFA_PMC10901253-Fig1.jpg": {
+   "sha256": "3b745bda22929f7cebf8cc387bf9bbf57584849b2563ace4c9b3d1b9a03e17fc",
+   "size": 125358,
+   "etag": "a2f2ac873cbaf143071b98f174f70570"
   }
  },
- "generated_at": "2026-12-14T13:33:51Z"
+ "generated_at": "2026-12-14T15:31:09Z"
 }
