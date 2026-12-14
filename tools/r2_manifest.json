@@ -38550,7 +38550,42 @@
    "sha256": "54655fedd5d0ecf72b9a17aa1142677c5b50da86b7f20acefe7586db3c49759a",
    "size": 112710,
    "etag": "c54c1e5fcd7e0d905d2babc5929d26fb"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_u-mau-hoc-mat_MRI_PMC9748295-F4-CCBY40.jpg": {
+   "sha256": "e2b89ab9023d91892c2e6df37597b6a139b6a05544e66ea27d93ab6f7d076a8b",
+   "size": 98425,
+   "etag": "978259cb595e4a35b2779783721943a0"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_phaces-phan-doan_Anh-PMC12232788-F2-CCBY40.jpg": {
+   "sha256": "820262120041a0d90a3586572ab3e47b5663b407f86dcca78570fe9e7c4bbba2",
+   "size": 101402,
+   "etag": "381339557f01ccfa2cea032f5307a326"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_u-mau-hoc-mat_Sieu-am-PMC9748295-F2-CCBY40.jpg": {
+   "sha256": "66512241b27812a40b86cf452b71fc5b5d2918983537b620ab8427ed91726ee8",
+   "size": 153579,
+   "etag": "02476a8adfaf8244234555bcc035c246"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_u-mau-mi_Anh-PMC10062112-F1-CCBYNCSA40.jpg": {
+   "sha256": "a7d80dd8c343d264a79d515cfd1705bc42d93cc570bf1e89d002aaa6d609fada",
+   "size": 30988,
+   "etag": "20497f09232d3e63fe9011bb30c4c190"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_phaces-mach-nao_MRA_PMC12232788-F4-CCBY40.jpg": {
+   "sha256": "5547ddbc22a4513f9d5db1b65d8cfc6914a502661d51855a59c55c407975981d",
+   "size": 37484,
+   "etag": "248b9bae71dcdb42a17d37866e328211"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_u-mau-hoc-mat_MRI_PMC11893699-F23-CCBY40.jpg": {
+   "sha256": "93c37b5b251fbb30dc8fbcb13587a2784fd54b6dc94594349397d69d6ae91731",
+   "size": 105857,
+   "etag": "386f8f31459ad9934575bb1f603e9d30"
+  },
+  "3447-u-mau-mi-hoc-mat-phaces/images/3447_u-mau-mi-hoc-mat_Anh-PMC10062112-F2-CCBYNCSA40.jpg": {
+   "sha256": "3dcc2e387f71b54229c3e09cd5b261192c9ece5956acf91d47e37b5018a10585",
+   "size": 27950,
+   "etag": "0d4538db7f7ac1b1cc2343cd9843d3a6"
   }
  },
- "generated_at": "2026-12-14T21:25:58Z"
+ "generated_at": "2026-12-14T23:29:35Z"
 }
