@@ -106,6 +106,7 @@ Xem `AGENTS.md`. ID folder không bao giờ đánh lại số. Mỗi bài ghi nh
 | ID | Bài | Tags 4 chiều |
 |---|---|---|
 | 400 | [Tổng quan Mắt](400-tong-quan-mat-thi-giac/lesson.md) | Tổng quan, bảng DDx |
+| 3441 | [**Lệch & sa thể thủy tinh: Marfan – homocystinuria – cầu thể thủy tinh nhỏ** — **lệch tự phát FBN1 87,3% / ADAMTSL4 6,9%**; lệch thể thủy tinh ở Marfan **30,2–62,1%** (GeneReviews ~60%), hướng **trên–thái dương 50–85%**; homocystinuria **dưới–mũi > 90%** ca không điều trị ở thập niên 3, **tHcy mục tiêu < 100 µmol/L**, giãn gốc ĐMC **21%**; **cầu nhỏ: glaucoma 51%, góc đóng 75%, mù 20–30%, khúc xạ −13,5 ± 5,5 D**; **UBM 48 MHz: decentration 1,6 ± 1,1 mm ngang / 1,5 ± 1,2 mm dọc**; mổ theo **số giờ zonule đứt** (**≤ 4 giờ CTR + PCIOL; 3–9 giờ Cionni; ≥ 9 giờ SFIOL/IOL mống mắt**); **bong võng mạc sau mổ 4,7%**; CT **floating lens sign** (IOL thẳng, thể thủy tinh lồi hai mặt)](3441-lech-va-sa-the-thuy-tinh/lesson.md) | `pattern:lech-the-thuy-tinh` `pattern:sa-the-thuy-tinh` `pattern:cau-the-thuy-tinh-nho` `pattern:phacodonesis` `pattern:goc-dong` `vung:mat` `vung:the-thuy-tinh` `vung:nhan-cau` `protocol:UBM` `protocol:AS-OCT` `protocol:CT-hoc-mat` `protocol:sieu-am-B` |
 | 411 | [Siêu âm nhãn cầu](411-sieu-am-nhan-cau/lesson.md) | `protocol:sieu-am` |
 | 410 | [Giải phẫu hốc mắt](410-giai-phau-hoc-mat/lesson.md) | `anatomy:hoc-mat` |
 | 420 | [Vỡ sàn & khoang](420-vo-san-hoc-mat/lesson.md) | `pattern:vo-xuong` `vung:hoc-mat` |

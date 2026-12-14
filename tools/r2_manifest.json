@@ -38355,7 +38355,27 @@
    "sha256": "6402dd21404a083dce40744ba80974f9bdb77bfcb836b5ed34b350c148147947",
    "size": 82442,
    "etag": "a4aa589f2c92f56108b51462a99291aa"
+  },
+  "3441-lech-va-sa-the-thuy-tinh/images/3441_lech-the-thuy-tinh_Microspherophakia_PMC10230448-F1-CCBY.jpg": {
+   "sha256": "9cc3c0e3f3f9f26f73946e7dd12cf2b3ee6c71945744a94defa5d322290691e0",
+   "size": 111479,
+   "etag": "186852920efe6043481249202de32d7d"
+  },
+  "3441-lech-va-sa-the-thuy-tinh/images/3441_lech-the-thuy-tinh_SieuAmB_PMC9515901-F1-CCBY.jpg": {
+   "sha256": "dc1b02c8e9c3d875e3dd49dec75c6dd5ff3147a946f5255cf1829286eef0a507",
+   "size": 71591,
+   "etag": "0f5afa2567a647dca509239fa6a013c4"
+  },
+  "3441-lech-va-sa-the-thuy-tinh/images/3441_lech-the-thuy-tinh_CT_PMC9515901-F2-CCBY.jpg": {
+   "sha256": "ec49928cc570ae853c7822fcc5a6854528ea0df940eedb862d5abb143c30fbb8",
+   "size": 44368,
+   "etag": "1dcd8b531d3fde4bb6bd94607afc597d"
+  },
+  "3441-lech-va-sa-the-thuy-tinh/images/3441_lech-the-thuy-tinh_UBM_PMC13585348-F1-CCBYNCSA.webp": {
+   "sha256": "3c8beca33d8f9894abede0b3de79a6cedaaa5808ecdd16b026e4f8b153315c86",
+   "size": 171862,
+   "etag": "1033fe8c961709b062d631b2ae3597fa"
   }
  },
- "generated_at": "2026-12-14T07:36:32Z"
+ "generated_at": "2026-12-14T09:35:57Z"
 }
