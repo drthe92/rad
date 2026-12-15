@@ -38700,7 +38700,42 @@
    "sha256": "a6bb1656c7bacc8eeec05974f09b52bdfd4c72b03db786417c54c87d0daae2ab",
    "size": 89020,
    "etag": "6de9a62dd54b39e9c289ad797ff76413"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_PK-DALK-MK-PMC11437438-Fig1.jpg": {
+   "sha256": "f9bdd6cb6e7de877ee2109a02b33f5a644d79cea11883997fd638b1959669499",
+   "size": 64816,
+   "etag": "b40d2931091326f40091b757e8eb34f3"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_PK-endotheliitis-PMC12372037-Fig1.jpg": {
+   "sha256": "280dfe4b81c16930296758524110a9f35ae454835b3155a6fd5a6a98bf536327",
+   "size": 69934,
+   "etag": "dbcf32eeeb089b184034ba2f6b6e720d"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_DALK-PED-PMC12405224-Fig2.jpg": {
+   "sha256": "c2bfde65cf770e5978906c2176759ac4902bc9160a026a51e9958d8d85bf4d46",
+   "size": 110052,
+   "etag": "0a1c1f423a68328df75ea1fb81e2c8a5"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_PK-dendrite-PMC12405224-Fig3.jpg": {
+   "sha256": "2fee4c3b21f5879bbc6f8ff1917a677b65c04f82a7e5f22a995ad47377be474e",
+   "size": 121065,
+   "etag": "48330ff937786805317edcbfc8925e32"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_DSAEK-PED-PMC13804858-Fig2.webp": {
+   "sha256": "07ea09b78ab77a5db6b7ded507ce13d0ccc1f1b958e83bb2a6fd4c7da725d2c3",
+   "size": 35074,
+   "etag": "7902622f97c993174f08408afa71fbdd"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_dendrite-PMC12372037-Fig2.jpg": {
+   "sha256": "0fafbf4cde15a9d0734570a591d00d2ac7566435758fe32232c9b530cfbb8fd8",
+   "size": 103613,
+   "etag": "990b01909b100a561fd3755c1e5d8a54"
+  },
+  "3482-hsv-tai-phat-sau-ghep-giac-mac/images/3482_hsv-sau-ghep_DSAEK-PED-dendrite-PMC13804858-Fig4.webp": {
+   "sha256": "02e1942e4b4990c63e345725dd28b4718cada061f123811f39f15afcecdd3fed",
+   "size": 32072,
+   "etag": "62e084cd021fd95cb1c84c90d7d652b0"
   }
  },
- "generated_at": "2026-12-15T11:37:13Z"
+ "generated_at": "2026-12-15T13:29:47Z"
 }
