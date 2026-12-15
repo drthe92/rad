@@ -38670,7 +38670,37 @@
    "sha256": "6c336fa1f570cafa6936aeb5ec11cbec6ba3521c76ed6591e4fcf8299e25fbb2",
    "size": 316348,
    "etag": "fdef81f9f49307e4f5bc267e2569d378"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_vault-AS-OCT_PMC12468152-Fig1.jpg": {
+   "sha256": "c6304709ab9d3b799722cd0dab888b113d0e8023d5152f59c7156f50e572139e",
+   "size": 73390,
+   "etag": "ea401d506ab3fa92003b31f03ca3c1c7"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_hyperopic-angle-PrePostOCT_PMC12468152-Fig3.jpg": {
+   "sha256": "4e35e4a12e22cef5fed5ff9c49d5ffb6c7b4d29ad0de2ecef2d540492f464ae3",
+   "size": 91426,
+   "etag": "aecf04d95d80c5d59e26f1e9e865aee6"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_narrow-angle-case_PMC7668562-Fig3.jpg": {
+   "sha256": "bf560aea4b0f232192bea2e2696fab34a0a0bb812a57fea86beb022f4a5f384e",
+   "size": 98376,
+   "etag": "e4a9e3405deab9fe986ac7384aefc718"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_UBM-STS-CLR_PMC10559582-Fig2.jpg": {
+   "sha256": "a360274045109815f6329703e9c05e2d57664f12fd8ba8f1c2db05637715beb3",
+   "size": 42499,
+   "etag": "1066d08c84db43b4b3254acbd98c8ebe"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_angle-closure-AS-OCT_PMC12468152-Fig2.jpg": {
+   "sha256": "6380def36ee54e06430e185c154bd0703686a0f699f09feb3600efe304ea0d56",
+   "size": 52590,
+   "etag": "9c090abd772ee13acbea2e305ee5ede0"
+  },
+  "3455-icl-phakic-va-goc-dong/images/3455_icl-goc-dong_lighting-vault_PMC12468152-Fig4.jpg": {
+   "sha256": "a6bb1656c7bacc8eeec05974f09b52bdfd4c72b03db786417c54c87d0daae2ab",
+   "size": 89020,
+   "etag": "6de9a62dd54b39e9c289ad797ff76413"
   }
  },
- "generated_at": "2026-12-15T09:35:10Z"
+ "generated_at": "2026-12-15T11:37:13Z"
 }
