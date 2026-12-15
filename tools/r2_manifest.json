@@ -38735,7 +38735,32 @@
    "sha256": "02e1942e4b4990c63e345725dd28b4718cada061f123811f39f15afcecdd3fed",
    "size": 32072,
    "etag": "62e084cd021fd95cb1c84c90d7d652b0"
+  },
+  "423-fistula-xoang-hang/images/423_CCF_EDI-OCT_PMC4234361-Fig3.jpg": {
+   "sha256": "32707db1a3d7627a95524d690c4b879f24489929ddeacc6cf8d01af42cfc2eed",
+   "size": 145025,
+   "etag": "a708ba86af92e96e3cdd3d653681ad34"
+  },
+  "423-fistula-xoang-hang/images/423_CCF_DSA-doi-ben_PMC6060543-Fig5.jpg": {
+   "sha256": "6e37a64f5681d5893c55f1089aed40d011ac9c5892cf9d0128f4526a4d77bb9e",
+   "size": 46688,
+   "etag": "826e1b8eafef0dbf042d9286d3499ef3"
+  },
+  "423-fistula-xoang-hang/images/423_CCF_DSA_PMC13622964-Fig4.jpg": {
+   "sha256": "9172ba562aa8e1e91e4a19d64a18735fc2559a7720ef07591bc956c4937cc050",
+   "size": 233140,
+   "etag": "78cf7896b63a38b42589cc2b68d4160c"
+  },
+  "423-fistula-xoang-hang/images/423_CCF_Fundus-3-diem_PMC6731213-Fig1.jpg": {
+   "sha256": "a26de30911e53ab2f882ae04a2007968b32db18b22ecc6dc3266519348f3a083",
+   "size": 51454,
+   "etag": "e038dc39f81e27b3dd0c274ec9dec81e"
+  },
+  "423-fistula-xoang-hang/images/423_CCF_MRI-T2_PMC6060543-Fig4.jpg": {
+   "sha256": "2a552c1b5417deb1f5d571322b95416466b3f8e89ab96fe3c9ed0fe26a79ec53",
+   "size": 76304,
+   "etag": "5f27c6369d1f8636387fbe162f9c8aea"
   }
  },
- "generated_at": "2026-12-15T13:29:47Z"
+ "generated_at": "2026-12-15T17:39:46Z"
 }
