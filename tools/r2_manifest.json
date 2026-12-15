@@ -38585,7 +38585,32 @@
    "sha256": "3dcc2e387f71b54229c3e09cd5b261192c9ece5956acf91d47e37b5018a10585",
    "size": 27950,
    "etag": "0d4538db7f7ac1b1cc2343cd9843d3a6"
+  },
+  "3533-viem-noi-nhan-cap-sau-phaco-vs-tass/images/3533_TASS-slitlamp2_IJO-2024-fig1.jpg": {
+   "sha256": "97b311c8d08df6972675860287fa3a797dfa7aa8b65310cf953e7db2afc36dd3",
+   "size": 38078,
+   "etag": "a89d880ec2fca4711499c47f7b485059"
+  },
+  "3533-viem-noi-nhan-cap-sau-phaco-vs-tass/images/3533_IE-hypopyon_IJO-2017-fig3.jpg": {
+   "sha256": "2a8b4813905f692ecad3d270070c58a975af28f3173d3ea424c10c39692d87b2",
+   "size": 72365,
+   "etag": "3d4dbf6e99a76d1964b4022dcdbd25c9"
+  },
+  "3533-viem-noi-nhan-cap-sau-phaco-vs-tass/images/3533_TASS-slitlamp_MEAJO-2023-fig1.jpg": {
+   "sha256": "30f4d22b9c25a497340e65f667259a34b791d2fa4da8eb6a13d84ef334b769d5",
+   "size": 25161,
+   "etag": "4b8feaa8539ab947220a89f8b5cd199e"
+  },
+  "3533-viem-noi-nhan-cap-sau-phaco-vs-tass/images/3533_IE-hypopyon-Bscan_BMCO-2026-fig1.jpg": {
+   "sha256": "57a64449d47405083ae3eef3ba357afd4bee152878dc4fc9bba7a384f3a5993f",
+   "size": 274206,
+   "etag": "a6a121b53329141c360c47fe2f41c8f8"
+  },
+  "3533-viem-noi-nhan-cap-sau-phaco-vs-tass/images/3533_IE-Bscan-serial_BMCO-2026-fig1.jpg": {
+   "sha256": "79c73f8a3cc5566801abaabcb6f3f72d1cb00f3553af15cefc1c56db08d0869c",
+   "size": 250765,
+   "etag": "99cb5f284389076b2729bc951199b401"
   }
  },
- "generated_at": "2026-12-14T23:29:35Z"
+ "generated_at": "2026-12-15T05:29:18Z"
 }
