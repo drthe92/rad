@@ -38775,7 +38775,42 @@
    "sha256": "9f8668655884a91f7e55496c62914319de0c6f341bc978f439c2e500caa8e984",
    "size": 123561,
    "etag": "69362ab943b8b891b9e9aa59ff4118d4"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_MRI_PMC13283293-Fig2.jpg": {
+   "sha256": "79ae3dc924292996b7c0946e7c4684d55aed55b4ca149d06032a38ddaa8b1586",
+   "size": 43585,
+   "etag": "92edcf0af33f77445af870815784b4ad"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_CT-tui-le_PMC11732212-Fig2.jpg": {
+   "sha256": "8cf24a41b664ccd2f1e8b2a814a55735e513f43a0db01f07e39684fea7e5d046",
+   "size": 104566,
+   "etag": "ad7d117b7531b15b8f14651995a56002"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_MRI-ALL_PMC11893699-Fig31.jpg": {
+   "sha256": "636da83668ad5b7253cf2d5f5a89dd1d807bf2138bffb303d32459e28b3b5e7c",
+   "size": 139613,
+   "etag": "d69f512521de0703810bea0ca9ab3432"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_CT-PET_PMC13283293-Fig6.jpg": {
+   "sha256": "88ae4c2b8bdf36f3174da1156607f3213d263b36e6fd5c87dc19a220502d54d3",
+   "size": 35577,
+   "etag": "f4d0a2a0e48c9ec3b5a0741316615f40"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_DWI-ADC_PMC13283293-Fig4.jpg": {
+   "sha256": "74b802e49415f692edd3858879a2a113c20a431b146f66c3bb339738903880ba",
+   "size": 41777,
+   "etag": "7470993f9106289e93e013aabf861419"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_MRI-sau-tiem_PMC13283293-Fig3.jpg": {
+   "sha256": "8a2c42ebc5213798411884896ec63539b9c87317ef1b9c054ea9bf32186fd3cc",
+   "size": 50353,
+   "etag": "fc167efe68a4f91d6773cfea9f654ee0"
+  },
+  "3500-u-lympho-burkitt-hoc-mat-tre/images/3500_u-lympho-burkitt-hoc-mat_MRI-xoang_PMC11923752-Fig2.jpg": {
+   "sha256": "22a7cc27f3c20707ff783ab6f1d11cf5547f605de4953c685f66cbfc486bc544",
+   "size": 566070,
+   "etag": "515ff4d45972ea349b3622e655953368"
   }
  },
- "generated_at": "2026-12-15T19:24:29Z"
+ "generated_at": "2026-12-15T21:41:58Z"
 }
