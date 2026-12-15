@@ -38810,7 +38810,42 @@
    "sha256": "22a7cc27f3c20707ff783ab6f1d11cf5547f605de4953c685f66cbfc486bc544",
    "size": 566070,
    "etag": "515ff4d45972ea349b3622e655953368"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_CT-AmTinh_PMC10704063-F2-CCBY.jpg": {
+   "sha256": "56234d6be31183c2a504abedd11315dade56eb6484e5b2304ce983a0a8d66cb4",
+   "size": 66894,
+   "etag": "2df90729a1c5098c76e93ee9765053e4"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_Mat-Hyphema_PMC12503734-F2-CCBYNC.jpg": {
+   "sha256": "c47cc1254cf0ca15af03b76352d9d13aa576d8fb198a54072a40ac88ba4783c2",
+   "size": 90851,
+   "etag": "88f0fd41eba9e5909fd2a5619b3d643f"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_Mat-Bystander_PMC12095323-F5-CCBY.jpg": {
+   "sha256": "2b4875778db8b064e1b304f99ed48790d61c5107dcd471b6e27bd23d98712853",
+   "size": 47767,
+   "etag": "2aa0f7530273c8ec674f31f8ec56869f"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_CT-GlobeRupture_PMC10704063-F1-CCBY.jpg": {
+   "sha256": "9a18032d11dbe3bf772f7c5cabdeb6c60cd1b23f61511b84d632c2e598975332",
+   "size": 207322,
+   "etag": "bceafc64e7738a775a06c107b7f3ee9e"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/composite_3487_CT-vo-nhan-cau-vs-am-tinh.jpg": {
+   "sha256": "63c992512f0b6a6282a377c3f4f30c2e306dd8bbe4819e9f0153e53273b6a742",
+   "size": 116429,
+   "etag": "433b7bfa9f8ddd5fb1d92e0cd8034e89"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_TheThuyTinh-Cataract_PMC12503734-F6-CCBYNC.jpg": {
+   "sha256": "7f9a19298e591596a12b864119d17fc200c63ee5c6f9a32e8c05620b08cba0b1",
+   "size": 161301,
+   "etag": "c8ef22afcc4f2103be5f26687d99e831"
+  },
+  "3487-chan-thuong-mat-phao-no-tre/images/3487_chan-thuong-phao-no_CungMac-Prolapse_PMC12503734-F4-CCBYNC.jpg": {
+   "sha256": "7e63253f9042e692d717fcfd5b5215019fd33d5659bc85b34e43893ef2b33e0a",
+   "size": 128867,
+   "etag": "6247bacbc40a51918ac88dd6a57f8c94"
   }
  },
- "generated_at": "2026-12-15T21:41:58Z"
+ "generated_at": "2026-12-15T23:30:37Z"
 }
