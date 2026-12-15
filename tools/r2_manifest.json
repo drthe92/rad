@@ -38760,7 +38760,22 @@
    "sha256": "2a552c1b5417deb1f5d571322b95416466b3f8e89ab96fe3c9ed0fe26a79ec53",
    "size": 76304,
    "etag": "5f27c6369d1f8636387fbe162f9c8aea"
+  },
+  "3509-benh-than-kinh-thi-do-amiodarone/images/3509_benh-than-kinh-thi-do-amiodarone_co-che-RGC_PMC9496374-Fig9.jpg": {
+   "sha256": "3a1d98ffe2978e55ab2fab55a8b69d12906534f65109c56a0eee2403c68fcbfb",
+   "size": 50159,
+   "etag": "4de45132d49e5ccdaf919c2be0c8715a"
+  },
+  "3509-benh-than-kinh-thi-do-amiodarone/images/3509_benh-than-kinh-thi-do-amiodarone_giac-mac-day-mat-thi-truong_PMC12000077-Fig1.jpg": {
+   "sha256": "c0def823039bdf09fdff254e3854be65e663429f62f121a72bed13bffe698b85",
+   "size": 127180,
+   "etag": "f2fde5d8855d3afc00d2ec225342e23e"
+  },
+  "3509-benh-than-kinh-thi-do-amiodarone/images/3509_benh-than-kinh-thi-do-amiodarone_theo-doi-sau-ngung_PMC12000077-Fig2.jpg": {
+   "sha256": "9f8668655884a91f7e55496c62914319de0c6f341bc978f439c2e500caa8e984",
+   "size": 123561,
+   "etag": "69362ab943b8b891b9e9aa59ff4118d4"
   }
  },
- "generated_at": "2026-12-15T17:39:46Z"
+ "generated_at": "2026-12-15T19:24:29Z"
 }

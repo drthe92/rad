@@ -3227,7 +3227,7 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-11 — viết **3490** (bệnh mắt do cGVHD): NIH 2014 Schirmer **≤5 mm** nhưng bỏ khỏi thang độ nặng; ICCGVHD **0–11** (chắc chắn **≥8 / ≥6**); 68 mắt Schirmer trung vị **2 mm**, **32%** tiến triển, **16%** PED, **9%** mỏng–thủng, **13%** LSCD, **OR 2,73/2,62**; bệnh mắt trung vị **9 tháng**, **25%** sau ngừng ức chế miễn dịch; tacrolimus **55% vs 23%**, scleral **20/40 → 20/25**; 4 ảnh CC BY / CC BY-NC-SA, R2 4/4.
 - Flip #9535 → xong; append #9536 (**3491**, CMV retinitis sau ghép tế bào gốc — đã check_duplicates); verify PASS 9/9, parity 0.
 - 2026-12-11 — 3419 viêm màng bồ đào do lao (COTS): 5 ảnh CC BY-NC-SA 4.0 (PMC7690544, PMC6380144); verify 9/9; append 3494 Dengue.
-2026-12-11 | 3494 dengue retinopathy: 5 ảnh CC BY-NC-SA (PMC4463561, PMC10062082); gộp 1.394 ca maculopathy 6%/hemorrhage 8%; verify chờ.
+2026-12-11 | 3494 dengue retinopathy: 5 ảnh CC BY-NC-SA (PMC4463561, PMC10062082); gộp 1.394 ca maculopathy 6%/hemorrhage 8%; verify PASS 9/9.
 2026-12-11 | Nâng cấp 400 (hàng DDx + link), README; BACKLOG flip 9537→xong, append 3495 scrub typhus (check_duplicates OK).
 ## 2026-12-11 — 3421 viêm màng bồ đào do sarcoidosis
 - Viết 3421 (IWOS 2019, 6 ảnh CC BY 4.0, mục 7 + 4 câu ôn); verify PASS 9/9 (1531 bài/1531 card); push OK lần 1; flip 9483, append 3496 Heerfordt.
@@ -3314,3 +3314,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - **2026-12-15** — viết **3482** (HSV sau ghép giác mạc): 40/411 (9,73%), 65% trong 1–3 tháng; tái phát 14,77% vs mới 8,36%; PED sau EK 0,9%; 7 ảnh CC BY 4.0; flip mục 3482 → xong, thêm khoảng trống 3531 (band keratopathy).
 - 2026-12-15 — Nâng cấp **423** (CCF biểu hiện mắt) thay cho ID 3523 (trùng chủ đề 423): 7 ảnh CC BY/CC BY 2.0, CTA/MRI/DSA/EDI-OCT, Barrow A–D, mục 7 + câu hỏi ôn tập; verify PASS 9/9; push OK.
 - 2026-12-15 — flip #9545 (3523) → xong (nâng cấp 423); append 1 khoảng trống 3554 (test bóng chẹn ICA/tiêu chuẩn hy sinh ICA) đã check_duplicates.
+- 2026-12-15: viết 3509 (AAON — bệnh thần kinh thị do amiodarone): 3 ảnh CC BY 4.0 (PMC12000077, PMC9496374), mục 7 + 4 câu ôn tập, verify PASS 9/9.
+- 2026-12-15: flip 3509 → xong; append 3555 (PDE5i–NAION, check_duplicates OK).
