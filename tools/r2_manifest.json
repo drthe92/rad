@@ -39105,7 +39105,57 @@
    "sha256": "2ae07ea6a2f0a6f2d542b8574eb8fd75ca8c44170c617f2a874d1b81e6bb1316",
    "size": 274035,
    "etag": "613342940f21f1569320d0b17be1cb84"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_pv-mat-khong-seo_SlitLamp_PMC6504727-Fig4.jpg": {
+   "sha256": "9e0d37758ceb1acf9a1959af9a95cb48f3c0cec9744c5bd45e0b64e8ce0bcae6",
+   "size": 28098,
+   "etag": "151f76264447fc5c191711c9143cd5ca"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_pv-da-niemmac_Clinical_PMC6504727-Fig3.jpg": {
+   "sha256": "a4501740681874168b3d9b2994a359d415360bbf7621e268d1da360e108d07d5",
+   "size": 36970,
+   "etag": "bdef5c4d4f06e31c1e173e5a3bbba000"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_liga-ectropion_Clinical_PMC10043643-Fig2.jpg": {
+   "sha256": "9d3dc2e8d77bb5b9fb233507d923c6176186ab99d3eb47ab36889e7ad2bc732a",
+   "size": 119919,
+   "etag": "bb69e90951235998474d5ba50def1279"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_liga-mat_SlitLamp_PMC11924360-Fig1.jpg": {
+   "sha256": "2d604f1707cac28d8f5bf2d302cd569dca1bc95cfd1d59b3eb8f556a957faaf6",
+   "size": 73537,
+   "etag": "f4a17ef3003fc28a11a05f565159fb07"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_mmp_DIF_PMC12418853-Fig4.jpg": {
+   "sha256": "af305b5f097dca4c848d93f56e5a9ee22a7b8444e47ca056c2fd24a432bf5924",
+   "size": 648126,
+   "etag": "3894076b3e7cdc867f00972fc9df5c37"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_mmp-sau-pv_SlitLamp_PMC12418853-Fig3.jpg": {
+   "sha256": "27b14ed3062a967566e419d2e0b49a02063d57e2b9d727b516cdf2fafd42699b",
+   "size": 354225,
+   "etag": "0717f7886c73a905819df950b7adaf89"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_liga_DIF-salt-split_PMC11772161-Fig1.jpg": {
+   "sha256": "d6a37990728eb52e0d38c47aae0afa3a92a17ce2557763164f582a5e05fb07f6",
+   "size": 147566,
+   "etag": "7f0392ca647f9331660a69ae042e6224"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_pv-seo-ket-mac_SlitLamp_PMC13843952-Fig1.webp": {
+   "sha256": "864d63b9b79743592c383bb191c9a18980e6f69d118863c9a6c2a0d0b4a8938a",
+   "size": 45180,
+   "etag": "d26bf58da9fb757e5b8bd1afb2c804a3"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_pv-scleritis_SlitLamp_PMC9426082-Fig1.jpg": {
+   "sha256": "22e390d424fdbe1fe7a40954c9f709a24fd82a45c55f8c50abdfbb721fafcdeb",
+   "size": 144736,
+   "etag": "4c3752a1e27add66fb37581fadb22b9c"
+  },
+  "3588-pemphigus-vulgaris-va-linear-iga-mat/images/3588_liga_histology_PMC10043643-Fig1.jpg": {
+   "sha256": "970b8f4720231df18a73d8b5398457e7a1616a17a569b10b81e1a457a2507b7d",
+   "size": 299933,
+   "etag": "7a729bc03b094e3929258bd882b99fcc"
   }
  },
- "generated_at": "2026-12-16T13:19:46Z"
+ "generated_at": "2026-12-16T15:27:21Z"
 }
