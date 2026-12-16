@@ -38870,7 +38870,32 @@
    "sha256": "9462a4673bae0e16f50091e3278eca4f951710aea3b3a7ab0f09444576497d53",
    "size": 391558,
    "etag": "a3730b3502974ad19fb8af7a080ea128"
+  },
+  "3526-benh-mat-do-leptospirosis/images/3526_leptospirosis_KP-tien-phong_PMC7690554-Fig1.jpg": {
+   "sha256": "05de7479ca1cc853d69363a4b46a6191c678e4aacaf54bef276291f572de5646",
+   "size": 34898,
+   "etag": "4dfaf589c5a464f46f9fb6a9220ee27c"
+  },
+  "3526-benh-mat-do-leptospirosis/images/3526_leptospirosis_fundus-RE-LE_PMC13453109-Fig1.jpg": {
+   "sha256": "7613bdd09de355495f37a171cbbb3ceb2415fdc0b0139e051ad6aad889d9127a",
+   "size": 52613,
+   "etag": "ae1aaa74d558bb402000b4becc0c7501"
+  },
+  "3526-benh-mat-do-leptospirosis/images/3526_leptospirosis_FFA-RE-LE_PMC13453109-Fig3.jpg": {
+   "sha256": "1b07fbe50604d8f98e220ac6fff03700fbf3f9fb76e24bef18cfdb2a57c0e963",
+   "size": 83864,
+   "etag": "93fb658bf15c753c143a4c292aac86ac"
+  },
+  "3526-benh-mat-do-leptospirosis/images/3526_leptospirosis_fundus-tien-trien_PMC13453109-Fig2.jpg": {
+   "sha256": "94051d1200ab4b099dd0364851437c8e69c8f6fb7f21fec772624101f4dd4f42",
+   "size": 45282,
+   "etag": "1f85126bb6ec53cc157aa2c0734847cc"
+  },
+  "3526-benh-mat-do-leptospirosis/images/3526_leptospirosis_dau-hieu-lam-sang_PMC11232860-Fig2.jpg": {
+   "sha256": "7229821ad3bc515a33db1d299cd4d1d676d778dadedd2dcf82d970feb1ac4ce6",
+   "size": 125307,
+   "etag": "5d9c15338b354ca604a65748ae11ee63"
   }
  },
- "generated_at": "2026-12-16T01:41:13Z"
+ "generated_at": "2026-12-16T03:29:59Z"
 }

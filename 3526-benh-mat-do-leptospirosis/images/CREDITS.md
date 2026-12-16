@@ -1,0 +1,20 @@
+# CREDITS — ảnh bài 3526 (Bệnh mắt do leptospirosis)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không ghép, không đổi màu, không đổi kích thước**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID** (không ghi tên tác giả vì chỉ đối chiếu được ở mức bài; đã đối chiếu PubMed/PMC ngày **2026-12-16**).
+
+| File | Nội dung | Nguồn (hình gốc) | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3526_leptospirosis_dau-hieu-lam-sang_PMC11232860-Fig2.jpg` | Fig. 2 — 6 dấu hiệu lâm sàng của viêm màng bồ đào leptospirosis: **(a)** đục thủy tinh thể một bên ở nữ trẻ; **(b)** thủy tinh thể trắng sữa + hypopyon; **(c)** thủy tinh thể đang tiêu; **(d)** màng dịch kính + phù gai thị; **(e)** màng dịch kính trên + xuất tiết dịch kính dưới; **(f)** viêm mạch võng mạc + màng dịch kính | *Indian J Ophthalmol* 2024;72(6):869–877, **PMC11232860** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11232860/ | **CC BY-NC-SA 4.0** | Nguyên bản, giữ nhãn (a)–(f); không crop/ghép |
+| `3526_leptospirosis_KP-tien-phong_PMC7690554-Fig1.jpg` | Fig. 1 — **(a)** mắt phải và **(b)** mắt trái: **KP mịn (mũi tên vàng)** + tế bào tiền phòng trong viêm màng bồ đào trước không u hạt sau sốt/lụt | *Indian J Ophthalmol* 2020;68(9):1975–1976, **PMC7690554** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7690554/ | **CC BY-NC-SA 4.0** | Nguyên bản, giữ nhãn (a)/(b) và mũi tên; không crop/ghép |
+| `3526_leptospirosis_fundus-RE-LE_PMC13453109-Fig1.jpg` | Fig. 1 — ảnh đáy mắt hai mắt: **(A)** mắt phải phù đĩa thị bờ mờ, xuất huyết quanh đĩa, viêm dịch kính, viêm mạch quanh đĩa (tĩnh mạch giãn, bao mạch); **(B)** mắt trái bình thường | *Rom J Ophthalmol* 2026;70(2):311–315, **PMC13453109** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13453109/ | **CC BY 4.0** | Nguyên bản, giữ nhãn A/B; không crop/ghép |
+| `3526_leptospirosis_fundus-tien-trien_PMC13453109-Fig2.jpg` | Fig. 2 — ảnh đáy mắt hai mắt lúc tiến triển: **(A)** mắt phải phù đĩa thị/viêm mạch võng mạc 360° (theo thân bài; nếp/gấp võng mạc và đục môi trường rõ hơn); **(B)** mắt trái bình thường. **Lưu ý:** chú thích Fig. 2 trong bài xuất bản bị lặp lại văn bản Fig. 1 (lỗi xuất bản); bài này mô tả theo thân bài | *Rom J Ophthalmol* 2026;70(2):311–315, **PMC13453109** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13453109/ | **CC BY 4.0** | Nguyên bản, giữ nhãn A/B; không crop/ghép |
+| `3526_leptospirosis_FFA-RE-LE_PMC13453109-Fig3.jpg` | Fig. 3 — chụp mạch huỳnh quang hai mắt: **(A)** mắt phải tăng huỳnh quang đĩa thị bờ mờ và rò thuốc tiến triển, giãn mạch và viêm mạch quanh đĩa (chưa thấy vùng thiếu máu ngoại vi ở thì này theo chú thích gốc); **(B)** mắt trái bình thường | *Rom J Ophthalmol* 2026;70(2):311–315, **PMC13453109** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13453109/ | **CC BY 4.0** | Nguyên bản, giữ nhãn A/B; không crop/ghép |
+
+## Ghi chú
+
+- **5 ảnh, 3 bài nguồn**, hai nhóm giấy phép: **CC BY 4.0** (PMC13453109) và **CC BY-NC-SA 4.0** (PMC11232860, PMC7690554). Ảnh giữ nguyên bản, không tạo tác phẩm phái sinh; khi dùng lại phải giữ giấy phép gốc và ghi công phi thương mại.
+- **Không tạo composite:** mỗi figure đã có nhãn (A/B hoặc a–f) và chú giải gốc; ghép sẽ làm mất chú giải. Các figure được đặt trực tiếp trong `lesson.md` với caption diễn giải.
+- Ảnh tải từ **PMC CDN** (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`), đúng file figure gốc trong bài.
+- **Không tải ảnh** từ PMC9616961 (giấy phép không phải CC mở rõ ràng), PMC13224220 (không có ảnh lâm sàng), PMC9773111 (chỉ có sơ đồ dữ liệu), PMC3284040/PMC7690476/PMC10938876/PMC11020203 (không dùng ảnh) và từ EyeWiki/Radiopaedia/AuntMinnie/Retina Image Bank (chỉ dẫn link).
+- **Lưu ý nguồn ảnh PMC13453109:** đây là ca trẻ **9 tuổi không điển hình** khởi phát bằng papillitis/viêm mạch (không sốt); không đại diện cho toàn bộ phổ leptospiral uveitis. Chú thích Fig. 2 bị lặp Fig. 1 trong bài gốc — đã ghi rõ bất nhất ở mục 3.1/CREDITS.
+- **Không ghi tên tác giả**: attribution dùng **tạp chí + năm + PMCID**, đã đối chiếu PubMed/PMC ngày **2026-12-16**.
