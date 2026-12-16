@@ -38945,7 +38945,47 @@
    "sha256": "4ca4ff2d1656a7256c04ca71537341fcd90e4e4cddd62792d0c955d15f4121ca",
    "size": 100853,
    "etag": "40ea2a8e497d848a91884027017d7aa3"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_leukemic-retinopathy_Fundus_PMC9351958-F1.jpg": {
+   "sha256": "1636aac3fa295628901bd20ee141e0fea02dcb83df0fc28166fac90cd5843ac5",
+   "size": 83697,
+   "etag": "ec834187a7de4e995403b36d127e6bee"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_orbital-myeloid-sarcoma_MRI_PMC7397738-F1.jpg": {
+   "sha256": "0c98861afed324ef6015468a323b56cb2943c8b0babca1b38f6a18a616feb317",
+   "size": 217989,
+   "etag": "fca46a77fbedfd1b2cb372cec676e537"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_leukemic-retinopathy_Fundus_PMC13010540-F1.jpg": {
+   "sha256": "eeaedc7908b3582bfe9702716414d6a8e72db9a75d57663bacb843f934033d35",
+   "size": 65419,
+   "etag": "38ba59e5728e800d4442c7c5c2f968c6"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_orbital-myeloid-sarcoma_MRI_PMC11893699-F29.jpg": {
+   "sha256": "cf7b2572059c41ee11e677534df21e557b2313f6d2b7b81c0f896f96b6bec24f",
+   "size": 156185,
+   "etag": "ced2f9c49bfbed43115fd05a85bcc119"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_orbital-myeloid-sarcoma_CT_PMC11893699-F30.jpg": {
+   "sha256": "d3e96070b5ac9c9ffa0311de8d32415d8a675740019732494a923bad1670c40b",
+   "size": 112965,
+   "etag": "f189e28e64c34d2bf418c9ab594e03f3"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_leukemic-retinopathy_Fundus_PMC9351958-F2.jpg": {
+   "sha256": "e7705827f700dc3ecf0684be77a9b58a2fefe0d3dcb84259461af2d9451bf57b",
+   "size": 48257,
+   "etag": "34e9a1473ad6c33988efb946bd06e8f8"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_optic-nerve-infiltrate_MRI_PMC7184527-F3.jpg": {
+   "sha256": "5b341cc5bc3eb865ad5d618bf509c7b7d1994874add1bfa156ff22bbd51e863d",
+   "size": 277957,
+   "etag": "baf67789cc759e8fbc2efadb281e52b3"
+  },
+  "3527-tham-nhiem-vong-mac-hoc-mat-do-bach-cau-cap-tre/images/3527_retinal-infiltrate_OCT_PMC7184527-F2.jpg": {
+   "sha256": "0557d9e3cb62fe2e40afb99413bac9e9f15aa3c11294b52744da26979b8f5340",
+   "size": 246122,
+   "etag": "a9b0d755dd32eb088c2bfb7f210f33fd"
   }
  },
- "generated_at": "2026-12-16T05:32:42Z"
+ "generated_at": "2026-12-16T07:22:12Z"
 }
