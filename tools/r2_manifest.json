@@ -39175,7 +39175,27 @@
    "sha256": "94dad44101eea4ea24848348add279952a05ed1cb94f2eccea5f92bbfc6f25b6",
    "size": 937700,
    "etag": "48024346c2dbbb562337c5e428b01291"
+  },
+  "3592-benh-mat-do-paraneoplastic-pemphigus-pams/images/3592_pnp-symblepharon-loet-giac-mac_Clinical_PMC4942961-Fig3.jpg": {
+   "sha256": "0ff0334651b365663b4c64a630d41a9a6f3fdc00d4a73b73eb731be346a4396c",
+   "size": 56682,
+   "etag": "beb77bea72b1947e0d73fa310da6ec98"
+  },
+  "3592-benh-mat-do-paraneoplastic-pemphigus-pams/images/3592_pnp-viem-ket-mac-tro-giac-mac_Clinical_PMC13158771-Fig3.jpg": {
+   "sha256": "b50f3e02155258ab0e6634918cde9a199db65dcc2a32194486113b92b54a9687",
+   "size": 44508,
+   "etag": "a4f48fce8f4bc02b71eb1f9c7462bbe2"
+  },
+  "3592-benh-mat-do-paraneoplastic-pemphigus-pams/images/3592_pnp-DIF-hoa-sinh_Immunofluorescence_PMC13543785-Fig2.webp": {
+   "sha256": "17f0eb70bdf1e6edbce28791fa4b7fb2d8ea5fb7fd35d907e6900d0c295e5448",
+   "size": 244238,
+   "etag": "28362ddf958558a6e7060e761c4d98a9"
+  },
+  "3592-benh-mat-do-paraneoplastic-pemphigus-pams/images/3592_pnp-ket-mac-giac-mac_Clinical_PMC13746796-Fig1.webp": {
+   "sha256": "db80c8aaa395adab1baca4d7defb045f57e80f543e68a7ca4b2e424c72283559",
+   "size": 95988,
+   "etag": "a6d0374a185b75c3cf2cf7075b3fcd48"
   }
  },
- "generated_at": "2026-12-16T17:41:17Z"
+ "generated_at": "2026-12-16T19:27:47Z"
 }
