@@ -3340,3 +3340,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-16: append gap 3591 — vôi hóa củng mạc–hắc mạc (sclerochoroidal calcification; đã check_duplicates); 141 mục chờ viết sau flip.
 - 2026-12-16: viết bài 3566 (bệnh mắt do brucellosis) — 6 ảnh CC BY/CC BY-NC-ND (3 nguồn PMC), verify PASS 9/9, push OK; flip #9702.
 - 2026-12-16: append #9704 (ID 3571, viêm kết mạc xuất huyết do enterovirus) sau check_duplicates.
+- 2026-12-16: worker viết bài **3588** (pemphigus vulgaris & linear IgA bệnh mắt) — 10 ảnh, verify chờ chạy; flip #9703 → xong, append gap **3592** (PNP/PAMS mắt) vào hàng chờ.
