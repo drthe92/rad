@@ -39075,7 +39075,37 @@
    "sha256": "9e074898b2ce60d0814ef54a2a11f32296843d6740f6ed46e6e680f14e7ed94a",
    "size": 182272,
    "etag": "f1ef15769fe1af05f0d0282edd8bfd1e"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_fundus-Bscan_PMC9001913-Fig2.jpg": {
+   "sha256": "75eed6ee679ebca1c9a31d623f07b49b225535f4285d33792d59b612e3cbf75b",
+   "size": 93473,
+   "etag": "100617776bac71a7872909c518bf6f78"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_tien-phong_PMC9001913-Fig1.jpg": {
+   "sha256": "f6822c5aafec31d30d32b938a7f8dc48e098f2d41bac33991c535c05abc1dd22",
+   "size": 57762,
+   "etag": "95fa446bd2998aa449e607ea906ce817"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_fundus-Bscan_PMC12727285-Fig2.jpg": {
+   "sha256": "2ed4b00a763c70c385fcd178265a8bb6e4e8d522403429a03ea46c6d5e8d079d",
+   "size": 109132,
+   "etag": "b5690d42c7198725a719e0d7121ebd57"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_FA-macula_PMC12590014-Fig4.jpg": {
+   "sha256": "3fc4c58e0ce3ca8e2f60d35632fd165f79f8a14224f409d93fd0538f9f113f48",
+   "size": 220998,
+   "etag": "17db90e2faa275382528a76a18787364"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_OCT-macula_PMC12590014-Fig2.jpg": {
+   "sha256": "8114a5ca2bc79a65b20c0843712cf1bcec57691cfff7deafad181c479363eb1c",
+   "size": 297296,
+   "etag": "51d54739b56da259bbfce9aa1f1b8723"
+  },
+  "3566-benh-mat-do-brucellosis/images/3566_brucellosis_fundus-PMC12590014-Fig1.jpg": {
+   "sha256": "2ae07ea6a2f0a6f2d542b8574eb8fd75ca8c44170c617f2a874d1b81e6bb1316",
+   "size": 274035,
+   "etag": "613342940f21f1569320d0b17be1cb84"
   }
  },
- "generated_at": "2026-12-16T11:36:56Z"
+ "generated_at": "2026-12-16T13:19:46Z"
 }
