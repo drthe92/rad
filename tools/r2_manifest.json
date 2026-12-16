@@ -39155,7 +39155,27 @@
    "sha256": "970b8f4720231df18a73d8b5398457e7a1616a17a569b10b81e1a457a2507b7d",
    "size": 299933,
    "etag": "7a729bc03b094e3929258bd882b99fcc"
+  },
+  "3571-viem-ket-mac-xuat-huyet-cap-enterovirus/images/3571_enterovirus_TEM_Wikimedia-CDC-ErskinePalmer-PD.jpg": {
+   "sha256": "1c2f2879f09ee600c7d5b59785e2e35b992c7b6f971453c5f4d54f4026c1f8e0",
+   "size": 27891,
+   "etag": "24874a09eef47938e36cbc697ce544b9"
+  },
+  "3571-viem-ket-mac-xuat-huyet-cap-enterovirus/images/3571_ahc-ket-mac_Clinical_PMC11573024-Fig1.jpg": {
+   "sha256": "3e9c40d173170d8e017d09b60f52ff8c7b72007b8cd512f535e8a4df22e7d65b",
+   "size": 62832,
+   "etag": "7a36c05cf5ab0e4b666828c7eda3dc14"
+  },
+  "3571-viem-ket-mac-xuat-huyet-cap-enterovirus/images/3571_ahc-hai-ben_Clinical_Wikimedia-DocJames-CCBYSA40.jpg": {
+   "sha256": "af25304f57c2c5080079ee112f510f21e8a2cdb7d467e0ef6b5e321930fdf058",
+   "size": 808807,
+   "etag": "871aa8061a7fdfc7d8b7125c12ca0449"
+  },
+  "3571-viem-ket-mac-xuat-huyet-cap-enterovirus/images/3571_ahc-xuat-huyet-ket-mac_Clinical_Wikimedia-Jmh649-CCBYSA30.jpg": {
+   "sha256": "94dad44101eea4ea24848348add279952a05ed1cb94f2eccea5f92bbfc6f25b6",
+   "size": 937700,
+   "etag": "48024346c2dbbb562337c5e428b01291"
   }
  },
- "generated_at": "2026-12-16T15:27:21Z"
+ "generated_at": "2026-12-16T17:41:17Z"
 }
