@@ -3351,3 +3351,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-16: flip #9705 (3592) → xong; append #9711 (ID 3597 — Kawasaki mắt, check_duplicates OK).
 - 2026-12-16: #9706/3595 — viết bài viêm kết mạc sơ sinh do lậu cầu & Chlamydia (5 ảnh CC BY/public domain, verify PASS 9/9, push OK); flip chờ viết → xong.
 - 2026-12-16: append gap #9712/3598 (giang mai bẩm sinh ở mắt trẻ sơ sinh, đã check_duplicates).
+
+- 2026-12-16: viết bài 3598 (giang mai bẩm sinh mắt: viêm giác mạc kẽ muộn, đáy mắt muối tiêu, Hutchinson); verify/PASS + push. Flip 3598 → xong; append gap 3600 (bệnh mắt do phong) đã check_duplicates.

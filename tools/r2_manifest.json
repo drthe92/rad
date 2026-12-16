@@ -39220,7 +39220,27 @@
    "sha256": "887c7e79c32f365434b7ca6210dbdb6761f8d5344aa81d219c602bbdf58b75fb",
    "size": 44239,
    "etag": "5b9bd58773cc4f2e5fc883db07675d53"
+  },
+  "3598-giang-mai-bam-sinh-o-mat-tre-so-sinh/images/3598_giang-mai-bam-sinh_Clinical_PMC10142165-Fig1.jpg": {
+   "sha256": "76a769455674232a7ac362aa0afd0f2509eeebb3bf23c6d110505909616ca4bc",
+   "size": 63973,
+   "etag": "3bc4623bb8e788b6a2cf34baa5224e16"
+  },
+  "3598-giang-mai-bam-sinh-o-mat-tre-so-sinh/images/3598_giang-mai-bam-sinh_UBM-PMC8026840-Fig1.jpg": {
+   "sha256": "1275933f0cd918a7355b6be00de798cd6c9916abbd4a0f50bd587f3d50d621fc",
+   "size": 78614,
+   "etag": "e714c21856b7e353ce2e1764222b9c6e"
+  },
+  "3598-giang-mai-bam-sinh-o-mat-tre-so-sinh/images/3598_giang-mai-bam-sinh_Clinical_PMC8326179-Fig2.jpg": {
+   "sha256": "9e7ed90a739251f8fd7d4d628ca2096f754a34e40af5c21cb04c2fcac384d93d",
+   "size": 508274,
+   "etag": "12f9bb2ae82c35a3e43b94932f623f01"
+  },
+  "3598-giang-mai-bam-sinh-o-mat-tre-so-sinh/images/3598_giang-mai-bam-sinh_Clinical_PMC8326179-Fig1.jpg": {
+   "sha256": "6dbfe2ea6125e045222685400ea1843b8acec4a230cf3801a18ae7290d8a44f0",
+   "size": 684643,
+   "etag": "34a3b2882989231da009e49ef9ad9f25"
   }
  },
- "generated_at": "2026-12-16T21:25:46Z"
+ "generated_at": "2026-12-16T23:23:15Z"
 }
