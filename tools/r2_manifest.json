@@ -38895,7 +38895,57 @@
    "sha256": "7229821ad3bc515a33db1d299cd4d1d676d778dadedd2dcf82d970feb1ac4ce6",
    "size": 125307,
    "etag": "5d9c15338b354ca604a65748ae11ee63"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_SlitLamp_ActaMedPhilipp2025-Fig2.jpg": {
+   "sha256": "36fdb13b9c50e57071d86fb663b07a39a61864c38b4050dca100cff12895448b",
+   "size": 68377,
+   "etag": "24b14fca7e1a81acdfc9f1d0c7f78adb"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_DieuTri_EADV2021-Fig3.jpg": {
+   "sha256": "6507b51e4954715be5a9b94c56f1f45c1e1a284965c1f137b50d8f1e1df08afd",
+   "size": 29941,
+   "etag": "3977bfb56d31d1817fad9b13c818f741"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_SlitLamp_ActaMedPhilipp2025-Fig1.jpg": {
+   "sha256": "c407e5d4fdeb99f849ab0fd1834d785e06aab375bff10fc55d1b38524603ed52",
+   "size": 65811,
+   "etag": "3a1bfd2cc0bd8ef722e740bd5da67f48"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_ChanDoan_EADV2021-Fig1.jpg": {
+   "sha256": "786764d6fc13919a367cba4b0bcb83918174f10a438a8c79755a04f6332068f3",
+   "size": 61769,
+   "etag": "b9516664e603c92f2db35e9267a2b080"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_DIF_JOOII2025-Fig2.jpg": {
+   "sha256": "c3f38ae15c81ca27928a52d00fc56332ea883c2e860d8f5748ba9e8c07371bd0",
+   "size": 65865,
+   "etag": "f92d9def4b289b3e0b7e9793ffa06c03"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_DIF_ActaMedPhilipp2025-Fig5.jpg": {
+   "sha256": "e8d0c2547e3921c57fd8c77358942ca671344ed926604a5adecc4fa4a2a1bfdc",
+   "size": 121172,
+   "etag": "9e812954118f7754ef2c6ae0e299da32"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_DieuTri_TaiwanJO2025-Fig4.jpg": {
+   "sha256": "a4729d431d0d280e5edd913c395f5ca0506e41a01bf828732ab6cfd215f5be39",
+   "size": 100521,
+   "etag": "85766a799428301275c10ffb04a07b88"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_DIF_TaiwanJO2025-Fig1.jpg": {
+   "sha256": "4f2b72d2839128eecc61342b91931bf42452e7f7a22f6d0bd0bc9570acf00978",
+   "size": 128331,
+   "etag": "406b01f434acd9f4f64554e4c37b12eb"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_SlitLamp_JOOII2025-Fig1.jpg": {
+   "sha256": "df07570809e41cd135f43d2219cc190699439997529010e335662dda56264383",
+   "size": 152437,
+   "etag": "e4fb106942f53229f6e36b4b998d365b"
+  },
+  "3529-benh-mat-do-pemphigoid-mang-niem-mac/images/3529_mmp_ToanThan_ActaMedPhilipp2025-Fig3.jpg": {
+   "sha256": "4ca4ff2d1656a7256c04ca71537341fcd90e4e4cddd62792d0c955d15f4121ca",
+   "size": 100853,
+   "etag": "40ea2a8e497d848a91884027017d7aa3"
   }
  },
- "generated_at": "2026-12-16T03:29:59Z"
+ "generated_at": "2026-12-16T05:32:42Z"
 }
