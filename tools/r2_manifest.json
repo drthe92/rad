@@ -38985,7 +38985,67 @@
    "sha256": "0557d9e3cb62fe2e40afb99413bac9e9f15aa3c11294b52744da26979b8f5340",
    "size": 246122,
    "etag": "a9b0d755dd32eb088c2bfb7f210f33fd"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_Multimodal-OCTA_PMC6023599-Fig1.jpg": {
+   "sha256": "7fa0fae2e26c280f6fbf342bc6808f4afa600de0a5c60c44835a8f6694be1352",
+   "size": 136195,
+   "etag": "1318546e54eed35f2f171045216882d5"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_Fundus_PMC10629129-Fig1.jpg": {
+   "sha256": "085fc0487b671ea9afcf294866f86ab7b825fe77054454e0297a4bc500d9ebf9",
+   "size": 111143,
+   "etag": "1d645211d65acb760ca67c5fc60e3b25"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-CKD_PMC8801352-Fig4.jpg": {
+   "sha256": "0eb46c20af4f87a4c60d3db1ba1766a12ea854cd4f8f6fb13ad5f0c6ac3a3134",
+   "size": 432753,
+   "etag": "a77e52514492c93fe88d5708198a3048"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-ILM_PMC10967151-Fig1.jpg": {
+   "sha256": "50b6a7c912dfe85ff2ae8a3f4f736f4486fadac219077f27d4418a6f7d234f1a",
+   "size": 103746,
+   "etag": "a7735d31f613b91d6b37495a439decfc"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-PAMM_PMC10629129-Fig2.jpg": {
+   "sha256": "87914be9c0e48c53c0681b86ab898efce89beafc285227713486c7225195de65",
+   "size": 193393,
+   "etag": "5ec2bff415fe324667d932402cf5d049"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-10ngay_PMC10967151-Fig2.jpg": {
+   "sha256": "7f541610b4de06dc8e6e70613f37d14f188d6715c6504fbe401a0aba8dca2289",
+   "size": 104545,
+   "etag": "a744dde5502823ef4988354995b92062"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_Fundus-PMC4302349-Fig1.jpg": {
+   "sha256": "fd2c029fca516996264a0f8e68342dd44ee2ed963f1a52b86cd49bafc06712b6",
+   "size": 20289,
+   "etag": "f9d188a61f8788be38990eb93c153668"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_Fundus-FA_PMC5876418-Fig1.jpg": {
+   "sha256": "a6e12992d616264d7d471de8cce94315517664f98b4f73cfaeec0f5ac2971797",
+   "size": 169860,
+   "etag": "43898f635abe992815f2a8a6929f02e2"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-SRF_PMC10493057-Fig2.jpg": {
+   "sha256": "9861d8b758902bfba02c03090a0bb32f6b86d9183e7cd4f6a00f9726d9fdfd29",
+   "size": 153509,
+   "etag": "7750b4ffc8f9c5bf8cf6b3d2d09d31b9"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCT-RNFL_PMC4302349-Fig4.jpg": {
+   "sha256": "8ae44aa0db09c01e4de2fba1da2dca5455daac6f500482b0145c8aa966648214",
+   "size": 40750,
+   "etag": "140629652f7aa7536862486384be3160"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCTA-3thang_PMC6868727-Fig2.jpg": {
+   "sha256": "e0e8a7b9668d8391c6197c873d7a2a721c26da88b67fb8a98436450c90908eaf",
+   "size": 127691,
+   "etag": "e77dc1ca305d249f536a56708bbcfd94"
+  },
+  "3563-benh-vong-mac-purtscher-va-purtscher-like/images/3563_purtscher_OCTA-honeycomb_PMC6868727-Fig1.jpg": {
+   "sha256": "d08ec589b539b99eb7eac19a960de023e7e1c5083134c1fd8955aa9b5e2a53d7",
+   "size": 138457,
+   "etag": "fdee2ce0c3c67dcb2bd5658ea9348031"
   }
  },
- "generated_at": "2026-12-16T07:22:12Z"
+ "generated_at": "2026-12-16T09:43:45Z"
 }
