@@ -39195,7 +39195,32 @@
    "sha256": "db80c8aaa395adab1baca4d7defb045f57e80f543e68a7ca4b2e424c72283559",
    "size": 95988,
    "etag": "a6d0374a185b75c3cf2cf7075b3fcd48"
+  },
+  "3595-viem-ket-mac-so-sinh-lau-cau-chlamydia/images/3595_on-chlamydia-mi_Clinical_PMC11318493-Fig1.jpg": {
+   "sha256": "f919c7a72177941bf6f1a1a2b7ba49c1fe96ba0ac706ade1635ea9d0d5d54543",
+   "size": 113488,
+   "etag": "f9d306c96be756c25dbe3a59c23b8e95"
+  },
+  "3595-viem-ket-mac-so-sinh-lau-cau-chlamydia/images/3595_on-chlamydia-ket-mac_Clinical_PMC11318493-Fig2.jpg": {
+   "sha256": "4a9e42696a3157f4ebad422038333d32a32bb3998fff5f0f318b71ae468dd7c9",
+   "size": 85483,
+   "etag": "32bb675922db6bd80057106432688bc0"
+  },
+  "3595-viem-ket-mac-so-sinh-lau-cau-chlamydia/images/3595_loet-thung-giac-mac-lau-cau_Clinical_PMC12076035-Fig5.jpg": {
+   "sha256": "05a9fa6644ba979877bb5d028c850b5d7e60406eec3afa2f59126c59754b6539",
+   "size": 91475,
+   "etag": "25449fbe86e1e7eddd8d03929cccf6c9"
+  },
+  "3595-viem-ket-mac-so-sinh-lau-cau-chlamydia/images/3595_on-nang-viem-mo-te-bao-hoc-mat_Clinical_PMC10866719-Fig4.jpg": {
+   "sha256": "7b2a8346e6b577af178377186366043d78fe365cf9c6f39e66c359b6041d6eab",
+   "size": 103395,
+   "etag": "e02fbc838dbf57330fc9c66777a36c4d"
+  },
+  "3595-viem-ket-mac-so-sinh-lau-cau-chlamydia/images/3595_on-lau-cau-so-sinh_Clinical_PMC12483108-Fig1.jpg": {
+   "sha256": "887c7e79c32f365434b7ca6210dbdb6761f8d5344aa81d219c602bbdf58b75fb",
+   "size": 44239,
+   "etag": "5b9bd58773cc4f2e5fc883db07675d53"
   }
  },
- "generated_at": "2026-12-16T19:27:47Z"
+ "generated_at": "2026-12-16T21:25:46Z"
 }
