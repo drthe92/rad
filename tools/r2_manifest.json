@@ -38845,7 +38845,32 @@
    "sha256": "7e63253f9042e692d717fcfd5b5215019fd33d5659bc85b34e43893ef2b33e0a",
    "size": 128867,
    "etag": "6247bacbc40a51918ac88dd6a57f8c94"
+  },
+  "3512-u-tuyen-yen-xam-lan-xoang-hang/images/3512_u-tuyen-yen-xam-lan-xoang-hang_Knosp-3A-3B_MRI-PMC8810816-Fig3.jpg": {
+   "sha256": "1c8b27eded3ff1ef0ad84d018ff91b4dc07dba47bdda35c88295e307a8d36777",
+   "size": 106323,
+   "etag": "5d99a2cb6d285ed77c38807e95a2fc2e"
+  },
+  "3512-u-tuyen-yen-xam-lan-xoang-hang/images/3512_u-tuyen-yen-xam-lan-xoang-hang_Knosp-gioi-han_PMC13124751-Fig1.jpg": {
+   "sha256": "42ee0dad2787539137545fda683a96e2c99eb5f3a660dd4f8ce05a824d0b93be",
+   "size": 82984,
+   "etag": "90acde505b4fd38acc518a5df3bd172a"
+  },
+  "3512-u-tuyen-yen-xam-lan-xoang-hang/images/3512_u-tuyen-yen-xam-lan-xoang-hang_chiasm-compression_PMC13578009-Fig14.webp": {
+   "sha256": "6a8be2a003d459fe9945c8f2eeed5e3279c78f64e5630b9b39dc25eabc263feb",
+   "size": 59922,
+   "etag": "32d143d100f174a051aa0d43c40309cd"
+  },
+  "3512-u-tuyen-yen-xam-lan-xoang-hang/images/3512_u-tuyen-yen-xam-lan-xoang-hang_Knosp-MRI-cac-do_PMC13578009-Fig18.webp": {
+   "sha256": "3ddf396a5fc52a119064fe809f596b5f3f71a7a040574d1b779eee73cc4f3d4d",
+   "size": 50150,
+   "etag": "38bee16fb09469381c635f31cef15324"
+  },
+  "3512-u-tuyen-yen-xam-lan-xoang-hang/images/3512_u-tuyen-yen-xam-lan-xoang-hang_Knosp-4_MRI-PMC9719827-Fig1.jpg": {
+   "sha256": "9462a4673bae0e16f50091e3278eca4f951710aea3b3a7ab0f09444576497d53",
+   "size": 391558,
+   "etag": "a3730b3502974ad19fb8af7a080ea128"
   }
  },
- "generated_at": "2026-12-15T23:30:37Z"
+ "generated_at": "2026-12-16T01:41:13Z"
 }
