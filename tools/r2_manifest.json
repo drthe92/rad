@@ -39045,7 +39045,37 @@
    "sha256": "d08ec589b539b99eb7eac19a960de023e7e1c5083134c1fd8955aa9b5e2a53d7",
    "size": 138457,
    "etag": "fdee2ce0c3c67dcb2bd5658ea9348031"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_bang-he_PMC8290142-Fig1.jpg": {
+   "sha256": "771f77768e9eccda34f5bdebe4c1d82da87b8ce1df7ab6074d59c95fcd23b8a1",
+   "size": 59377,
+   "etag": "57946d39712c60e9312e4f3d5a1d9d33"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_DSA-SPECT_PMC12778850-Fig2.jpg": {
+   "sha256": "acb2e501f82c87886dd8d67881c37e11591d7df41379f365203162edec670278",
+   "size": 76117,
+   "etag": "0513e128b6515c314054b2e4aaac01a2"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_OphA-flow_PMC8280328-Fig1.jpg": {
+   "sha256": "8cc468722ba0818a6213c35ed6f9bc10e0987aa49ec2ee197498ef4adff36356",
+   "size": 91114,
+   "etag": "3b81c9755f8cdf76fdf240442dc22672"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_DSA-bong_PMC10140503-Fig2.jpg": {
+   "sha256": "18132742a47ddb52f3260d28a2fb68063824cce3dd05a0eba93d09c4d40aa015",
+   "size": 90192,
+   "etag": "39e6b57d015927be8db8bea24f4fe981"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_DSA-rSO2_PMC8290142-Fig3.jpg": {
+   "sha256": "1e7b5e87ab02357ee7680a867be7a62ff579d682df03e38f8211f26e7404388e",
+   "size": 88488,
+   "etag": "2bb22557b0fb5fd33489469a402aa388"
+  },
+  "3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica/images/3554_bto_MRA-day_PMC6796060-Fig1.jpg": {
+   "sha256": "9e074898b2ce60d0814ef54a2a11f32296843d6740f6ed46e6e680f14e7ed94a",
+   "size": 182272,
+   "etag": "f1ef15769fe1af05f0d0282edd8bfd1e"
   }
  },
- "generated_at": "2026-12-16T09:43:45Z"
+ "generated_at": "2026-12-16T11:36:56Z"
 }

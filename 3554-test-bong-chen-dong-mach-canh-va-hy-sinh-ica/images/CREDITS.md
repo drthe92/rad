@@ -1,0 +1,12 @@
+# Ảnh — 3554-test-bong-chen-dong-mach-canh-va-hy-sinh-ica
+
+| File | Nguồn | Giấy phép (license) | Link gốc |
+|---|---|---|---|
+| `3554_bto_DSA-bong_PMC10140503-Fig2.jpg` | Kelblová M, Vaníček J, Gál B, Rottenberg J, Bulik M, Cimflová P, Křivka T, *Front Neurol* 2023, Fig. 2 — DSA ICA trái: (A) BTO bóng chẹn đoạn trên mắt; (B) BTO bóng chẹn đoạn cổ; (C) u thể cảnh; (D–F) kim Chiba + Onyx 18; (G) sau Onyx tắc gần hoàn toàn mạch nuôi u | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC10140503/ |
+| `3554_bto_bang-he_PMC8290142-Fig1.jpg` | Yang R, Wu H, Chen B, Sun W, Hu X, Wang T, Guo Y, Qiu Y, Dai J, *Front Oncol* 2021, Fig. 1 — 12 kiểu giải phẫu/đường bàng hệ (Type 1–12) chia nhóm I–IV theo A1/ACom/PCom/PCA và hướng dòng | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC8290142/ |
+| `3554_bto_DSA-rSO2_PMC8290142-Fig3.jpg` | Yang R et al., *Front Oncol* 2021, Fig. 3 — DSA đa thì và theo dõi rSO₂ (ca 76 và 80): mũi tên vàng chỉ cú tụt rSO₂ đột ngột khi bơm bóng ICA | **CC BY 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC8290142/ |
+| `3554_bto_MRA-day_PMC6796060-Fig1.jpg` | Fukuhara N, Tsuruta W, Hosoo H, Sato M, Matsumaru Y, Yamaguchi-Okada M, Yoshino M, Hara T, Yamada S, Nishioka H, *Neurol Med Chir* 2019, Fig. 1 — MRA: định nghĩa dày (> 1 mm)/mỏng (< 1 mm)/không thấy cho A1, ACom, P1, PCom (ACC và PCC) | **CC BY-NC-ND 4.0** — **nguyên bản, không cắt/ghép/đổi màu** | https://pmc.ncbi.nlm.nih.gov/articles/PMC6796060/ |
+| `3554_bto_OphA-flow_PMC8280328-Fig1.jpg` | Izutsu N, Nishida T, Takagaki M, Ozaki T, Takenaka T, Kawabata S, Matsui Y, Yamada S, Terada E, Nakamura H, Kishima H, *Neurol Med Chir* 2021, Fig. 1 — phân loại dòng OphA trong BTO: type I đảo ngược tới MCA; type II đảo ngược đọng ở ICA gần; type III không dòng ngược (tưới thuận qua PCom trên VA) | **CC BY-NC-ND 4.0** — **nguyên bản, không cắt/ghép/đổi màu** | https://pmc.ncbi.nlm.nih.gov/articles/PMC8280328/ |
+| `3554_bto_DSA-SPECT_PMC12778850-Fig2.jpg` | Mendez AA, McCarthy DJ, Tonetti DA, Desai SM, Mountz JM, Gardner PA, Jovin TG, Jadhav AP, *Stroke* 2022, Fig. 2 — (A) DSA ICA phải: ACom lớn cấp bắt chéo sang ACA/MCA đối bên; (B) SPECT không bất đối xứng vùng ICA trái sau BTO | **CC BY-NC 4.0** | https://pmc.ncbi.nlm.nih.gov/articles/PMC12778850/ |
+
+Quy tắc: chỉ tải khi giấy phép cho phép. **CC BY 4.0** dùng nguyên bản, ghi nguồn. **CC BY-NC 4.0** nguyên bản, phi thương mại. **CC BY-NC-ND 4.0** **nguyên bản, không cắt/ghép/đổi màu**, phi thương mại. Không dùng ảnh từ bài không rõ giấy phép.
