@@ -39280,7 +39280,52 @@
    "sha256": "d88d645cfae0ec8aa8ee9964a84733b9670d5a9b09a5e247994ec6390d28483d",
    "size": 329168,
    "etag": "f45b06d120ea79f4c07fcf2ca7f25421"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_Fundus_PMC8684531-Fig1.jpg": {
+   "sha256": "d0c4f31905d2f7da01cb2ebe33158724b36b3ec0f420d9642f0641317fde8e46",
+   "size": 53965,
+   "etag": "a9ab260308f2a8f0a25123b84d662f7d"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_Fundus_PMC4318384-Fig4.jpg": {
+   "sha256": "c6e7d65e8f9cb78eec0dd822749ab3b741de3b751c51c6246bb956042fc1dffc",
+   "size": 27107,
+   "etag": "548f20dc3e2eb082d09fdd5ea4a48178"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_UWFA-Laser_PMC6907105-Fig8.jpg": {
+   "sha256": "c15bd62c749af56e24e6e2648d13aa6a51ccc4c9f02a19efa0b6f468ed3ad957",
+   "size": 111191,
+   "etag": "2ee9cf4113f1c9eed69486446a24bd60"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_Fundus_PMC4318384-Fig3.jpg": {
+   "sha256": "565e778870cf2d92a17e7601ccddbe0b9ae92624e5c50cd360992f4399ad82e0",
+   "size": 14632,
+   "etag": "ec4466958140f380996ff9f7a5080498"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_Fundus_PMC4318384-Fig2.jpg": {
+   "sha256": "2a68b2e8ed4fc66ce2248832762093b0893eb21857fd14f13bc3ec112e335a9b",
+   "size": 25298,
+   "etag": "e21d7511c2445d1ae1f7d9ee6944e199"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_UWF-Fundus_PMC6907105-Fig3.jpg": {
+   "sha256": "1a33cb41f4a54188df561714566cda95c985d9eaf4ccfd66d1a275377ac994f9",
+   "size": 25553,
+   "etag": "76eb2f62506f073178d7f84d0965eeca"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_UWF-Stages_PMC6907105-Fig4.jpg": {
+   "sha256": "4ceae3ad6a423912178d98687982f35b5229eb97ea649d4c4df52972e7e293ae",
+   "size": 120095,
+   "etag": "9d201aa75c14255484f126c8fbab2e2d"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_OCT_PMC8684531-Fig2.jpg": {
+   "sha256": "d40d0c6afb98c35f3a21a9185cdfee18fe6fea83fa57e1d45bdb76849c92da67",
+   "size": 53616,
+   "etag": "0af2e29e0eeec81dc9fa50675d571811"
+  },
+  "3457-benh-vong-mac-hong-cau-hinh-liem/images/3457_sickle-cell-retinopathy_UWFA_PMC6907105-Fig2.jpg": {
+   "sha256": "29ba9de524eb320bdaa8111974983c7e95c305911eb8547d7d8697560fab1b2a",
+   "size": 125872,
+   "etag": "85420191329e479702a004d3ab7f7cf7"
   }
  },
- "generated_at": "2026-12-17T01:23:27Z"
+ "generated_at": "2026-12-17T03:28:43Z"
 }
