@@ -39600,7 +39600,47 @@
    "sha256": "f021734071697811dac790d660ba14209340d82206c478772db20a86028585f3",
    "size": 117697,
    "etag": "1f7c9ccf68ae286a703535f65ff0b84b"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_duane_Mau-Cureus-2024-fig2.jpg": {
+   "sha256": "31f879f4d98133f435100660f7959c440e3de2e34e05888ee681f2a1c2d7670f",
+   "size": 77569,
+   "etag": "2f148ace524bc64a7167c73f1f015a84"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_cfeom3_Mau-Children-2022-fig3.jpg": {
+   "sha256": "e6325510132c02b1ddcdb0ddd01f2a2b02b377660ab984631ee0c32433464d62",
+   "size": 62478,
+   "etag": "75356ac3573c7159d4917de60f2fed33"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_cfeom_MRI-OJRD-2024-fig5.jpg": {
+   "sha256": "449f401ed3d4b842b5d49074ace56088955c3b067e22648351ee21283061de68",
+   "size": 90484,
+   "etag": "ab11c2817e3e0437b141f89023ba83cb"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_cfeom2_Mau-Children-2022-fig2.jpg": {
+   "sha256": "88eb3fecaad9b72a7bee178a03111e69bc484adae9e354d059db5aee66dcbaec",
+   "size": 87155,
+   "etag": "667fc4961b0b49caca56df0562adaa0d"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_duane_MRI-OJRD-2022-fig8.jpg": {
+   "sha256": "c1e5f0206a164a77cbfa7709aa4b489a915828eed19287c3778c87288b82cb31",
+   "size": 73795,
+   "etag": "4d412d69f800068a1252b6e4fd82a972"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_cfeom1_Mau-Children-2022-fig1.jpg": {
+   "sha256": "7e6115599d612769eca50537be0b7dfa67cb7df78459c3a58f8b3fc099e40903",
+   "size": 62929,
+   "etag": "d799641ad8fe0cd8bdeb1e61ab3806c7"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_hgpps_MRI-OJRD-2022-fig10.jpg": {
+   "sha256": "9d53fdb9e8ca7b090542facb2dc7f7df752c4b66e2c0536f3c6c8d7201d3462c",
+   "size": 428248,
+   "etag": "8bb7cdc68437047707019702676e7993"
+  },
+  "3510-roi-loan-phan-bo-than-kinh-so-bam-sinh-ccdd/images/3510_moebius_MRI-OJRD-2022-fig9.jpg": {
+   "sha256": "0cabdfc07fbb413fff133ab0df773dd478a816fe2c8be386e81620c2c7de3571",
+   "size": 625576,
+   "etag": "1d25e72cba04bc8a4c402ae63ba13135"
   }
  },
- "generated_at": "2026-12-17T21:20:09Z"
+ "generated_at": "2026-12-17T23:27:24Z"
 }
