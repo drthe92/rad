@@ -39240,7 +39240,47 @@
    "sha256": "6dbfe2ea6125e045222685400ea1843b8acec4a230cf3801a18ae7290d8a44f0",
    "size": 684643,
    "etag": "34a3b2882989231da009e49ef9ad9f25"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/composite_FCE_type1-type2.jpg": {
+   "sha256": "143bbd5381b10beeb9b04e0281927a8c5002efa9d7209ed31cbf5535a1b1df8f",
+   "size": 122115,
+   "etag": "7578c400995c60128104893cce7f7267"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_Day-mat-FAF-OCT_PMC9954964-F1.jpg": {
+   "sha256": "cd5783af3816bf4ebce7959adc32de9be0b6ff288374f5fb3361e9bd497d15c2",
+   "size": 90184,
+   "etag": "763bd8a8ead121ced876d196a8128287"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_SS-OCT-benh-kem_PMC11982228-F2.jpg": {
+   "sha256": "cfed1ca3cd5d655944710a3210521ec405dea20c8d19ccc7aefe657eed702f18",
+   "size": 75290,
+   "etag": "a2b37ceca4057b34add213d1728450e4"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_OCT-khong-lien-thong_PMC9954964-F3.jpg": {
+   "sha256": "0bab656e460d1da1e77d24159e0f7b6872fe2619334d4671cfd4fc64e1dfb4c7",
+   "size": 61433,
+   "etag": "c05711f66f6c4dfb96f67de03da53e43"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_OCT-do-dac_PMC11324813-F1.jpg": {
+   "sha256": "494b514e5c89fedb97f1782f0c5d7521cbab2ede6029ab5de9794a83b5588832",
+   "size": 419822,
+   "etag": "334536e0f4ad72f2295d3aa8c0880884"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_OCTA-MNV_PMC9954964-F4.jpg": {
+   "sha256": "a0e4555ea75b1217e7e1006f7fbda376c85ccb6e4ca9e66058c7332c1e5a6f71",
+   "size": 282987,
+   "etag": "8bde493697d8a6b1b2a960e86dbaa87d"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_OCT-OCTA-tre_PMC12188800-F5.jpg": {
+   "sha256": "e4fa9ea8cb456e0b4238b695d93cbe638ceaf136ad4bb90d6cfc07f6ba892053",
+   "size": 117949,
+   "etag": "3ff30c192d2862108bb6544b9cb29028"
+  },
+  "1522-hoc-hac-mac-khu-tru/images/1522_hoc-hac-mac-khu-tru_OCTA-CNV-3nam_PMC11324813-F4.jpg": {
+   "sha256": "d88d645cfae0ec8aa8ee9964a84733b9670d5a9b09a5e247994ec6390d28483d",
+   "size": 329168,
+   "etag": "f45b06d120ea79f4c07fcf2ca7f25421"
   }
  },
- "generated_at": "2026-12-16T23:23:15Z"
+ "generated_at": "2026-12-17T01:23:27Z"
 }
