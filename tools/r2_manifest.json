@@ -39420,7 +39420,37 @@
    "sha256": "1cfd48c3b880cd13c9f91e422a8c184055ca41b698db06c3937420db5bfe2e17",
    "size": 48602,
    "etag": "a79b401261760d74aa7c9e4e12fe486f"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_Clinical_Abscess_PMC10940118-f1.jpg": {
+   "sha256": "261bda3a411be35d99cf3fcfd130b0f665e7eba61007c05e7d624eaf05823af4",
+   "size": 63255,
+   "etag": "de51aa6e7491610f9114b273e14ca40c"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_Clinical_Fulminant_PMC13114990-f3.jpg": {
+   "sha256": "b4aa18017bc475526a8a8c4898bf8c151a838ef36341d75b2d8a1b97691f70af",
+   "size": 76870,
+   "etag": "592c9a17eb10461792d99ac26270e6c6"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_Clinical_Hypopyon_PMC12519042-f1.jpg": {
+   "sha256": "f1244f7a4a0838d3c41b70c920ed7a9c6d165a2194dbb79a20eb127bce1d3f92",
+   "size": 44130,
+   "etag": "57bd11000f2adc82b6e9175b404a7644"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_Clinical_Perforation_PMC13801737-f4.webp": {
+   "sha256": "c09599f5b0b95bc6a948e7066411adfd5066915ef2fc2ed9efa201c051483648",
+   "size": 32966,
+   "etag": "61411e81c70a8b88710619a5dc69d512"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_Clinical_Ulcer-PACKCXL_PMC13552464-f1.webp": {
+   "sha256": "86e5c2fda4b1f85eca716567769fdc8426044de49acc39e1ae47ef8d66a8e425",
+   "size": 78936,
+   "etag": "352d4b827b00814fd79838cd75cf70ef"
+  },
+  "3477-viem-giac-mac-pseudomonas/images/3477_pseudomonas_SlitLamp-AS-OCT_PMC10691401-f7.jpg": {
+   "sha256": "a53550d60ee3b90d9b8d28f629e02f24b1bb5e4352bc2f40b2be3ed9941e6412",
+   "size": 54804,
+   "etag": "b6cd8002532cb25ef22b8369c18c1e41"
   }
  },
- "generated_at": "2026-12-17T11:36:52Z"
+ "generated_at": "2026-12-17T13:38:01Z"
 }
