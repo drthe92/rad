@@ -39360,7 +39360,22 @@
    "sha256": "6806179f5a1dcbf9e8d819d7264e2d1cb6d5ff40e6ca33120ec0aec7ca39a386",
    "size": 144201,
    "etag": "80f4c9c29912f736eba6bc037326fb41"
+  },
+  "3450-lo-hoang-diem-dai-dang-tai-phat-sau-mo/images/3450_lo-hoang-diem-dai-dang_PFCL-ILM-flap_PMC13711691-F1-CCBY.webp": {
+   "sha256": "b732fad4431fba7648cd49c27cd542917dde417ddfab00f79f5e7d78fe35488c",
+   "size": 79264,
+   "etag": "df49d884633ba91aa00d77fc21d20f42"
+  },
+  "3450-lo-hoang-diem-dai-dang-tai-phat-sau-mo/images/3450_lo-hoang-diem-dai-dang_OCT_PMC13711691-F2-CCBY.webp": {
+   "sha256": "015722e420cf6e40950c11d7ceaf602b38330b487e247c535118ebf5dd963062",
+   "size": 158428,
+   "etag": "53a961a6478f39bd81adf9d427d6b335"
+  },
+  "3450-lo-hoang-diem-dai-dang-tai-phat-sau-mo/images/3450_lo-hoang-diem-dai-dang_OCT_PMC13848236-F2-CCBY.webp": {
+   "sha256": "8e1f10ee005ff6f4c9354f9a07af0cb3156cfa5c2106edb04537b8f720c4dbe7",
+   "size": 186446,
+   "etag": "6dda3e7d8f355113c6c9ca6eb7d86a54"
   }
  },
- "generated_at": "2026-12-17T05:18:45Z"
+ "generated_at": "2026-12-17T07:19:59Z"
 }
