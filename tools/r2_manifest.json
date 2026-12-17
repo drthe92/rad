@@ -39520,7 +39520,52 @@
    "sha256": "e8987a21d7a9c1fdcbbd4279edba8ef78146baddbc90aca154c59f5adafeeef0",
    "size": 251740,
    "etag": "482368fb75b2c8bb63ec3112f9b7667a"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_phlyctenular_slitlamp_PMC13010927-Fig1.jpg": {
+   "sha256": "133a8e9190b062a9a4d271579a18e54351ca2be2830469223ad152d74107b46e",
+   "size": 112795,
+   "etag": "de1fd00e355461a833e89f877228d8cc"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_marginal-keratitis_slitlamp_PMC7735781-Fig1.jpg": {
+   "sha256": "750eade2c04fa86f6a750baa588679c3634a100f0eaadd985f916d374bb0f492",
+   "size": 140261,
+   "etag": "1d19719a5b9fe9a61d43f00a6f4ab84f"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_dellen_slitlamp_PMC11627280-Fig1.jpg": {
+   "sha256": "1278f4ac3021f6e8f2ad9bfcbfbbd1b601984e8e5928e7a5f6fc1ecdce2b8362",
+   "size": 63900,
+   "etag": "a5f4e86a8a4b40ebdd0bb805122c3a14"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_marginal-keratitis_slitlamp_PMC12659595-Fig1.jpg": {
+   "sha256": "8f9eb7f1fa8b7c2d2f87c734381d5bf76f1c375c446cf39c05ab593a81d6f448",
+   "size": 75030,
+   "etag": "5cbe82fc66a03f69bcf9701883ff9404"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_puk-pathophysiology_schematic_PMC12898829-Fig1.jpg": {
+   "sha256": "e175b20530ccc975965972727e636f3447d48ec079b34bb7c4b686379630cc0a",
+   "size": 126614,
+   "etag": "4decd31c3038b60098bc6eab4de945cf"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_terrien_slitlamp_PMC11034679-Fig1.jpg": {
+   "sha256": "276d9aba083b6f265742959b73e886c73fa4d265584e5ef16a37d0bf4b71889f",
+   "size": 70413,
+   "etag": "e58f3bd74a981337d67984dfc66738c5"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_mooren_slitlamp_PMC12643991-Fig2.jpg": {
+   "sha256": "2a9f0e571bed8b1c83ff36cf0c685eb617d02b36e9ebe7c3d9a3edd50cf84239",
+   "size": 148389,
+   "etag": "8017b457719d4f0a027971905f44f540"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_marginal-keratitis-atezolizumab_slit-ASOCT_PMC10697742-Fig2.jpg": {
+   "sha256": "8da7e806de3d908633e4d32e9d1681454545924ee7a672471dfdf198ef3b6364",
+   "size": 189656,
+   "etag": "41179877f1ef6389478d9f15de209986"
+  },
+  "3488-viem-giac-mac-bo-do-tu-cau/images/3488_marginal-keratitis-atezolizumab_slit-ASOCT_PMC10697742-Fig1.jpg": {
+   "sha256": "b2dd9d0a498a120cdc361e6d36a61383be909af4f007e855d6498bb12241a905",
+   "size": 169643,
+   "etag": "0744eeb7bb9f04cc1b2879316dfa3283"
   }
  },
- "generated_at": "2026-12-17T17:26:53Z"
+ "generated_at": "2026-12-17T19:27:38Z"
 }
