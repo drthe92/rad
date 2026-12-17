@@ -39485,7 +39485,42 @@
    "sha256": "f2dab1bb30ca037d24fd135fb562a6491b812516b6d5a4e976d804876b5b8342",
    "size": 72901,
    "etag": "9cd2d51d752ad0e70ef9bae6362a033d"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_ciliary-body-melanoma_ASOCT-UBM_PMC12523779-Fig2.jpg": {
+   "sha256": "b296c902bfc81c733468e77836eb3506f6aad7c617c1680ec32b725f07f81e53",
+   "size": 77824,
+   "etag": "99d2dbc64b6d6b6d4bc60a6a8919d68e"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_ciliary-body-melanoma_UBM-MRI_PMC12049655-Fig2.jpg": {
+   "sha256": "6908df13b40988d7778eb0a35bd45e209f004d75462529832b1b2e731e36db80",
+   "size": 127581,
+   "etag": "8990d6c4e1a1d6e7f61c883bd552f18c"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_ciliary-body-melanoma_slitlamp_PMC12049655-Fig1.jpg": {
+   "sha256": "8188554fe4598564aa37da310bd3399d718cc9b8d3824d488537aa2541deade5",
+   "size": 99960,
+   "etag": "e26e2ee3d317ce87b3923bf5e323a3ba"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_iris-melanoma-features_slitlamp_PMC9998588-Fig1.jpg": {
+   "sha256": "175bc6cf3ced5296d43a0fa55dd0ab33365484f55de785dc64b0bcf08a4140c5",
+   "size": 160766,
+   "etag": "a0427bbb713615117a17f8436eecdca9"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_iris-nevi_slit-ASOCT-UBM_PMC12025390-Fig4.jpg": {
+   "sha256": "42826e682a4eee98e73353c5b6112fd49fb4acab4757087e64f109e296abaf27",
+   "size": 56583,
+   "etag": "b39fc85b02fe9a3772dd80ca579db869"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_iris-metastasis_slitlamp_PMC13407523-Fig1.jpg": {
+   "sha256": "0c348e61ae637b00fcbee26159786952f9d977119322cc7829990aafc797f2a8",
+   "size": 86822,
+   "etag": "bd3d85c1cc1f7344612ae49be2b0fe30"
+  },
+  "3464-u-hac-to-mong-mat-va-u-the-mi/images/3464_iris-melanoma_slitlamp_PMC8725464-Fig2.jpg": {
+   "sha256": "e8987a21d7a9c1fdcbbd4279edba8ef78146baddbc90aca154c59f5adafeeef0",
+   "size": 251740,
+   "etag": "482368fb75b2c8bb63ec3112f9b7667a"
   }
  },
- "generated_at": "2026-12-17T15:23:35Z"
+ "generated_at": "2026-12-17T17:26:53Z"
 }
