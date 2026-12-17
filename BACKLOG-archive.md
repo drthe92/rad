@@ -3372,3 +3372,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-17: flip #9526 (3480) → xong; append #9717 (ID 3604 — u hắc tố hắc mạc trong thai kỳ, check_duplicates OK).
 - 2026-12-17: viết **3477** (viêm giác mạc do Pseudomonas aeruginosa: 49,3% chủng CLBK, nhập viện 71,2%, mổ 19,7%; AS-OCT tissue gain +31% vs +10%, AUC 0,929; 9.326 mẫu cấy dương 38,7%, PA 100% nhạy tobramycin; SCUT −0,009 logMAR, hậu kiểm +0,17/+0,20, thủng 0,8%; TPK 8,25/10 mm; 6 ảnh CC BY 4.0; mục 7 + 5 câu ôn tập; verify PASS 9/9; push OK).
 - 2026-12-17: flip #9516 (3477) → xong; append #9718 (ID 3605 — ICE syndrome, check_duplicates OK).
+- 2026-12-17: viết 3489 xoay trục muộn toric IOL (verify PASS 9/9, push OK); flip #9532/3487 → xong (dùng ID 3489), thêm gap 3492 PEX + toric IOL.
