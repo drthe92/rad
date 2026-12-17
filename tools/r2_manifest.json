@@ -39450,7 +39450,42 @@
    "sha256": "a53550d60ee3b90d9b8d28f629e02f24b1bb5e4352bc2f40b2be3ed9941e6412",
    "size": 54804,
    "etag": "b6cd8002532cb25ef22b8369c18c1e41"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Clinical_PMC12715293-F4.jpg": {
+   "sha256": "f8cbc4029a8fdbc46e3604aaa7131205a633da67b75254d447002876a84e008d",
+   "size": 98166,
+   "etag": "8a9576dadbfd85a926276e3ac4c86308"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Forest_PMC8865207-F2.jpg": {
+   "sha256": "e03d73845c6d43b0c3f1a6f45fc4b0dd4f67d601fcc79a5acc5820f6221a912e",
+   "size": 94910,
+   "etag": "412c0b66edd5eb42e3f6ce9876446aac"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Clinical_PMC12715293-F2.jpg": {
+   "sha256": "e0c210cacc98c460ac90f457fa44ea0a0ea5e2809d23830b5292c7404e60116d",
+   "size": 91512,
+   "etag": "c8441b1cd0195f52bf34e1dfd717f5df"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Chart_PMC9024007-F3.jpg": {
+   "sha256": "396a4ee81a16f5349855dc73d5e1246c8863b1fb86b8e6ce720cf77bd032e258",
+   "size": 51970,
+   "etag": "4e3bd0f5f64a937794f1a81e992bdaeb"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Chart_PMC9024007-F6.jpg": {
+   "sha256": "231dae6746d9ef38de2b912ab551d0c1c92659ca3bad9b45f6a6e1143213a4d0",
+   "size": 24796,
+   "etag": "15a642f04efbc90d5df81cafea466c87"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Chart_PMC8865207-F1.jpg": {
+   "sha256": "7ea9381a8ae46ccf7f89354917f68df1c10e2e8e622fecf6084a006353ed205b",
+   "size": 36329,
+   "etag": "26fbf09eb04a3c0fb0fce20092fe61b6"
+  },
+  "3489-xoay-truc-muon-toric-iol/images/3489_xoay-truc-muon-toric_Chart_PMC10752012-F1.jpg": {
+   "sha256": "f2dab1bb30ca037d24fd135fb562a6491b812516b6d5a4e976d804876b5b8342",
+   "size": 72901,
+   "etag": "9cd2d51d752ad0e70ef9bae6362a033d"
   }
  },
- "generated_at": "2026-12-17T13:38:01Z"
+ "generated_at": "2026-12-17T15:23:35Z"
 }
