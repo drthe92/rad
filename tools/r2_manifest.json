@@ -39375,7 +39375,32 @@
    "sha256": "8e1f10ee005ff6f4c9354f9a07af0cb3156cfa5c2106edb04537b8f720c4dbe7",
    "size": 186446,
    "etag": "6dda3e7d8f355113c6c9ca6eb7d86a54"
+  },
+  "3475-thoat-vi-mo-mi-duoi-u-mo-hoc-mat/images/3475_thoat-vi-mo_CT_Fig1_PMC5586524.jpg": {
+   "sha256": "36d1e02e7decb749013cc98282b7ed011f42099daf10bb4d54cdc2ed10ae228a",
+   "size": 92744,
+   "etag": "8330be72547fc2176175451a69a484cd"
+  },
+  "3475-thoat-vi-mo-mi-duoi-u-mo-hoc-mat/images/3475_thoat-vi-mo_Clinical_TruocSau_Fig1_PMC11584228.jpg": {
+   "sha256": "d731260fdf45b80a905ce61b63eecc7f7086fab966273cd84cb299e9a05afb08",
+   "size": 76568,
+   "etag": "797959d04224200cb1ba3ebefe667d02"
+  },
+  "3475-thoat-vi-mo-mi-duoi-u-mo-hoc-mat/images/3475_u-mo-hoc-mat_CT_Myeloma-bat-chuoc_Fig2_PMC13316168.jpg": {
+   "sha256": "df3b064287988850aa812ef2d0c8527ed85f6f67f429fc3ccd1512e86ba0d768",
+   "size": 174479,
+   "etag": "5816c403ea41b5f2e2567a3a144ca87a"
+  },
+  "3475-thoat-vi-mo-mi-duoi-u-mo-hoc-mat/images/3475_u-mo-hoc-mat_MRI_Liposarcoma_Fig2_PMC11835626.jpg": {
+   "sha256": "051455883945b09755b03d4c485fe3790e71eb078c2fd93c09fffdb3f7323de8",
+   "size": 22326,
+   "etag": "9566d7d1f299e3f681df1682b59d7841"
+  },
+  "3475-thoat-vi-mo-mi-duoi-u-mo-hoc-mat/images/3475_u-mo-hoc-mat_MRI_T1T2STIR_Fig2_PMC7495353.jpg": {
+   "sha256": "a1d9d121134bc46095fcdafa68465eabc5900c802f525ea65ada0daab8ef530a",
+   "size": 196018,
+   "etag": "4d50ae85af1362ab6008a9b5b8edc63d"
   }
  },
- "generated_at": "2026-12-17T07:19:59Z"
+ "generated_at": "2026-12-17T09:28:43Z"
 }
