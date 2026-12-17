@@ -39565,7 +39565,42 @@
    "sha256": "b2dd9d0a498a120cdc361e6d36a61383be909af4f007e855d6498bb12241a905",
    "size": 169643,
    "etag": "0744eeb7bb9f04cc1b2879316dfa3283"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_hellp-uwf-ffa_PMC12210448-Fig3.jpg": {
+   "sha256": "b3eeead7aa4ee0e8c6daab78473f224ed4b7fc551b6af43f13115c8ae650572e",
+   "size": 110735,
+   "etag": "fe0c87d0abee3e1083c77d472e9702e8"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_srd-bilateral_OCT_PMC12530919-Fig1.jpg": {
+   "sha256": "767a0b0faef15ca2205eb0964d7bda37db035b0a3f9becbe1ad44804fdc90736",
+   "size": 155394,
+   "etag": "787958cc1d97383ffe73a3745a7c573b"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_unilateral-octa-followup_PMC10201687-Fig3.jpg": {
+   "sha256": "58d9b431868c0e6d14430447abb84ae996eee9081dc835312a3b22c6184ceff6",
+   "size": 173638,
+   "etag": "a3648493bb5ab8702acc3462b1599025"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_fundus-elschnig-siegrist_PMC9863981-Fig4.jpg": {
+   "sha256": "eead7026a33573cefdef74916642956781e10ea4b0a199bbd3b1e90cf667aaf1",
+   "size": 147308,
+   "etag": "5780d9687ee34fb0023bd69f19d33d81"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_elschnig_FFA_PMC12530919-Fig2.jpg": {
+   "sha256": "f7b59bf04c4b4e51c3dff377dc05c875340ab4f6eb035796af6f553993ff788a",
+   "size": 143619,
+   "etag": "0c5ac8844f382ed2381cd9d437709286"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_unilateral-octa_PMC10201687-Fig1.jpg": {
+   "sha256": "495a5554d51077a51fd75e334098862e7b539ba10bf7ce3cb21812b8dfa3b466",
+   "size": 199865,
+   "etag": "029d4d76bc801a96c96a76f70fa2c7ec"
+  },
+  "3507-benh-hac-mac-tang-huyet-ap-ac-tinh/images/3507_hellp-balad_OCT_PMC12210448-Fig4.jpg": {
+   "sha256": "f021734071697811dac790d660ba14209340d82206c478772db20a86028585f3",
+   "size": 117697,
+   "etag": "1f7c9ccf68ae286a703535f65ff0b84b"
   }
  },
- "generated_at": "2026-12-17T19:27:38Z"
+ "generated_at": "2026-12-17T21:20:09Z"
 }
