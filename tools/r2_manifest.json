@@ -39400,7 +39400,27 @@
    "sha256": "a1d9d121134bc46095fcdafa68465eabc5900c802f525ea65ada0daab8ef530a",
    "size": 196018,
    "etag": "4d50ae85af1362ab6008a9b5b8edc63d"
+  },
+  "3480-duc-the-thuy-tinh-bam-sinh-hai-ben-va-phat-trien/images/3480_duc-ttt-bam-sinh_Clinical_PFV_PMC7784951-f3.jpg": {
+   "sha256": "1cf75b311ad8bf5f440b0bb5b97be5db81737c45ffd8c1f76d3c5a4e2bae0a02",
+   "size": 94959,
+   "etag": "df78f099bea1225a1d2399cff644a172"
+  },
+  "3480-duc-the-thuy-tinh-bam-sinh-hai-ben-va-phat-trien/images/3480_duc-ttt-bam-sinh_Clinical_Dense_PMC7784951-f1.jpg": {
+   "sha256": "6c5168fe726bcf7ad1bd8324e8da0516ebae4edeac6acdf6cdd4cd5897cd45da",
+   "size": 83350,
+   "etag": "5cd2462af2dcf1e9e3fa7f9c85bfa913"
+  },
+  "3480-duc-the-thuy-tinh-bam-sinh-hai-ben-va-phat-trien/images/3480_duc-ttt-bam-sinh_Clinical_Morphology_PMC5742962-f6.jpg": {
+   "sha256": "5d945ba57a40a0f6b9497b044011d63474bbd1bc8fd85f346ea30e31604b4d1a",
+   "size": 53637,
+   "etag": "7de082511858fc4437a553905289f146"
+  },
+  "3480-duc-the-thuy-tinh-bam-sinh-hai-ben-va-phat-trien/images/3480_duc-ttt-bam-sinh_MRI_PHPV_PMC12687664-f1.jpg": {
+   "sha256": "1cfd48c3b880cd13c9f91e422a8c184055ca41b698db06c3937420db5bfe2e17",
+   "size": 48602,
+   "etag": "a79b401261760d74aa7c9e4e12fe486f"
   }
  },
- "generated_at": "2026-12-17T09:28:43Z"
+ "generated_at": "2026-12-17T11:36:52Z"
 }
