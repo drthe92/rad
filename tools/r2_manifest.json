@@ -39325,7 +39325,42 @@
    "sha256": "29ba9de524eb320bdaa8111974983c7e95c305911eb8547d7d8697560fab1b2a",
    "size": 125872,
    "etag": "85420191329e479702a004d3ab7f7cf7"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_CT_PMC11433750-Fig2.jpg": {
+   "sha256": "8bc26306b5e51b5701408f3ce42e32e25fdf1783e1f48c373e054376a02ee923",
+   "size": 88350,
+   "etag": "33d9cd72983a600f304151b9cea818ae"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Conjunctiva_PMC7558689-Fig2.jpg": {
+   "sha256": "623d73b3310ae705efe401f84d237453ca181155b15470fb2283225f016415e4",
+   "size": 129450,
+   "etag": "7bde7526342baa7cb7abd9f6e05c4bd4"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Clinical_PMC7558689-Fig1.jpg": {
+   "sha256": "054c888ad7af2455b9ad95a216694af8ea9486794a7856d0de2634e0562d3705",
+   "size": 90231,
+   "etag": "99e60c806104e7e9c78a58a310a53caa"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Clinical_PMC11433750-Fig1.jpg": {
+   "sha256": "c7049bbc3004160c706e0a2a8e2648ac243eec57bc8cd780ee76f3224bcc6952",
+   "size": 105833,
+   "etag": "188f5e6943c308c28857c1b67a14e67c"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Conjunctiva_PMC11403930-Fig3.jpg": {
+   "sha256": "7adacb39abf460664262e7dc29367bf526b3d33db1c751852245d957d01189b0",
+   "size": 82288,
+   "etag": "3fd3a54d13e1f7bb9a4b685e7947aa13"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Conjunctiva_PMC7453100-Fig1.jpg": {
+   "sha256": "cb291f067d387e14c5e4caa4da7fa66a6a29c1d08fce28dd941b190cf57649f5",
+   "size": 587090,
+   "etag": "d80e78c634ff1b37d66fb2f09fe05389"
+  },
+  "3463-parinaud-oculoglandular-syndrome/images/3463_pogs_Conjunctiva_PMC11332965-Fig1.jpg": {
+   "sha256": "6806179f5a1dcbf9e8d819d7264e2d1cb6d5ff40e6ca33120ec0aec7ca39a386",
+   "size": 144201,
+   "etag": "80f4c9c29912f736eba6bc037326fb41"
   }
  },
- "generated_at": "2026-12-17T03:28:43Z"
+ "generated_at": "2026-12-17T05:18:45Z"
 }
