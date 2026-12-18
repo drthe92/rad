@@ -3410,3 +3410,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-18: viết **3524** bệnh thần kinh thị do linezolid (26 ca, FAERS ROR thô 21,99/aROR 18,03, TTO 64 ngày; gộp 2.685 BN: thần kinh thị RR 4,38, ngoại biên RR 3,06; 10 ảnh CC BY/CC BY-NC/CC BY-NC-SA/CC BY-NC-ND).
 - 2026-12-18: flip #9563 (3524) → xong; append gap **3627** hội chứng Cogan/viêm giác mạc kẽ không do giang mai (check_duplicates exit 0).
 2026-12-18 | 3626 Susac syndrome (mắt–thần kinh nhãn khoa): viết bài 3626 từ 15 nguồn OA; 10 ảnh/5 bài CC BY & CC BY-NC-ND; 332 ca + 20 ca cohort; verify chờ chạy.
+- 2026-12-18: viết **3629** loạn dưỡng lớp Bowman (RBCD/TBCD: địa đồ vs tổ ong, AS-OCT 42–104 µm/120–140 µm, R124L/R555Q, PTK–MMC/FSASLK/DALK; 9 ảnh CC BY/CC BY-NC/CC BY-NC-ND; 4 câu ôn tập) — verify chờ chạy.
+- 2026-12-18: flip #9534 (3489→bài 3629) → xong; append gap **3630** GDLD/TACSTD2 (check_duplicates exit 0).
