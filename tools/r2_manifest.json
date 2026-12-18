@@ -39660,7 +39660,62 @@
    "sha256": "c3f7bab718707fccbc0a255bc66352e1358830f5d140c81fe84ea9dea2a473ed",
    "size": 203449,
    "etag": "1ff6b2ae7215ef8e727b0595a41f8548"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ICE-post-ICL-sliltamp_PMC13722476-F1.webp": {
+   "sha256": "22f0cf07be749cc30077c778d6f8aab3878891086371e18d5a0b02d9e33ca896",
+   "size": 33914,
+   "etag": "caf0ebc4b40d2256a583d04773c61ebb"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_PIA-glaucoma-OCT-VF_PMC13624698-F1.webp": {
+   "sha256": "1dcf9d93b230713d9ac83721a66458ec30258c5996c68a46855ac2039126be43",
+   "size": 64036,
+   "etag": "b002027855d223c284a818ef98e1213c"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_PIA-essential-iris-atrophy_PMC13624698-F2.webp": {
+   "sha256": "a2f975d4afdcc3eb985946c697b5fdcdafaf27e8172f7c297c42cf443032800a",
+   "size": 13206,
+   "etag": "0e151490d6d71eb8614ae2d98a9893fe"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ice_FrontOphthalmol-2025_F1.jpg": {
+   "sha256": "8f66f956d2733f9aa94742a9aac0e1567222d316ae78032963be9590374aee94",
+   "size": 137544,
+   "etag": "00cbb2a8c0c43e18004a042f787c4e50"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ICE-post-ICL-confocal_PMC13722476-F4.webp": {
+   "sha256": "02ae15f66811e231abc1c7f38b02bdb89590e5a6166865dc6060a85f3114044b",
+   "size": 286888,
+   "etag": "9217c3b9003ce2ed14b7321dcdd967d0"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ice_FrontOphthalmol-2025_F2.jpg": {
+   "sha256": "4ea4e1acfd8ff699bebd4069da506225586117a4f4dfbd4774b18ff22c9af2a1",
+   "size": 61153,
+   "etag": "7c359e1a6c5a7cb07c49021b1fb2e97b"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ARS-masquerade-gonio_PMC13596697-F1.webp": {
+   "sha256": "42bb06d5f3ad2fd478897c94cd8d4d398b7bc6881c25705970a70eacbd85f897",
+   "size": 261444,
+   "etag": "5c92ea272aa490ac6026df4ac1901813"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ARS-masquerade-ASOCT_PMC13596697-F2.webp": {
+   "sha256": "42479a7cdce7fef8ec3755385a045e8a4f0987555a56776e27d657df2cac7f6c",
+   "size": 307880,
+   "etag": "db39b011f33a784216469e8b00484fb3"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_ice_FrontOphthalmol-2025_F8.jpg": {
+   "sha256": "e1cd80f585c64cf5f9b4309d847e25a74efe03a7d1f51be3cac394f1e22f6b7f",
+   "size": 116281,
+   "etag": "c3b7ddeadec9ca7588da2cd26a2c3f7c"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_netarsudil-honeycomb-ASOCT_PMC13589105-F2.webp": {
+   "sha256": "24b47c47fe2e0014b74f8f05aa74dfa00e3e9d1a811050d96dfb9d7b886032df",
+   "size": 41628,
+   "etag": "85eed490c3ed0611230abd1a5463756d"
+  },
+  "3605-hoi-chung-noi-mo-mong-mat-giac-mac-ice/images/3605_netarsudil-honeycomb-sliltamp_PMC13589105-F1.webp": {
+   "sha256": "0fca9081d978e21ad10b3b2d0c52af8facea966c9f97aa825ed0d0dbd6ea3ad7",
+   "size": 27422,
+   "etag": "46a2053c493a687e7d9b89361becdd5c"
   }
  },
- "generated_at": "2026-12-18T01:24:53Z"
+ "generated_at": "2026-12-18T03:17:42Z"
 }

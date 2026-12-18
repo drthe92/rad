@@ -1,0 +1,38 @@
+# Nguồn — 3605 Hội chứng nội mô–mống mắt–giác mạc (ICE syndrome)
+
+Rà soát Europe PMC + PubMed ngày **2026-12-18**. Chỉ dùng bài **open access** để lấy số liệu/ảnh; bài không OA chỉ dùng số liệu tóm tắt/DOI, không tái bản hình.
+
+## Nguồn chính
+
+| # | Bài | PMCID / DOI | Giấy phép | Dùng cho |
+|---|---|---|---|---|
+| 1 | *Iridocorneal endothelial syndrome* (review). Front Ophthalmol 2025;5:1655669 | **PMC12537377** / 10.3389/fopht.2025.1655669 | CC BY 4.0 | Định nghĩa, 3 thể; ICE-cell dark–light reversal và 4 kiểu phân bố; IVCM; AS-OCT/UBM; điều trị DSAEK/DMEK (DMEK rejection 0,7%; graft survival PK 8,9 vs DSAEK 4,9 năm); GDI ống rãnh thể mi; trabeculectomy/van/PCP; ảnh Fig. 1, 2, 8 |
+| 2 | *Diagnosis and Management of Iridocorneal Endothelial Syndrome.* BioMed Res Int 2015;2015:763093 | **PMC4588350** / 10.1155/2015/763093 | CC BY 3.0 | Cơ chế membrane theory; ICE-cell cytokeratin/vimentin; rào–bơm; **glôcôm 46–82%**; **thất bại thuốc 60–88%**; HSV DNA **16/25 (64%)**; UBM 21 mắt PAS 100%, 4 mắt đối bên góc đóng; điều trị glaucoma/corneal; ảnh nội tại bài tổng quan |
+| 3 | *Iridocorneal endothelial syndrome: clinical perspectives.* Clin Ophthalmol 2018;12:657–664 | **PMC5898599** / 10.2147/OPTH.S143132 | CC BY-NC 3.0 | Dịch tễ/nhân khẩu; **ACD 2,25 ± 0,32 vs 2,76 ± 0,32 mm**; so sánh PPCD/Fuchs; vai trò specular/IVCM |
+| 4 | *A comparison of the clinical variations of the iridocorneal endothelial syndrome.* Arch Ophthalmol 1989;107(10):1465–1468 | **PMID 2803093** / 10.1001/archopht.1989.01070020539035 | Không OA — chỉ số liệu tóm tắt | Loạt 37 ca: Chandler **21 (57%)**, PIA **8 (22%)**, Cogan–Reese **8 (22%)**; Chandler phù giác mạc nặng hơn, PIA/CRS glôcôm nặng hơn |
+| 5 | *Glaucoma and the iridocorneal endothelial syndrome.* Arch Ophthalmol 1992;110(3):346–350 | **PMID 1543451** / 10.1001/archopht.1992.01080150044025 | Không OA — chỉ số liệu tóm tắt | 66 ca: glôcôm **33/66 (50%)**, bỏ sót ban đầu **17/25 (68%)**, **22/25 (88%)** mổ, thành công mổ lần 1 **60%/21%** ở 1/5 năm, **11/25 (44%)** mất thị trường |
+| 6 | *Long-term surgical outcomes of patients with glaucoma secondary to the iridocorneal endothelial syndrome.* Ophthalmology 2001;108(10):1789–1795 | **PMID 11581050** / 10.1016/S0161-6420(01)00725-4 | Không OA — chỉ số liệu tóm tắt | 26 mắt: trab+MMC sống **73/44/29%**; GDI **71/71/53%** ở 1/3/5 năm; **24/26 (92%) IOP<22**, **22/26 (85%) VA≥20/400**, **1,6 ± 1,2** lần mổ/người |
+| 7 | *Outcome of trabeculectomy with mitomycin-C in the iridocorneal endothelial syndrome.* Ophthalmology 2000;107(2):295–297 | **PMID 10690828** / 10.1016/S0161-6420(99)00077-9 | Không OA — chỉ số liệu tóm tắt | 10 mắt: **8/10** kiểm soát IOP (trung bình **12,1 mmHg**, theo dõi **14,9 tháng**); 2 mắt cần van; 1 mắt mất 3 dòng thị lực do hạ nhãn áp |
+| 8 | *Long-term outcome of aqueous shunt surgery in ten patients with iridocorneal endothelial syndrome.* Ophthalmology 1999;106(5):1030–1034 | **PMID 10328409** / 10.1016/S0161-6420(99)00529-1 | Không OA — chỉ số liệu tóm tắt | 10 mắt GDI, theo dõi trung vị **55 tháng**: 4 mắt kiểm soát, thêm 3 mắt sau chỉnh/đổi ống; thất bại do bít ống do mống mắt/màng ICE |
+| 9 | *Two-year outcomes of trabeculo-canalectomy for glaucoma secondary to iridocorneal endothelial syndrome.* Front Med 2026;13:1883138 | **PMC13416948** / 10.3389/fmed.2026.1883138 | CC BY 4.0 | 26 mắt GS-ICE: tuổi TB **48,58 ± 9,61**; IOP **31,10 ± 11,00 → 13,27 ± 2,68** (1 tuần) → **16,89 ± 3,18** (2 năm); thành công hoàn toàn **80,8%**, có điều kiện **11,5%**; xuất huyết tiền phòng **7,7%**; 2 phù giác mạc, 2 thất bại cần Ahmed |
+| 10 | *Etiology of Iridocorneal Endothelial Syndrome: Viral Infection and Immune Suppression.* Cornea 2026 | **PMC12753121** / 10.1097/ICO.0000000000003911 | Theo bài gốc | Giải trình tự đa phương pháp **không thấy bằng chứng nhiễm virus thuyết phục**; bản đồ phiên mã gợi ý **ức chế miễn dịch**; dùng cho mục 7 |
+| 11 | *Sulcus Placement of PreserFlo Microshunt in Iridocorneal Endothelial Syndrome: A Case Report.* Case Rep Ophthalmol Med 2026;2026:7474280 | **PMC13624698** / 10.1155/crop/7474280 | CC BY 4.0 | Ca **61 tuổi** PIA: trabeculectomy 28 năm trước, sau phaco IOP **26–32 mmHg** dù 4 thuốc; PreserFlo trong rãnh, sau **18 tháng IOP 16 mmHg, thị lực 6/12**, không thuốc; ảnh Fig. 1–2 |
+| 12 | *Netarsudil-Induced Honeycomb Keratopathy in an Eye With Iridocorneal Endothelial Syndrome.* Case Rep Ophthalmol Med 2026;2026:8615059 | **PMC13589105** / 10.1155/crop/8615059 | CC BY 4.0 | Ca **43 tuổi** nam Cogan–Reese: IOP 31, pachymetry 534 µm, VA 20/20; sau **2 tuần** netarsudil VA **20/150**, IOP 12; nang tổ ong + AS-OCT nang trong biểu mô 2/3 dưới–thái dương; ngừng thuốc hết sau **3 tuần**; ảnh Fig. 1–2 |
+| 13 | *Iridocorneal Endothelial Syndrome after Implantation Collamer Lens: A Case Report.* Case Rep Ophthalmol 2026;17:1152–1161 | **PMC13722476** / 10.1159/cop/acaag017 | CC BY-NC 4.0 | Ca **31 tuổi**, **13 năm** sau ICL: mắt trái IOP 24–31 mmHg, ECD **1.009 vs 2.632 cells/mm²**, IVCM **dark–light reversal**, nhân tăng phản xạ, hình phân bào; ảnh Fig. 1, 4 |
+| 14 | *Iridocorneal endothelial syndrome manifesting 4.5 years after toric implantable collamer lens implantation: a case report.* BMC Ophthalmol 2026;26:469 | **PMC13450020** / 10.1186/s12886-026-04984-6 | CC BY-NC-ND 4.0 | Ca **19 tuổi** sau TICL 4,5 năm: trước mổ PAS 9–1 giờ, đồng tử lệch nhẹ, ECD **3.139/3.011 cells/mm²** bình thường; sau mổ phù giác mạc, teo mống mắt, corectopia, PAS tiến triển; xử trí canaloplasty + trabeculectomy + PI |
+| 15 | *Asymmetric Bilateral Axenfeld-Rieger Anomaly Misdiagnosed as Unilateral Iridocorneal Endothelial Syndrome.* Cureus 2026;18(8):e115031 | **PMC13596697** / 10.7759/cureus.115031 | CC BY 4.0 | Ca **23 tuổi** nam: mắt trái mờ 8 tháng, FC 0,5 m; hai trung tâm chẩn đoán ICE một bên; mắt phải gonioscopy lộ dây mống mắt–Schwalbe + chân mống mắt bám trước; specular **không ICE-cell**; AS-OCT embryotoxon + CME; ảnh Fig. 1–2 |
+| 16 | *The contralateral eye in the iridocorneal endothelial (ICE) syndrome.* Ophthalmology 1983;90(11):1343–1350 | **PMID 6664674** / 10.1016/S0161-6420(83)34383-9 | Không OA — chỉ số liệu tóm tắt | 6 ca: **100%** thay đổi nội mô trên specular ở mắt đối bên; **4/6** giảm thoát dịch; **4/6** trong suốt mống mắt |
+| 17 | *Descemet stripping with endothelial keratoplasty for treatment of iridocorneal endothelial syndrome.* Cornea 2007;26(4):493–497 | **PMID 17457204** / 10.1097/ICO.0b013e318030d274 | Không OA — chỉ số liệu tóm tắt | 3 mắt DSEK: hết phù giác mạc, thị lực **20/20–20/30**, loạn thị trụ TB **1,2 D**, theo dõi 1–14 tháng |
+
+## Nguồn tham khảo thêm
+
+- **PMC4588350 / PMC5898599 / PMC12537377**: các bài tổng quan dùng đối chiếu chéo số liệu và khuyến cáo.
+- **DOI 10.1016/j.survophthal.2018.01.001** (Silva et al. 2018, Surv Ophthalmol) — tổng quan không OA, tham khảo hướng tiếp cận.
+- **DOI 10.1001/archopht.1979.01020020422002** (Eagle & Yanoff 1979) — định danh ICE syndrome, không lấy số chi tiết.
+
+## Ghi chú trung thực nguồn
+
+- **Không ghi tên tác giả** trong bài: attribution dùng **tạp chí + năm + PMCID/DOI**, đối chiếu Europe PMC ngày 2026-12-18.
+- Ảnh từ **PMC12537377** (CC BY 4.0), **PMC13589105** (CC BY 4.0), **PMC13624698** (CC BY 4.0), **PMC13596697** (CC BY 4.0) — dùng nguyên bản, không cắt; ảnh từ **PMC13722476** (CC BY-NC 4.0) — dùng nguyên bản, có ghi nguồn.
+- Các ca quiz là **ca nguyên văn** từ bài gốc; giữ đúng số liệu và mô tả của tác giả, không suy diễn thêm vào ca.
+- Mọi khuyến cáo điều trị đều là **bằng chứng quan sát/hồi cứu hoặc tổng quan**, không có RCT; chỗ suy luận được đánh dấu **[suy luận]**.
