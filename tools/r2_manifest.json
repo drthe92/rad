@@ -39785,7 +39785,22 @@
    "sha256": "4e4c37d45e67def56f51a028cf6669a0127ebaeab6e61d3ebe0fe9d29548367e",
    "size": 145666,
    "etag": "8d29e62939b1b97ec0e5fe4991804d8c"
+  },
+  "3522-tang-toc-dai-truc-sau-ngung-ortho-k/images/3522_rebound-AL-theo-thoi-gian_Bieu-do_JCM-2023-PMC10779574-F2.jpg": {
+   "sha256": "899c0f415fa349b7db579dbc05cbe2b2f77491a9de93fdc04499921199490565",
+   "size": 39637,
+   "etag": "d0580120b6517fe01f4e462214942556"
+  },
+  "3522-tang-toc-dai-truc-sau-ngung-ortho-k/images/3522_AL-tung-thang-sau-ngung-ortho-k_Bieu-do_AnnMed-2023-PMC10836244-F3.jpg": {
+   "sha256": "782dde2899b8f5088658fdc3f3c6f136fc8317ec9c8ca3ff4f058d5053e63c8a",
+   "size": 43742,
+   "etag": "24c3e75caa64c2b6cdafddaf0a082d36"
+  },
+  "3522-tang-toc-dai-truc-sau-ngung-ortho-k/images/3522_AL-hac-mac-tuan-sau-ngung_Bieu-do_TVST-2019-PMC6656409-F2.jpg": {
+   "sha256": "421ac3fcd73553e2beca153463022cc2cac78f1351c3c9226838e92b05de7159",
+   "size": 93805,
+   "etag": "5179c463a09d3024128ef80d7ebc0899"
   }
  },
- "generated_at": "2026-12-18T07:27:36Z"
+ "generated_at": "2026-12-18T09:26:14Z"
 }
