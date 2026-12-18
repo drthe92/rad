@@ -39925,7 +39925,57 @@
    "sha256": "92ef80b527d488635e50f05027b3d2fe4e14b482d6f8f2c6ca3bc47ebb64651f",
    "size": 56893,
    "etag": "17909ffc59151e9729d2fff113c0f2cc"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-PMC12955222-Fig1.jpg": {
+   "sha256": "44c2089188f11ad19cbc4c6a318177042b78f880b3162e6e564bd817b8fe64f2",
+   "size": 28058,
+   "etag": "231bc59ac43ecf64a76f757d411e7ee5"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-PMC4064234-Fig1.jpg": {
+   "sha256": "e481c345bd82fc5052db41c9616d2a9879420c3bea1aeabde7d31bd94100c83b",
+   "size": 78276,
+   "etag": "da3d4e4f5e304e3673258d51da2f92f2"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_OCT-RNFL-PMC4064234-Fig5.jpg": {
+   "sha256": "93d6912f3c541ee1c1ce2a59686625cbc25897e6c96c8409f86a2edf0451ae18",
+   "size": 58886,
+   "etag": "0c772a10e41689c7ac74a33225122bfc"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-tre-PMC6664266-Fig1.jpg": {
+   "sha256": "88c91390fa24b31a6209db06213764e97d343adf47bdc8a1f01b7e64caf8e2a8",
+   "size": 27159,
+   "etag": "9d7962035470c027d4670ef1dfdbc11a"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-trai-PMC4064234-Fig2.jpg": {
+   "sha256": "7e9c2a70f6cf7fe644a62485c1c1fcaa6f951bb78b078a81f79f03eb9cf41278",
+   "size": 77588,
+   "etag": "682e2f8f6a0c518e68b7964ea1d9ec4b"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_OCT-RNFL-PMC12955222-Fig3.jpg": {
+   "sha256": "1d712848d6c89108db073fbc8d7533070b0b15fa020bf7f2d40998ea1c862223",
+   "size": 35635,
+   "etag": "6ba290abd23f84f55d6e14ebee6fc8de"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-xh-PMC13365709-Fig1.jpg": {
+   "sha256": "4f274db49d707cd307cb437cb30b25c6d9f88189adde42a2f8d896a0fc9dba9f",
+   "size": 95478,
+   "etag": "c6f014ba443e13829ea176dff0836789"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Dia-thi-phuc-hoi-PMC6664266-Fig2.jpg": {
+   "sha256": "f2a9bb53079810765751f2f21fe91bcaa6d47e69c3b9c20d2c9d8e32c7c0af7c",
+   "size": 26857,
+   "etag": "ef1b534c81901f53c385302e99b1f5be"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Thi-truong-PMC12955222-Fig2.jpg": {
+   "sha256": "410c80f92f7daa875cb282438e046807649e4440fcaa30e6329796df25e13886",
+   "size": 33137,
+   "etag": "2062c0be230282d200fd010c8909095b"
+  },
+  "3524-benh-than-kinh-thi-do-linezolid/images/3524_linezolid_Thi-truong-PMC13365709-Fig2.jpg": {
+   "sha256": "08406b10d44fb44b6e58962b2ceeb7dd64af68f7091d229c17416594850be5ff",
+   "size": 133002,
+   "etag": "52184d3a06342c611870e81c06067538"
   }
  },
- "generated_at": "2026-12-18T15:38:37Z"
+ "generated_at": "2026-12-18T17:32:49Z"
 }
