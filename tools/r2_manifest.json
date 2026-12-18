@@ -39640,7 +39640,27 @@
    "sha256": "0cabdfc07fbb413fff133ab0df773dd478a816fe2c8be386e81620c2c7de3571",
    "size": 625576,
    "etag": "1d25e72cba04bc8a4c402ae63ba13135"
+  },
+  "3501-sclopetaria-vo-hac-vong-mac-do-vat-the-toc-do-cao/images/3501_sclopetaria_VongMac-BareSclera-CT_PMC7728038-F1-CCBYNCSA.jpg": {
+   "sha256": "93e74ab0a3a69d124344269eab46546d89d446e43455db2fe6d3e4699c180601",
+   "size": 38733,
+   "etag": "2db26827e6d7fc027ab966f7d247e63e"
+  },
+  "3501-sclopetaria-vo-hac-vong-mac-do-vat-the-toc-do-cao/images/3501_sclopetaria_VongMac-CT_PMC10753135-F1-CCBY.jpg": {
+   "sha256": "b8c3dff3ab34e653f4c1abec150538c84c48b10bd2edea4df086e8e9b21a399b",
+   "size": 49784,
+   "etag": "2211e935cc9331715ccb74d0448cf30f"
+  },
+  "3501-sclopetaria-vo-hac-vong-mac-do-vat-the-toc-do-cao/images/3501_sclopetaria_HoangDiem-Lo_PMC2847549-F2-CCBY20.jpg": {
+   "sha256": "1165ee0300957d7913bff4afd85f3d92eed914b96636f91ff03330228c72261e",
+   "size": 254019,
+   "etag": "f43f966ac3f184dead549732defead15"
+  },
+  "3501-sclopetaria-vo-hac-vong-mac-do-vat-the-toc-do-cao/images/3501_sclopetaria_VongMac-OCT_PMC12013153-F1-CCBY.jpg": {
+   "sha256": "c3f7bab718707fccbc0a255bc66352e1358830f5d140c81fe84ea9dea2a473ed",
+   "size": 203449,
+   "etag": "1ff6b2ae7215ef8e727b0595a41f8548"
   }
  },
- "generated_at": "2026-12-17T23:27:24Z"
+ "generated_at": "2026-12-18T01:24:53Z"
 }
