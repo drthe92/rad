@@ -40070,7 +40070,27 @@
    "sha256": "f11519d1d9733ec00bd8bf05d1f0fa4e4daae9e33c435086c507bed46826f993",
    "size": 661705,
    "etag": "dfca4c9719418e11099c15ca493d9d5b"
+  },
+  "3541-sarcoma-hoc-mat-nguoi-lon/images/3541_leiomyosarcoma-hoc-mat_CT-Histo_Fig1_PMC11135963.jpg": {
+   "sha256": "678191b8f0b3e76bd9b289259cc468f94119801756e113b98dfc79122e95002c",
+   "size": 208441,
+   "etag": "361127371b1d6560c566e719f44bdafe"
+  },
+  "3541-sarcoma-hoc-mat-nguoi-lon/images/3541_SFT-ac-hoc-mat_CT_Fig1_PMC5757752.jpg": {
+   "sha256": "f2c1c92915bb668a83dd83cd643ff9d3c1f7dfc906b87b5e0109444e58c6b6dc",
+   "size": 272065,
+   "etag": "ccd166d8d05fb27a1f8b296584a0ee2a"
+  },
+  "3541-sarcoma-hoc-mat-nguoi-lon/images/3541_SFT-mo-hoc-mat_CT-MRI_Fig1_PMC10825360.jpg": {
+   "sha256": "a020429e4f8117f1811c106eaf50674538f4afcc73576e51ee60a135a943afc0",
+   "size": 304783,
+   "etag": "cedf48053ce8f9f3ec8822ae90865bd1"
+  },
+  "3541-sarcoma-hoc-mat-nguoi-lon/images/3541_liposarcoma-hoc-mat_MRI_Fig3_PMC10790025.jpg": {
+   "sha256": "26e033e2a7026aef935ccfa73afdb394addcd4a959f2a7f3b1f367b8c243b160",
+   "size": 846252,
+   "etag": "0fadc823555dd5b90fd2e2191579110d"
   }
  },
- "generated_at": "2026-12-18T21:22:05Z"
+ "generated_at": "2026-12-18T23:27:59Z"
 }
