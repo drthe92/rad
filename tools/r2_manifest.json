@@ -39715,7 +39715,42 @@
    "sha256": "0fca9081d978e21ad10b3b2d0c52af8facea966c9f97aa825ed0d0dbd6ea3ad7",
    "size": 27422,
    "etag": "46a2053c493a687e7d9b89361becdd5c"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_OCT-oxalate_PMC9426166-F3.jpg": {
+   "sha256": "57864b6e6bff8d7b039a310aafe741789a6c74752c38719ffa951b1bac41d54a",
+   "size": 86433,
+   "etag": "73123c3e0a5302675533d8d80e2fddba"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_fundus-oxalate_PMC9426166-F1.jpg": {
+   "sha256": "164fe8cfcd11822af7c825e413acef488c4a512882ce74e7a0ce57f075b7390a",
+   "size": 71953,
+   "etag": "43d2f33260b1b9877e71e3aba9e66215"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_MRI-toxic-encephalopathy_PMC13091207-F1.jpg": {
+   "sha256": "3a8ace9a08759e50b4d603f236bb1726035bf799875f490c2efef82ee77ea859",
+   "size": 19399,
+   "etag": "1a2ca6df0a07e2c28947687f55934957"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_widefield-occlusion-ca2_PMC11402114-F2.jpg": {
+   "sha256": "505ce0bea3c5807710263f358945a592e5bc395cfdd5ec227c19815b51316ac7",
+   "size": 406594,
+   "etag": "b2817ade53f411306f5de6376a1831db"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_OCTA-oxalate_PMC9426166-F4.jpg": {
+   "sha256": "9a14470178ba2f3a3df90eeda09e7771c02f2539324471945f2bc8344a33d8e1",
+   "size": 67762,
+   "etag": "303d6e862868f57c372eae91c473d944"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_fundus-OCT-oxalosis_PMC11395740-F2.jpg": {
+   "sha256": "3deced7167f666797f00da9f58b03b9ca3a0c03893fdb6b053d680316421850b",
+   "size": 838702,
+   "etag": "601ee513886fab1a54c53fb2e728671b"
+  },
+  "3511-ngo-doc-ethylene-glycol-va-mat/images/3511_ngo-doc-ethylene-glycol_widefield-occlusion_PMC11402114-F1.jpg": {
+   "sha256": "5eff6279c09fd4b7062fdff67cca15e0647bd4cc1a563e7e9862d0a322a5fcb4",
+   "size": 480080,
+   "etag": "1cc68b54ab55feb554dc1f5dc6676148"
   }
  },
- "generated_at": "2026-12-18T03:17:42Z"
+ "generated_at": "2026-12-18T05:23:59Z"
 }
