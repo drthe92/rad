@@ -39890,7 +39890,42 @@
    "sha256": "099312bb2c35725b0c9a5e9a7409545e788d22c1969254b2f520ed3ffee6e3e0",
    "size": 46263,
    "etag": "43a01e9a59a5aa068bd4a006f2ab8cc6"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_CME-OCT_PMC4149677-Fig2.jpg": {
+   "sha256": "73d5cd6e4dc72fe1bed022e76137b5464804455082f7baf87738f344503f2bd0",
+   "size": 150915,
+   "etag": "4fb311a7a5e4172da1545848f58b234b"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_Tu-nhien-FFA_PMC7695326-Fig2.jpg": {
+   "sha256": "4caf3b8c428dd32d67b34c89d0cedcec0cb7dd39dde4c22b12533b1bfedde394",
+   "size": 100362,
+   "etag": "cc746e8a3ac7f96a06b51c9ab50cab36"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_DSA-glue_PMC5778556-Fig3.jpg": {
+   "sha256": "c75dda1e50bb8509d67e1180990e4ef9cc02f488cc033c9f89ba73784e6fc810",
+   "size": 82010,
+   "etag": "b8b86c35a1eef19f010d070e7e006e81"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_Tu-nhien-fundus_PMC7695326-Fig1.jpg": {
+   "sha256": "439eede593bee14624ea8d6ef8fced628b178c17687c8084d803b1b93693d0ce",
+   "size": 71765,
+   "etag": "9ec55e7a7e4c80ab421ee4fa5f6a7b93"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_MRI-xam-lan_PMC10806852-Fig1.jpg": {
+   "sha256": "5ef90674863a47ad017dad30007b1779f9ea30065f8fe79002021d40c7d57fae",
+   "size": 125025,
+   "etag": "9768bec73ab621dc434a2cdea450cd8c"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_RVO-FFA_PMC4149677-Fig1.jpg": {
+   "sha256": "08de9f7e0eecaaa1eaeb0d964e585b2ae123d69ee29e88a7a663529640436ea8",
+   "size": 72634,
+   "etag": "20f487c01aa3c5c6426803c6cf007e3a"
+  },
+  "3513-avm-hoc-mat-wyburn-mason/images/3513_avm-hoc-mat_DSA-AVF-basal-ganglia_PMC10149032-Fig3.jpg": {
+   "sha256": "92ef80b527d488635e50f05027b3d2fe4e14b482d6f8f2c6ca3bc47ebb64651f",
+   "size": 56893,
+   "etag": "17909ffc59151e9729d2fff113c0f2cc"
   }
  },
- "generated_at": "2026-12-18T13:20:37Z"
+ "generated_at": "2026-12-18T15:38:37Z"
 }
