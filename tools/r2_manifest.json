@@ -39840,7 +39840,57 @@
    "sha256": "4e33179ada03fd5abcf4d917205e1913021affb126d3816f4e1c792f5b3b62ad",
    "size": 240560,
    "etag": "b7d098bc1f0d2fdf647961f9491544f4"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_CT-MRI_PMC6239039-F1.jpg": {
+   "sha256": "9eaff0860e0c79f257fa22eef6409d3f362e53600f7a4f1bd2271aff5801581e",
+   "size": 75004,
+   "etag": "d2d2616913493de6ff2bd75dd8789ed4"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_CT-MRI-tre_PMC11923318-F2.jpg": {
+   "sha256": "9ee205575efaef8c9b527aad9881363f5da9f84f3bcfdc8ab6aba72d00c7842d",
+   "size": 49782,
+   "etag": "a89aaad0264c35f23a1057acba4340d6"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_CT-huy-xuong_PMC13051996-F3.jpg": {
+   "sha256": "317ae58b42b377e1a0497d120b76bc5c71a5f3696acf8130c9743e8ca4cd7485",
+   "size": 75999,
+   "etag": "5fa88f503f92a21ef7201da45b3c4d50"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_MRI-va-CT_PMC11230958-F4.jpg": {
+   "sha256": "f324580ba59346127e1b9acbb89eccd4ff2d959d32af3ddc25133126e7f15710",
+   "size": 120633,
+   "etag": "9f84b3261050a26885ff60054fc1f056"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_CT-bong-nam_PMC6239039-F2.jpg": {
+   "sha256": "353a9aefd5070f9e2e992e898b47aed5a23b5b7b827f78e802b928e3d5d88bf0",
+   "size": 77310,
+   "etag": "24d3007c849e6f75613deae0eeece9ca"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_Giai-phau-benh_PMC11923318-F4.jpg": {
+   "sha256": "490d5e217a6cd2d9d0f31a3ec81d4bad4311b78697cdf9bcf2ced0a86fdb3712",
+   "size": 242044,
+   "etag": "33fe56db38c7437ae1ba258f44b6dad5"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_MRI-gia-u_PMC2769380-F1.jpg": {
+   "sha256": "853fdd916f5642833cf9ab86b658a4be7d999af74f0a65d7288ac9d82aa5ac6f",
+   "size": 66341,
+   "etag": "fc195095b3718ba24b31495fe09a8cde"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_MRI-dinh-hoc-mat_PMC11230958-F8.jpg": {
+   "sha256": "6ff76fed01cfdd0a6db332d7a0be23e8eb634ab74802527635701dde59f15da3",
+   "size": 175962,
+   "etag": "b9fa4b680a30fafcc90ce31060f1ef80"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_MRI-xoang-hang-ca2_PMC10500615-F2.jpg": {
+   "sha256": "05024b26cd7462859a5c11ad5fbcb99e3085ddb4c636fb18a58db4c7b4a3e955",
+   "size": 30824,
+   "etag": "be5ccfe1f575664554467be81e867bc0"
+  },
+  "3479-nam-aspergillus-xam-lan-xoang-hoc-mat/images/3479_nam-aspergillus-xam-lan_MRI-xoang-hang_PMC10500615-F1.jpg": {
+   "sha256": "099312bb2c35725b0c9a5e9a7409545e788d22c1969254b2f520ed3ffee6e3e0",
+   "size": 46263,
+   "etag": "43a01e9a59a5aa068bd4a006f2ab8cc6"
   }
  },
- "generated_at": "2026-12-18T11:30:33Z"
+ "generated_at": "2026-12-18T13:20:37Z"
 }
