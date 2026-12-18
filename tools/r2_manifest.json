@@ -39800,7 +39800,47 @@
    "sha256": "421ac3fcd73553e2beca153463022cc2cac78f1351c3c9226838e92b05de7159",
    "size": 93805,
    "etag": "5179c463a09d3024128ef80d7ebc0899"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_US-CT_PMC7310239-F3.jpg": {
+   "sha256": "280d6c7ee91692b60f47578dc4fa754d42310d411e9bc65ecc04c9b9a30fe5a8",
+   "size": 49722,
+   "etag": "f25547f4e07eea272c4539b9e998b23b"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_fundus-US_PMC8560165-F1.jpg": {
+   "sha256": "5f6c5882926e760b699ecc6b5e3d9875c2e07a87a3af38bcd5d91c31d7e42b2c",
+   "size": 152440,
+   "etag": "dc7d3216acf3957d97e57c7b5be48dbb"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_OCT-OCTA-CNV_PMC8640104-F3.jpg": {
+   "sha256": "0c49f09b8a0d8b4227a0b242f97f31fad6618551105c846dd820a9e931254aa2",
+   "size": 616126,
+   "etag": "784894dab5deb58d623df613b4b9669b"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_fundus-US-OCT_PMC5338055-F1.jpg": {
+   "sha256": "a2195cd65709a9143664b6d18bc27c5b9b386e555028f782840240d9c75c58de",
+   "size": 43859,
+   "etag": "3d4c698a510844503a454ab17f59938a"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_fundus-OCT_PMC7310239-F1.jpg": {
+   "sha256": "61cd075cc57e20100e538288e5efa022865411e6ba3b32d241c1f018addf1a38",
+   "size": 74880,
+   "etag": "24e76b71434523a02e557d02f3258d73"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_melanoma-US-OCT_PMC10503566-F4.jpg": {
+   "sha256": "ea01f5bde70da4e6507507f3d862c5be371015718c4d267c646d420e1f72e462",
+   "size": 128907,
+   "etag": "c713d967859490982e11c089c732e7df"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_osteoma-US-OCT_PMC10503566-F5.jpg": {
+   "sha256": "3f5db36c64e2681a08d83ed6f3f58c359a0dae52102917474cb164b36d09af19",
+   "size": 258105,
+   "etag": "70445ed3ec1334f508dada38ea869c33"
+  },
+  "3591-voi-hoa-cung-mac-hac-mac/images/3591_sclerochoroidal-calcification_multimodal_PMC10503566-F2.jpg": {
+   "sha256": "4e33179ada03fd5abcf4d917205e1913021affb126d3816f4e1c792f5b3b62ad",
+   "size": 240560,
+   "etag": "b7d098bc1f0d2fdf647961f9491544f4"
   }
  },
- "generated_at": "2026-12-18T09:26:14Z"
+ "generated_at": "2026-12-18T11:30:33Z"
 }
