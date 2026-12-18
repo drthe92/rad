@@ -39750,7 +39750,42 @@
    "sha256": "5eff6279c09fd4b7062fdff67cca15e0647bd4cc1a563e7e9862d0a322a5fcb4",
    "size": 480080,
    "etag": "1cc68b54ab55feb554dc1f5dc6676148"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_fundus-OCT_PMC10729678-F2.jpg": {
+   "sha256": "3526d3435990dd993407cee5765df7a15182139c7c43d15a8a66f86aca1936ab",
+   "size": 144074,
+   "etag": "fbea9439cb333585af4c67ebe930fd3c"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_fundus_PMC7723702-F1.jpg": {
+   "sha256": "efa093469600e8b9348fcd07f15963898e8da863757e7a434bfb67287e5954b7",
+   "size": 134526,
+   "etag": "01830163a09a8a2f24142b315c1aa68c"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_fundus-plasmapheresis_PMC8695004-F1.jpg": {
+   "sha256": "4f9803e3633547fee0414223467f5a848489f6055842406f9cc68fb52ae15697",
+   "size": 180640,
+   "etag": "aaca1280bc114834fd15f2600566a2f8"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_fundus_PMC9940326-F1.jpg": {
+   "sha256": "1e810253a941f347df4e8c6aeb95b96fc688bf0b8e739a1269f590b639426e78",
+   "size": 519421,
+   "etag": "beaf28bf27c6ea53a74f1b08ee8bad74"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_fundus-OCT_PMC7605289-F1.jpg": {
+   "sha256": "60d6ad4fd3963984b02ee8a2059d9ca7576be26cf356ce960458d4de72d1e597",
+   "size": 74092,
+   "etag": "e321eaab8a49569b5edb3697074ff61c"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_OCTA_PMC8695004-F3.jpg": {
+   "sha256": "2576db5291a99bffdc7a7fa25aa9ba12688a21d58335634e2909d0d889376e68",
+   "size": 183882,
+   "etag": "f0393a4883351100b84b6f63e79173d4"
+  },
+  "3599-benh-vong-mac-tang-do-nhot-mau/images/3599_hyperviscosity-retinopathy_OCT_PMC7723702-F3.jpg": {
+   "sha256": "4e4c37d45e67def56f51a028cf6669a0127ebaeab6e61d3ebe0fe9d29548367e",
+   "size": 145666,
+   "etag": "8d29e62939b1b97ec0e5fe4991804d8c"
   }
  },
- "generated_at": "2026-12-18T05:23:59Z"
+ "generated_at": "2026-12-18T07:27:36Z"
 }

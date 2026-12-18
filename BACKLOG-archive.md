@@ -3391,3 +3391,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-18: flip 9718→3605 xong; thêm gap mới **3620** rách màng Descemet sau chấn thương sinh (check_duplicates OK).
 - 2026-12-18: viết bài 3511 (ngộ độc ethylene glycol và mắt: tinh thể oxalat võng mạc/tắc mạch, mù vỏ não, phù gai–liệt VI; 7 ảnh CC BY/CC BY-NC/CC BY-NC-ND/CC BY-NC-SA; EXTRIP 2023).
 - 2026-12-18: flip 3511 → xong; append gap 3621 (DEG/PG và mắt) đã check_duplicates.
+- 2026-12-18: viết **3599** bệnh võng mạc do tăng độ nhớt máu (WM/MM/đa hồng cầu; 7 ảnh CC BY/CC BY-NC/CC BY-NC-SA; 16 nguồn; 4 câu ôn tập) — verify PASS 9/9; push OK.
+- 2026-12-18: flip #9713 (3599) → xong; append gap **3622** (hypergammaglobulinemia đa dòng/Sjögren/IVIG/cryoglobulinemia) đã check_duplicates.
