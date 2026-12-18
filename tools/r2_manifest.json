@@ -39975,7 +39975,57 @@
    "sha256": "08406b10d44fb44b6e58962b2ceeb7dd64af68f7091d229c17416594850be5ff",
    "size": 133002,
    "etag": "52184d3a06342c611870e81c06067538"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_MRI-DWI-string-of-pearls_PMC13277768-F2.jpg": {
+   "sha256": "c0598282c6505eedadc55a28428ccc57c012e902a7657dbdb30e008bd841daa8",
+   "size": 29050,
+   "etag": "33e10327510b59cf399c0b9fb586dae3"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_MRI-T1-snowball_PMC13277768-F1.jpg": {
+   "sha256": "96ba5ab059154b53381f9e34bbb42780fbb767da1d01956f4cb0ea05e91c2781",
+   "size": 34619,
+   "etag": "5730e16e0ad0f9bcb5432e7b1413ce5e"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_FA-AWH_PMC13306460-F2.jpg": {
+   "sha256": "6386069402a6b693958b1ba5677c5c1deb0443540a06026e764a36051637f75b",
+   "size": 35278,
+   "etag": "3dcd90b790db28080f661f6d004b2fa2"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_FA-BRAO_PMC12433270-F1.jpg": {
+   "sha256": "2d6bbcfb1ad62f6e6a194e153c0447024784399ed5dd2a2b27830f4f9b2dd388",
+   "size": 47010,
+   "etag": "7617a95b40e87d19e63b0b36c5ed7067"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_Fundus-BRAO_PMC12433270-F2.jpg": {
+   "sha256": "133a20580b6ba4a6380128ce409c66b6967d2de6ec8fccfdb33128e6bafd59dc",
+   "size": 71913,
+   "etag": "81df530d106603749e6b790a6f32174b"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_FA-BRAO-tre_PMC13277768-F3.jpg": {
+   "sha256": "aad1c02e1fe87a0ed19b8114872f3d8cb4c4eade59222b2ebc6e1da60d09678d",
+   "size": 78004,
+   "etag": "e0981427f6212cae12b87f8aa5399f26"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_MRI-snowball_PMC12050147-F1.jpg": {
+   "sha256": "51d5b9dadcb1f03fa786bf36cd8830ad8c6115f797b99a4e44125ecc70da145e",
+   "size": 81264,
+   "etag": "e51eee577dfe2622658a26493f6c9a70"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_Gass-plaques_PMC11260388-F2.jpg": {
+   "sha256": "3cb2806f28b4fcd6a495923e054a6ba8ec40d863bbf97f97aa9f8b161f03e1ef",
+   "size": 338457,
+   "etag": "aee1628d3520a983bd546636c986e2a8"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_OCT-OCTA_PMC13306460-F1.jpg": {
+   "sha256": "84acaea245c1668b4f3be6aa7244ecf060a5071ab093902fc1dac97774bc40f1",
+   "size": 239326,
+   "etag": "49652286dc7cfb85374288adef80ee32"
+  },
+  "3626-hoi-chung-susac-viem-mach-vong-mac-oc-tai-nao/images/3626_susac-syndrome_OCT-INL_PMC11260388-F5.jpg": {
+   "sha256": "9d9634ddaf225a38c2528259cc54363c600f067428966194b68aa5e714a51456",
+   "size": 229531,
+   "etag": "57b2b54092bb74b6878fb7f603b90a77"
   }
  },
- "generated_at": "2026-12-18T17:32:49Z"
+ "generated_at": "2026-12-18T19:27:05Z"
 }
