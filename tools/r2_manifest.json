@@ -40225,7 +40225,37 @@
    "sha256": "c15d9a0573acf3ae404d8735f15316b11386c929afd703464ab64ac9d220d714",
    "size": 353528,
    "etag": "c220087def7a758c6a6f57f1082e5299"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_birth-rh_Fundus_PMC11766510-Fig2.jpg": {
+   "sha256": "10ddb6c24f3275921acc49da3aafea0f8bb122a1160cdfb3acf716d6ec93cb70",
+   "size": 79371,
+   "etag": "7730f914c9dfd1eb21ecfa593ddb4080"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_birth-rh_Fundus_PMC9654104-Fig2.jpg": {
+   "sha256": "c88810a5ec1f221520d148b6df6cd1609ca26fc07fa59fd92611cb109fb2df6b",
+   "size": 61179,
+   "etag": "87bbc8946e45b9402c416b41924419ca"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_birth-rh_Fundus_PMC8577753-Fig2.jpg": {
+   "sha256": "a27b0abc307078ae8b79c8e34216e136cfcd4356497fa90c6987765d96264c28",
+   "size": 128662,
+   "etag": "57f2400df69327c81f45863e4ddd8233"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_aht-Subhyaloid_Fundus_PMC13172391-Fig3.jpg": {
+   "sha256": "7be722309340cb6b0be3adb51ae2fa63c4d37c9a0c9dd8c9344b8442c826fc64",
+   "size": 126201,
+   "etag": "ca716e6c26446561bc8f91b0d6a1ae2e"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_aht-Retinoschisis_Fundus_PMC13172391-Fig2.jpg": {
+   "sha256": "56dd88eb0e47b11eef5e92208d9cc3e6b86320b58323f753117e8967e897aae9",
+   "size": 134402,
+   "etag": "4e4fb3e7cf4b6bd1e8945d126405e10b"
+  },
+  "3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/images/3542_birth-rh_Fundus-PMC8577753-Fig4.jpg": {
+   "sha256": "3a6f83209b826dd1c0360eeb37d07b5144fbdb926526701bba8949493650c01c",
+   "size": 167098,
+   "etag": "9eefa7a56c5de4d69bd366b35fef7546"
   }
  },
- "generated_at": "2026-12-19T07:36:44Z"
+ "generated_at": "2026-12-19T09:33:08Z"
 }

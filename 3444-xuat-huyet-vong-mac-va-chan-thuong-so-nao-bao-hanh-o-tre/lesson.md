@@ -264,6 +264,7 @@ flowchart TD
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [450 – Mắt nhi: ROP, Coats, PHPV](../450-mat-nhi/lesson.md)
+- [3542 – Xuất huyết võng mạc do sinh ở trẻ sơ sinh: phân độ, mốc tự hết và ranh giới với AHT](../3542-xuat-huyet-vong-mac-do-sinh-o-tre-so-sinh/lesson.md)
 - [3445 – Hội chứng Terson: xuất huyết nội nhãn sau xuất huyết dưới nhện](../3445-hoi-chung-terson-xuat-huyet-noi-nhan-sau-xuat-huyet-duoi-nhen/lesson.md)
 - [1514 – Máu tụ dưới gale lan vào hốc mắt ở trẻ](../1514-mau-tu-duoi-gale-va-loi-mat-hai-ben/lesson.md)
 - [3458 – Chấn thương mắt hở ở trẻ em: OTS–POTS–MPOTS](../3458-chan-thuong-mat-ho-tre-em-ots-pots-mpots/lesson.md)

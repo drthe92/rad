@@ -1,0 +1,19 @@
+# CREDITS — ảnh bài 3542 (Xuất huyết võng mạc do sinh ở trẻ sơ sinh / birth-related retinal hemorrhage)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không ghép, không đổi màu, không tô lại nhãn/mũi tên**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu trên toàn văn bài gốc ngày **2026-12-19**.
+
+| File | Nội dung | Nguồn (hình gốc) | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3542_birth-rh_Fundus_PMC8577753-Fig2.jpg` | Fig. 2 — ảnh đáy mắt trẻ sơ sinh có xuất huyết võng mạc do sinh: (A) minimal, (B) mild, (C) moderate, (D) severe kèm xuất huyết dịch kính, (E) xuất huyết liên quan đĩa thị, (F) xuất huyết liên quan hoàng điểm | *PLoS ONE* 2021;16(12):e0259378 — **PMC8577753** — DOI **10.1371/journal.pone.0259378** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8577753/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–F |
+| `3542_birth-rh_Fundus_PMC11766510-Fig2.jpg` | Fig. 2 — đáy mắt trẻ sơ sinh theo mức độ nặng và dấu trắng ở giữa (white-centered/Roth-like), từ mức 1 tới mức 3; các mũi tên chỉ xuất huyết quanh mạch lớn/đĩa thị và ổ có lõi trắng | *Journal of Personalized Medicine* 2025;15(1):38 — **PMC11766510** — DOI **10.3390/jpm15010038** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11766510/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn a–h |
+| `3542_birth-rh_Fundus_PMC9654104-Fig2.jpg` | Fig. 2 — đáy mắt trẻ đủ tháng có xuất huyết võng mạc: (A) mild, (B) moderate, (C) severe; (D) xuất huyết hoàng điểm ngoài hõm, (E) xuất huyết hõm, (F) xuất huyết đĩa thị | *International Journal of Environmental Research and Public Health* 2022;19(21):13927 — **PMC9654104** — DOI **10.3390/ijerph192113927** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9654104/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–F |
+| `3542_birth-rh_Fundus-PMC8577753-Fig4.jpg` | Fig. 4 — bốn mắt có xuất huyết võng mạc do sinh nặng được theo dõi tới 2 tháng: hàng 1 tại sinh, hàng 2 lúc 1 tháng, hàng 3 lúc 2 tháng (A1–D3), cho thấy phần lớn tan nhưng một số còn tồn tại | *PLoS ONE* 2021;16(12):e0259378 — **PMC8577753** — DOI **10.1371/journal.pone.0259378** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8577753/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A1–D3 |
+| `3542_aht-Retinoschisis_Fundus_PMC13172391-Fig2.jpg` | Fig. 2 — đáy mắt trẻ 9 tháng trong AHT: nếp võng mạc đồng tâm quanh hoàng điểm kèm co kéo dịch kính–hoàng điểm, nghi tách lớp võng mạc (retinoschisis) | *Cureus* 2026;18(2):e108702 — **PMC13172391** — DOI **10.7759/cureus.108702** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13172391/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn |
+| `3542_aht-Subhyaloid_Fundus_PMC13172391-Fig3.jpg` | Fig. 3 — đáy mắt phải trong AHT: bong dịch kính sau ở cực sau kèm xuất huyết dưới hyaloid | *Cureus* 2026;18(2):e108702 — **PMC13172391** — DOI **10.7759/cureus.108702** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13172391/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn |
+
+## Ghi chú
+
+- **Sáu ảnh từ bốn bài PMC mở**: *PLoS ONE* 2021 (**PMC8577753**, CC BY 4.0), *Journal of Personalized Medicine* 2025 (**PMC11766510**, CC BY 4.0), *International Journal of Environmental Research and Public Health* 2022 (**PMC9654104**, CC BY 4.0), *Cureus* 2026 (**PMC13172391**, CC BY 4.0).
+- Cả bốn bài đều **CC BY 4.0** — được phép dùng nguyên bản; nhóm **không tạo composite** để tránh ghép ảnh từ nhiều ca/bài khác nhau thành một hình gây hiểu nhầm.
+- Ảnh tải từ **PMC CDN** (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`), đúng file figure gốc; đã đối chiếu PMCID/giấy phép/caption ngày **2026-12-19**.
+- **Không ghi tên tác giả** trong CREDITS/bài; chỉ dùng tạp chí + năm + PMCID/DOI theo quy tắc trung thực nguồn.
