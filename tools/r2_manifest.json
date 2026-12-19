@@ -40255,7 +40255,37 @@
    "sha256": "3a6f83209b826dd1c0360eeb37d07b5144fbdb926526701bba8949493650c01c",
    "size": 167098,
    "etag": "9eefa7a56c5de4d69bd366b35fef7546"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_trachoma_TS_PMC7618282-Fig1d.jpg": {
+   "sha256": "538c66c4a30cd0c7feace3d9e76fb46308945c2b9368fc0b5c9064cde1af8c90",
+   "size": 17380,
+   "etag": "c73ed0c57188d15f98d23fb495245676"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_trachoma_TT-va-loet-giac-mac_PMC7618282-Fig1g.jpg": {
+   "sha256": "1bc8da0f7dc20f373f007ab3d34a2a9f64dfb28d6b748f62db912a95a32845ed",
+   "size": 23687,
+   "etag": "5da26260b71ed9747da728a559d03a1e"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_tarsal-binh-thuong_PMC7652564-Fig2.jpg": {
+   "sha256": "4c9e606bbe9b1fafbefe0229575a19d9317ff9ce373420b2a72d2c0f847c7dc4",
+   "size": 224021,
+   "etag": "73d062f7eef63e1d1c9ac030ff88b938"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_trachoma_vung-mi_PMC7618282-Fig4.jpg": {
+   "sha256": "e6a21744519d7916c260bac73fc467c69ea2d6c9d4716e1cf07038fb5953a1bb",
+   "size": 363790,
+   "etag": "6e20c6fe1ffc188fbce7ac5ee93ae439"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_trachoma_TF_PMC7618282-Fig1b.jpg": {
+   "sha256": "3f4328e2fffb3b221769d72f3ffe1674fe21e6d0b166b2632186043d67e2eb6b",
+   "size": 15024,
+   "etag": "5c4f4ae2e65fba7d0b81d3588c5b14f5"
+  },
+  "3528-mat-hot-trachoma-va-seo-ket-mac-long-quam/images/3528_trachoma_bang-phan-do_PMC7618282-Fig1.jpg": {
+   "sha256": "964f8956271f35fe265278d71832be036b6f35172ea500111258292d1902bdb1",
+   "size": 1101879,
+   "etag": "9094cc9feea464e65e56975d5b9709ab"
   }
  },
- "generated_at": "2026-12-19T09:33:08Z"
+ "generated_at": "2026-12-19T11:25:51Z"
 }

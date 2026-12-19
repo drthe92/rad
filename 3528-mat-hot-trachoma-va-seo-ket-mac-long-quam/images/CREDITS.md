@@ -1,0 +1,20 @@
+# CREDITS — ảnh bài 3528 (Mắt hột — trachoma)
+
+Ảnh lấy từ **nguồn mở có giấy phép rõ** (PubMed Central / WHO Bulletin). Ảnh gốc giữ **nguyên bản**; 3 ảnh quiz là **phái sinh cắt panel** từ Fig. 1 (CC BY 4.0 cho phép phái sinh kèm ghi công), không đổi màu, không ghép. Định danh bằng **tạp chí/cơ quan + năm + PMCID/DOI** — **không ghi tên tác giả**; giấy phép đã đối chiếu ngày **2026-12-19**.
+
+| File | Nội dung | Nguồn (hình gốc) | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3528_trachoma_bang-phan-do_PMC7618282-Fig1.jpg` | **Fig. 1 (a–j)** — các dấu hiệu lâm sàng và phân độ mắt hột WHO: (a) kết mạc sụn mi trên bình thường; (b) **TF**; (c) **TI**; (d) **TS**; (e, f) **TT** không entropion/không CO; (g) TT có entropion; (h) TT có đục giác mạc (CO); (i, j) TT sau mổ (PTT) có bằng chứng nhổ lông/abnormality bờ mi | *The Lancet* 2025;405(10492):1865–1878 — **PMC7618282** — DOI **10.1016/S0140-6736(25)00551-3** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7618282/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản |
+| `3528_trachoma_vung-mi_PMC7618282-Fig4.jpg` | **Fig. 4** — mi trên lật, đánh dấu vùng 1–3; **TF chỉ tính nang ở vùng 2 + 3 (phần trung tâm)**; vùng 1 sát bờ cung không tính | *The Lancet* 2025;405(10492):1865–1878 — **PMC7618282** — DOI **10.1016/S0140-6736(25)00551-3** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7618282/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản |
+| `3528_tarsal-binh-thuong_PMC7652564-Fig2.jpg` | **Fig. 2** — mắt bình thường: bờ mi/lông mi không chạm nhãn cầu, giác mạc trong; kết mạc sụn mi trên mỏng, trong, thấy mạch máu sâu chạy dọc | *Bulletin of the World Health Organization* 2020;98(10):698–705 — **PMC7652564** — DOI **10.2471/BLT.19.248708** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7652564/ | **CC BY 3.0 IGO** (https://creativecommons.org/licenses/by/3.0/igo/) | Nguyên bản |
+| `3528_trachoma_TF_PMC7618282-Fig1b.jpg` | **Panel (b)** — kết mạc sụn mi trên có nhiều nang tròn trắng ngà ở trung tâm → **TF** | *The Lancet* 2025;405(10492):1865–1878 — Fig. 1(b) — **PMC7618282** — DOI **10.1016/S0140-6736(25)00551-3** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7618282/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | **Cắt panel (b) từ Fig. 1**, giữ nguyên điểm ảnh, không đổi màu/không ghép |
+| `3528_trachoma_TS_PMC7618282-Fig1d.jpg` | **Panel (d)** — sẹo kết mạc sụn mi trên dạng dải/mảng trắng bờ sắc → **TS** | *The Lancet* 2025;405(10492):1865–1878 — Fig. 1(d) — **PMC7618282** — DOI **10.1016/S0140-6736(25)00551-3** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7618282/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | **Cắt panel (d) từ Fig. 1**, giữ nguyên điểm ảnh, không đổi màu/không ghép |
+| `3528_trachoma_TT-va-loet-giac-mac_PMC7618282-Fig1g.jpg` | **Panel (g)** — mi trên cuộn vào, nhiều lông mi chạm nhãn cầu, giác mạc mờ/đục → **TT có entropion và nghi CO** | *The Lancet* 2025;405(10492):1865–1878 — Fig. 1(g) — **PMC7618282** — DOI **10.1016/S0140-6736(25)00551-3** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7618282/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | **Cắt panel (g) từ Fig. 1**, giữ nguyên điểm ảnh, không đổi màu/không ghép |
+
+## Ghi chú
+
+- **Ba nguồn ảnh:** *The Lancet* 2025 (**PMC7618282**, CC BY 4.0) — Fig. 1 & Fig. 4; *Bulletin of the World Health Organization* 2020 (**PMC7652564**, CC BY 3.0 IGO) — Fig. 2.
+- Ảnh lấy từ **PMC CDN** đúng file figure gốc; ảnh gốc `3528_trachoma_bang-phan-do_...`, `3528_trachoma_vung-mi_...`, `3528_tarsal-binh-thuong_...` giữ nguyên bản, không crop/không đổi màu.
+- 3 file quiz (`..._TF_...`, `..._TS_...`, `..._TT-va-loet-giac-mac_...`) là **crop từ Fig. 1 của PMC7618282** (CC BY 4.0, cho phép tạo tác phẩm phái sinh kèm ghi công và mô tả thay đổi); **không đổi màu, không ghép, không nâng sắc nét**.
+- Ảnh chỉ mang tính **minh họa dấu hiệu lâm sàng** (không phải bệnh nhân của nhóm); một số ảnh nguồn không ghi tuổi/giới — bài không suy đoán tuổi/giới từ ảnh.
+- **Không dùng** ảnh EyeWiki/Radiopaedia/AuntMinnie/Wikimedia hoặc nguồn không rõ giấy phép; chỉ dẫn link trong `sources.md`.
