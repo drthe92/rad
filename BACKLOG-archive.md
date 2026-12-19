@@ -3415,3 +3415,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-18: flip #9534 (3489→bài 3629) → xong; append gap **3630** GDLD/TACSTD2 (check_duplicates exit 0).
 - 2026-12-18: viết **3541** sarcoma hốc mắt người lớn (LMS 22 ca, liposarcoma 13 ca, SFT 13/18/34 ca, ASPS 23/7 ca; 4 ảnh CC BY/CC BY-NC-ND; verify PASS 9/9, push OK).
 - 2026-12-18: flip #9568 (3541) → xong; append gap **3631** amyloidosis hốc mắt (check_duplicates exit 0).
+- 2026-12-19: viết 3505 OSSN (AS-OCT 295–346 µm/UBM nhạy 71,4%/đặc hiệu 100%; cắt no-touch 4 mm + áp lạnh; 5-FU bổ trợ OR 0,21; IFN tái phát 3,1%/5 năm), 8 ảnh CC BY/BY-NC-SA/BY-NC-ND.
+- 2026-12-19: flip #9554 → xong; append gap #9742 (3632 Salzmann nodular degeneration, check_duplicates OK) vào bảng chờ viết.

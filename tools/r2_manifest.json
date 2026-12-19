@@ -40090,7 +40090,47 @@
    "sha256": "26e033e2a7026aef935ccfa73afdb394addcd4a959f2a7f3b1f367b8c243b160",
    "size": 846252,
    "etag": "0fadc823555dd5b90fd2e2191579110d"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_UBM-xam-lan_PMC13017243-Fig2.jpg": {
+   "sha256": "308ba08698352407003021312057a327e8f019945b72cc5c3d6970a35f40845a",
+   "size": 111381,
+   "etag": "14454121a19c906b9f67b57bc83f783b"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_MRI-hoc-mat_PMC13017243-Fig5.jpg": {
+   "sha256": "eb1a0c48aef8c82e9f09b13dc7ea2e0f416d7a91e2dd760318a216a4588c91a3",
+   "size": 110418,
+   "etag": "0ad4391493470638435ba0dff0c55c61"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_pho-lam-sang_PMC12494095-Fig1.jpg": {
+   "sha256": "1068bc6efe83f9c0b843f0d5b2072eb888607a626305332ec84c5b1ed0624bb1",
+   "size": 121155,
+   "etag": "a0f2d0a75e48707863534cf20f20a43f"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_5FU-dap-ung_PMC12560575-Fig2.jpg": {
+   "sha256": "d3e6b0c868d95197c86cf6dc73b7d803f69514678b74e01f9062efb552510e0a",
+   "size": 157990,
+   "etag": "6b33b17ce3589d042226de1b9ebb6229"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_AS-OCT-anh-sang_PMC11991554-Fig5.jpg": {
+   "sha256": "0f4a8c9622389275903d21713dbb08f7dc292d0f3adeb222c67dfe423c19191a",
+   "size": 212448,
+   "etag": "90f47209a0263cf3efa19e251c9780f8"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_placoid-nodular-diffuse_Anh-sang_PMC11991554-Fig2.jpg": {
+   "sha256": "a805ebad0a388815c33662a402399e8ead69ae02e2c01a8fcce053c045732907",
+   "size": 463072,
+   "etag": "ffd40d30e1e52da81483a241e7c818d1"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_leukoplakic_Anh-sang_PMC11991554-Fig1.jpg": {
+   "sha256": "1cd44d7429365fba78fe23ad954ec6a3b874220b0d6733d93d6c42e74fd5f8c9",
+   "size": 120874,
+   "etag": "c393451f2c90464488436b653c917be9"
+  },
+  "3505-ossn-u-tan-sinh-bieu-mo-ket-mac/images/3505_ossn_AS-OCT-CIN_PMC13017243-Fig3.jpg": {
+   "sha256": "5e0c5061308d5020496547d28e48c22c9e08b4ceb6a4b19362bbf010e09801ed",
+   "size": 102663,
+   "etag": "060d6d008147b8fc051ab6f50b3ba06e"
   }
  },
- "generated_at": "2026-12-18T23:27:59Z"
+ "generated_at": "2026-12-19T01:24:08Z"
 }
