@@ -40435,7 +40435,57 @@
    "sha256": "5b41d583f614734970d8886f4386bd6f35123560b38fc4e9823d669abf693277",
    "size": 133953,
    "etag": "6e1a2d3164cc018e2c20cd9f5485bc1a"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-tang-ngam-mo_PMC13511195-Fig3.webp": {
+   "sha256": "8662ada8ec0e2dd41bea0fd80f60b842d0b2c97d5466d69ec0a6b3006aa4044a",
+   "size": 22460,
+   "etag": "5b3d6704d33f65f25daf6d1fe342a4a6"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-tai-phat-xoang-hang_PMC13511195-Fig4.webp": {
+   "sha256": "45c54a0cb9ac424de8c7740439a45ae07e29d8144bf426fb74d03f4f13aef819",
+   "size": 46408,
+   "etag": "f5cc60b02177e80b8820a89a01ca94ca"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-PRT-5-nam_PMC13813760-Fig1.webp": {
+   "sha256": "04cb84074429f61168c146b1359c727e4b8985deb6542350de73a4c46ce0cd51",
+   "size": 107996,
+   "etag": "c8a71e8977d4ef5786a35ca0f37c5da9"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-VMAT_PMC12288128-Fig1.jpg": {
+   "sha256": "fa2ec79139076deceedf2925730beddd795713a5c33cd1220e1a67fd8774cd3c",
+   "size": 32962,
+   "etag": "63f8a97779294e17880af673b13bb877"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-GKRS-10-5Gy_PMC7359386-Fig1.jpg": {
+   "sha256": "0d85caa270afdbf5f83a61fc8303aae7d82a3b29f6c4180fef2c762d97695cf1",
+   "size": 78060,
+   "etag": "0e993fa0bc58994c3b60f80d9f365825"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-IMPT-truoc_PMC12547609-Fig3.jpg": {
+   "sha256": "6a63f185f538a5d98762805351f1800be7dabffc087f700a6ab853f8aa0709d2",
+   "size": 40429,
+   "etag": "927ba9b8eac914efe44c88a40705dc77"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-GK_PMC12288128-Fig2.jpg": {
+   "sha256": "529cfc15abc81c1b4ab5d1f415497a4f241c63d5c8cfa96d8d2b177b25497db8",
+   "size": 42710,
+   "etag": "c17cdc3a68f0b8f1d9b8f89ae5331570"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_MRI-IMPT-16-thang_PMC12547609-Fig7.jpg": {
+   "sha256": "8cd238ab0a185b609f963251c1946c409a2b97f464e767eec70cb1d207ab0550",
+   "size": 39895,
+   "etag": "c3b0e393538db9031558403ef9091f87"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_SRS-ke-hoach-sat-thi_PMC11695520-Fig3.jpg": {
+   "sha256": "07638f538219ece7cef36441b97fc7e80572f849d5e5cf0dc57b5d8b46c7b5ea",
+   "size": 166970,
+   "etag": "558e97931e86e26f6a37e0b1d64c16fc"
+  },
+  "3565-theo-doi-sau-xa-u-tuyen-yen-xam-lan-xoang-hang/images/3565_theo-doi-sau-xa-u-tuyen-yen_OCT-RNFL_PMC9864507-Fig3.jpg": {
+   "sha256": "7867c0591ae405e0509819710ccb65df1e487744507d1738d7f295cb355c7f19",
+   "size": 133434,
+   "etag": "337de3ad5667f1469481fdd45407a201"
   }
  },
- "generated_at": "2026-12-19T21:26:50Z"
+ "generated_at": "2026-12-19T23:23:19Z"
 }

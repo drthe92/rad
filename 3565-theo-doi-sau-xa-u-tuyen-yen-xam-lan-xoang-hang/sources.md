@@ -1,0 +1,49 @@
+# Nguồn — 3565 Theo dõi sau xạ trị/SRS u tuyến yên xâm lấn xoang hang
+
+Truy vấn Europe PMC + PubMed/PMC, rà soát **2026-12-19**. Số liệu lấy từ **toàn văn/bài gốc** (XML PMC); ảnh chỉ lấy từ bài **CC BY 4.0** (chi tiết `images/CREDITS.md`). **Không ghi tên tác giả** — attribution = tạp chí + năm + PMCID/DOI.
+
+## Nguồn có ảnh dùng trong bài (CC BY 4.0)
+
+| # | Bài | PMCID / DOI | Giấy phép | Dùng cho |
+|---|---|---|---|---|
+| 1 | *Stereotactic radiosurgery and fractionated radiation therapy in the management of pituitary tumors.* Neuro-Oncology Advances 2025 | **PMC12288128** / DOI 10.1093/noajnl/vdae010 | **CC BY 4.0** | Hình 1–2; chỉ định, liều SRS 14–16 Gy (trung vị 15 Gy), hfSRT 21 Gy/3 – 25 Gy/5, xạ phân liều 45–54 Gy; kiểm soát 10 năm 83%, suy tuyến yên 21%, ngưỡng dây thị <10 Gy, phác đồ theo dõi và tái xạ |
+| 2 | *The Impact of Robotic Fractionated Radiotherapy for Benign Tumors of Parasellar Region on the Eye Structure and Function.* J Clin Med 2023 | **PMC9864507** / DOI 10.3390/jcm12020404 | **CC BY 4.0** | Hình 3; đoàn hệ tiến cứu 34 ca/68 mắt, 3 × 600–800 cGy: RNFL mỏng có ý nghĩa, ECD giảm 1,9% ± 0,5%, BCVA/VF/VEP không đổi, không tương quan liều |
+| 3 | *Long-term results of Gamma Knife Radiosurgery for Postsurgical residual or recurrent nonfunctioning Pituitary Adenomas.* Int J Med Sci 2020 | **PMC7359386** / DOI 10.7150/ijms.47168 | **CC BY 4.0** | Hình 1; 148 u không chức năng: kiểm soát 88%/74% ở 5/10 năm, liều mép < 13 Gy HR 3,526, tiến triển 13,5% (trung vị 35,1 tháng), nang tiến triển muộn |
+| 4 | *Intensity-Modulated Proton Therapy for an Unresectable Giant Non-functioning Pituitary Adenoma: A Case Report and Literature Review.* Cureus 2025 | **PMC12547609** / DOI 10.7759/cureus.92987 | **CC BY 4.0** | Hình 3, 7; ca u khổng lồ xâm lấn clivus/hai xoang hang trước và 16 tháng sau proton |
+| 5 | *Pituitary neuroendocrine tumors treated with stereotactic radiosurgery.* J Neuro-Oncol 2024/2025 | **PMC11695520** / DOI 10.1007/s11060-024-04864-3 | **CC BY 4.0** | Hình 3; 83 bệnh nhân/88 u, kiểm soát 100% trung vị 4,7 năm, 12% suy tuyến yên, không RION dù 34 u ≤ 3 mm khỏi đường thị |
+| 6 | *Salvage proton radiotherapy for functioning and non-functioning recurrent pituitary adenoma. long-term results of a retrospective, single-center, observational cohort study.* Radiation Oncology 2026 | **PMC13813760** / DOI 10.1186/s13014-026-02954-2 | **CC BY 4.0** | Hình 1; 97 ca tái phát, kiểm soát 5 năm 95,8% NFPA/90,7% FPA, cải thiện thị lực 78%, thiếu hormone mới 6% |
+| 7 | *Postoperative Pituitary MRI Findings in Acromegaly: A Pictorial Review.* Diagnostics 2026 | **PMC13511195** / DOI 10.3390/diagnostics16162582 | **CC BY 4.0** | Fig. 3–4; ngấm thuốc nhẹ ở giường mổ 3 tháng (IGF-1 bình thường) vs tái phát xoang hang 5 tháng (IGF-1 96 → 180 ng/mL) — bằng chứng hậu phẫu, không phải sau xạ |
+
+## Nguồn số liệu khác (không dùng ảnh)
+
+| # | Bài | PMCID / DOI | Giấy phép / tiếp cận | Dùng cho |
+|---|---|---|---|---|
+| 8 | *Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas.* Pituitary 2026 | **PMC13601102** / DOI 10.1007/s11102-026-01759-6 | **CC BY 4.0** | Đồng thuận 29 chuyên gia, 24/27 câu; MDT 97%; kiểm soát 10 năm >75%, RION <2%, u não thứ phát <5%, MRI và nội tiết >10 năm; SRS vs xạ phân liều theo hình học/xâm lấn; tái phát ~20% |
+| 9 | *Stereotactic radiosurgery for non-functioning pituitary adenomas: meta-analysis and International Stereotactic Radiosurgery Society practice opinion.* Neuro-Oncology 2020 | **PMC7058447** / DOI 10.1093/neuonc/noz225 | CC BY-NC 4.0 (chỉ số liệu) | Gộp 35 nghiên cứu/2.671 u: kiểm soát 5 năm 94% SRS, 97% HSRT, 10 năm 83%; suy tuyến yên 21%; rối loạn thị giác/dây sọ 0–7%; liều SRS trung vị 15 Gy |
+| 10 | *Gamma Knife Radiosurgery for Pituitary Tumors: A Systematic Review and Meta-Analysis.* Cancers 2021 | **PMC8508565** / DOI 10.3390/cancers13194998 | **CC BY 4.0** | 52 nghiên cứu: NFPA kiểm soát 93%, PFS 5 năm 95%, suy tuyến yên 18% (NFPA)/20–28% (chức năng), RION 0–7%; remission GH 45%/ACTH 64%/PRL 34% |
+| 11 | *Long-Term Outcomes After CyberKnife Radiosurgery for Nonfunctioning Pituitary Adenomas.* Neurosurgery 2025 | **PMC11882279** / DOI 10.1227/neu.0000000000003174 | CC BY-NC-ND 4.0 (chỉ số liệu) | 178 u: tiến triển 7,0%, PFS 5/10 năm 95,57%/93,04%, suy tuyến yên 16,9%, thị giác mới 5,1% (thể tích > 2,5 mL), ngưỡng 8–12 Gy một lần |
+| 12 | *Low-dose gamma knife radiosurgery for non-functioning pituitary adenomas: tumor control and endocrine outcomes.* Neurosurgical Review 2026 | **PMC13873967** / DOI 10.1007/s10143-026-04550-0 | **CC BY 4.0** | 277 u, liều 10–12 Gy: kiểm soát 97,1%, PFS 5/10 năm 97,9%/91,8%; thiếu hormone mới 6,8%, cuống yên ≥9 Gy 10,4% vs 1,9%; bảo tồn thị lực 98,9% |
+| 13 | *Long-term outcomes of adjuvant proton radiotherapy (PRT) for residual pituitary adenoma (PA) in adults – a retrospective, single institute experience.* J Neuro-Oncology 2026 | **PMC13260228** / DOI 10.1007/s11060-026-05669-2 | **CC BY 4.0** | 22 ca proton bổ trợ: kiểm soát 5 năm 100%, thiếu hormone mới 1/22, cải thiện thị lực 64% |
+| 14 | *An Anatomy-Based Clinical Decision Framework for Precision Radiation Therapy of Peri-Optic Sellar and Parasellar Tumors.* Brain Sciences 2026 | **PMC13800428** / DOI 10.3390/brainsci16111157 | **CC BY 4.0** | Khung chọn SRS/hfSRT/cfRT theo hình học u–thị; HyTEC 12/20/25 Gy và mốc 10 Gy; cohort 869 u (14 Gy: 95,5/88,8% 5/10 năm); 296 ca SRS đa trung tâm; 438 u màng não cạnh thị; u não thứ phát RR 2,18; OCT thinning không đủ chẩn đoán RION |
+| 15 | *Temporal trends in radiation-induced optic neuropathy: a meta-analysis.* Clin Transl Radiat Oncol 2026 (online; số 2027) | **PMC13742046** / DOI 10.1016/j.ctro.2026.101327 | Không dùng ảnh | Gộp 1994–2025: RION u trong nhãn cầu 17,0%, ngoài nhãn cầu phân liều thường 4,7%, giảm phân liều 2,1%; nguy cơ >50 Gy EQD2, gần dây thị, u lớn, bệnh nền |
+| 16 | *Clinical characteristics of radiation-induced optic neuropathy: A single-center retrospective study.* Adv Ophthalmol Pract Res 2023 | **PMC10577828** / DOI 10.1016/j.aopr.2023.05.003 | Không dùng ảnh | 43 ca/69 mắt: latency 36,33 ± 30,48 tháng (1–132), ngấm dây thị 82,5% (đoạn nội sọ 69,7%), dày + T2 cao 36,4%, đĩa bình thường 64,9% < 2 tháng, cải thiện thị lực cuối 13,0%, mù 65,2% → 72,2% |
+| 17 | *Differentiation of postoperative changes and residual tumors in dynamic contrast-enhanced sella MRI after transsphenoidal resection of pituitary adenoma.* Medicine (Baltimore) 2019 | **PMC6635295** / DOI 10.1097/MD.0000000000016089 | CC BY-NC 4.0 (chỉ số liệu) | 52 ca hậu phẫu: ngưỡng bề dày ngấm > 3,9 mm (Se 89%/Sp 97%/accuracy 94%), mô ngấm hậu phẫu mỏng có thể tự thoái triển — không phải ngưỡng sau xạ |
+| 18 | *Hypopituitarism after gamma knife radiosurgery for pituitary adenomas: long-term results from a single-center experience.* BMC Cancer 2024 | **PMC11301991** / DOI 10.1186/s12885-024-12735-3 | CC BY-NC-ND 4.0 (chỉ số liệu) | 241 ca: suy tuyến yên mới 20,7%, tích lũy 7/16/20/39/45% ở 1/3/5/10/15 năm; thể tích ≥5 cm³ HR 3,401, tiến triển HR 3,5 |
+| 19 | *Management after initial surgery of nonfunctioning pituitary adenoma: surveillance, radiotherapy or surgery?* Radiation Oncology 2022 | **PMC9559766** / DOI 10.1186/s13014-022-02133-z | CC0 1.0 (chỉ số liệu) | 256 u: PFS 5/10/15 năm mổ đơn thuần 77/58/40% vs mổ + xạ bổ trợ 84/78/78% (HR 0,24); xạ cứu vãn 5 năm PFS 97% vs bổ trợ 90% |
+| 20 | *Late-Onset Intractable Cerebrospinal Fluid Leakage After Stereotactic Radiotherapy After Resection of Giant Nonfunctioning Pituitary Adenoma.* World Neurosurg X 2019 | **PMC6639739** / DOI 10.1016/j.wnsx.2019.100055 | CC BY-NC-ND 4.0 (chỉ số liệu) | Ca rò dịch não tủy muộn 4 năm sau SRT u khổng lồ co nhanh |
+| 21 | *Practice patterns in the management of recurrent and residual non-functioning pituitary adenomas: Results from a Canada-wide survey.* eNeurologicalSci 2021 | **PMC7844435** / DOI 10.1016/j.ensci.2021.100317 | CC BY-NC-ND 4.0 (chỉ số liệu) | Khảo sát 33 bác sĩ: không đồng thuận; 61,4% bác sĩ xạ trị vs 40% phẫu thuật viên thiên về xạ sớm hơn khi xâm lấn xoang hang |
+| 22 | *Non-functioning pituitary macroadenoma following surgery: long-term outcomes and development of an optimal follow-up strategy.* Front Surg 2023 | **PMC10369001** / DOI 10.3389/fsurg.2023.1129387 | **CC BY 4.0** | 383 u: mô còn lại làm tăng nguy cơ mổ lại/xạ; xâm lấn xoang hang là yếu tố nguy cơ; chiến lược theo dõi MRI phân tầng mô còn lại |
+| 23 | *Loss of pituitary hormone function after stereotactic radiosurgery for pituitary adenomas: mechanisms and management.* J Neuro-Oncology 2026 | **PMC13242380** / DOI 10.1007/s11060-026-05591-7 | CC BY-NC-ND 4.0 (chỉ số liệu) | Cơ chế và cách quản lý suy tuyến yên sau SRS (tổn thương vùng dưới đồi/tuyến/cuống, trục nhạy cảm khác nhau) |
+
+## Nguồn số liệu dẫn qua bài khác
+
+| # | Bài | DOI / PMCID | Dùng cho |
+|---|---|---|---|
+| 24 | Phân tích gộp Knosp cải tiến 3A/3B (dẫn trong [3512](../3512-u-tuyen-yen-xam-lan-xoang-hang/lesson.md)) | DOI 10.1007/s11102-020-01122-3 | Knosp 3B–4 xâm lấn xoang hang 81–100%; Knosp 2–3A 30–44% |
+
+## Ghi chú trung thực nguồn
+
+- **Không ghi tên tác giả** trong bài học/sources/CREDITS: attribution = **tạp chí + năm + PMCID/DOI** (đối chiếu XML PMC và Europe PMC ngày **2026-12-19**).
+- Ảnh chỉ tái bản từ bài **CC BY 4.0**; các bài CC BY-NC/CC BY-NC-ND/CC0 hoặc không rõ license chỉ dùng số liệu.
+- Bằng chứng chính là **phân tích gộp, đoàn hệ hồi cứu, 1 đoàn hệ tiến cứu nhỏ về mắt** và **đồng thuận chuyên gia**; **không có RCT** so sánh trực tiếp SRS với hfSRT/xạ phân liều ở u xâm lấn xoang hang, cũng chưa có ngưỡng định lượng được kiểm chứng để gọi tái phát trên MRI sau xạ tuyến yên — đã ghi rõ ở mục 7 và các mục còn trống.
+- **Không dùng để chẩn đoán độc lập khi chưa có người hướng dẫn.**
