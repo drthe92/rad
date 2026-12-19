@@ -3421,3 +3421,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-19: flip #9554 → xong; append gap #9742 (3632 Salzmann nodular degeneration, check_duplicates OK) vào bảng chờ viết.
 - 2026-12-19: viết **3594** MRNFL (mắt/võng mạc; 5 ảnh CC BY/CC BY-NC-SA/CC BY-NC; mục 7 + câu hỏi ôn tập). Bỏ 3461 vì trùng 3598 (giang mai bẩm sinh mắt); bỏ 3451/3485 vì trùng 3494 (dengue retinopathy).
 - 2026-12-19: append gap **3633** Wyburn-Mason (racemose retinal AVM + AVM não) — đã check_duplicates.
+- 2026-12-19: viết bài **3456** (Bệnh võng mạc Valsalva — sub-ILM/subhyaloid, OCT, thai kỳ, Nd:YAG/PPV, FTMH ẩn); 9 ảnh CC BY/CC BY-NC từ 6 bài PMC; verify PASS 9/9; nối 3403/3445/441/453; append gap **3634** (post-CPR retinopathy, đã check_duplicates).

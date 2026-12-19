@@ -40155,7 +40155,52 @@
    "sha256": "ff168f7fd25648a459219054c7deaa7288bc72c4f83d20dafef7cad7b6ffccfb",
    "size": 119563,
    "etag": "1fb634f7e77fa386f17932195240a3db"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_Fundus-sequence_PMC10962008-Fig1.jpg": {
+   "sha256": "70646626c040f9985176af1cc2ae1de1621b96a4c537c097c0f21871d713de15",
+   "size": 39251,
+   "etag": "a5b9840630d3439b793a3c111e8831d7"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_Fundus-resolved_PMC4434829-Fig2.jpg": {
+   "sha256": "9cb73890dcbf95634e8fa0102b59baada3d9a1d0a12e85a47c011ed0d5ba9026",
+   "size": 28001,
+   "etag": "df58f8fb01de081b90963770ca573d69"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_OCT-late_PMC10082515-Fig3.jpg": {
+   "sha256": "cb36423d1bb35a1c9fa9f83ad2a18576d98140af7e7ec2121cb5a1f29a67fe60",
+   "size": 88924,
+   "etag": "63d5eb21ce4ba673b1b0c95df40be49d"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_Fundus-initial_PMC4434829-Fig1.jpg": {
+   "sha256": "b14415032e8b0dd42782fca34c6eae442f89ef1d613338b36fbc8bf97a105df8",
+   "size": 26462,
+   "etag": "acd7d2d2895908807deb4143dbab44bc"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_OCT-compare_PMC12898152-Fig4.jpg": {
+   "sha256": "9d024ceeee2531a93b44690456ebcd783621e7ed7676625623f8aeb6000e58da",
+   "size": 40873,
+   "etag": "5e067e9f87319ae770db1be1450a8289"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_OCT-postpartum_PMC12227002-Fig2.jpg": {
+   "sha256": "accf8fc463775ef4901c2060feb23a4b1d5cf9686972d7f59083abcc425bac9a",
+   "size": 149253,
+   "etag": "292cde3816f66cb18fc27a7b1672072c"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_Fundus-resolved_PMC7491093-Fig5.jpg": {
+   "sha256": "4726f8b8e2eb402e84e9434aebc687a6e83b84624554917500b11b4db07bce78",
+   "size": 63977,
+   "etag": "130173929729a24f92ddbcc0937783a5"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_Fundus_PMC7491093-Fig2.jpg": {
+   "sha256": "b808a5ba09d918c77ad0f3f142a51d65e708d22f323222049797c244f18cc7b8",
+   "size": 67905,
+   "etag": "7db82824a5d2cdc07c5bd247e7c89c88"
+  },
+  "3456-benh-vong-mac-valsalva/images/3456_valsalva_OCT_PMC7491093-Fig3.jpg": {
+   "sha256": "160615164a0be151503cbe571d3cbd33fff8da1e6fa43fd50abd16f4ce255174",
+   "size": 35547,
+   "etag": "92a55ec08bccf9d1cb8d607b5474ccb8"
   }
  },
- "generated_at": "2026-12-19T03:25:10Z"
+ "generated_at": "2026-12-19T05:32:37Z"
 }
