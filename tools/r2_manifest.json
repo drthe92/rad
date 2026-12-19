@@ -40325,7 +40325,37 @@
    "sha256": "be2fe8dc2c0ad8151fc614176a77a9bbdaafda2a081e13f5ba7a9de03e43fdb2",
    "size": 259521,
    "etag": "bbc71dec6bb91f66dac8e2f9c9ca022f"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_fundus-GFS_PMC11899382-fig1.jpg": {
+   "sha256": "c9be02b5d3c81c51cbe9a488a253ebf69e540ab4de4a1b7e5ef06ee29110ca99",
+   "size": 100654,
+   "etag": "754479d4ec055ff9527ff83632ed93b0"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_OCT-GFS-CNV_PMC11899382-fig2.jpg": {
+   "sha256": "85e3fb9454d33aa17bd1ec32a630412d58bdc125c32210e689f21ce529b4f5eb",
+   "size": 123443,
+   "etag": "d3635852c9abe4732a4ce1a1c09c8ef2"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_OCT-schisis-pediatric_PMC6169104-fig1.jpg": {
+   "sha256": "4bc70bb0170c7a915c3ca6debbd368f2c1204bbb37be7d92c64b193e17eec544",
+   "size": 72458,
+   "etag": "917bc30770543a8ae1dd8fa99d0a45c0"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_OCT-schisis_PMC7861019-fig3.jpg": {
+   "sha256": "87706a299787b436031337147f61e96b12b2165c8aeeed38a179026444c90e35",
+   "size": 336269,
+   "etag": "0b7619ef39ac95dadf0a70e5d73f31aa"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_fundus-nummular_PMC7861019-fig2.jpg": {
+   "sha256": "026101be1177a2d437f7f8387e21d7641e3e1db9ee679e356a7cad4aebacedd1",
+   "size": 755440,
+   "etag": "3c63d0e0d3a1498a9c78153eeae2243b"
+  },
+  "3544-hoi-chung-goldmann-favre-nr2e3/images/3544_ERG-ESCS_PMC7861019-fig5.jpg": {
+   "sha256": "1d67608145ddf0a507ef6558fd20dc401d3ed3bf914ba02c3f4c4da49bd971ca",
+   "size": 118191,
+   "etag": "2e6b47db5fc7aa8b97f9aba5526c1e8e"
   }
  },
- "generated_at": "2026-12-19T15:27:21Z"
+ "generated_at": "2026-12-19T17:22:57Z"
 }
