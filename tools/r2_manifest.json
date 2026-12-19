@@ -40355,7 +40355,42 @@
    "sha256": "1d67608145ddf0a507ef6558fd20dc401d3ed3bf914ba02c3f4c4da49bd971ca",
    "size": 118191,
    "etag": "2e6b47db5fc7aa8b97f9aba5526c1e8e"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_OCT-SRD_PMC3313560-Fig2.jpg": {
+   "sha256": "8bd09493ff7722b0f8a965518ca9cd5e461f318fbffdf1e909a41588a6d29bbe",
+   "size": 135942,
+   "etag": "ffa50ade8c137b0663f80079de9d5f3e"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/composite_3555_naion-disc-FA.jpg": {
+   "sha256": "4f98f83cee4d2130b4dd8fe90327bd6b746f981561f487975aa0fea9c09cecaa",
+   "size": 47245,
+   "etag": "e7943b78450a3d954bafb24062a8b52e"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_thitruong-tadalafil_PMC6121764-Fig2.jpg": {
+   "sha256": "4cfb712e4d9d62a112ea45d0d05be6566e1e2993f98064d9f32847591a3ef151",
+   "size": 26571,
+   "etag": "3f3932132a7c0660aa7759057f41137c"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_FA-leak_PMC3313560-Fig4.jpg": {
+   "sha256": "14a2741e129526a58945018cdf163c79de64c358486301867d36dd204af3b9cd",
+   "size": 258286,
+   "etag": "4ac7c9e15da7da57d8af0630a23cfc86"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_MRI-optic-enhance_PMC13427029-Fig1.jpg": {
+   "sha256": "36551c0963782dc9d1de0a50a9ebf33b6f6ef575fa7578888eeb8159921f1ba0",
+   "size": 96019,
+   "etag": "08b35c1246efda1d77b47abe81cafa0a"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_fundus-bilateral_PMC3313560-Fig1.jpg": {
+   "sha256": "728fb60289b2d4f46de6743721aa0927e071487ff3df79a9ac9163103d03c164",
+   "size": 371132,
+   "etag": "f57a2252742394004c32a66391b3bc37"
+  },
+  "3555-benh-than-kinh-thi-do-pde5i-va-naion/images/3555_PDE5i-NAION_fundus-VF_PMC3177807-Fig1.jpg": {
+   "sha256": "8806d76b5665c4861d48e619bd49643dfbacbf7cbf73e8ab9b3b39c40e87e788",
+   "size": 334366,
+   "etag": "131f5bf0eac55c6ae07ccdbb30d924d1"
   }
  },
- "generated_at": "2026-12-19T17:22:57Z"
+ "generated_at": "2026-12-19T19:30:33Z"
 }
