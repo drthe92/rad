@@ -40200,7 +40200,32 @@
    "sha256": "160615164a0be151503cbe571d3cbd33fff8da1e6fa43fd50abd16f4ce255174",
    "size": 35547,
    "etag": "92a55ec08bccf9d1cb8d607b5474ccb8"
+  },
+  "3530-vhl-va-thai-ky/images/3530_vhl-va-thai-ky_MRI-tieu-nao_PMC6076903-Fig2.jpg": {
+   "sha256": "db664ac7ddd4236c47363b3de56ccb60a50ebef79f5b2cc3bb0061235b1db486",
+   "size": 61222,
+   "etag": "b613af9ae3f33810e4821c2488eac4a3"
+  },
+  "3530-vhl-va-thai-ky/images/3530_vhl-va-thai-ky_MRI-thanh-tuy_PMC11191648-Fig1.jpg": {
+   "sha256": "98d1ab3e57c860bc26529d6f76a950e2b6f95c9c10f557a70cd198c7ffe016e5",
+   "size": 70986,
+   "etag": "cfd252a3b9b8728f1582a6fa086dff40"
+  },
+  "3530-vhl-va-thai-ky/images/3530_vhl-va-thai-ky_CT-thuong-than_PMC6076903-Fig3.jpg": {
+   "sha256": "26e93c420f2611981cf752a329d5280bb1478520868c01e4eee9043abbe96919",
+   "size": 85261,
+   "etag": "1752aebce6ab0abad809eace338cd109"
+  },
+  "3530-vhl-va-thai-ky/images/3530_vhl-va-thai-ky_Fundus-angioma_PMC6076903-Fig4.jpg": {
+   "sha256": "00115d26f39cd528c2cec7873ec5e91cf8b1373dd83838d91c605695e69373e1",
+   "size": 34101,
+   "etag": "852427c70b6faab3a2aa73dff4bd6cab"
+  },
+  "3530-vhl-va-thai-ky/images/3530_vhl-va-thai-ky_Fundus-belzutifan_PMC10875190-Fig3.jpg": {
+   "sha256": "c15d9a0573acf3ae404d8735f15316b11386c929afd703464ab64ac9d220d714",
+   "size": 353528,
+   "etag": "c220087def7a758c6a6f57f1082e5299"
   }
  },
- "generated_at": "2026-12-19T05:32:37Z"
+ "generated_at": "2026-12-19T07:36:44Z"
 }
