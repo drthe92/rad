@@ -40130,7 +40130,32 @@
    "sha256": "5e0c5061308d5020496547d28e48c22c9e08b4ceb6a4b19362bbf010e09801ed",
    "size": 102663,
    "etag": "060d6d008147b8fc051ab6f50b3ba06e"
+  },
+  "3594-mang-myelin-lop-soi-than-kinh-vong-mac/images/3594_mrnfl_mat-lanh_PMC8130640-Fig2.jpg": {
+   "sha256": "faa73c8c0e6ea0794d25b242d2709433586c227dc80c98e2b065d2e48168d52a",
+   "size": 51933,
+   "etag": "8830f98c7734f80185342435415ed359"
+  },
+  "3594-mang-myelin-lop-soi-than-kinh-vong-mac/images/3594_mrnfl_che-khuat-gia-bong-vong-mac_PMC13671864-Fig1.webp": {
+   "sha256": "2d83a7c02c50bdd5391d930d1303d683f860904b3d9ceae94a073bc6e618a545",
+   "size": 153518,
+   "etag": "488ba08ea5606f873de5073746dd2e67"
+  },
+  "3594-mang-myelin-lop-soi-than-kinh-vong-mac/images/3594_mrnfl_mat-ton-thuong_PMC8130640-Fig1.jpg": {
+   "sha256": "3c5725dd5f4984362d7d87e8ec12137490ac3cf773db7e710842838bc3bce5b8",
+   "size": 55150,
+   "etag": "e4d8e01f71fa773e171b97d6dab512a7"
+  },
+  "3594-mang-myelin-lop-soi-than-kinh-vong-mac/images/3594_mrnfl_mat-va-OCT_PMC9307918-Fig1.jpg": {
+   "sha256": "75ebd11755ed5d3a51f2034d8bf6902a79fce2829669b0c703360e1a230f1495",
+   "size": 135727,
+   "etag": "6f8998c1d22708b529415d1ef6f53435"
+  },
+  "3594-mang-myelin-lop-soi-than-kinh-vong-mac/images/3594_mrnfl_mat-va-SS-OCT_PMC9426050-Fig1.jpg": {
+   "sha256": "ff168f7fd25648a459219054c7deaa7288bc72c4f83d20dafef7cad7b6ffccfb",
+   "size": 119563,
+   "etag": "1fb634f7e77fa386f17932195240a3db"
   }
  },
- "generated_at": "2026-12-19T01:24:08Z"
+ "generated_at": "2026-12-19T03:25:10Z"
 }
