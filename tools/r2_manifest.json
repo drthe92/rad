@@ -40285,7 +40285,22 @@
    "sha256": "964f8956271f35fe265278d71832be036b6f35172ea500111258292d1902bdb1",
    "size": 1101879,
    "etag": "9094cc9feea464e65e56975d5b9709ab"
+  },
+  "3543-u-mau-bam-sinh-hoc-mat-rich-nich-pich/images/3543_u-mau-bam-sinh_MRI-thai_PMC6823738-Fig2.jpg": {
+   "sha256": "f42bf8ee7b1b967629c64b6be5becbc638d01bb35812ced75f999345f9111e9d",
+   "size": 41772,
+   "etag": "f99cbb2261d534bfddc10168344370cc"
+  },
+  "3543-u-mau-bam-sinh-hoc-mat-rich-nich-pich/images/3543_u-mau-nhu-nhi_Clinical-MRI_PMC6419671-Fig2.jpg": {
+   "sha256": "55d3981781194e8b5827f830e394c3f6cdb08ceaf0fbd98df2248c0422ab0d7e",
+   "size": 59337,
+   "etag": "09f2d1ed57eaac447ac64c0647bdccbb"
+  },
+  "3543-u-mau-bam-sinh-hoc-mat-rich-nich-pich/images/3543_u-mau-bam-sinh_Clinical_PMC13230174-Fig1.jpg": {
+   "sha256": "76d8aecb90f29084d8869e4399a770fada7cb7c6d61e791d321146fc92a8d333",
+   "size": 162425,
+   "etag": "27a84960f6867e2578d8552f7c619116"
   }
  },
- "generated_at": "2026-12-19T11:25:51Z"
+ "generated_at": "2026-12-19T13:27:25Z"
 }
