@@ -40300,7 +40300,32 @@
    "sha256": "76d8aecb90f29084d8869e4399a770fada7cb7c6d61e791d321146fc92a8d333",
    "size": 162425,
    "etag": "27a84960f6867e2578d8552f7c619116"
+  },
+  "3534-hoi-chung-doc-chat-doan-sau-tpss/images/3534_TPSS-occlusive-vasculitis_Fundus_PMC8579792-Fig1.jpg": {
+   "sha256": "dca314781159e3fa8542b84810afa48d00f667e33deb38715dbb70020f677b2f",
+   "size": 83959,
+   "etag": "56dc2e89a9929eea79db9d3d14d9df2e"
+  },
+  "3534-hoi-chung-doc-chat-doan-sau-tpss/images/3534_TPSS-silicone-oil_Fundus-OCT-FFA_PMC13670559-Fig1.webp": {
+   "sha256": "8e399d2eca5c162c8039ffda7379710545d27201e18e83e79af637e50ee7c947",
+   "size": 89702,
+   "etag": "2ad6cf1b32530e2a5fab83b2684ff72f"
+  },
+  "3534-hoi-chung-doc-chat-doan-sau-tpss/images/3534_TPSS-cotton-fiber_Fundus-OCT_PMC10655314-Fig2.jpg": {
+   "sha256": "0fb68040084764150b59a6f545cc8d4f6ac55813171f8145e35ec16c8de2c42b",
+   "size": 276091,
+   "etag": "6932513a52df3f6342c42a04bd123e1c"
+  },
+  "3534-hoi-chung-doc-chat-doan-sau-tpss/images/3534_TPSS-SO-vasculitis_Fundus_PMC12337693-Fig1.jpg": {
+   "sha256": "228ed0b2e43d8af52944191485877bfc9383ef47b1ac7fd731e7953fd8524c8e",
+   "size": 308682,
+   "etag": "6faa403bdca1370e42b8c0465ad3f1f7"
+  },
+  "3534-hoi-chung-doc-chat-doan-sau-tpss/images/3534_TPSS-SO-recurrence_Fundus_PMC12337693-Fig2.jpg": {
+   "sha256": "be2fe8dc2c0ad8151fc614176a77a9bbdaafda2a081e13f5ba7a9de03e43fdb2",
+   "size": 259521,
+   "etag": "bbc71dec6bb91f66dac8e2f9c9ca022f"
   }
  },
- "generated_at": "2026-12-19T13:27:25Z"
+ "generated_at": "2026-12-19T15:27:21Z"
 }
