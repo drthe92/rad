@@ -40485,7 +40485,42 @@
    "sha256": "7867c0591ae405e0509819710ccb65df1e487744507d1738d7f295cb355c7f19",
    "size": 133434,
    "etag": "337de3ad5667f1469481fdd45407a201"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-PET-DOTATATE_PMC13158614-Fig4.jpg": {
+   "sha256": "f4d7295ca9164a6f5a7021c8f591589820d07fd427618160a7f8c18c2d35adb6",
+   "size": 29889,
+   "etag": "eb70d142a17e3667a95bd625e8a642a9"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-khung-quyet-dinh_PMC13800428-Fig2.webp": {
+   "sha256": "2225f8708fd9bf9c8dcb22348a041c4d82d0abbecb54274aa3aac473561d2520",
+   "size": 234056,
+   "etag": "58e89c96826f4df2838e72e504ba59cc"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/composite_3665_tai-phat-tai-cho-vs-ngoai-truong_PMC7982800.jpg": {
+   "sha256": "b22c0398ae8edc456b5ec1e0f8906bdd6f94527e706b32e05ea59e26ed314f2a",
+   "size": 177556,
+   "etag": "418a2f35a0c7ed352b9ca2b4c17f54c4"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-FLAIR-hoai-tu_PMC13061375-Fig2.jpg": {
+   "sha256": "6e624c083c493841b4bf14170e671d6454b0d2f54ce9eaaf82667a1038b8e0bb",
+   "size": 280757,
+   "etag": "dbe020f5c955b6c003872eecc2d6942e"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-giai-phau-quanh-thi_PMC13800428-Fig1.webp": {
+   "sha256": "27c8e0bd51d00c64ffab0bc1a8473bf440f4ba671889ba3934596623f47512c1",
+   "size": 109004,
+   "etag": "eac2f47553f767b9d4d308784da0c968"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-GKRS-lap-lai_PMC7982800-Fig1.jpg": {
+   "sha256": "6a305c3eb067e1d19c1f5f79b0af7cf371d40a630c3912800c28e4b69737ece7",
+   "size": 220316,
+   "etag": "6b2d046802e3cc27097619d4e0259720"
+  },
+  "3665-xa-tri-lai-u-tuyen-yen-tai-phat-sau-xa/images/3665_xa-tri-lai-u-tuyen-yen_MRI-GKRS-ngoai-truong_PMC7982800-Fig2.jpg": {
+   "sha256": "192feda1c1f50f1251c4eb918557bc9466b997fc5e1aa6fbb86df740dc4dd5ae",
+   "size": 157151,
+   "etag": "e88e143dfb7f625ef204210f060cc043"
   }
  },
- "generated_at": "2026-12-19T23:23:19Z"
+ "generated_at": "2026-12-20T01:26:28Z"
 }
