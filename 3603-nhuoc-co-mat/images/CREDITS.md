@@ -1,0 +1,18 @@
+# CREDITS — ảnh bài 3603 (Nhược cơ mắt)
+
+Ảnh lâm sàng lấy từ **nguồn mở có giấy phép rõ**, tải **nguyên bản** — **không cắt, không ghép, không đổi màu**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu trong toàn văn/bài gốc ngày **2026-12-20**.
+
+| File | Nội dung | Nguồn (hình gốc) | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3603_nhuoc-co-mat_Clinical_PMC11645178-Fig1.jpg` | Fig. 1 — nam **72 tuổi** sụp mi trái 2 tuần: **(A)** sụp mi trái trước test; **(B)** túi đá đặt trên mi trái; **(C)** sụp mi cải thiện rõ sau **2 phút** (kéo dài gần **1 phút**); sau đó AChR tăng và SFEMG bất thường xác nhận OMG | *Cureus* 2024;16(11):e73581 — **PMC11645178** — DOI **10.7759/cureus.73581** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11645178/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, không crop/ghép/đổi màu |
+| `3603_nhuoc-co-mat_Clinical_PMC8544292-Fig1.jpg` | Fig. 1 — nam **32 tuổi** liệt dây III trái hoàn toàn do schwannoma xoang hang: **(a)** sụp mi trái; **(b)** đắp túi đá lên mi trái; **(c)** sụp mi cải thiện dù **AChR/MuSK âm** và RNS không gợi ý bệnh khớp thần kinh–cơ — minh họa dương tính giả của test băng lạnh | *Neurology International* 2021;13(4):510–516 — **PMC8544292** — DOI **10.3390/neurolint13040050** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8544292/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nguyên panel a–c |
+| `3603_nhuoc-co-mat_MRI_PMC8544292-Fig2.jpg` | Fig. 2 — cùng ca nam 32 tuổi: **(a)** T2 axial não không gadolinium; **(b)** T1 axial sau gadolinium; **(c)** T1 coronal sau gadolinium — mũi tên trắng chỉ tổn thương **10 × 6 × 7 mm** thành bên xoang hang trái liên tiếp dây III, giả định schwannoma dây III | *Neurology International* 2021;13(4):510–516 — **PMC8544292** — DOI **10.3390/neurolint13040050** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8544292/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nguyên panel a–c |
+| `3603_nhuoc-co-mat_Clinical_PMC12185059-Fig1.jpg` | Fig. 1 — trẻ **3 tuổi** sụp mi hai bên trước test băng lạnh: MRD khoảng **2–3 mm**, mệt hơn sau 2–3 giờ hoạt động và về chiều/tối | *Case Reports in Ophthalmology* 2025;16(1):454–460 — **PMC12185059** — DOI **10.1159/000546374** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12185059/ | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản, không crop/ghép/đổi màu |
+| `3603_nhuoc-co-mat_Clinical_PMC12185059-Fig2.jpg` | Fig. 2 — cùng bệnh nhi **sau test băng lạnh**: sụp mi cải thiện khoảng **2 mm**; AChR binding **5,18** (ngưỡng dương > 0,50) xác nhận juvenile OMG | *Case Reports in Ophthalmology* 2025;16(1):454–460 — **PMC12185059** — DOI **10.1159/000546374** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12185059/ | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản, không crop/ghép/đổi màu |
+
+## Ghi chú
+
+- **Ba nguồn ảnh:** *Cureus* 2024 (PMC11645178, **CC BY 4.0**), *Neurology International* 2021 (PMC8544292, **CC BY 4.0**), *Case Reports in Ophthalmology* 2025 (PMC12185059, **CC BY-NC 4.0**). Tất cả đều cho phép tái sử dụng kèm ghi nguồn; bài chỉ dùng **nguyên bản**, không cắt/ghép/đổi màu.
+- Ảnh PMC tải từ **PMC CDN** đúng file figure gốc (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`); không tạo composite.
+- **Không dùng ảnh** từ EyeWiki/Radiopaedia/AuntMinnie/Wikimedia hoặc nguồn không rõ giấy phép; chỉ dẫn link trong `sources.md`. Các ca không có ảnh (PMC13287417, PMC12892196, PMC13509972, PMC12178414…) chỉ được trích số liệu văn bản.
+- **Không ghi tên tác giả** — attribution theo tạp chí + năm + PMCID/DOI; đã đối chiếu PMCID/caption/giấy phép ngày **2026-12-20**.

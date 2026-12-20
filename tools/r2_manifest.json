@@ -40740,7 +40740,32 @@
    "sha256": "0daee5c28c7319de3a6620b19634ff42677d4de4812e44c119604d5df2676bc9",
    "size": 533331,
    "etag": "4f8648bd77352a9bdcc353f0354c5ba0"
+  },
+  "3603-nhuoc-co-mat/images/3603_nhuoc-co-mat_Clinical_PMC12185059-Fig1.jpg": {
+   "sha256": "91f9dc381438d2db41cf818313f549c9f808c062879a4e526b4c70eac7ab3c35",
+   "size": 45393,
+   "etag": "6a1d43b38f3c64ed07c2d978735155ff"
+  },
+  "3603-nhuoc-co-mat/images/3603_nhuoc-co-mat_Clinical_PMC11645178-Fig1.jpg": {
+   "sha256": "297ce1e02f117a56a7592e14ce76e1b319e4d5cd4220d83df1a6bb12c6dcafa5",
+   "size": 119572,
+   "etag": "b13056e509e43879a86988f0ab57f83a"
+  },
+  "3603-nhuoc-co-mat/images/3603_nhuoc-co-mat_Clinical_PMC8544292-Fig1.jpg": {
+   "sha256": "3b62671665b27137586c261ee39745f723c697cfdc576c14d2428b732ac24e8e",
+   "size": 135490,
+   "etag": "68513c01e592cf2af300fb5f08e304e4"
+  },
+  "3603-nhuoc-co-mat/images/3603_nhuoc-co-mat_MRI_PMC8544292-Fig2.jpg": {
+   "sha256": "2ce512752228b563b8f68514a10f56f00b64f721419ca14dd0c02839ffbc433a",
+   "size": 150249,
+   "etag": "7226bb8ee157924869f33fda5941a37f"
+  },
+  "3603-nhuoc-co-mat/images/3603_nhuoc-co-mat_Clinical_PMC12185059-Fig2.jpg": {
+   "sha256": "04342ebe7d3fbfd5d44f0f597dcdec0ff17391d29f9977a91eefb1dde20d81d8",
+   "size": 60327,
+   "etag": "f437f1d0c3b715c12dc84a4688f5ffd9"
   }
  },
- "generated_at": "2026-12-20T15:27:30Z"
+ "generated_at": "2026-12-20T17:28:12Z"
 }
