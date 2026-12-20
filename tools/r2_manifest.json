@@ -40620,7 +40620,37 @@
    "sha256": "3be9dbb461c1ba1c38c94390f30c336b97ef64b0a8b7293df6228eb8916b558d",
    "size": 155792,
    "etag": "671901abfec77c5817f00571f8a1c240"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_ICGA-OCT_PMC10215513-Fig1.jpg": {
+   "sha256": "28e593958c0a4e7fd18b6af9f218177a33bc9d606438799db2647137c9f92d83",
+   "size": 107500,
+   "etag": "04b025a76c05fbbb7655d896b7886015"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_OCT_PMC6780607-Fig1.jpg": {
+   "sha256": "328209b834b7611679e8289fb95f8b382c6daab8b0af0290b96dc76324dfcfc6",
+   "size": 241486,
+   "etag": "188f175dc8585033a11c5487f992827f"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_SS-OCT_PMC9740557-Fig1.jpg": {
+   "sha256": "be7036ffef738ee38ffecf49c80d4794d0fd69902580b2cc022088e214a1aeae",
+   "size": 177275,
+   "etag": "45d055bf1510740324283a0a9837fac3"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_OCT_PMC7852426-Fig3.jpg": {
+   "sha256": "d40cf57298fe893ffcaff1c9c8222397703a66c1a1d9efe05b9cea59de0038f1",
+   "size": 80957,
+   "etag": "14d6a8c946718b923c45c06c550cbc8b"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_FFA-ICGA-OCT_PMC9740557-Fig4.jpg": {
+   "sha256": "cb69bbc216bf3322f1c6fa835bc190d1121de69b6ae259e78cb3aa0a2eebbcad",
+   "size": 252863,
+   "etag": "cd9e14054ccc64bad5d413484445478f"
+  },
+  "3546-hang-hac-mac-choroidal-cavern/images/3546_hang-hac-mac_So-do-phan-loai_PMC9740557-Fig9.jpg": {
+   "sha256": "2d64f858ec228a69fb8bd4cd2c8028af2fdaa63a58b0c95d9e94726edb05808b",
+   "size": 123002,
+   "etag": "c03e1847474bdadde9515d0dabf6ac0d"
   }
  },
- "generated_at": "2026-12-20T09:24:09Z"
+ "generated_at": "2026-12-20T11:18:27Z"
 }

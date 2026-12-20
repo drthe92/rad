@@ -1,0 +1,20 @@
+# CREDITS — 3546 Hang hắc mạc (choroidal cavern) và hốc nội hắc mạc trong phổ pachychoroid
+
+Mọi ảnh tải từ **PMC / Europe PMC** (bài open access). Giấy phép ghi theo **từng file**, đối chiếu khối license của bài gốc ngày **2026-12-20**. Không suy đoán tên tác giả: chỉ ghi **tạp chí, năm, PMCID**.
+
+| File | Nội dung | Nguồn | Giấy phép | Ghi chú |
+|---|---|---|---|---|
+| `3546_hang-hac-mac_SS-OCT_PMC9740557-Fig1.jpg` | SS-OCT thường (A) và chế độ tăng tương phản (B): mạch hắc mạc lớn có thành tăng phản xạ (mũi tên vàng); hang hắc mạc là vùng giảm phản xạ không đều trong lớp mạch (mũi tên đỏ/trắng) | *J Clin Med* 2022;11(23):6994 — **PMC9740557** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9740557/ — DOI 10.3390/jcm11236994 | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản (Fig. 1), **không chỉnh sửa** |
+| `3546_hang-hac-mac_FFA-ICGA-OCT_PMC9740557-Fig4.jpg` | Nam 51 tuổi, CSC mạn 3 năm: hang hắc mạc type II (mũi tên vàng), hang type Ia (mũi tên đỏ); FFA/ICGA không tương ứng phạm vi hang; en face OCT có cột tăng phản xạ giữa hai hang | *J Clin Med* 2022;11(23):6994 — **PMC9740557** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9740557/ — DOI 10.3390/jcm11236994 | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản (Fig. 4), **không chỉnh sửa** |
+| `3546_hang-hac-mac_So-do-phan-loai_PMC9740557-Fig9.jpg` | Sơ đồ phân bố/đặc điểm hang hắc mạc: type Ia, Ib, type II trong teo RPE và type II trong phổ pachychoroid (cam = mạch, nâu = hang) | *J Clin Med* 2022;11(23):6994 — **PMC9740557** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9740557/ — DOI 10.3390/jcm11236994 | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản (Fig. 9), **không chỉnh sửa** |
+| `3546_hang-hac-mac_ICGA-OCT_PMC10215513-Fig1.jpg` | Nữ trẻ viêm hắc mạc đa ổ (MFC): (A) đáy mắt góc rộng; (B) FA muộn nhuộm quanh hõm; (C) ICGA muộn đốm giảm huỳnh quang tròn (mũi tên trắng); (D) OCT ngang có hai hang hắc mạc (mũi tên đỏ) + đuôi tăng truyền | *Biomedicines* 2023;11(5):1268 — **PMC10215513** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10215513/ — DOI 10.3390/biomedicines11051268 | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản (Fig. 1), **không chỉnh sửa** |
+| `3546_hang-hac-mac_OCT_PMC6780607-Fig1.jpg` | Các mẫu hắc mạc trong Stargardt: (A) pattern 1 bình thường; (B,C) pattern 2 giảm Sattler/Haller; (D) pattern 3 giảm cả hai; (E) pattern 4 giảm Sattler + Haller kèm hang hắc mạc (đường chấm xanh) | *J Clin Med* 2019;8(9):1388 — **PMC6780607** — https://pmc.ncbi.nlm.nih.gov/articles/PMC6780607/ — DOI 10.3390/jcm8091388 | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản (Fig. 1), **không chỉnh sửa** |
+| `3546_hang-hac-mac_OCT_PMC7852426-Fig3.jpg` | Nữ 47 tuổi: SD-OCT cắt qua tổn thương dưới đĩa thị: (a) hốc hắc mạc khu trú (FCE); (b) hang hắc mạc khổng lồ 977 × 264 µm có đuôi tăng truyền (sao xanh) và bóng che từ mạch trên (sao vàng) | *Oman J Ophthalmol* 2020;13(3):155–157 — **PMC7852426** — https://pmc.ncbi.nlm.nih.gov/articles/PMC7852426/ — DOI 10.4103/ojo.OJO_189_2019 | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản (Fig. 3), **không chỉnh sửa, không ghép/crop**; giáo dục phi thương mại, chia sẻ tương tự |
+
+## Ghi chú
+
+- **Sáu ảnh từ bốn bài PMC mở**: *J Clin Med* 2022 (**PMC9740557**, CC BY 4.0), *Biomedicines* 2023 (**PMC10215513**, CC BY 4.0), *J Clin Med* 2019 (**PMC6780607**, CC BY 4.0), *Oman J Ophthalmol* 2020 (**PMC7852426**, CC BY-NC-SA 4.0).
+- **Không tạo composite** vì các hình gốc đã là bảng nhiều ô và có ảnh CC BY-NC-SA; ảnh giữ nguyên nhãn, mũi tên, thước của tác giả gốc.
+- **PMC6321740** (*Ophthalmology* 2018) không có giấy phép CC mở → chỉ dùng số liệu, **không tải ảnh**.
+- Ảnh tải từ **PMC CDN** (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`), đúng file figure gốc; đã đối chiếu PMCID/giấy phép/caption ngày **2026-12-20**.
+- **Không ghi tên tác giả** trong CREDITS/bài; chỉ dùng tạp chí + năm + PMCID/DOI theo quy tắc trung thực nguồn.
