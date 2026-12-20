@@ -40590,7 +40590,37 @@
    "sha256": "188e553e84374237a016b6815804a8cdfbb4f123b38f911bc67fd2109d4ff6d4",
    "size": 631040,
    "etag": "74f18a349045734b4f4c57ec1f058f06"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM-bong_OCT_PMC10127537-Fig4.jpg": {
+   "sha256": "6941cc35e9b8ab96696b320a69c0132ae352a1ed40fd1ca15a8e78fc50bde2a7",
+   "size": 96761,
+   "etag": "7c9d4ca6a6a8aa2616341ca4629b5cfd"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM-flap-closure_OCT-PMC8501065-Fig1.jpg": {
+   "sha256": "f9039a392aa0ee0b6868f5200022b7d0f820adf63abaff05562887478a44a3de",
+   "size": 183233,
+   "etag": "1b91f9421343b404d1d2b3c153523304"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM-corut_OCT-PMC8501065-Fig3.jpg": {
+   "sha256": "1f1fd6598a50eb754a29e705a69d37a39ea5d2118548c1457ba3b7f3d493f329",
+   "size": 412649,
+   "etag": "70ed76da18cf85906f72efa0df3c85c0"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM-corut_OCT-PMC8501065-Fig5.jpg": {
+   "sha256": "5a04f25deb09ec579bc0e9a7552d06680e5cdc357607f64c8dd0707c3d421770",
+   "size": 317138,
+   "etag": "7b8ca108301fef9ce5acd24dbd92fbc4"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM-ky-thuat_Phau-thuat_PMC11909052-Fig1.jpg": {
+   "sha256": "3240357599bedd8c6dba21e0a875a4dec3a6c6134a2d71c2abfa92717865d125",
+   "size": 482946,
+   "etag": "3b3a04866a7d6e614ca5d3501a603510"
+  },
+  "3602-vat-ilm-lech-bong-sau-mo-lo-hoang-diem/images/3602_vat-ILM_OCT_PMC13870305-Fig2.webp": {
+   "sha256": "3be9dbb461c1ba1c38c94390f30c336b97ef64b0a8b7293df6228eb8916b558d",
+   "size": 155792,
+   "etag": "671901abfec77c5817f00571f8a1c240"
   }
  },
- "generated_at": "2026-12-20T07:23:20Z"
+ "generated_at": "2026-12-20T09:24:09Z"
 }

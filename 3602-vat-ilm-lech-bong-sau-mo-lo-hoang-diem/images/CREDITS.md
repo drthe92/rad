@@ -1,0 +1,20 @@
+# CREDITS — ảnh bài 3602 (Lệch/bong vạt ILM sau mổ lỗ hoàng điểm)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không ghép, không đổi màu, không tô lại nhãn/mũi tên**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu trên toàn văn bài gốc ngày **2026-12-20**.
+
+| File | Nội dung | Nguồn (hình gốc) | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3602_vat-ILM_OCT_PMC13870305-Fig2.webp` | Fig. 2 — ba cột lỗ nhỏ/lớn/trung bình: hàng A trước mổ, hàng B ngày 1 sau mổ (cột phải: vạt ILM cuộn/bong, lỗ hở), hàng C tháng 3 sau mổ lại (cột phải: lỗ đóng) | *Klinische Monatsblätter für Augenheilkunde* 2026;243 — **PMC13870305** — DOI **10.1055/a-2984-1060** — https://pmc.ncbi.nlm.nih.gov/articles/PMC13870305/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản |
+| `3602_vat-ILM-bong_OCT_PMC10127537-Fig4.jpg` | Fig. 4 (Case 3) — (A,B) đáy mắt/loạn dưỡng hoàng điểm mắt trái; (C) mắt phải lỗ toàn chiều dày **800 µm** trước mổ; (D) 1 tháng sau mổ lỗ còn hở do **vạt ILM bong**; (E) 2 tuần sau mổ định vị lại vạt: lỗ đóng, teo EZ, ổn định 18 tháng | *Turkish Journal of Ophthalmology* 2023;53(2):130–135 — **PMC10127537** — DOI **10.4274/tjo.galenos.2022.04828** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10127537/ | **CC BY-NC-ND 4.0** (https://creativecommons.org/licenses/by-nc-nd/4.0/) | Nguyên bản, giữ nhãn A–E |
+| `3602_vat-ILM-corut_OCT-PMC8501065-Fig5.jpg` | Fig. 5 — ca cận thị 37 tuổi, lỗ 290 µm, trục nhãn cầu 27,11 mm: (A) trước mổ; (B) 1 tháng vạt phủ lỗ đã đóng; (C) 6 tháng mất lõm hoàng điểm; (D) 13 tháng sau bóc vạt lõm hồi phục; (E,F) en face diện tích vạt **3,31 → 2,59 mm²**; (G) sau bóc vạt; (H) mô học tế bào bám mặt ILM | *Scientific Reports* 2021;11 — **PMC8501065** — DOI **10.1038/s41598-021-99509-0** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8501065/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–H |
+| `3602_vat-ILM-corut_OCT-PMC8501065-Fig3.jpg` | Fig. 3 — en face vạt ILM lúc 1 tháng (trái) và 6 tháng (phải): (A,B) thay đổi ít; (C,D) co ≥ 5% kèm nhăn bề mặt | *Scientific Reports* 2021;11 — **PMC8501065** — DOI **10.1038/s41598-021-99509-0** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8501065/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–D |
+| `3602_vat-ILM-flap-closure_OCT-PMC8501065-Fig1.jpg` | Fig. 1 — (A) trước mổ; (B) 1 tuần lỗ còn hở nhưng vạt ILM phủ bắc cầu; (C) 1 tháng lỗ đóng, EZ còn gián đoạn; (D) 6 tháng EZ liên tục | *Scientific Reports* 2021;11 — **PMC8501065** — DOI **10.1038/s41598-021-99509-0** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8501065/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–D |
+| `3602_vat-ILM-ky-thuat_Phau-thuat_PMC11909052-Fig1.jpg` | Fig. 1 — các bước tạo vạt và cố định bằng Viscoat: (A) Viscoat trong lỗ; (B) nhuộm ICG; (C) bóc ILM hình vòng chừa vạt cuống trên ~1 DD; (D) Viscoat; (E) lật vạt; (F) lớp Viscoat trên cùng | *International Ophthalmology* 2025;45 — **PMC11909052** — DOI **10.1007/s10792-025-03466-w** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11909052/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nhãn A–F |
+
+## Ghi chú
+
+- **Sáu ảnh từ bốn bài PMC mở**: *Scientific Reports* 2021 (**PMC8501065**, CC BY 4.0), *Turkish Journal of Ophthalmology* 2023 (**PMC10127537**, CC BY-NC-ND 4.0), *International Ophthalmology* 2025 (**PMC11909052**, CC BY 4.0), *Klinische Monatsblätter für Augenheilkunde* 2026 (**PMC13870305**, CC BY 4.0).
+- Giấy phép **CC BY-NC-ND 4.0**: dùng **nguyên bản**, không crop/ghép/đổi màu; ảnh giữ nguyên nhãn, mũi tên, thước của tác giả gốc.
+- **Không tạo composite** vì có ảnh ND và nhiều nguồn khác nhau; không tải ảnh từ EyeWiki/Radiopaedia/AuntMinnie.
+- Ảnh tải từ **PMC CDN** (`cdn.ncbi.nlm.nih.gov/pmc/blobs/...`), đúng file figure gốc; đã đối chiếu PMCID/giấy phép/caption ngày **2026-12-20**.
+- **Không ghi tên tác giả** trong CREDITS/bài; chỉ dùng tạp chí + năm + PMCID/DOI theo quy tắc trung thực nguồn.
