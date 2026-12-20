@@ -40555,7 +40555,22 @@
    "sha256": "f86bcb16ebca5a2663a7ceb5a75105f95f0d4cebee7bb32fafee7972244bfb43",
    "size": 146085,
    "etag": "034471e59eb51cf8a279b620fe2cbc4b"
+  },
+  "3597-benh-mat-do-kawasaki/images/3597_kawasaki_Clinical_PMC12735880-F1.jpg": {
+   "sha256": "394fef9f1a08f42f427937e5cab9247256c356e8f4aca0a2a400bd5cbe66c20d",
+   "size": 140977,
+   "etag": "b5f45eac9acc9f431e76f7274238ccf8"
+  },
+  "3597-benh-mat-do-kawasaki/images/3597_kawasaki_CoronaryCTA_PMC11930404-F1.jpg": {
+   "sha256": "871c24bf0057a45c2f911b75eda901ffec317995bd2c003f45ab203b3822c93e",
+   "size": 82823,
+   "etag": "ccabe54552804b4151511963daa1bcac"
+  },
+  "3597-benh-mat-do-kawasaki/images/3597_kawasaki_Panocular_PMC6392708-F1.jpg": {
+   "sha256": "ea234b9248ba0e4b81e4b6a8aab6e244e567a2aff6eb229ddded6aaf45c8b50a",
+   "size": 203037,
+   "etag": "b3d43afbf87e34dc70925ee81fe276f1"
   }
  },
- "generated_at": "2026-12-20T03:31:34Z"
+ "generated_at": "2026-12-20T05:32:09Z"
 }
