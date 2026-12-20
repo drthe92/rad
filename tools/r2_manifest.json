@@ -40520,7 +40520,42 @@
    "sha256": "192feda1c1f50f1251c4eb918557bc9466b997fc5e1aa6fbb86df740dc4dd5ae",
    "size": 157151,
    "etag": "e88e143dfb7f625ef204210f060cc043"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Slit-lamp-course_PMC13094844-F1.jpg": {
+   "sha256": "fe188ec06e8eef7de08fb06e5d929a34514d413512420c3fdf3c36013c480958",
+   "size": 78195,
+   "etag": "d3b8dfcd9a36c0ae301d6720eceeba02"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Corneal-scar_PMC12955382-F1.jpg": {
+   "sha256": "9187c153b9677900ae831c248615aefae08fd05d5c3dc71d9f2599f57adcc6d8",
+   "size": 62674,
+   "etag": "0ee47b538a0ad41aaa3fc3a97e963941"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Conjunctivitis_PMC13477181-F1.jpg": {
+   "sha256": "22397f3ef77f0d6de81365c73d52493b57ccd3f706261758ca24aaa3c623fb58",
+   "size": 110413,
+   "etag": "08d1358c002fe18421c34af90c524c2b"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Slit-lamp-AS-OCT_PMC12176368-F1.jpg": {
+   "sha256": "92988acd0e31614ce195876c95246230371d918cb1d06a5e4f95d6c78c52341d",
+   "size": 156763,
+   "etag": "4d7dec5e3b33079581c9029365070b86"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Slit-lamp-AS-OCT_PMC12176368-F2.jpg": {
+   "sha256": "034f8769e396c0d4311e0c315e1c655e393abbb1e349c223f9f8c2d7d7a4de38",
+   "size": 159797,
+   "etag": "d19104d9d0e5641965c46498bb9d8762"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Clinical-cases_PMC12915937-F2.jpg": {
+   "sha256": "17d10230f41e4f0a21d829b33ef9f9d36fef030a297d1f51db545b627d16405c",
+   "size": 145899,
+   "etag": "41604dcb4b436e07fcfffe555e792c84"
+  },
+  "3590-benh-mat-do-dau-mua-khi-mpox/images/3590_mpox-mat_Eyelid-limbal_PMC12955382-F2.jpg": {
+   "sha256": "f86bcb16ebca5a2663a7ceb5a75105f95f0d4cebee7bb32fafee7972244bfb43",
+   "size": 146085,
+   "etag": "034471e59eb51cf8a279b620fe2cbc4b"
   }
  },
- "generated_at": "2026-12-20T01:26:28Z"
+ "generated_at": "2026-12-20T03:31:34Z"
 }
