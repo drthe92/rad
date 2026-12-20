@@ -40765,7 +40765,22 @@
    "sha256": "04342ebe7d3fbfd5d44f0f597dcdec0ff17391d29f9977a91eefb1dde20d81d8",
    "size": 60327,
    "etag": "f437f1d0c3b715c12dc84a4688f5ffd9"
+  },
+  "3604-u-hac-mac-thai-ky/images/3604_u-hac-mac-thai-ky_Survival_PMC11438417-Fig1.jpg": {
+   "sha256": "781bb2398acae838087759f4ba9c0c804bee475e7c54064d3aede3fad88953ef",
+   "size": 45830,
+   "etag": "75e57bdf01efcaa4e5f70ddaab06ad87"
+  },
+  "3604-u-hac-mac-thai-ky/images/3604_u-hac-mac-thai-ky_Pathology_PMC7840378-Fig2.jpg": {
+   "sha256": "7eb894ee842884a9be8248a973dc18f02b0ab9d2f6b5bb26a10eea2a9bbd64f5",
+   "size": 191282,
+   "etag": "d7c02746f395796409b06f5757c20862"
+  },
+  "3604-u-hac-mac-thai-ky/images/3604_u-hac-mac-thai-ky_Clinical_PMC7840378-Fig1.jpg": {
+   "sha256": "95adede52b3b1a6ee391674b2fb575b5000294f820f14769e30a19fb9e28a487",
+   "size": 123727,
+   "etag": "921403b5c85e844b4f478cb635dd3d55"
   }
  },
- "generated_at": "2026-12-20T17:28:12Z"
+ "generated_at": "2026-12-20T19:23:04Z"
 }
