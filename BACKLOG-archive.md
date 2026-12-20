@@ -3477,3 +3477,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-20: Flip #9717 (3604) → xong; append gap #9789 (3676 bệnh mắt do tay chân miệng EV-A71, đã check_duplicates).
 - 2026-12-20: viết 3492 (toric IOL trên mắt PEX/zonulopathy — CTR, cố định chỉ khâu, add-on rãnh thể mi; 8 ảnh CC BY/CC BY-NC-ND; verify PASS 9/9)
 - 2026-12-20: flip #9719 (3492) → xong; append gap 3493 (CTR di chuyển muộn vào tiền phòng/dịch kính) đã check_duplicates
+- 2026-12-20: viết 3606 (U tuyến & ung thư biểu mô biểu mô sắc tố mống mắt–thể mi — nang IPE, adenoma IPE/CPE/NPCE, Fuchs adenoma, adenocarcinoma vs melanoma; 8 ảnh CC BY/BY-NC/BY-NC-ND/BY-NC-SA; mục 7 + 5 câu ôn tập; verify PASS 9/9; R2 8 ảnh OK; push feat ed4221d0 OK)
+- 2026-12-20: flip #9720 (3606) → xong; append gap #9791 (3677 bệnh Fabry và mắt, đã check_duplicates).
