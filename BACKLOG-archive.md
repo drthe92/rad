@@ -3451,3 +3451,6 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 ## 2026-12-20 — worker rad-backlog
 - Viết bài **3590** (bệnh mắt do mpox): 7 ảnh/5 bài nguồn (CC BY/Public domain/CC BY-NC), mục 7 + 4 câu ôn tập; verify PASS 9/9; đã R2 7 ảnh.
 - Flip 3590 → xong; append gap **3668** (sẹo giác mạc/mù do mpox: ghép–nhược thị) đã check_duplicates; push feat 8a82deed OK.
+## 2026-12-20 — worker rad-backlog (3597 Kawasaki)
+- Viết bài **3597** (bệnh mắt do Kawasaki): 3 ảnh CC BY 4.0/3 bài nguồn (PMC12735880, PMC11930404, PMC6392708), mục 7 + 4 câu ôn tập; verify PASS 9/9; R2 3 ảnh OK; push feat ab0f674b OK.
+- Flip 3597 → xong; append gap **3645** (viêm màng bồ đào trước liên quan JIA — mắt trắng, ANA+, tầm soát nguy cơ) đã check_duplicates.
