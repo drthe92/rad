@@ -40650,7 +40650,47 @@
    "sha256": "2d64f858ec228a69fb8bd4cd2c8028af2fdaa63a58b0c95d9e94726edb05808b",
    "size": 123002,
    "etag": "c03e1847474bdadde9515d0dabf6ac0d"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_LamSang-MRI_PMC11256686-Fig1.jpg": {
+   "sha256": "8bbbf335708b3741a2f6b30949923d7a19b644451d15242107db4d9ca0a6386b",
+   "size": 130743,
+   "etag": "606f667d4f277b283f5d918e2e9091aa"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_MRI-T2_PMC6937473-Fig2.jpg": {
+   "sha256": "6f18e408b8085b493b5026988a96e953cf26346291e35d0e0fdc1af6c8673b27",
+   "size": 91144,
+   "etag": "36c87da5f9fd5b7ce04d88dba7be01ed"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_MRI-Benh-hoc_PMC9351973-Fig2.jpg": {
+   "sha256": "a37f2849e2b62e339e24696a65f92ace82d4c91804695178379bf6758a57f42e",
+   "size": 66906,
+   "etag": "422f813d9a7a00860f345f223cf5fa16"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_Benh-hoc_PMC10811829-Fig3.jpg": {
+   "sha256": "b19965c1df48ac56176fa9341867740fb0e96e43bb94fe421c88139997803a35",
+   "size": 128683,
+   "etag": "90d49955197baab9bba8a2499ee32273"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_MRI-CT_PMC10811829-Fig2.jpg": {
+   "sha256": "4dc277235a4975feabf02b2cfb1a1d90a62ea40a9cc535a2822ac2f77fb40d2f",
+   "size": 105032,
+   "etag": "a48962158b91bc17d7c3e683654e5bff"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_HR-OCT_PMC6580598-Fig3.jpg": {
+   "sha256": "8229cb87f7c42dee3e1a88fbc59bf7f5606f5f8403b984ec1f6251509cd7e334",
+   "size": 88799,
+   "etag": "8a46a67a6742a9e49c9162b5b74304d7"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_CT-MRI-Benh-hoc_PMC9432378-Fig1.jpg": {
+   "sha256": "f3dfe628c88d1983f1b954cb64a8e91148d16ba99264e90c8a46427f396d3944",
+   "size": 490094,
+   "etag": "c91787f8648ab0c42f7ac93324bf7a9f"
+  },
+  "3631-amyloidosis-hoc-mat-va-phan-phu/images/3631_amyloidosis-hoc-mat_CT-MRI_PMC3522366-Fig1.jpg": {
+   "sha256": "f608d40c3858603465f2c2f1b1d372494a31f2180ce3bf95031e023f850fbc6e",
+   "size": 73702,
+   "etag": "5c2c389279c649919583b9e6966fa194"
   }
  },
- "generated_at": "2026-12-20T11:18:27Z"
+ "generated_at": "2026-12-20T13:27:01Z"
 }
