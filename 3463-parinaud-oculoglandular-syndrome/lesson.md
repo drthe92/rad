@@ -270,6 +270,7 @@ flowchart TD
 ## Bài liên quan chéo
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
 - [3322 – Viêm thần kinh võng mạc do *Bartonella henselae*: phù đĩa + sao hoàng điểm xuất hiện muộn](../3322-viem-than-kinh-vong-mac-bartonella/lesson.md)
+- [3601 – Bệnh mắt do *Bartonella henselae* lan tỏa: viêm võng mạc đa ổ, BRAO, viêm màng bồ đào, u hạt hắc mạc](../3601-benh-mat-do-bartonella-henselae-lan-toa/lesson.md)
 - [3495 – Bệnh mắt do sốt mò (scrub typhus): eschar + hạch + tổn thương võng mạc/đĩa thị](../3495-benh-mat-do-sot-mo-scrub-typhus/lesson.md)
 - [3462 – Ophthalmia nodosa do lông sâu róm ở trẻ](../3462-ophthalmia-nodosa-long-sau-rom-tre/lesson.md)
 - [3288 – Viêm kết mạc – giác mạc do adenovirus (EKC)](../3288-ekc-viem-giac-mac-ket-mac-adenovirus/lesson.md)

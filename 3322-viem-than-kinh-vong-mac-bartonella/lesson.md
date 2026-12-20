@@ -210,6 +210,7 @@ flowchart TD
 ## Bài liên quan chéo
 
 - [400 – Tổng quan Mắt & thị giác](../400-tong-quan-mat-thi-giac/lesson.md)
+- [3601 – Bệnh mắt do *Bartonella henselae* lan tỏa: viêm võng mạc đa ổ, BRAO, viêm màng bồ đào, u hạt hắc mạc](../3601-benh-mat-do-bartonella-henselae-lan-toa/lesson.md)
 - [433 – Phù đĩa thị vs drusen](../433-phu-dia-thi-drusen/lesson.md) (phù đĩa không do viêm)
 - [430 – Đường thị giác: viêm vs thiếu máu vs chèn ép](../430-duong-thi-giac/lesson.md) (khung tiếp cận giảm thị lực)
 - [3240 – Viêm thần kinh thị do thuốc ức chế miễn dịch (ICI-ON)](../3240-viem-than-kinh-thi-do-thuoc-uc-che-mien-dich/lesson.md) (phù đĩa + ngấm dài, hồi phục sau corticoid)

@@ -40690,7 +40690,57 @@
    "sha256": "f608d40c3858603465f2c2f1b1d372494a31f2180ce3bf95031e023f850fbc6e",
    "size": 73702,
    "etag": "5c2c389279c649919583b9e6966fa194"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Choroidal-granuloma_PMC13040984-F1.jpg": {
+   "sha256": "af6c45fa5305a9ad0b9aa2bc37c4d86f3d19fa7480ee9cfb5c97b66f7eb14a2f",
+   "size": 75016,
+   "etag": "313a19d685c6ca3aa9685207fd4803a2"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Nodular-vitreous-lesion_UWF_PMC10405493-F1.jpg": {
+   "sha256": "68b9fa7841284c44cfa488790f0ff420a7a2432f13b98747acffc84098b5d5e7",
+   "size": 58874,
+   "etag": "106fcea28190d219a4dfbd2589c3b3da"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Anterior-posterior-uveitis_PMC7745642-F3.jpg": {
+   "sha256": "842fdc33c8a050b8cc2c0fc9670d2673410dd7cb19aa3d6fa5ca724d4c03fb69",
+   "size": 61241,
+   "etag": "47f8178aaadd3b34fdd872bd60e3e221"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Exudative-RD-child_PMC11639832-F1.jpg": {
+   "sha256": "ad1596d2082602bc79c625aa7a155a52f139e9afabc264e71bd98054ae6eb7ba",
+   "size": 75828,
+   "etag": "2fea186683e055ceac0037b5fff06463"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Focal-retinitis_PMC9622414-F1.jpg": {
+   "sha256": "6ceb87efddce9ce29804c42d0901b0a5a2b6a599fe910fc6c41a12fffbe51fd7",
+   "size": 237791,
+   "etag": "d0fbb74044a2e91b1fe5a2c109aa8e0e"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_BRAO-infiltrate_PMC10442748-F5.jpg": {
+   "sha256": "b36f1362c9b190350fc1bbb56c38cc204dc75adc41261646813951234a0ebfd7",
+   "size": 62520,
+   "etag": "9c91e494601547f9e22d20aaf69dc1a9"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Pachychoroid-localized_OCT_PMC13798764-F2.jpg": {
+   "sha256": "37f76f09f4e69c6cbfa2b2aafc4637c09ce15539ec0ece2786851f751a080132",
+   "size": 358225,
+   "etag": "3f4070272308e11b2be40a582270b93c"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Bilateral-multifocal-retinitis_UWF_PMC13798764-F1.jpg": {
+   "sha256": "f18584557f814686c12e453d036523d91f05bac1535c21538809b4296aba5d09",
+   "size": 174371,
+   "etag": "f3d8ed1a62d248b327816ce4f5637d76"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Rapid-granuloma_PMC13436935-F1.jpg": {
+   "sha256": "882f9101f4f9f0fc58997bc8aedda7ec20a5c1eeb3171464b38401a3e4b166e3",
+   "size": 79109,
+   "etag": "bcf1635681242f166742e0ac6e55cdf8"
+  },
+  "3601-benh-mat-do-bartonella-henselae-lan-toa/images/3601_bartonella-mat_Pachychoroid-response_OCT_PMC13798764-F3.jpg": {
+   "sha256": "0daee5c28c7319de3a6620b19634ff42677d4de4812e44c119604d5df2676bc9",
+   "size": 533331,
+   "etag": "4f8648bd77352a9bdcc353f0354c5ba0"
   }
  },
- "generated_at": "2026-12-20T13:27:01Z"
+ "generated_at": "2026-12-20T15:27:30Z"
 }
