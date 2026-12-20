@@ -40820,7 +40820,47 @@
    "sha256": "6ebc9e53cc6b489c24f19fe007dcca850c7b9346edf616f7f4be602a8025e867",
    "size": 209415,
    "etag": "9623a3cb00d0eeb2a223dfb7a0b1dc3b"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_anpce_slit-UBM-MRI_PMC13149164-Fig1.jpg": {
+   "sha256": "e5032d7838976cd72b65da9fc55a7e2d835bfae96b15217648d50d3aa245c5bf",
+   "size": 174562,
+   "etag": "7d81127e415686682dddeaf1dd24b82e"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_ipe-cyst_UBM_PMC5991049-Fig4.jpg": {
+   "sha256": "77a22fa9507c69444b27ce5091fb95f3ec3b04973c8bfe9eeb5d49e45ed53a07",
+   "size": 19223,
+   "etag": "6588cb6b03c22a1c82a483b8865e6553"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_ciliary-adenocarcinoma_IHC_PMC3779415-Fig6.jpg": {
+   "sha256": "fcf52f0222bd1c74dfe4f745cdb277ad723793abf9f246a09e1117bbb628a610",
+   "size": 137907,
+   "etag": "b29b3eacfe2cebcbc83f86c23471faf2"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_ciliary-adenocarcinoma_hist_PMC3779415-Fig2.jpg": {
+   "sha256": "e9bafba80c7cb28d2b0b25b98f0981b043fd7dfeea9a787083ba65bcff2ce5a7",
+   "size": 203597,
+   "etag": "06e2c5d919c1af56a9d13b3f0050d570"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_fuchs-adenoma_slit-UBM_PMC5786886-Fig1.jpg": {
+   "sha256": "a46b5e932fd9d49f6af8065cfbbea18d8524b86d988bdc1d88033f6c32a63568",
+   "size": 338807,
+   "etag": "c8ffcba489a09930747c7fb634389d23"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_anpce-misdiagnosed_slit-hist_PMC13523422-Fig1.webp": {
+   "sha256": "e0e841fe2c4254d5c2013adbffc1e1b4b834c3f5103dfabc8fab448bf2936f35",
+   "size": 308352,
+   "etag": "c3f5c9b01c758a3a03c6aafb11915954"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_anpce-glaucoma_slit-UBM_PMC10319985-Fig1.jpg": {
+   "sha256": "6a3619e1edbc8be78ec30826f75d3ac311bb67bdaf7c0525bbf7b5fd616eb44b",
+   "size": 704198,
+   "etag": "2beddbb20d1610f959b4ec781993e924"
+  },
+  "3606-u-tuyen-ung-thu-bieu-mo-sac-to-mong-mat-the-mi/images/3606_cpe-adenoma_slit-US-UBM-MRI_PMC4736871-Fig1.jpg": {
+   "sha256": "9f710671bc7322eb6a7508e43aaba1cfc33d8a2ef0429188674c098ba2d3f498",
+   "size": 129482,
+   "etag": "e7bd998b9bb4c058aa27e667218e2884"
   }
  },
- "generated_at": "2026-12-20T21:31:58Z"
+ "generated_at": "2026-12-20T23:30:48Z"
 }
