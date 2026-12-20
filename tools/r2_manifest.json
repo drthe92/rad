@@ -40780,7 +40780,47 @@
    "sha256": "95adede52b3b1a6ee391674b2fb575b5000294f820f14769e30a19fb9e28a487",
    "size": 123727,
    "etag": "921403b5c85e844b4f478cb635dd3d55"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_Retroillumination-PMC5859597-F1.jpg": {
+   "sha256": "97edc9fd7db97cedf008267931ab353e69232ce2465d93e67eba3917dcd03b34",
+   "size": 68476,
+   "etag": "8d20eb6a0dce216f7c452ae372d30cbe"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_Forest-PMC13791867-Fig1.webp": {
+   "sha256": "d6dfc786a5c61d27b57e48753e8b884806ecfb7de43ee8f8829df0a422297623",
+   "size": 192124,
+   "etag": "0ec8d7c0476b47c43b255358abc933b2"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_Chart-PMC5859597-F2.jpg": {
+   "sha256": "dd6c68cf3253867b6ad3864e7df5462b9b385095e93d7d15fd379bc3a9eab326",
+   "size": 28772,
+   "etag": "232ae861e5348ea7298d4f1c01dfe7bf"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_Subluxation-PMC12414521-Fig1.jpg": {
+   "sha256": "9d838dfae6de9d334d24e9ce1aae54f23c3f4bc07f9b75fca404ae727edeb28a",
+   "size": 76623,
+   "etag": "cdab5c28832daef096a83d88426c410d"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_SutureASOCT-PMC12414521-Fig6.jpg": {
+   "sha256": "07e9b199e609689afd18ba434d830856eb7c8d9ce95017e526beb770f9a1ad1b",
+   "size": 114920,
+   "etag": "bf712ed9e7d9d50384133f3a5cf07f29"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_ScleralFix-PMC11006456-Fig1.jpg": {
+   "sha256": "61c0185e3688cde16b49c4ad6e5cd6a78e822ce0a09d8c7156edfb06560bfcba",
+   "size": 322026,
+   "etag": "d0639343da2787ba014733c67093c370"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_Siepser-PMC12377345-Fig2.jpg": {
+   "sha256": "99987cea7e68eb33aa9d95307e4cb29b455e137970178a9890e1a67329a1b367",
+   "size": 61944,
+   "etag": "066d03a3cc71e0a6639e1ffe061045c3"
+  },
+  "3492-toric-iol-pex-zonulopathy/images/3492_toric-iol-pex_SutureTechnique-PMC12414521-Fig3.jpg": {
+   "sha256": "6ebc9e53cc6b489c24f19fe007dcca850c7b9346edf616f7f4be602a8025e867",
+   "size": 209415,
+   "etag": "9623a3cb00d0eeb2a223dfb7a0b1dc3b"
   }
  },
- "generated_at": "2026-12-20T19:23:04Z"
+ "generated_at": "2026-12-20T21:31:58Z"
 }
