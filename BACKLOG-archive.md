@@ -3472,3 +3472,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-20: Viết bài **3601** (Bệnh mắt do *Bartonella henselae* lan tỏa — viêm võng mạc đa ổ/BRAO/viêm màng bồ đào/u hạt hắc mạc); 10 ảnh CC BY/CC BY-NC/CC BY-NC-ND; verify PASS 9/9; push OK.
 - 2026-12-20: Flip #9714 → xong; append gap #3674 (West Nile chorioretinitis, đã check_duplicates).
 - 2026-12-20: viết 3603 Nhược cơ mắt (OMG) — test băng lạnh 2 phút >2 mm, AChR 55–59%, prednisone tăng chậm; 5 ảnh CC BY/CC BY-NC; verify PASS 9/9; push OK.
+- 2026-12-20: viết bài **3604** (U hắc tố hắc mạc trong thai kỳ): 3 ảnh/2 bài nguồn (PMC7840378, PMC11438417; CC BY-NC-ND 4.0), mục 7 + 5 câu ôn tập; verify PASS 9/9; R2 3 ảnh OK; push feat a0442e1e OK.
+- 2026-12-20: Flip #9717 (3604) → xong; append gap #9789 (3676 bệnh mắt do tay chân miệng EV-A71, đã check_duplicates).
