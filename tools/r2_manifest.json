@@ -40570,7 +40570,27 @@
    "sha256": "ea234b9248ba0e4b81e4b6a8aab6e244e567a2aff6eb229ddded6aaf45c8b50a",
    "size": 203037,
    "etag": "b3d43afbf87e34dc70925ee81fe276f1"
+  },
+  "3593-benh-vong-mac-tang-sinh-tac-tinh-mach-cml/images/3593_cml_crvo_Fundus_PMC4968147-F1.jpg": {
+   "sha256": "17f7d5d102da0d263310380a0a176f03b0ae4e55ee09f36222b554a2ed2c14ab",
+   "size": 34247,
+   "etag": "9d6fad4fe9f6c41c2a9cf56855033c9c"
+  },
+  "3593-benh-vong-mac-tang-sinh-tac-tinh-mach-cml/images/3593_cml_prolif_FFA_PMC11332797-F2.jpg": {
+   "sha256": "06dffdd034b5c5ed64a245bba68b981351b268f24781634c90d5feb8ab583bc6",
+   "size": 403328,
+   "etag": "5a58a62c376d8c8470f6e103bd071167"
+  },
+  "3593-benh-vong-mac-tang-sinh-tac-tinh-mach-cml/images/3593_cml_nonprolif_Fundus_PMC9768629-F1.jpg": {
+   "sha256": "8fe4fc40fc494064dff1f8b304095c737b3b2a5aa3cdd22cd034340316555324",
+   "size": 112502,
+   "etag": "060569d15cd7efa153d4c594563ebf67"
+  },
+  "3593-benh-vong-mac-tang-sinh-tac-tinh-mach-cml/images/3593_cml_prolif_UWF_PMC11332797-F1.jpg": {
+   "sha256": "188e553e84374237a016b6815804a8cdfbb4f123b38f911bc67fd2109d4ff6d4",
+   "size": 631040,
+   "etag": "74f18a349045734b4f4c57ec1f058f06"
   }
  },
- "generated_at": "2026-12-20T05:32:09Z"
+ "generated_at": "2026-12-20T07:23:20Z"
 }
