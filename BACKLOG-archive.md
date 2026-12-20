@@ -3462,3 +3462,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 ## 2026-12-20 — worker rad-backlog (3602 vạt ILM lệch/bong)
 - Viết bài **3602** (lệch/bong vạt ILM sau mổ lỗ hoàng điểm): 6 ảnh/4 bài nguồn (PMC8501065, PMC10127537, PMC13870305, PMC11909052; CC BY/CC BY-NC-ND), mục 7 + 4 câu ôn tập; verify PASS 9/9; R2 6 ảnh OK; push feat OK.
 - Flip 3602 → xong; append gap **3671** (amaurosis fugax: CTA/Doppler cảnh, siêu âm tim, GCA) đã check_duplicates.
+## 2026-12-20 — worker rad-backlog (3546 hang hắc mạc)
+- Viết bài **3546** (hang hắc mạc/choroidal cavern): 6 ảnh/4 bài nguồn (PMC9740557, PMC10215513, PMC6780607, PMC7852426; CC BY/CC BY-NC-SA), mục 7 + 4 câu ôn tập; verify PASS 9/9; R2 6 ảnh OK; push feat OK. Flip 3546 → xong; append gap **3672** (bệnh mắt do COVID-19) đã check_duplicates.
