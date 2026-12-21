@@ -40975,7 +40975,47 @@
    "sha256": "d8c8a87e346a44521db996b86fa8f8e2309830300fca6145b917e612051fe56c",
    "size": 53000,
    "etag": "da40efd92e1bfd30333bce423c0dfc97"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_AS-OCT_PMC8837337-Fig2.jpg": {
+   "sha256": "75a5650892fb3bca54dccfd4b0add7f7aa044e358b69e6596f99ab977f3fe16f",
+   "size": 25037,
+   "etag": "cc00725057b60ddf508f8867a71b9ebd"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_DSAEK_PMC4527220-Fig1.jpg": {
+   "sha256": "3b380b1d3ee67afd625f4b9e1d8a35d8e7361d89eba6ab590832a2635f14cc53",
+   "size": 144204,
+   "etag": "7253fec83f6ef82adf367733e2f0a62b"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Orientation_PMC8837337-Fig4.jpg": {
+   "sha256": "22511aaf00bfc988d701b316ecdc2337e3b8d2afe58fa10ea37fad699d640433",
+   "size": 51053,
+   "etag": "0bf8f4e7f8430919321843130a739876"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Chronic-AS-OCT_PMC12981996-Fig4.jpg": {
+   "sha256": "4f054cbd2feb50dea514863c4f89b48c9fc89984c64dbc338f5fd53211379e58",
+   "size": 19467,
+   "etag": "60398890c34965963045080c86060931"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Striae-AS-OCT_PMC7727978-Fig1.jpg": {
+   "sha256": "831951a114c38f8d403fbf7b20afbd273c566827b8107bb1f170c5f43730cabf",
+   "size": 66559,
+   "etag": "e6e6bca1f40d948ebc786b66df06c21b"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Chronic-Slit_PMC12981996-Fig3.jpg": {
+   "sha256": "8999ae9b39138c9e5060c7a6031337f8799e43303746dc27ba8c183826d1c135",
+   "size": 125692,
+   "etag": "8cbd4075aa33680c1389e1fa8aa08bf1"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Direction-Topography_PMC10070416-Fig1.jpg": {
+   "sha256": "a4ca73e33fdddd0a780b108a49a35750071dd34c52192b43e4902936318431c8",
+   "size": 226891,
+   "etag": "8bc9ad146dba25866b2661941af2663a"
+  },
+  "3620-rach-mang-descemet-sau-sinh/images/3620_descemet-birth_Clinical_PMC8837337-Fig1.jpg": {
+   "sha256": "1d3b80f8a2d80a93a63c663193ced3133a1daa553ab5dee3230ead5e45d22726",
+   "size": 91667,
+   "etag": "f2b0a352547b653597361e036dab2fe3"
   }
  },
- "generated_at": "2026-12-21T05:22:00Z"
+ "generated_at": "2026-12-21T07:26:46Z"
 }
