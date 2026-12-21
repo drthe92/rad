@@ -41095,7 +41095,47 @@
    "sha256": "defbe79f7971087bff9092261c889fe42f2127dbcaca6d6c739cd4e468a7989e",
    "size": 382371,
    "etag": "56bca12079ee3241bea271675cd6634d"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_Fundus-FAF-OCT-TULP1_PMC8803375-f1.jpg": {
+   "sha256": "72c256676c7fd09a81d812929b4fc62e0058fd352f8411514c5373efaf605a14",
+   "size": 136132,
+   "etag": "9b454180100664b5dc4590cd3d762485"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_OCT-outer-loss_PMC11787045-f1.jpg": {
+   "sha256": "299e1e29e150bbe435345fb18feaec5111f521aaf69502159efba22d1dfcd482",
+   "size": 39928,
+   "etag": "ecb30ef7d584c2b69db991260c7d0523"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_Cur-che-khang-the_PMC7698240-f2.jpg": {
+   "sha256": "e812e0f952c587f4282134fa5df923b9a7803606882b0c22142039e63b1e66a9",
+   "size": 125337,
+   "etag": "8fc3c6558e53a701820d0b96f0ec7941"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_Multimodal_PMC12718987-f1.jpg": {
+   "sha256": "90bd2bfa52939baca47016067e57fa19c045a74785ea684e276919463612198a",
+   "size": 125453,
+   "etag": "2d740e813117b71e5e852c282fdf3769"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_ERG-MAR_PMC8360886-f1.jpg": {
+   "sha256": "10eb042804e0fc0c081609f970e8dc906936ade6df756f4fa90e4b1f08b9e445",
+   "size": 143230,
+   "etag": "f7ce398749e45f65cb9081aee5593ce8"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/composite_3623_car-va-mar.jpg": {
+   "sha256": "ab36799ee353361821437032a419cef5c3670d461ea4356c83dca9a969d49e8f",
+   "size": 75295,
+   "etag": "09c584a94300587ba7ec3d7ecf5e53f9"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_so-do-huong-chan-doan_CC0.png": {
+   "sha256": "618fb3d5e1fa388e5dc98fdbce1a9ee7c0a4df491dbd57730957c1417be122c8",
+   "size": 209365,
+   "etag": "b5cfeecbd9b58cdb06a94324ae30d7e4"
+  },
+  "3623-benh-vong-mac-can-ung-thu-car-mar/images/3623_benh-vong-mac-can-ung-thu_Fundus-FAF-OCT_PMC12361291-f1a.jpg": {
+   "sha256": "6266d877a3c6faed8296d9f06f5cb6e2857d8960b4e6dbdb4ce2b8f5ac5d2c0f",
+   "size": 544692,
+   "etag": "c7093d105030a1ecc0c3959a8bacf19a"
   }
  },
- "generated_at": "2026-12-21T11:23:04Z"
+ "generated_at": "2026-12-21T13:23:40Z"
 }
