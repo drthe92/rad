@@ -41270,7 +41270,57 @@
    "sha256": "9ba48e8a74dfed646afe8683e473282ef6ae0d65a98c75550211d1299ec2f5d7",
    "size": 118426,
    "etag": "87e6c3e660b2b45eb7018fba7d4d7640"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Scleral-lens_PMC12707388-Fig4.jpg": {
+   "sha256": "dbf75a3c609461a46ec746c32ee6233c89425bbba38bdf59d9d9b9eef90d8898",
+   "size": 46199,
+   "etag": "87b074399b89985047a0cf7e1e45f21e"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Chronic_PMC12707388-Fig1.jpg": {
+   "sha256": "854fc02c0afee9b6170444bd28f1da1d2dbdb513784ed44f3c4821e18fe988d1",
+   "size": 36753,
+   "etag": "53e32c2ec1ed0b98e9b535eb6a98e851"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_AMT-course_PMC12795059-Fig2.jpg": {
+   "sha256": "94ab54a2cb6cd503000583999a6b991b309357d94db25cae941a7f55ed67fc98",
+   "size": 143631,
+   "etag": "c4946b9056be407e670d2a8d8ef02dcf"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_MMG_PMC12634522-Fig3.jpg": {
+   "sha256": "ce7fba149996e93761e48e9b81357559cb28229bdb81c18c5a116fb0bfd3e878",
+   "size": 159714,
+   "etag": "da2f21121e627b5983eb67ad7dc3991a"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Acute_PMC6961079-Fig1.jpg": {
+   "sha256": "eb248a97bc070f19c2ef53c2fe589b8ac6edaaef321833f3c11c74368fc7e177",
+   "size": 58520,
+   "etag": "c8c9ba367fba0e240795577a9d009466"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Histology_PMC11536967-Fig3.jpg": {
+   "sha256": "a3324df4878a69f728cca7b6ffd3c0cc67aac1f4029a3d57f2386a466bd10d97",
+   "size": 170264,
+   "etag": "e7126ea0a4cfcfd9a69ac5ac26809e17"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_AMT-ring_PMC6961079-Fig3.jpg": {
+   "sha256": "6d8b9d92c4fbbc852a21891d0135d46b81ecd992dd66df1fdef7e20cb1010b01",
+   "size": 52139,
+   "etag": "38449634334c19fbe8c360f1bb404a0a"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Squamous-metaplasia_PMC11536967-Fig2.jpg": {
+   "sha256": "bfdaa46e16f616c57f5f18ccac9fe5778fe3cfc11327e42afeffd2cb263b8457",
+   "size": 1331445,
+   "etag": "2d1715767f35adb280dbeb53e241f1df"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Surgery-recovery_PMC11071215-Fig3.jpg": {
+   "sha256": "100d960ca9a70d9b96008855630ec046dbdd92013e498b2fb95f8b15f27e10eb",
+   "size": 216620,
+   "etag": "6aa7cf368c28b5247a903487a1f06128"
+  },
+  "3628-sjs-ten-di-chung-mat/images/3628_sjs-ten_Surgery-perforation_PMC11071215-Fig2.jpg": {
+   "sha256": "4324a1a3c93e62456bef91b0885b5b1447f5ff44bc8535d878207a8f6f2edd62",
+   "size": 207209,
+   "etag": "850b0c069ee77b350832ded0e8bd6884"
   }
  },
- "generated_at": "2026-12-21T21:21:40Z"
+ "generated_at": "2026-12-21T23:16:40Z"
 }
