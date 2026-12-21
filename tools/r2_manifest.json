@@ -41135,7 +41135,42 @@
    "sha256": "6266d877a3c6faed8296d9f06f5cb6e2857d8960b4e6dbdb4ce2b8f5ac5d2c0f",
    "size": 544692,
    "etag": "c7093d105030a1ecc0c3959a8bacf19a"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_optic-sheath-calcification-CKD_CT_PMC12208610-F1.jpg": {
+   "sha256": "3bfbf9e1af3bdb8d5a8a9b20d1c3b1f66147a40c30ccd2abd9eb41f956cd062b",
+   "size": 187154,
+   "etag": "682671b23476d3f1552a805a14f17d20"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_ectopic-orbital-calcification-hemodialysis_CT_PMC11977438-F5.jpg": {
+   "sha256": "cc9290cdd111aabe968efc673fade9a115c5b3551d52e9bd41e50afeac8cdd0f",
+   "size": 53128,
+   "etag": "5421ba0c46ce4afe9fbb17a22dad0d9c"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_trochlear-calcification_CT_PMC2817816-F1.jpg": {
+   "sha256": "e4914d0689197f08fece08cec0a15413d114aace2f04cc9dd5f23173769fd363",
+   "size": 48300,
+   "etag": "1097c921509cc0e0075999d6605bc823"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_optic-sheath-meningioma-mimic_CT-MRI_PMC8102398-F2.jpg": {
+   "sha256": "905f77ecb85020327f1426facb9384f14b12f512f8947ac189c2c02ebb764e60",
+   "size": 207335,
+   "etag": "bbdcd8a26c3dee5b05f1a02b74cb404b"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_senile-scleral-plaque_CT_PMC11402326-F1.jpg": {
+   "sha256": "1751b9ef0d86e3e2987e08ea70d026ac578d6fe28071d460fc41dbbbde8b0355",
+   "size": 164579,
+   "etag": "98b9ce09e47eb2b4bbf782d6aaf9da4d"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_trochlear-spine-anatomy_CT3D_PMC13179243-F3.jpg": {
+   "sha256": "2c19ff34f9399cf597242d4ca22f8c2602d1fb4d805181291bde6a723b9c4c91",
+   "size": 261631,
+   "etag": "d4e1cdcc8ebab5757e93df7937eb8e3f"
+  },
+  "3624-voi-hoa-bao-day-thi-giac-va-trochlea/images/3624_idiopathic-dural-sheath-calcification_CT_PMC8136317-F1.jpg": {
+   "sha256": "76ca5f7a7c97283b20cba58f75d1f9c1da0237e08e3ef3ce2a4d1bc5e3003217",
+   "size": 90668,
+   "etag": "bd6a799d4a3a0028b7fe4f67eca9f7d1"
   }
  },
- "generated_at": "2026-12-21T13:23:40Z"
+ "generated_at": "2026-12-21T15:31:34Z"
 }
