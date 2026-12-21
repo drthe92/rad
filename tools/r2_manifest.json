@@ -41170,7 +41170,37 @@
    "sha256": "76ca5f7a7c97283b20cba58f75d1f9c1da0237e08e3ef3ce2a4d1bc5e3003217",
    "size": 90668,
    "etag": "bd6a799d4a3a0028b7fe4f67eca9f7d1"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_gca-halo-sign_US_PMC12576356-F4.jpg": {
+   "sha256": "b82b7705c7d11822c341b6bb50a8873d49a855ea80120996b2fc9e70e3c619c0",
+   "size": 76281,
+   "etag": "e64e96b08e0b1cb5835cd2f88694068a"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_eye-stroke-cases_Fundus-OCT-MRI_PMC13471080-F3.jpg": {
+   "sha256": "f3a40313f4cd96c9ba89f8405241b630fd863f0c3b2b8e43e2b1e7b23c11794a",
+   "size": 155732,
+   "etag": "0fe92cbe50b0c1f940336e9ada4e13cc"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_crao-cherry-red-spot_Fundus_PMC12576356-F3.jpg": {
+   "sha256": "d22368c32d1a8ca15014ceb983c21c223f7611252f9cb8e30998d0341240da5e",
+   "size": 60411,
+   "etag": "903fa20a34f68ff10ab314bedf0bed76"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_pamm-tmvl_OCT_PMC12520928-F1.jpg": {
+   "sha256": "296c270c972183a31facb6009dd31afd0aa3e0f3af170b219da0f0e537d52426",
+   "size": 61127,
+   "etag": "67df5ec23f1f8fd5099d466d9e11f233"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_amaurosis-fugax_CTA_PMC12355046-F1.jpg": {
+   "sha256": "d87d01805fe6dba9ff956fab1254049659543f6d463d8618940ebd1ba2c463e2",
+   "size": 542325,
+   "etag": "8f807845de4c9c6f58337ce70a0b9e47"
+  },
+  "3671-con-mu-thoang-qua-amaurosis-fugax/images/3671_tmvl-retinal-embolus_Fundus_PMC12355046-F3.jpg": {
+   "sha256": "9a1193cdee6a3f137f63264b99fc3b56feb2d13d66d9e000e3c3be80cabde4e4",
+   "size": 328414,
+   "etag": "55c8e9c9e16685f1b1eb553a1a03c478"
   }
  },
- "generated_at": "2026-12-21T15:31:34Z"
+ "generated_at": "2026-12-21T17:35:29Z"
 }
