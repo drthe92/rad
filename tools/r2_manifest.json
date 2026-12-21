@@ -40915,7 +40915,67 @@
    "sha256": "d672fd481b8c67112e087f32c0eab7834cd77a80b15a7d6d56a04e3b2336318c",
    "size": 157857,
    "etag": "ed7432cdfbb8e0791742f06ee8ac4baa"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Clinical_CT_PMC6324102-Fig1.jpg": {
+   "sha256": "32fe5e1c0d28ef809779a16b219e636463f6d11985a1bdb0be9bff4bea219684",
+   "size": 64191,
+   "etag": "51fd3999ea1f3aaa6ab0ec9545a16459"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_FAF_PMC6213695-Fig5.jpg": {
+   "sha256": "b45b113857d457127a48004adf828034a71637301211448a16ba20c944031ec6",
+   "size": 40237,
+   "etag": "a550ff6fc0e054116534f01a7ed5b393"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Clinical_Fundus_PMC6213695-Fig2.jpg": {
+   "sha256": "857eca80167de9b9411f8929a9a61083bde16e1e2b5c8011bbcdbe3b73a4be7a",
+   "size": 35145,
+   "etag": "21c4ff92d7b036c46d454999da90b9c2"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Clinical_Vitreous_PMC6836618-Fig1.jpg": {
+   "sha256": "335ef2c77bdb3a3ff604fa7994daf3fbdc986fb46016719091e4f25dfe941948",
+   "size": 66257,
+   "etag": "53cd3e12d5f39fe1434f4cd29c404dad"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_ASOCT_IVCM_PMC11998449-Fig1.jpg": {
+   "sha256": "777264f76071e731636f8a9b74bc37f6f5e3d626abd3c6bbc43123b211c3ee52",
+   "size": 87563,
+   "etag": "d3ac61f471b2ea77a6456a21eb71070e"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Clinical_PMC6213695-Fig1.jpg": {
+   "sha256": "af195ab6c670b534f95ddbeab957990aac3d8a555a2be8639a5b9bb48f0b3da0",
+   "size": 49933,
+   "etag": "9a8315ea4a7b2568cf57629de20cd169"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Corneal_Clinical_PMC8899223-Fig1.jpg": {
+   "sha256": "07ffcbaa3023a1836112ef85bdc9a2a6c552458301d4b3f3c32f6db8f256ed86",
+   "size": 373032,
+   "etag": "19e57f049cb28193e0a518a0b6c7b705"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_SSOCT_PMC6213695-Fig4.jpg": {
+   "sha256": "72255bf054b99c3aa6f63de04882ba0ce1a9587c0eb47a6e306d5abeb2e5e153",
+   "size": 28464,
+   "etag": "6ec66e39b8c7f63c5a2f635d4db9843c"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_Clinical_UBM_OCT_ERG_PMC7566081-Fig1.jpg": {
+   "sha256": "3446d7fe77a923ca6c0043d3e0a8e2562dd86ba5af33bc472038059afa8ac433",
+   "size": 433600,
+   "etag": "e32af8062da4cbc43220276810f34f1d"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_US_PMC5717509-Fig1.jpg": {
+   "sha256": "38dfbbf1dd3bf273c99439b037d9b3ac2a41ac31150fe36357043acb6271aa36",
+   "size": 118462,
+   "etag": "39025bb4d994016585c67d361b55558e"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_UWF_PMC6836618-Fig2.jpg": {
+   "sha256": "0541e9c323c3cfba811cf4601421c1f67ba1607047bd6dd75b638f3e1d6fa57a",
+   "size": 30031,
+   "etag": "87dafb828360ef6d5f3e74c42648a0ad"
+  },
+  "3611-quang-dong-nhan-cau-ocular-chalcosis/images/3611_chalcosis_SDOCT_PMC5717509-Fig2.jpg": {
+   "sha256": "d8c8a87e346a44521db996b86fa8f8e2309830300fca6145b917e612051fe56c",
+   "size": 53000,
+   "etag": "da40efd92e1bfd30333bce423c0dfc97"
   }
  },
- "generated_at": "2026-12-21T03:29:24Z"
+ "generated_at": "2026-12-21T05:22:00Z"
 }
