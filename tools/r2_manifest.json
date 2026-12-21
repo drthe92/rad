@@ -41225,7 +41225,52 @@
    "sha256": "345ac5e18a4ac24b84585caa38ee53a74e0b8d40c94bc9fd475690448dd42c10",
    "size": 531285,
    "etag": "89d66e5addbe08236b94c32ce2b9675b"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_CT_PMC12172571-Fig2.jpg": {
+   "sha256": "9e0b136f892f771cd074d161ae3da037ca8ead3e1fdc8b0a012cea8252db01c4",
+   "size": 60740,
+   "etag": "ad886362be015c3a759d798534cfa23c"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_DSA_PMC10916845-Fig1.jpg": {
+   "sha256": "8587782b706314c0b2b8324bc74a4f3f9984a7eac4df5bf8a87448378b7dcf3d",
+   "size": 74274,
+   "etag": "fcd4d814f99839ca06e055659d1224b2"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_CT_PMC13318677-Fig2.jpg": {
+   "sha256": "63c2ba5c069765ebd85e33842817892dc6b43f7a1c0cbfc1e4c15e0e4e856336",
+   "size": 75790,
+   "etag": "6862698b3f84ddf199d937ddcce4fd88"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_CT_PMC13318677-Fig1.jpg": {
+   "sha256": "5d63e1646fc3c93b0a69cf62d24e80bc3a121ab83c019c8d81a33b2d19ebaa42",
+   "size": 74349,
+   "etag": "09af9bf98b3d4ff7fad1b9fe469fd534"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_DWI-MRA_PMC11475986-Fig5A.jpg": {
+   "sha256": "308820c9dd3318a94ba9b74066c1fb5e165d0769ffa1df65263cdff328d148fc",
+   "size": 109481,
+   "etag": "42db7b56d27b6d7396716f608b3f76fc"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_Histology-MRI_PMC10916845-Fig2.jpg": {
+   "sha256": "6e7d03d32b4058107f4d865035efead4e4e379ff61319d08cf9cc803cda63439",
+   "size": 143509,
+   "etag": "22a6cd20e9cd678e7a1cc18144b230e1"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_MRA-DWI-CT_PMC13518185-Fig2.webp": {
+   "sha256": "67c4452f76891cc69a115e318e13fb1e770d7d9792fa0c497674db0fd7faff35",
+   "size": 50126,
+   "etag": "464f7311a1d99764e4ded5d2f21f886c"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_CT-DSA_PMC6790399-Fig1.jpg": {
+   "sha256": "9d3abc79ccef4895d7db4bf3c20c01d16cfcae59d5d6de0d612196874c9ccb66",
+   "size": 410189,
+   "etag": "353539ea2199f640d76914de7c9bc69a"
+  },
+  "3625-viem-nam-xoang-hoc-mat-tac-dong-mach-canh-trong/images/3625_viem-nam-xoang-hoc-mat_MRI_PMC12172571-Fig1.jpg": {
+   "sha256": "9ba48e8a74dfed646afe8683e473282ef6ae0d65a98c75550211d1299ec2f5d7",
+   "size": 118426,
+   "etag": "87e6c3e660b2b45eb7018fba7d4d7640"
   }
  },
- "generated_at": "2026-12-21T19:28:18Z"
+ "generated_at": "2026-12-21T21:21:40Z"
 }
