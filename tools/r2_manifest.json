@@ -41055,7 +41055,47 @@
    "sha256": "a367521649065a272b7a6edd9317a46f1240fae884ee7e4a740e622261559003",
    "size": 125286,
    "etag": "d85af69dc46ef6ca7f736c791ccbca7f"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_CRAO-fundus_PMC10031973-f1.jpg": {
+   "sha256": "afad2309989d953bac863ee0ebbbce5e736d71db3b9ef80022765c50a2463841",
+   "size": 88711,
+   "etag": "2704f0a1c1b87196ab812dd596c14996"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_CRVO-FA_PMC4935918-f1.jpg": {
+   "sha256": "4c13f80903a55db8a274571500571933b3f12ab35906ee693edb1f2f059c59d3",
+   "size": 72914,
+   "etag": "80dbcc9a287af5a1834d61eab96d4208"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_Purtscher-fundus_PMC4845623-f1.jpg": {
+   "sha256": "ba5ddf6d41278eebecb99f45785aa0cfedc311a6679004f521c641f8797961a7",
+   "size": 25724,
+   "etag": "2312a935ce9e25200350ed3082680c7a"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_Retinal-vasculitis-FA_PMC12271173-f3.jpg": {
+   "sha256": "0a25c8d81b1015f4897b35e40f2da90182a413f4aa1f74601d4ec54565ec2553",
+   "size": 49196,
+   "etag": "37d45569e1fcb1c98cb81587926abce4"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/composite_3622_vong-mac-3-co-che.jpg": {
+   "sha256": "0ac18fdb9b7d6afb8e3acf6b432dd306a1a1bf92e5ce696c734b8986adb1d54b",
+   "size": 158300,
+   "etag": "3436fb2ca02189e07cbe7a013b2e704d"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_OCT-CME_PMC4935918-f2.jpg": {
+   "sha256": "4c47cd9d9c9f1545a0ec70c70d568a73d2eb860f0172d9573cd3dcc4e274d01f",
+   "size": 95953,
+   "etag": "803ba4625e35d6fe3d5bc03ff9c9f26c"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_so-do-huong-chan-doan_CC0.png": {
+   "sha256": "384e4105110676f204adb940b9564cab672c08fd13da4415c3171f9746a11e53",
+   "size": 174162,
+   "etag": "9b22f08bf6c009bd5b250f0f34525ba4"
+  },
+  "3622-tang-do-nhot-mau-hypergammaglobulinemia-da-dong/images/3622_tang-do-nhot-mau-da-dong_OCT-MLM_PMC10031973-f2.jpg": {
+   "sha256": "defbe79f7971087bff9092261c889fe42f2127dbcaca6d6c739cd4e468a7989e",
+   "size": 382371,
+   "etag": "56bca12079ee3241bea271675cd6634d"
   }
  },
- "generated_at": "2026-12-21T09:30:58Z"
+ "generated_at": "2026-12-21T11:23:04Z"
 }
