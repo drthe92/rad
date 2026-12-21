@@ -40890,7 +40890,32 @@
    "sha256": "5aaea40efdb4aa128346fc39fc0a35a9ace696c78c4e3678088f87b49230aa11",
    "size": 69686,
    "etag": "42bd266cb57250fdad55f34e8d20c7da"
+  },
+  "3610-benh-hac-mac-do-thuoc-chong-ung-thu-khong-phai-ici/images/3610_pemigatinib_SRD-OCT_PMC10183291-Fig2.jpg": {
+   "sha256": "b667740c4d8f4d3029bd391cf56fcb6090ee4f6462b783b6f69fbfc481aa53e4",
+   "size": 93482,
+   "etag": "277347fe1d38c34ec6173d15df980144"
+  },
+  "3610-benh-hac-mac-do-thuoc-chong-ung-thu-khong-phai-ici/images/3610_vkh-like-BRAF-MEK_OCT-fundus_PMC13789659-Fig3.webp": {
+   "sha256": "18ab09b146f26479a2b8fcdf616740fc1aa1fcd573f0a3ed7f85de464e229d28",
+   "size": 331856,
+   "etag": "8c30e733f9aad6d689fd888544c6faee"
+  },
+  "3610-benh-hac-mac-do-thuoc-chong-ung-thu-khong-phai-ici/images/3610_vkh-acute_EDI-OCT-FA-ICGA_PMC13726063-Fig3.webp": {
+   "sha256": "08d92dae3f9653698f23d2d3dcac8cf5d5a37d87f2c17a98875a85400386cc76",
+   "size": 165690,
+   "etag": "42b7d00ef613307aa732527dcb6b4d65"
+  },
+  "3610-benh-hac-mac-do-thuoc-chong-ung-thu-khong-phai-ici/images/3610_apatinib-followup_OCT-FFA_PMC8260843-Fig3.jpg": {
+   "sha256": "d5d6be9b33e252bc18aee22636a6bfdcc58a5c4d2fa1eaa633fc2f803d7ef640",
+   "size": 92004,
+   "etag": "045d3b7ff15fa422285f651908bf7273"
+  },
+  "3610-benh-hac-mac-do-thuoc-chong-ung-thu-khong-phai-ici/images/3610_apatinib-OD_fundus-FFA-OCT_PMC8260843-Fig1.jpg": {
+   "sha256": "d672fd481b8c67112e087f32c0eab7834cd77a80b15a7d6d56a04e3b2336318c",
+   "size": 157857,
+   "etag": "ed7432cdfbb8e0791742f06ee8ac4baa"
   }
  },
- "generated_at": "2026-12-21T01:20:42Z"
+ "generated_at": "2026-12-21T03:29:24Z"
 }
