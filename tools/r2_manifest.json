@@ -41200,7 +41200,32 @@
    "sha256": "9a1193cdee6a3f137f63264b99fc3b56feb2d13d66d9e000e3c3be80cabde4e4",
    "size": 328414,
    "etag": "55c8e9c9e16685f1b1eb553a1a03c478"
+  },
+  "3627-hoi-chung-cogan-va-viem-giac-mac-ke-khong-giang-mai/images/3627_hoi-chung-cogan_CT_PMC13668777-Fig2.webp": {
+   "sha256": "beb17d36016194e8b7c05f6578b8aa8f62a2316a73e81f8836d34acf429afcbf",
+   "size": 25846,
+   "etag": "364446af32e2befc26363627272e1d21"
+  },
+  "3627-hoi-chung-cogan-va-viem-giac-mac-ke-khong-giang-mai/images/3627_hoi-chung-cogan_Clinical_PMC11402271-Fig2.jpg": {
+   "sha256": "b7397afca7811bd94034d7efec567eb6192f3e0eea87768f9f72ac0238e05ec8",
+   "size": 55347,
+   "etag": "4a502c89df148e14270749256e3a8c6b"
+  },
+  "3627-hoi-chung-cogan-va-viem-giac-mac-ke-khong-giang-mai/images/3627_hoi-chung-cogan_Audiogram_PMC11402271-Fig1.jpg": {
+   "sha256": "e5e8893aac0abca2c1cde9cd75085b15be988c93b3361d1bff9e87c3ead66b82",
+   "size": 68235,
+   "etag": "c54dd8c8020f6739913488b95dea14b6"
+  },
+  "3627-hoi-chung-cogan-va-viem-giac-mac-ke-khong-giang-mai/images/3627_hoi-chung-cogan_AS-OCT_PMC8521122-Fig3.jpg": {
+   "sha256": "f2a1e0a2e8c2e502dc23b3b62ffe6d0bb04554dc7ff78728965fcfb662e2fe12",
+   "size": 458634,
+   "etag": "0b26db7db6229a5b327a166ab8b81de1"
+  },
+  "3627-hoi-chung-cogan-va-viem-giac-mac-ke-khong-giang-mai/images/3627_hoi-chung-cogan_Clinical_PMC8521122-Fig2.jpg": {
+   "sha256": "345ac5e18a4ac24b84585caa38ee53a74e0b8d40c94bc9fd475690448dd42c10",
+   "size": 531285,
+   "etag": "89d66e5addbe08236b94c32ce2b9675b"
   }
  },
- "generated_at": "2026-12-21T17:35:29Z"
+ "generated_at": "2026-12-21T19:28:18Z"
 }
