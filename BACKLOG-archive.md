@@ -3499,3 +3499,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-21: viết bài **3623** (CAR/MAR: OCT/FAF/ERG, kháng thể, tầm soát ung thư); flip #9733 → xong; verify PASS 9/9, push OK.
 - 2026-12-21: append gap **3638** BDUMP/AEPPVM cận ung thư (đã check_duplicates); nối 3623/448/441.
 - 2026-12-21 — worker rad-backlog: viết bài **3624** (vôi hóa bao dây thị giác vô căn & vôi hóa trochlea trên CT hốc mắt; 7 ảnh PMC CC BY/CC BY-NC/CC BY-NC-ND; verify PASS 9/9); flip mục 3624 sang xong; append gap **3698** (NF2/vôi hóa dây thị–hắc mạc ở trẻ).
+2026-12-21: viết bài 3671 (amaurosis fugax/TMVS: CTA/Doppler cảnh, MRI DWI, GCA, NASCET ≥70% → CEA <14 ngày; 6 ảnh CC BY 4.0); verify PASS 9/9, push OK.
+2026-12-21: flip #9784 (ID 3671) → xong; append gap 3685 (hội chứng thuyên tắc cholesterol toàn thân, đã check_duplicates).
