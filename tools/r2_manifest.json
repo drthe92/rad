@@ -41015,7 +41015,47 @@
    "sha256": "1d3b80f8a2d80a93a63c663193ced3133a1daa553ab5dee3230ead5e45d22726",
    "size": 91667,
    "etag": "f2b0a352547b653597361e036dab2fe3"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_pg-metabolism_PMC11097243-f1.jpg": {
+   "sha256": "ebb5fca27b7444c4d775f5b3a8dd3674711b103303e5fde37fee24381c5475b7",
+   "size": 22337,
+   "etag": "b9d0150f0bb296288f5e90ad873a1d98"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_audiogram_PMC13832257-f2.webp": {
+   "sha256": "fea4667df8efdb400ee84d66956cc27d2c1b2d0f83d2f2d07298644be43d4173",
+   "size": 31164,
+   "etag": "1963d6305085803a2c24d00f416c5046"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_MRI-T1-atrophy_PMC4616334-f2.jpg": {
+   "sha256": "81acd04e9bdf1f4417eda92964c410bfa59dbfc764c93a1bd0660ef3bac765c6",
+   "size": 116706,
+   "etag": "fa6ce92f8b3eda3e47577b8865594fd4"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_MRI-FLAIR-edema_PMC4616334-f1.jpg": {
+   "sha256": "7184ef556fa74c9cc03871c6a1c117b99e49a8f83b42ca4c8ec84813d091fd6a",
+   "size": 144800,
+   "etag": "79c1c0ef1bea4359e5925086d5336f84"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_MRI-periventricular_PMC13832257-f1.webp": {
+   "sha256": "7413093b9524f48b34bdb91fc4150ba246f1543838edf2cea9184b98506b56d7",
+   "size": 80956,
+   "etag": "e60e331aee4aecc37cb454d420a923b7"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/composite_3621_MRI-DEG.jpg": {
+   "sha256": "5b8bc9300b5157e00eed38c6703a00befca799a06bb4d50e11dfd51bebb66fec",
+   "size": 126218,
+   "etag": "dcaaab6d5519fa100b1d26a870223354"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_MRI-DWI-ADC_ArqNeuropsiquiatr-2021-f2.jpg": {
+   "sha256": "160827ad9b932f5e9570a78f1fed0e2273def476e24bd177334b6bf6f723e2a5",
+   "size": 134977,
+   "etag": "f3d70f9d7135b1d519aebadd55a8cba8"
+  },
+  "3621-benh-mat-ngo-doc-diethylene-glycol-va-propylene-glycol/images/3621_benh-mat-ngo-doc-deg-pg_MRI-FLAIR-T2_ArqNeuropsiquiatr-2021-f1.jpg": {
+   "sha256": "a367521649065a272b7a6edd9317a46f1240fae884ee7e4a740e622261559003",
+   "size": 125286,
+   "etag": "d85af69dc46ef6ca7f736c791ccbca7f"
   }
  },
- "generated_at": "2026-12-21T07:26:46Z"
+ "generated_at": "2026-12-21T09:30:58Z"
 }
