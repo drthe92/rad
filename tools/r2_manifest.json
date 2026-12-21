@@ -40860,7 +40860,37 @@
    "sha256": "9f710671bc7322eb6a7508e43aaba1cfc33d8a2ef0429188674c098ba2d3f498",
    "size": 129482,
    "etag": "e7bd998b9bb4c058aa27e667218e2884"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_pbkc-treatment_slitlamp_PMC12858537-Fig4.jpg": {
+   "sha256": "3b30b4e8a1debe29cfde52b3626a77547deb05920783ba8789cfcd8eceb418c5",
+   "size": 145226,
+   "etag": "8b98244aafb3325b8c9d614797fbf397"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_pbkc-cyclosporine_slitlamp_PMC11806002-Fig4.jpg": {
+   "sha256": "3ad3bbd3ca79072d4b7274715c43b3e1bf17e289953bdeffa9ae137ace5f62e7",
+   "size": 54128,
+   "etag": "186f31dd1bf9f798395733b24042acc0"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_pbkc-active_slitlamp_PMC12858537-Fig1.jpg": {
+   "sha256": "a259aad4547176dd8f9476e28a83916df913ed16bf4cc247a7973a0e18e5eb54",
+   "size": 175428,
+   "etag": "fb88cf59a6d87d1183630e0238e9f04c"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_rosacea-perforation_slitlamp_PMC8683723-Fig1.jpg": {
+   "sha256": "907adfa66cb5b1e59840cc081ce895bbc00c39b33e0bc9373030bbe0c4fe2902",
+   "size": 254484,
+   "etag": "16cbd437fc46c8e874bd682dd8cc9727"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_ocular-rosacea-nv_slitlamp_PMC13252810-Fig1.jpg": {
+   "sha256": "691c95437114197cebcda3f5ab3d7eb4cd78b182e65276809f5ef10090d00513",
+   "size": 235924,
+   "etag": "bc331ad504ef5410078b755301789761"
+  },
+  "3607-viem-giac-mac-ket-mac-bo-mi-tre-em/images/3607_pbkc-severe_slitlamp_PMC13708189-Fig1.webp": {
+   "sha256": "5aaea40efdb4aa128346fc39fc0a35a9ace696c78c4e3678088f87b49230aa11",
+   "size": 69686,
+   "etag": "42bd266cb57250fdad55f34e8d20c7da"
   }
  },
- "generated_at": "2026-12-20T23:30:48Z"
+ "generated_at": "2026-12-21T01:20:42Z"
 }
