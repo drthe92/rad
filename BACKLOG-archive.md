@@ -3482,3 +3482,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-20: flip #9720 (3606) → xong; append gap #9791 (3677 bệnh Fabry và mắt, đã check_duplicates).
 - 2026-12-21: viết 3607 (PBKC — viêm giác mạc–kết mạc bờ mi ở trẻ em; Delphi 2024, 6 ảnh CC BY/CC BY-NC/CC BY-NC-ND; mục 7 + 4 câu ôn tập; verify PASS 9/9; R2 6 ảnh OK; push 31cf517e)
 - 2026-12-21: flip #9721 (3607) → xong; append gap #9792 (3678 ocular toxocariasis, đã check_duplicates).
+- 2026-12-21: viết 3610 (bệnh hắc mạc do thuốc ung thư không phải ICI — apatinib, gemcitabine, osimertinib; 5 ảnh CC BY/CC BY-NC-ND; mục 7 + 4 câu ôn tập; verify PASS 9/9; R2 5 ảnh OK; push OK).
+- 2026-12-21: flip #9722 (3610) → xong; append gap #9793 (3679 interferon/ribavirin retinopathy, đã check_duplicates).
