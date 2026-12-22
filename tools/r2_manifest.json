@@ -41500,7 +41500,72 @@
    "sha256": "333004e6a6f609abffdceda5c752941ebfd0cb2f99fb201bc842bd14d6182e88",
    "size": 160522,
    "etag": "ccbe87b0e8778717bbe2b52635a859dd"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-lenticonus-sau-SlitLamp_PMC7920234-Fig2.jpg": {
+   "sha256": "4cd797a101377635e86b0f22d53156fb26428da2b481d56d9a4b8fb64ce8bbac",
+   "size": 39506,
+   "etag": "40b6d2946cf15c042c976b84d3beabae"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-lenticonus-SlitLamp_PMC12580665-Fig1.jpg": {
+   "sha256": "62684a6e25041ece10936b848623363d2c1656bcc3e176f21b65d49c3cb26fc2",
+   "size": 50896,
+   "etag": "5d365333581ed12b389771737009802f"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-mang-day-Schematic_PMC12245617-Fig1.jpg": {
+   "sha256": "ae9f90f6e33045fe0357d5e1147c7d75ce4560237125a839b9b8f98a773f179c",
+   "size": 39896,
+   "etag": "859f7aef7fee693aff9c70a5809e6d6d"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-dot-fleck-Fundus_PMC12580665-Fig3.jpg": {
+   "sha256": "3773d18eebd28ba7ca4d4db9f6a1c80e72d2484703ceef4478b3819533bc8bad",
+   "size": 56137,
+   "etag": "219de032588894f32818b7a49304f786"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-lenticonus-ASOCT_PMC10657510-Fig1.jpg": {
+   "sha256": "9d0c03ef692912756bf5dc71165ca99f79cd77b6e6928cc6a6df1a92d2736cd2",
+   "size": 127325,
+   "etag": "00c83528baa8d59cba951e18b7c919de"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-oil-droplet-Fundus_PMC7920234-Fig3.jpg": {
+   "sha256": "bb35e11e3358a8bf495fd07edd852623a3843e04287b4134dbd7704093eba68e",
+   "size": 52290,
+   "etag": "71ad4ce3193bf654cd3124b8b7a7a253"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-lenticonus-Pentacam_PMC12580665-Fig2.jpg": {
+   "sha256": "f53509ed14e2c167338c91372c7b972593949f457d29f7a072a22275a99eb9f8",
+   "size": 82394,
+   "etag": "f5f8827ca5211e7ad423a1df660f43ea"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-lenticonus-ASOCT-nu_PMC10657510-Fig3.jpg": {
+   "sha256": "1ffa5b94d4049e2126a703f866dd12b1d015f158ab5d92c9998b182234b2f6c6",
+   "size": 109157,
+   "etag": "9002e828b511e95411a61b88b320e134"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-thinning-OCT_PMC10657510-Fig2.jpg": {
+   "sha256": "6f1db72cf46867306077b34d713f7e5473faeebb65159613793063ba181cd6c7",
+   "size": 45149,
+   "etag": "8dce1f1c4510445a9bfe8728699a6697"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-thinning-OCT_PMC12580665-Fig4.jpg": {
+   "sha256": "56c957e95c8d609ce4c4599af0ce92cc2b19277ace86eb5ceafafd4198f60822",
+   "size": 85232,
+   "etag": "40910cef7c70edf8d1b396348550d3f1"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-thinning-OCT-nu_PMC10657510-Fig4.jpg": {
+   "sha256": "1329f78752a4ec3a13794609d2d475f00fb0238977ff6b5a79192ffac4a5e982",
+   "size": 44981,
+   "etag": "501e04c3cc9f0f215c454fa45489a973"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/3636_alport-vong-mac-Fundus-OCT_PMC12245617-Fig2.jpg": {
+   "sha256": "947d1a89a69a090d4b89209e7b1a400992b3f4efa674a173ef612b7f7bbbc2b0",
+   "size": 72064,
+   "etag": "542b3016caab1e4897c7c3ad1cf6151c"
+  },
+  "3636-benh-mat-trong-hoi-chung-alport/images/composite_3636_alport-lenticonus-va-vong-mac.jpg": {
+   "sha256": "887fffaf073023b81dbc6f7f0481d4f558a18262c6ce2ab1dfa1b657d6027c00",
+   "size": 93734,
+   "etag": "6009f92fd6b096bc005adc4e5b631a8b"
   }
  },
- "generated_at": "2026-12-22T05:40:30Z"
+ "generated_at": "2026-12-22T07:25:10Z"
 }
