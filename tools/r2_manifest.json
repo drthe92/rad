@@ -41870,7 +41870,37 @@
    "sha256": "0863e50da7c02e48e1f4499464325cf16e9a0a5ce67a01423f924f729b4964d4",
    "size": 304411,
    "etag": "fc5d962b62f7720d9630a8856331d91a"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_RION-MRI_PMC13453118-Fig2.jpg": {
+   "sha256": "b373fc376f6368a0528f357631dcae71e508e806d5aeeb331b987e2a1a99684a",
+   "size": 104468,
+   "etag": "474873b869e9bacb569e30e806b6ff85"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_Noi-soi-CT-PMC9414861-Fig1.jpg": {
+   "sha256": "5340eb95e325949691904ad6669f4cddc61724f440be18589c4ebf48e83cb5c7",
+   "size": 70134,
+   "etag": "64fca500dc2b0b5a842f3c75c7fd93a0"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_MRI-truoc-sau-SRS_PMC9414861-Fig3.jpg": {
+   "sha256": "9d8b9d127ece02ef074be290edb63f4fa2f42f306f85643807eca6d490404233",
+   "size": 57094,
+   "etag": "fbfd6df5f7e46f3fb49b17c979452faf"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_Noi-soi-truoc-sau-PMC9414861-Fig2.jpg": {
+   "sha256": "e7a4dad8120b1246e370aa988cd6e33c398b1ba6e4dac9e40ba82b194d78c360",
+   "size": 140729,
+   "etag": "f703ad4d204caac6ef0f4c2fc413e515"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_RION-OCT_PMC13453118-Fig1.jpg": {
+   "sha256": "239b5304902716ed8cdd247209d4f740ca78c5a4906ed70de96e845e706490d6",
+   "size": 143350,
+   "etag": "59cddf6fc0a16406a93d82e13784aaeb"
+  },
+  "3669-giai-ep-thi-than-kinh-noi-soi-sau-xa/images/3669_giai-ep-thi-than-kinh_Meta-ty-le-cai-thien_PMC13796554-Fig2.jpg": {
+   "sha256": "34a4cd9899b7776ca9e52f4a066ac10535701c21dedcf768f0c1aad949b5fda8",
+   "size": 662384,
+   "etag": "73c6e96e0dc9959bc37246b6ed565c22"
   }
  },
- "generated_at": "2026-12-22T19:29:35Z"
+ "generated_at": "2026-12-22T21:19:29Z"
 }
