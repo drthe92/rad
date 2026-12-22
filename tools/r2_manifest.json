@@ -41565,7 +41565,47 @@
    "sha256": "887fffaf073023b81dbc6f7f0481d4f558a18262c6ce2ab1dfa1b657d6027c00",
    "size": 93734,
    "etag": "6009f92fd6b096bc005adc4e5b631a8b"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-hai-mat_Fundus_PMC8579803-Fig5.jpg": {
+   "sha256": "b97a3c052f248d3d4769620b41337b68196e200ea372abfe295dec81ccb40958",
+   "size": 29952,
+   "etag": "959c1f488f665a075d83cdf7c9c87b83"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-teo-thi_PMC7205176-Fig3.jpg": {
+   "sha256": "7bdbdb737eda065684439c1ff95b743fefa12226f7fc5e9c6fa4ac15c22f0813",
+   "size": 83077,
+   "etag": "e52eeadc0acc30b3781d6729dcc262e4"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-vong-mac_RetCam_PMC5286683-Fig2.jpg": {
+   "sha256": "7573851070608f43373955bea463e9cb9c23f2cf909eb335622ab4bf9fbbe344",
+   "size": 11529,
+   "etag": "ce5f0bec72b5ac1bb0cdc4ab145827a6"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/composite_3637_zika-bam-sinh-ba-kieu-ton-thuong-day-mat.jpg": {
+   "sha256": "b517e3904007e02d56efe0bbfa380e743b2da44b5685686ca15e6f56c209c66f",
+   "size": 101342,
+   "etag": "2d5f9d91da4710723f22024d60b566bf"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-macula_Fundus_PMC5994093-Fig1.jpg": {
+   "sha256": "c8b7fb1732c3a10b713a4354a7fbf2a7319a8d862bcebd36bf69883052ce5428",
+   "size": 31243,
+   "etag": "3f759da9d4fc2bb3d6fd2148dfb26b6e"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-tong-quan-Schematic_PMC9229560-Fig1.jpg": {
+   "sha256": "82a66e29e754b53809a8dd1f5ea2a236f0e7c05f9615b3753affeb6e29ca1794",
+   "size": 41146,
+   "etag": "1aae6a2b9d36da26f92da9091205075f"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-macula-Fundus_PMC10747099-Fig5.jpg": {
+   "sha256": "55388d1b12c28a9428ac8f78be13b5718562ff756e7ae1e499dcb1c26f340ac9",
+   "size": 90514,
+   "etag": "213365eed6d30ecc1e905bcc98c7d3df"
+  },
+  "3637-benh-mat-do-virut-zika-bam-sinh/images/3637_zika-torpedo_Fundus-OCT_PMC7052067-Fig1.jpg": {
+   "sha256": "064ef0a7b3070d0e968af1ed8d849992775a7478df31991e40c1ef4f174e6430",
+   "size": 189966,
+   "etag": "552663ef32d17e3bfc50b9d76ac29ab7"
   }
  },
- "generated_at": "2026-12-22T07:25:10Z"
+ "generated_at": "2026-12-22T09:21:36Z"
 }
