@@ -41435,7 +41435,72 @@
    "sha256": "1f8f710773c282ef0eba51d3354c8592ab4a88e3eb1aa414963ffaf75d4acf5a",
    "size": 115496,
    "etag": "78df5ec32cdf3e186f8673e527a17421"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-sau-cpr_Fundus_PMC10206335-Fig1.jpg": {
+   "sha256": "b6467035f35494af5a0357685179eacdc52c6e8f249fde824b909481c08e378c",
+   "size": 111746,
+   "etag": "dfad24702f2b195fd63968b667e7ed28"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_cpr-retinopathy_Fundus-OCT_PMC10512574-Fig1.jpg": {
+   "sha256": "bc02427ba672871337837a3ecb69b5db7254d362cd4f6677a1b47d1839555068",
+   "size": 138784,
+   "etag": "24548abef1be9e447d8c39cc1738e1af"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-sau-cpr_6-thang_PMC10206335-Fig3.jpg": {
+   "sha256": "a372887e249119fc6ce91163de1ddacbf309580ae11d1b165369364d9eb62833",
+   "size": 115264,
+   "etag": "63ef427181be6acb7eedd3ff769a130e"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-ep-nguc_11-ngay_PMC11703695-Fig3.jpg": {
+   "sha256": "bf4a858f5c4eaff6eb157beb62721a0fd2e5474adb231e3695d73fc57a087551",
+   "size": 49201,
+   "etag": "6ce106fabce1dce456b36a3492038c88"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-ep-nguc_OCT_PMC11703695-Fig1.jpg": {
+   "sha256": "0f0b561fa27029df847bfbb841518c0de4b0fb584402bc8365ef89241fcf237e",
+   "size": 39229,
+   "etag": "5c1fb57e843ad3e56c0b8a020ba5164c"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_cpr-retinopathy_Truoc-Sau_PMC10512574-Fig3.jpg": {
+   "sha256": "7d401384351956a3ecee9e627f79273f606305f02b6c8e2ddea60c5babfbec14",
+   "size": 104690,
+   "etag": "b25b0f5c6bac27019329fbbe753bed2e"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-ep-nguc_Fundus-FFA_PMC11703695-Fig2.jpg": {
+   "sha256": "0b24382d74ffb9d27497a15865b3ae4d045cc30f318b8538aed9c5d5bff7e800",
+   "size": 79087,
+   "etag": "f4c977a751524b9961f483131988b4c7"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_cpr-retinopathy_TienTrien_PMC10512574-Fig2.jpg": {
+   "sha256": "54d09f0eb4aca962cf3b4f00b149e0cf17dba45293216011ad287e69d77e5918",
+   "size": 160478,
+   "etag": "ba00b32a6048a4e6d89a2c488b3fd607"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher_Purtscher-flecken_PMC13073884-Fig1.jpg": {
+   "sha256": "a244c14685ce20147d34bca359a385ede9412b1244ba8d928beb0b2d7c062a59",
+   "size": 81693,
+   "etag": "6cb63348cb6a27a6750ab618ef309cfa"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher-sau-cpr_OCT_PMC10206335-Fig2.jpg": {
+   "sha256": "a8b324097cea3044021e38f572dd1491bd557c2c43975c1aa4634795555a0be2",
+   "size": 25806,
+   "etag": "b23ba707f7c49f2f87f57f6831abbc83"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_purtscher_OCTA-thieu-mau_PMC13073884-Fig5.jpg": {
+   "sha256": "37d8eae4ad6882d72ce0cef82b67d1a8942db3b7841457ee91fe721c381e4b13",
+   "size": 274702,
+   "etag": "81df29533db9dd5a5b36c9a4eb9e1eb1"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/3634_tre-OHCA_POCUS-Fundus_PMC13206729-Fig1.jpg": {
+   "sha256": "23a778f665e8397a01b7de2de09e54314362f5d478acdaa15a984ecb13a14246",
+   "size": 441775,
+   "etag": "c2e07d15d39e85739c107abc55e60f06"
+  },
+  "3634-benh-vong-mac-sau-hoi-suc-tim-phoi/images/composite_3634_cpr-va-aht.jpg": {
+   "sha256": "333004e6a6f609abffdceda5c752941ebfd0cb2f99fb201bc842bd14d6182e88",
+   "size": 160522,
+   "etag": "ccbe87b0e8778717bbe2b52635a859dd"
   }
  },
- "generated_at": "2026-12-22T03:26:30Z"
+ "generated_at": "2026-12-22T05:40:30Z"
 }
