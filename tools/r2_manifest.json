@@ -41320,7 +41320,57 @@
    "sha256": "4324a1a3c93e62456bef91b0885b5b1447f5ff44bc8535d878207a8f6f2edd62",
    "size": 207209,
    "etag": "850b0c069ee77b350832ded0e8bd6884"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_KLAL_PMC9979074-Fig2.jpg": {
+   "sha256": "d591b5d5046dde2bd70609dedb0c8fe077abd9234b96a161f923102a1b5fcff2",
+   "size": 43541,
+   "etag": "8e026bd9261102a52a46681bc9049b58"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Histology_PMC6724435-Fig2.jpg": {
+   "sha256": "3d7f431b5b0adf3ee22b5672a90ebb6deeb25925c110a0cdcab0f0986d8172e2",
+   "size": 121329,
+   "etag": "4006de5b7fe160812854749cc770ade6"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Clinical_PMC6804947-Fig1.jpg": {
+   "sha256": "0b503f006612109e6352da75146afe65f3e14af8a03ab369d8f551300e2024ad",
+   "size": 103346,
+   "etag": "e30c98f7827c4e104a37f84f96ba2880"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Histology_PMC8911144-Fig2.jpg": {
+   "sha256": "3e2c2f173a25b2b426198c1b8c01a0a750871bc27d74eca9c36bb8208f8f466a",
+   "size": 246268,
+   "etag": "92bd4d1a56790b4f2b31cf26fe178336"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Clinical_PMC6724435-Fig1.jpg": {
+   "sha256": "34bfe744863e75834e01256b201d1ebe1b66836f12039ea1ff9dc9b23a2f1949",
+   "size": 121712,
+   "etag": "fe3e224bfcc87bfb46365d5b02cb4428"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Clinical_PMC8911144-Fig1.jpg": {
+   "sha256": "f153b65984e250f492ac33ef7cd8e77a1ba52fad309168befaa21488ecb6fcb4",
+   "size": 185111,
+   "etag": "514e1c942e62e273f00ec8646d44200a"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_EM_PMC6724435-Fig3.jpg": {
+   "sha256": "728e9f160d9df334d481f0cb343a92d6afaab381f6d3a84a764f9909e62d2c8c",
+   "size": 290326,
+   "etag": "4baf541cdff0592d159aa4b637d09eff"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_PTK_PMC6635226-Fig4.jpg": {
+   "sha256": "ed3ddf4d9279c124a61fa49e2bf40fadda8ed720b04652339bd694926032d066",
+   "size": 62772,
+   "etag": "84efd263847fb20d9b8a8e80dabbcdad"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_LSCT_PMC11252363-Fig3.jpg": {
+   "sha256": "b218b30a4eb25809676c9b81b5296914ce77e4d1f156207780bd6bc1ba89eb5f",
+   "size": 57844,
+   "etag": "db1c7cb164db2a45d3241554848fb116"
+  },
+  "3630-loan-duong-giac-mac-dang-giot-gdld/images/3630_gdld_Clinical-IC3D_PMC10906208-Fig6.jpg": {
+   "sha256": "b027b5c7af510d719985ddbb2a382f752eb50371d92056bba45462e65cf2947b",
+   "size": 112283,
+   "etag": "8b747ece70eeb6f4f7999623f160d251"
   }
  },
- "generated_at": "2026-12-21T23:16:40Z"
+ "generated_at": "2026-12-22T01:29:45Z"
 }
