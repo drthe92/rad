@@ -41660,7 +41660,97 @@
    "sha256": "1509474fffc13da2961c47c104e68b6b1a5787e05c76ce93166bb27c7a6dbfa9",
    "size": 449114,
    "etag": "f590b7db4f25c9821a21489a00ccf668"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_FAF-nang_PMC12765159-Fig3.jpg": {
+   "sha256": "f96f10d4e30505646c669e7ca7d4d2aec3994ba348457af42d3b3ac062a7b16b",
+   "size": 186530,
+   "etag": "39344b87fe4e12b248974c116a977ffb"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_FA_PMC11102730-Fig5.jpg": {
+   "sha256": "5e6b8f33c84f2b1005839816b6ccda93f196347f413c21485e0391c047435373",
+   "size": 124861,
+   "etag": "cf1bc1782ed330b576b448d43d1c7a98"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Fundus_PMC8714003-Fig2.jpg": {
+   "sha256": "4b091c6a6a81a506aa747e2c198bec3647435b6a45125f830c621b008fa84df9",
+   "size": 161253,
+   "etag": "bf21ef7680e697206a93c96713b49735"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_FAF-tien-trien_PMC11102730-Fig3.jpg": {
+   "sha256": "d97e0109f9edbf0f4fbebc0cd0168bc7683d646c1cf0cfba02f21167543b6732",
+   "size": 285154,
+   "etag": "db0f15bead0ff7a3c893da10c44aba06"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Fundus-tien-trien_PMC11102730-Fig1.jpg": {
+   "sha256": "2ffb31bc44733d6cb4406d003a450fa5c25a8fc72b1e409df472ac844fd1d07d",
+   "size": 178253,
+   "etag": "8cb1f4ee090e804f5d1c45e93ea3a146"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Fundus-nang_PMC12765159-Fig1.jpg": {
+   "sha256": "a989c69410579e4332fd493ec45ff61312e39066043bd35e0eddd0bdc1fc656a",
+   "size": 246765,
+   "etag": "96caf4a660e2bc4a72d56c6cd9b8b85e"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_FAF-CFP-OCT_PMC12340194-Fig1.jpg": {
+   "sha256": "b6cb3229ddaec688555c913bbd89d4bc7e83a18818dbb30876fef1bc847181c8",
+   "size": 172992,
+   "etag": "8a9a307ad39056ba6fe49adb5d8f6a55"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Gia-Stargardt_PMC6997837-Fig1.jpg": {
+   "sha256": "163eaea95a1a395dd457e7c6a9fe6fba013a97fd4e5ce084966da1461d4a40a4",
+   "size": 264492,
+   "etag": "ef0958c569a3701443a3995b6e3d0fe0"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_MNV-type3_PMC9763375-Fig1.jpg": {
+   "sha256": "7fc6092ac753f0fd5f64a5948d949b6b945b74f067ee518a6bb1824a2654ec8e",
+   "size": 317358,
+   "etag": "3d3d80152bc4fef3f5dce2cdf24f2195"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Nang-HCQ_PMC11650262-Fig1.jpg": {
+   "sha256": "58631e4fbf1bb3b08fc6260154b91ffc67ba9a8e5d09f4aeda0c70101b05287d",
+   "size": 204057,
+   "etag": "8903b386531d02007e6849cab2c1ec8c"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_OCT-tien-trien_PMC11102730-Fig2.jpg": {
+   "sha256": "72a27e2806f8ef61eafbe241910779413bcc568b5aed72b06903f74f49ba09ae",
+   "size": 261152,
+   "etag": "a471d960250a5eef4c22997679ed20c2"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_OCT-nang_PMC12765159-Fig2.jpg": {
+   "sha256": "95f220570f7be0644f07efa6bd4c4c85aeb1b45e4082333358a727eda1b1ed73",
+   "size": 501842,
+   "etag": "f5c535f92b086701a4a7265111d610d9"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Thi-truong_PMC11102730-Fig6.jpg": {
+   "sha256": "1011552c9d782c871fe5df1d33d67f4b55cbf6444b8dda990ddb650ef3960f34",
+   "size": 159538,
+   "etag": "5c5341475606840b0f9a28419be870aa"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Tien-trien-10nam_PMC10023981-Fig1.jpg": {
+   "sha256": "3fc5e8e6e003fff0c66e0b1c0ef52e6750b71546597e5fcb4ed9b268f6197397",
+   "size": 404798,
+   "etag": "5a194a325c9c5171a06bfeab696a2c2d"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Phan-do-nhe-vua-nang_PMC12494829-Fig1.jpg": {
+   "sha256": "a4ae38b3e8d40e4bad193c4590ee38bbc2dee7dd251054e6b846a8616f4977b6",
+   "size": 311210,
+   "etag": "d2db99259f1877c2b06d9acd60520432"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_NIR-tien-trien_PMC11102730-Fig4.jpg": {
+   "sha256": "b8e8ec3cd152014c0f134cfa9e8abbf2ccdd2bb1aa378813ee8de6fbcdbd4ccc",
+   "size": 247525,
+   "etag": "bd7d06db7c60c9d8919ed65cc1cfb8c6"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/3641_pps_Vitelliform-thoai-trien_PMC10461119-Fig1.jpg": {
+   "sha256": "30ba2c32761569982f05c27ceb2c9836982c23e7a452e0505039aa34e2d0869a",
+   "size": 706945,
+   "etag": "6c9d31b1c5399f224b2e0ae586f3ae4b"
+  },
+  "3641-benh-hoang-diem-do-pentosan-polysulfate/images/composite_3641_pps-13nam-fundus-OCT-FAF.jpg": {
+   "sha256": "06b8d01ae2427c1dd7f9bd51b6bd012cf78aabea67c532bf1cb78af7f07613ea",
+   "size": 129590,
+   "etag": "b6c338491263622945fa2d0fbd0d2bce"
   }
  },
- "generated_at": "2026-12-22T11:33:19Z"
+ "generated_at": "2026-12-22T13:32:19Z"
 }
