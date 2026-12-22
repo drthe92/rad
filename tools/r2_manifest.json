@@ -41850,7 +41850,27 @@
    "sha256": "570cd53665ddd213ac8531ca83608dbc5625cfd46c164eb555a5a339b6504e5c",
    "size": 388855,
    "etag": "7870c3dd98144be8a322ce6b0076b702"
+  },
+  "3644-sinh-trac-iol-sau-thao-piol-tien-phong-the-he-cu/images/3644_sinh-trac-iol_DMEK-sau-bilensectomy_PMC6855044-Fig2.jpg": {
+   "sha256": "0772aec2a98f18f6c50e244f6237346b8edb889731cbb729e44c30fd269bfcc8",
+   "size": 107914,
+   "etag": "f07b4dde6d3c2879dd24c36064fa5ef8"
+  },
+  "3644-sinh-trac-iol-sau-thao-piol-tien-phong-the-he-cu/images/3644_sinh-trac-iol_AcD-IOL-power_PMC13505771-Fig3.jpg": {
+   "sha256": "d61e2eb3a013946422d74a16c79a2e4b9ff898b83a7c6377e0f540b4dcb7eb5b",
+   "size": 87797,
+   "etag": "35cb044a4f4ce45b29458d682a9c651b"
+  },
+  "3644-sinh-trac-iol-sau-thao-piol-tien-phong-the-he-cu/images/3644_sinh-trac-iol_Segmentation-error_PMC13249026-Fig1.jpg": {
+   "sha256": "22084db63554abe8cf845b9ccd727c33942600240578f44e363c6b2ff8fdbf0a",
+   "size": 160169,
+   "etag": "5e079c3d28b029f66f062ece772ae938"
+  },
+  "3644-sinh-trac-iol-sau-thao-piol-tien-phong-the-he-cu/images/3644_sinh-trac-iol_Piol-Bscan-misid_PMC13505771-Fig2.jpg": {
+   "sha256": "0863e50da7c02e48e1f4499464325cf16e9a0a5ce67a01423f924f729b4964d4",
+   "size": 304411,
+   "etag": "fc5d962b62f7720d9630a8856331d91a"
   }
  },
- "generated_at": "2026-12-22T17:22:39Z"
+ "generated_at": "2026-12-22T19:29:35Z"
 }
