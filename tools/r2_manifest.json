@@ -41605,7 +41605,62 @@
    "sha256": "064ef0a7b3070d0e968af1ed8d849992775a7478df31991e40c1ef4f174e6430",
    "size": 189966,
    "etag": "552663ef32d17e3bfc50b9d76ac29ab7"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Histology-EM_PMC5707101-Fig3.jpg": {
+   "sha256": "f55dca7b7d4b5896569956109bb161ab3583a9f2e594172991d9a35b6ba94fc7",
+   "size": 107688,
+   "etag": "a875b819b15579884a1cd29327692497"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_PTK-that-bai_Histology_PMC9080147-Fig2.jpg": {
+   "sha256": "403300fc2527bdb63ca8bbf7aea1b0f6233bb243ec87adc75dd16227d8309b65",
+   "size": 173500,
+   "etag": "ef90d69e1ce1a500784a8c8c00791514"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Sinh-hien_PMC5707101-Fig1.jpg": {
+   "sha256": "b9ea38aabd2220b52edb5792c99f02d9c32e189bdaf67a54146769a11656c511",
+   "size": 124010,
+   "etag": "47e172a2ae65a2512b04c2bafdfb2bb5"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Tai-phat-50nam_Histology_PMC7452946-Fig2.jpg": {
+   "sha256": "b9eae0c0f014fa39ea6a5c1666fd64b1ba80a01761b9af4dd59f19eab2488e80",
+   "size": 80103,
+   "etag": "d34ea359cc28169e37b77c9a85039f00"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_IVCM_PMC11829787-Fig1.jpg": {
+   "sha256": "7ba9bb5817247ccb3c4670402f41c1f248a28d8d7cfa587a2a8d77bf90c28e8e",
+   "size": 117435,
+   "etag": "2d72aa2d4985c5ff8220930e7cdfbec7"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Tai-phat-50nam_Sinh-hien_PMC7452946-Fig1.jpg": {
+   "sha256": "5c248b82d3306f3f1c93b79b8e9ff93684e3b0fc0493329068c2b941e87afc35",
+   "size": 158966,
+   "etag": "204c4397f750c97391fdcab29d3e2dda"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Sinh-hien_PMC8513235-Fig2.jpg": {
+   "sha256": "47fef706b2d7f112691f6e9561d8481dc5501fced3a49b431307675b5030c602",
+   "size": 567884,
+   "etag": "931b2ff06596f9e57923286895cd4ec8"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Sinh-hien-IC3D_PMC10906208-Fig14.jpg": {
+   "sha256": "eb98fe286cf0d374462dc32c5a0b94eac8ac11e9f7b7c794800b908a02cdf1eb",
+   "size": 84508,
+   "etag": "a32b56d1672dfd0c547b25a94d7936f0"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/composite_3640_mcd-lam-sang-mo-hoc-tai-phat.jpg": {
+   "sha256": "de8d66d80654bfeda779dda87b53a71e9699fc7371836c4e2cc2c9be7ad40b38",
+   "size": 165452,
+   "etag": "3fc76b4a10c5f073f698b5be8dfe789a"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Histology_PMC8513235-Fig3.jpg": {
+   "sha256": "f7cfde8ddf3c4e27d8e3ee9714d0291bc96b5a7579e716e2782372ade8fac042",
+   "size": 802149,
+   "etag": "e1ebf6d82f1ee8cb2950885102050acc"
+  },
+  "3640-loan-duong-giac-mac-dang-dom-chst6/images/3640_mcd_Histology-AB-PMC11829787-Fig2.jpg": {
+   "sha256": "1509474fffc13da2961c47c104e68b6b1a5787e05c76ce93166bb27c7a6dbfa9",
+   "size": 449114,
+   "etag": "f590b7db4f25c9821a21489a00ccf668"
   }
  },
- "generated_at": "2026-12-22T09:21:36Z"
+ "generated_at": "2026-12-22T11:33:19Z"
 }
