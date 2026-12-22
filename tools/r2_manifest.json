@@ -41370,7 +41370,72 @@
    "sha256": "b027b5c7af510d719985ddbb2a382f752eb50371d92056bba45462e65cf2947b",
    "size": 112283,
    "etag": "8b747ece70eeb6f4f7999623f160d251"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_ASOCT_PMC11355337-Fig5.jpg": {
+   "sha256": "b62773e5be9c815e7be6a9865d3e7768462f7512958e864b6217fd00a78563a9",
+   "size": 45653,
+   "etag": "95052160f3d96122f8fc456f360c8767"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_don_SlitLamp_PMC11355337-Fig1.jpg": {
+   "sha256": "a27dbe3993052e569c359379c4b38d50dd16d909b9ea5d017b722e3d7fff7810",
+   "size": 92747,
+   "etag": "f18865ac621f293e9eb62c26a0abe714"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_composite_ASOCT-chan-doan.jpg": {
+   "sha256": "244dc11b8d40b5aa2ad74bf3331c631f1e682a2a0607366249b9972a90cc03d0",
+   "size": 178228,
+   "etag": "8c9a110c041d0f3f0699aef4a5f35ebb"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_da-nhan_SlitLamp_PMC11355337-Fig2.jpg": {
+   "sha256": "98cc634461b24ba2bf77db8f5fdb37d1bf0f55c97cfe7e33f453084fa4943eb3",
+   "size": 71128,
+   "etag": "f3b64fd8781d9141423622f98c59bcc0"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_ACSH-ASOCT_PMC13318623-Fig4.jpg": {
+   "sha256": "62a18eacf94f2560d41cc74ebf808f2326d29286519cd79b79c84ec67900e1d6",
+   "size": 103899,
+   "etag": "9afe479601b33cbed5f2710b0a665e97"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_OSSN-gia_SND_ASOCT_PMC12178429-Fig1.jpg": {
+   "sha256": "8560b6b3b088357f06bce5de47a0ccf9097523e9ce52fd8d3b955609a30783a5",
+   "size": 187232,
+   "etag": "240254288939002283892c0c264ff598"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_histology_HE_PMC13028125-Fig4.jpg": {
+   "sha256": "a155b29fefba97ed1891ca0879e91724ca522a9fc2b4e183ee6ca61cfcc0d935",
+   "size": 68667,
+   "etag": "91b69396d607d9aa6be6bc904eeeb2da"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_PTK_truoc-sau_PMC12452642-Fig3.jpg": {
+   "sha256": "32a1cc4e6b49d879e3ea3516867da938678d34ff1d44b8ca86bca97b2869b361",
+   "size": 199584,
+   "etag": "034c9902c5a0a4b3ac053c032e6dfefc"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_sau-keratoconus_OCT_PMC8917776-Fig1.jpg": {
+   "sha256": "8dddf90019f0619c5201327fe2dddc7f377ea1004e378021e1a629ba5e1f188c",
+   "size": 246033,
+   "etag": "4262049f13e7ee46922ea3548b0fa416"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_trung-tam_Fuchs_ASOCT_PMC13028125-Fig2.jpg": {
+   "sha256": "0afa84c742cb307e14f26b2336dd55d289c26fcd82975e13d47a7fcbecb5b933",
+   "size": 96080,
+   "etag": "f28bccd29940988a6a1aba3b87daa954"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_trung-tam_Fuchs_SlitLamp_PMC13028125-Fig1.jpg": {
+   "sha256": "6c85dc7824e95c989886711bff2ed2ad858edf3b59140c4cc44f75031e4bca38",
+   "size": 97753,
+   "etag": "349f975834ebc7f12f83d254f6d50aae"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_trung-tam_HE_PMC8171590-Fig5.jpg": {
+   "sha256": "c7034b114ad256a17ea3fb2efdcff7520617d6dfacb9e522632205843d6fafd7",
+   "size": 152259,
+   "etag": "3e5f4e7f7cc4e1a51db5c0b8ef2d6ebb"
+  },
+  "3632-loan-duong-not-salzmann-giac-mac/images/3632_snd_topography_dep-phang_PMC11355337-Fig4.jpg": {
+   "sha256": "1f8f710773c282ef0eba51d3354c8592ab4a88e3eb1aa414963ffaf75d4acf5a",
+   "size": 115496,
+   "etag": "78df5ec32cdf3e186f8673e527a17421"
   }
  },
- "generated_at": "2026-12-22T01:29:45Z"
+ "generated_at": "2026-12-22T03:26:30Z"
 }
