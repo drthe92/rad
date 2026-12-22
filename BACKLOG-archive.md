@@ -3530,3 +3530,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-22 — 3695 gộp (trùng 1409/1418, không viết); append gap 3700 (mắt do rắn độc cắn) đã check_duplicates.
 - 2026-12-22 — 3642 (Wilson) xong: KF đồng–lưu huỳnh ở Descemet, 12 giờ→vòng kín, 2 điểm Leipzig; KF gan 36–62%/thần kinh 77,8–85,2%; AS-OCT +9,7% ca gan; IVCM 83,3% vs AS-OCT 63,9%; giả KF 67/98 (mất 100% sau 6 tháng); sunflower 1/81 (1,2%); 11 ảnh + 1 composite CC BY/CC BY-NC/CC BY-NC-ND/CC BY-NC-SA.
 - 2026-12-22 — append gap 3701: Menkes (ATP7A) — thiếu đồng bẩm sinh, loạn dưỡng võng mạc–teo thị, đục thủy tinh thể; đã check_duplicates.
+- 2026-12-22 — 3643 (thiếu đồng optic neuropathy/myelopathy) xong: 55 ca mổ GI 47%/kẽm 16%/kém hấp thu 15%/MRI bất thường 47%/cải thiện 49%; 198 ca cải thiện 24%, hồi phục 5,1%; OCT GCL mỏng sớm dù RNFL bình thường; MRI STIR dương khi T2 âm (inverted V); bù đồng uống 3–8 mg/ngày, nặng TM 2–4 mg/ngày × 6 ngày; 8 ảnh CC BY/CC BY-NC/CC BY-NC-ND/CC BY-NC-SA.
+- 2026-12-22 — append gap 3702 (bệnh mắt do thiếu kẽm/acrodermatitis enteropathica) đã check_duplicates.

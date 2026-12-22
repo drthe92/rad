@@ -41810,7 +41810,47 @@
    "sha256": "b12d89b949170dbec4efde7149bafbc9ab0bcb38ebe761c96d9b1415f41bc976",
    "size": 66447,
    "etag": "1a470c97a3a981ed4650513ee28d84a7"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_MRI-T2-STIR_PMC13470934-Fig2.jpg": {
+   "sha256": "151451f978ffa2e67bb5771f921f455d7d720f886ba5439b759d5bb617a455bb",
+   "size": 106947,
+   "etag": "068e8c4dc49dee06d436d829fbf411fa"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_MRI-T2-invertedV_PMC13734634-Fig1.jpg": {
+   "sha256": "0d224878dcc04738810f9a3bd45b0bf7ff39b9374287f402f5c4811b40cf5a94",
+   "size": 64418,
+   "etag": "fdae8a682482213edf3785db8262d6f5"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_MRI-T2-dorsal_PMC10858109-Fig1.jpg": {
+   "sha256": "9d5266b95c3400201b51c23cb775f32bbb943a70ef4ea3a5b3618a3aef42de7f",
+   "size": 118746,
+   "etag": "90436aee675ae0f914368f4d84713c86"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_Do-thi-dong_PMC11541421-Fig4.jpg": {
+   "sha256": "37d7c05161cf5864d8caa5f1d61e5fa301aa9ea63ff1cdf465aa61ebbd880293",
+   "size": 110512,
+   "etag": "ce1548f2892e8a55645737cfce6084f8"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_Thi-truong_PMC11541421-Fig3.jpg": {
+   "sha256": "d3786c17c29c476e2f701f1a3a9fa5c5ec66f748d4d79aa734455ec89d9d5f1a",
+   "size": 257087,
+   "etag": "7b225ee94b61def437f9be630a65084f"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_HVF_PMC11250685-Fig1.jpg": {
+   "sha256": "53b20c1c79b8f84de136c9556b42283c94c9265fb71e17bb669332d99932b6aa",
+   "size": 431091,
+   "etag": "3164f65f6f22e658fa19057a462aaa30"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_OCT-GCL_PMC11541421-Fig2.jpg": {
+   "sha256": "87f10436e40034f453d3ddad2bc3fd0798dffee326e5024e88630b8291fa6155",
+   "size": 730109,
+   "etag": "bb12a2b3ea11745d02f37e7d0db498ff"
+  },
+  "3643-thieu-dong-benh-than-kinh-thi-va-benh-tuy/images/3643_thieu-dong_OCT-RNFL_PMC11541421-Fig1.jpg": {
+   "sha256": "570cd53665ddd213ac8531ca83608dbc5625cfd46c164eb555a5a339b6504e5c",
+   "size": 388855,
+   "etag": "7870c3dd98144be8a322ce6b0076b702"
   }
  },
- "generated_at": "2026-12-22T15:23:26Z"
+ "generated_at": "2026-12-22T17:22:39Z"
 }
