@@ -41900,7 +41900,27 @@
    "sha256": "34a4cd9899b7776ca9e52f4a066ac10535701c21dedcf768f0c1aad949b5fda8",
    "size": 662384,
    "etag": "73c6e96e0dc9959bc37246b6ed565c22"
+  },
+  "3668-seo-giac-mac-va-mu-do-mpox/images/3668_seo-giac-mac-mpox_Relapsed-course_PMC11210637-F1.jpg": {
+   "sha256": "7739221f060dcea5bff7300cdd3fef817b28c342dd8a6e8590ef8e451044c567",
+   "size": 70445,
+   "etag": "1599fe3046116c5d7da006554a29f1fc"
+  },
+  "3668-seo-giac-mac-va-mu-do-mpox/images/3668_seo-giac-mac-mpox_Clinical-scar-staphyloma_PMC12955382-F1.jpg": {
+   "sha256": "9187c153b9677900ae831c248615aefae08fd05d5c3dc71d9f2599f57adcc6d8",
+   "size": 62674,
+   "etag": "0ee47b538a0ad41aaa3fc3a97e963941"
+  },
+  "3668-seo-giac-mac-va-mu-do-mpox/images/3668_seo-giac-mac-mpox_Slit-lamp-course_PMC13195849-F2.jpg": {
+   "sha256": "828d873c6c213fe9fc3c29d9958d06bd24266869b224e12dc37421c7bdf74f6d",
+   "size": 68704,
+   "etag": "bb4ea1ea246a31644f17ce3fab5a8987"
+  },
+  "3668-seo-giac-mac-va-mu-do-mpox/images/3668_seo-giac-mac-mpox_Histopathology-IHC_PMC11210637-F2.jpg": {
+   "sha256": "9150ed67c21e873e54cba1c8e1be4a724194e6fd1bbbb93a2f61af832153c175",
+   "size": 73361,
+   "etag": "cd40dd1bd27d54ed8baee5d20e2acd1a"
   }
  },
- "generated_at": "2026-12-22T21:19:29Z"
+ "generated_at": "2026-12-22T23:19:00Z"
 }
