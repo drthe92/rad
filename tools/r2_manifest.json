@@ -41920,7 +41920,32 @@
    "sha256": "9150ed67c21e873e54cba1c8e1be4a724194e6fd1bbbb93a2f61af832153c175",
    "size": 73361,
    "etag": "cd40dd1bd27d54ed8baee5d20e2acd1a"
+  },
+  "3645-viem-mang-bao-dau-truoc-lien-quan-jia/images/3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-synechiae_PMC10441137-F1.jpg": {
+   "sha256": "8ef11a48bffb1a3f6783bf820ab23730b4c9a32bd7f73eb9dd37c8bd675553e1",
+   "size": 86354,
+   "etag": "2f9685b2186772276b2db456f53601f8"
+  },
+  "3645-viem-mang-bao-dau-truoc-lien-quan-jia/images/3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-diffuse_PMC11964343-F1.jpg": {
+   "sha256": "c178da34e7cc44b9e60fe80693f15eaf9831b510e9b36450afa7432e17cb92d2",
+   "size": 91247,
+   "etag": "a6f00aac750087ad6b30642619a6922c"
+  },
+  "3645-viem-mang-bao-dau-truoc-lien-quan-jia/images/3645_vm-bd-truoc-jia_Clinical_Complications-panel_PMC12372805-F1.jpg": {
+   "sha256": "84557ededbd9710b63afd0cca1764f287daf29195848aba2ec6bce0c9e950e66",
+   "size": 148930,
+   "etag": "b34e61ab0a97a599873180580c933af9"
+  },
+  "3645-viem-mang-bao-dau-truoc-lien-quan-jia/images/3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-synechia_PMC12620789-F4.jpg": {
+   "sha256": "b0c5497e464b36ef7f1c8c790c7e96756d177deb9d56ff2eea1200110bf45422",
+   "size": 51801,
+   "etag": "fd69f9efd398859750f516967d47691d"
+  },
+  "3645-viem-mang-bao-dau-truoc-lien-quan-jia/images/3645_vm-bd-truoc-jia_Clinical_Posterior-synechiae-cataract_PMC11964343-F2.jpg": {
+   "sha256": "ccefbbf933f44a5a7f67433937a5a834cc27c45d238b293f437f94b065e0d047",
+   "size": 82548,
+   "etag": "80cd3a411eace01f92aaa43de79ebcda"
   }
  },
- "generated_at": "2026-12-22T23:19:00Z"
+ "generated_at": "2026-12-23T01:26:16Z"
 }

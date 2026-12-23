@@ -1,0 +1,18 @@
+# CREDITS — ảnh bài 3645 (Viêm màng bồ đào trước liên quan JIA)
+
+Mỗi ảnh ghi: file trong repo, hình gốc, bài gốc (PMCID + DOI), giấy phép, phái sinh. **Không ghi tên tác giả** — attribution dùng **tạp chí + năm + PMCID/DOI**, đối chiếu Europe PMC/PMC ngày **2026-12-23**.
+
+| File | Hình gốc | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-synechiae_PMC10441137-F1.jpg` | Fig. 1 — *Slit-lamp photographs show band keratopathy and posterior synechiae (adhesions of the pupil to the anterior surface of the lens) in the right (A) and the left eye (B) of a girl with chronic anterior uveitis associated with rheumatoid-factor-negative polyarticular juvenile idiopathic arthritis.* | Turk Arch Pediatr 2023;58(4):363–370, **PMC10441137** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10441137/ — DOI 10.5152/TurkArchPediatr.2023.23086 | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản, giữ nhãn A/B; không crop/ghi đè/đổi màu |
+| `3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-diffuse_PMC11964343-F1.jpg` | Fig. 1 — *Diffuse band keratopathy in a patient with undertreated juvenile idiopathic arthritis* | Saudi J Ophthalmol 2025, **PMC11964343** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11964343/ — DOI 10.4103/sjopt.sjopt_153_24 | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản; không crop/đổi màu; giữ cùng giấy phép CC BY-NC-SA 4.0 khi tái sử dụng |
+| `3645_vm-bd-truoc-jia_Clinical_Posterior-synechiae-cataract_PMC11964343-F2.jpg` | Fig. 2 — *Development of posterior synechiae, cataract, and early band keratopathy in a patient with chronic juvenile idiopathic arthritis-associated uveitis* | Saudi J Ophthalmol 2025, **PMC11964343** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11964343/ — DOI 10.4103/sjopt.sjopt_153_24 | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản; không crop/đổi màu; giữ cùng giấy phép CC BY-NC-SA 4.0 khi tái sử dụng |
+| `3645_vm-bd-truoc-jia_Clinical_Band-keratopathy-synechia_PMC12620789-F4.jpg` | Fig. 4 — *The most common complications of uveitis associated with juvenile idiopathic arthritis. A: Band keratopathy (arrow); B Posterior synechia (arrow).* | World J Clin Pediatr 2025;14(4):107290, **PMC12620789** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12620789/ — DOI 10.5409/wjcp.v14.i4.107290 | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản, giữ nhãn A–B và mũi tên; không crop/đổi màu |
+| `3645_vm-bd-truoc-jia_Clinical_Complications-panel_PMC12372805-F1.jpg` | Fig. 1 — *Ocular manifestations and complications in patients with juvenile arthritis-associated uveitis. (A and B) Irregular pupil shape, iris synechiae, and visible flare/secretion in the anterior chamber under slit lamp examination. (C) Glaucoma. (D) Cataract.* | Clin Ophthalmol 2025;19:2813–2820, **PMC12372805** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12372805/ — DOI 10.2147/OPTH.S529421 | **CC BY-NC 4.0** (Dove Medical Press; https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản, giữ nhãn A–D; không crop/đổi màu |
+
+## Ghi chú
+
+- **5 ảnh, 4 bài nguồn:** **PMC10441137** (CC BY-NC 4.0 — Fig. 1), **PMC11964343** (CC BY-NC-SA 4.0 — Fig. 1, 2; dùng nguyên bản, ghi rõ ShareAlike), **PMC12620789** (CC BY-NC 4.0 — Fig. 4), **PMC12372805** (CC BY-NC 4.0 — Fig. 1).
+- **Tải ảnh:** từ gói open-access của PMC/Europe PMC (file gốc, không scrape trang trả phí); giấy phép đối chiếu khối `<license>` trong XML toàn văn của từng bài ngày **2026-12-23**.
+- **Không dùng ảnh** từ các bài chỉ có văn bản/không rõ giấy phép (PMC6788287, PMC13398007 và các bài DOI không có PMCID).
+- **Không có ảnh tự vẽ/CC0** trong bài này; không dùng ảnh AI.
