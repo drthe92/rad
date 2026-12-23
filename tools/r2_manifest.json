@@ -42180,7 +42180,47 @@
    "sha256": "bc5b496f33eb2dbd7d728f832651d13de61da3e6008d02f266aeb948b7f88187",
    "size": 198102,
    "etag": "fe881f70370d87a8aff85b57a0191773"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_paclitaxel_CME-Resolution-OCT_PMC12049643-F5.jpg": {
+   "sha256": "bf0ef9d0a473da84bd1b57e524555d473df163450960ee3fedecc4c8ea069f72",
+   "size": 101491,
+   "etag": "8c315ad93e383f2c0bb7968a8036c794"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_nabpaclitaxel_CME-CAI-OCT_PMC11709204-F2.jpg": {
+   "sha256": "cb79cf8d37e0157ffad92ca3fbf5d4a04d682ccc558d9e58d84637a20b4cdc13",
+   "size": 229912,
+   "etag": "8072a6994a0637a9c04cae0a5fd580e0"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_taxane_CME-typical-OCT-FA_PMC11341814-F1.jpg": {
+   "sha256": "fdbd36cd1d2215b406f52659236d7287db81656c238829de7ea58a675bd542fd",
+   "size": 128227,
+   "etag": "0adf088859039edd5b498f31c17d6b93"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_paclitaxel_CME-Ketorolac-Worse-OCT_PMC12049643-F4.jpg": {
+   "sha256": "ec009c790c3a8227d71eda46686368b1a15c070191181306036f26df1af730fd",
+   "size": 105231,
+   "etag": "82ed941670a3be0cad872499070f5e6a"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_nabpaclitaxel_CME-FA-OCTA-PMC13441279-F2.jpg": {
+   "sha256": "2cc015beea6a7a01288f2a587147f3aa9b270b83c602cd87ca5d77fbc9ffc663",
+   "size": 188091,
+   "etag": "9678e9abb3b490b290deda88390955ca"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_nabpaclitaxel_CME-OCT_PMC13065110-F1.jpg": {
+   "sha256": "d3f3e777275004f239022b7742575cfd5f9c2c59a7d48e65dd81c9b25437e403",
+   "size": 176769,
+   "etag": "b02c4475d48b01a0fad6a1a3dee32010"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_paclitaxel_CME-Fundus-FA-OCT_PMC11182088-F1.jpg": {
+   "sha256": "7fcbc5a71c3c952ba7562f4dd445ef06d92f91fc8c794c4b2b3c3d97f0c457a2",
+   "size": 216713,
+   "etag": "f3b905392e6adab30abe02f8ef6cf769"
+  },
+  "3712-phu-hoang-diem-do-taxane-paclitaxel-docetaxel/images/3712_nabpaclitaxel_CME-Resolution-OCT_PMC13065110-F2.jpg": {
+   "sha256": "caaae094d42629077d6214828c61f458f8c72d11c51d8140fab06005fa2a2266",
+   "size": 192740,
+   "etag": "07fe5de04bc18f060452a6fd9ad92bf7"
   }
  },
- "generated_at": "2026-12-23T13:23:35Z"
+ "generated_at": "2026-12-23T15:22:06Z"
 }
