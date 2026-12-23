@@ -42015,7 +42015,47 @@
    "sha256": "bd71039e1e6619543d0de76f06caeb402fd8712e1e4a4f3287bcca7f117bccb8",
    "size": 228384,
    "etag": "579a176267415f3db67ebd4166af0ed6"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_DongTu-TTT-TruocSau_PMC7101379-F6.jpg": {
+   "sha256": "dc66115d07b7c5281702822a2cb0a852999639a305ca7677be2861ce4f981690",
+   "size": 99338,
+   "etag": "0ad34e649d6943744d1d2f9273e2cafe"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_Iris-Spherule-TEM_PMC6896560-F1.jpg": {
+   "sha256": "ff200803c430f9b383265ea0d16ba31f7f979b4cc355cc0ca401d895be7bf0f9",
+   "size": 84756,
+   "etag": "b609bf479b794a05a8d392f34b6dcdf6"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_ICGA-MachHacMac_PMC10503697-F1.jpg": {
+   "sha256": "3496d53aef95db1ab0645baa6a5dde8ef2a118fe216916ad37bd310be48748f7",
+   "size": 192752,
+   "etag": "ce78f930a9a3e2c273475608f9a57f1a"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_OCT-TaiPhat_PMC8818993-F4.jpg": {
+   "sha256": "94d9abfcd3e056476731e8d661724ee6bcde3c69a7f15eb9b345795b5c74ab4c",
+   "size": 130685,
+   "etag": "d0092ef493ea48720b77780e5617684f"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_FA-DichKinh_PMC12765156-F1.jpg": {
+   "sha256": "53cbbb4c783a27897cef02891f62a6685b480b3e5eb4243300f73a5f7a1b14fa",
+   "size": 206178,
+   "etag": "8809af3e670c3fb7de16dae8d09a9a66"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_BenhHoc-CongoRed_PMC12765156-F2.jpg": {
+   "sha256": "585b9ea475228376e9e277b41b18cd67c25a720156660796dfbd5097adc83609",
+   "size": 299249,
+   "etag": "447452159114df77100a0b12c810d945"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_TTT-Bscan_PMC8818993-F1.jpg": {
+   "sha256": "ae6b058107b9c723df5812fcf669924225d1ebe79f8c055e9f6d1e2e4eda7c22",
+   "size": 87824,
+   "etag": "81f835063ae4aed393e53362def117b9"
+  },
+  "3673-amyloidosis-noi-nhan-va-glaucoma-thu-phat/images/3673_amyloidosis-noi-nhan_DongTu-BaoTTT_PMC8322595-F1.jpg": {
+   "sha256": "77de087cc328d3052c1c13f0f84d0fdaa02e6227b4e9f453b3f60de00deca6b8",
+   "size": 39554,
+   "etag": "beed3fc019ed5b34251fee4aadaa0154"
   }
  },
- "generated_at": "2026-12-23T05:24:13Z"
+ "generated_at": "2026-12-23T07:34:35Z"
 }
