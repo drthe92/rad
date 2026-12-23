@@ -42310,7 +42310,52 @@
    "sha256": "16cf46464946276b758a843a7d804322f3aedf1880c4a63a752a091441831749",
    "size": 43728,
    "etag": "16f6060efe51b9f1688a1f197528ce71"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_Removal-PMC11617787-Fig4.jpg": {
+   "sha256": "89aed35b0cfc61fd12a57fc04d808ae76cdc2dbcd5e91affe9d6aa0e8f3cc25b",
+   "size": 102486,
+   "etag": "0a95dfa4bf5e1e43c4328dd7307d6ecf"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_Fixation-PMC12847647-Fig2.jpg": {
+   "sha256": "d4d6897df6eac8c9541b1404e8e108accae009ffe9d47369ea425fda3211a829",
+   "size": 52216,
+   "etag": "6ccbaca8f75def79a361c34ce1af8ac3"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_SlitASOCT-PMC11617787-Fig3.jpg": {
+   "sha256": "8b3a156e17029bf6a573b748f4419af2583fd19e9ce3c69220c1115063052c27",
+   "size": 90279,
+   "etag": "88e3b02cd28fb3fb36879b399b0af366"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_UBM-PMC7015563-Fig2.jpg": {
+   "sha256": "4eb7ced07b2d5a0c9cb342161d034f0bc689e6260123f7415292450d62ca0ece",
+   "size": 107599,
+   "etag": "73ebc820191182352b5d51dc0472b93e"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_ASOCT-PMC10998475-Fig1.jpg": {
+   "sha256": "4cbc2c0f40d4a29bebff2ed237f49838ae4a2d29282e490d664e2cc34862282c",
+   "size": 93624,
+   "etag": "1ca447a166e5e4b31f2d17e48bcab230"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_Anterior-PMC7774167-Fig1.jpg": {
+   "sha256": "7a1f67ca5288f880e56bc816e42b0be0d5f9f38a4ee1fbbfb137ca901a07f823",
+   "size": 84288,
+   "etag": "975d136541432242c7bde3fb47570e48"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_Interval-PMC12554267-Fig1.jpg": {
+   "sha256": "c5e45727b2fa62e7bf3d12f0abbeeac675df1d9cd2f7423930c27470def42e88",
+   "size": 75885,
+   "etag": "a7ce6422e292fd15dacd1cd70b9ca31d"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_Bscan-PMC3432994-Fig1.jpg": {
+   "sha256": "0d66e2808658d19a00222b3bf70fd751ad9f312a79d34e5c28447c0abed955b0",
+   "size": 78113,
+   "etag": "6f056ddd04d86920d02c532f4bf04640"
+  },
+  "3493-ctr-truot-muon-sau-phaco/images/3493_CTR-late_VA-PMC12554267-Fig3.jpg": {
+   "sha256": "ee5e5237f33a7a83cd2d21f4b1b1d990edf99231095fe109bdb5e8494dccde28",
+   "size": 92295,
+   "etag": "9068e8b904dea3b813564911b3f54719"
   }
  },
- "generated_at": "2026-12-23T19:25:01Z"
+ "generated_at": "2026-12-23T21:19:39Z"
 }
