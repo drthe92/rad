@@ -42090,7 +42090,67 @@
    "sha256": "5f46e2542dc858a0ed2fa39bfbcbe84d90bacf5b17313e5c5d0fd068beaba44b",
    "size": 149919,
    "etag": "f2a3bc084c6814b60ec4ceeb3f6ad998"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_Fundus-ERD_PMC11192425-F1.jpg": {
+   "sha256": "312ee921ff08fa11197acc192a618c2aa1b0a964bf45d49e98786d6c149434c8",
+   "size": 67656,
+   "etag": "dfd01cff26ab3d78203244b8fca370f1"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_Fundus-SRD-PMC13266386-F4.jpg": {
+   "sha256": "d0f2405b95a920c9145f24c0ec7ad10008520e419dc0a44f2720638820a2646b",
+   "size": 156676,
+   "etag": "a0f4fb118bae743bad64382dba13bcd5"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_MRI-PRES_PMC13743922-F1.jpg": {
+   "sha256": "a9e80191ed319dec3220c0a5545cf67c807247e30e8f3ddd51e0a402233c3770",
+   "size": 121761,
+   "etag": "0d817bd372841ed94e1cee925c2f3834"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_OCT-BALAD_PMC12210448-F2.jpg": {
+   "sha256": "f021734071697811dac790d660ba14209340d82206c478772db20a86028585f3",
+   "size": 117697,
+   "etag": "1f7c9ccf68ae286a703535f65ff0b84b"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_OCT-Resolve_PMC13032843-F5.jpg": {
+   "sha256": "9929085e8dc1ca091510ee11dee142c98984969a41b2b8054b9b97cab1e214e8",
+   "size": 96989,
+   "etag": "6ec061d7f9092bb05dfab67c925a9df4"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_MRI-PRES_PMC13428993-F1.jpg": {
+   "sha256": "54191b4d1aef7440658e5876eccf2984f23b37053f7173f5f9bea017119053df",
+   "size": 104855,
+   "etag": "e2f95d9dccbd7cdea37b75da011e9f86"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_MRI-PRES_PMC13743922-F2.jpg": {
+   "sha256": "dee7007751b5d945682f2b97a0778206efd0e1767ce373211bd549cc55d3e014",
+   "size": 126027,
+   "etag": "d644cfd16e782939d1bde19354642120"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_Fundus-SRD_PMC13266386-F1.jpg": {
+   "sha256": "f884c27348104fa174365a9aefd249f5b9a28df53dd46d7403b9fbebd06a0d62",
+   "size": 108140,
+   "etag": "948fa4131a9725f6d2a89359d6fae953"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_OCT-SRD_PMC13032843-F2.jpg": {
+   "sha256": "186e40bcaa077d4faef97f2fb2149ca58ae935c7801df88e79f9dfda1b470f69",
+   "size": 93753,
+   "etag": "bf5a94ab4df41bc375c1d5830faf2046"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_OCT-SRD_PMC13266386-F3.jpg": {
+   "sha256": "7712959b74a59bb39d0d78e5b3b175cf3d00667b148838f12aaccb67b26b77e3",
+   "size": 86103,
+   "etag": "3aeb4222544e019b50539f546748fdd0"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_UWF-Fundus-Elschnig_PMC12210448-F1.jpg": {
+   "sha256": "b3eeead7aa4ee0e8c6daab78473f224ed4b7fc551b6af43f13115c8ae650572e",
+   "size": 110735,
+   "etag": "fe0c87d0abee3e1083c77d472e9702e8"
+  },
+  "3675-benh-vong-mac-tien-san-giat-san-giat/images/3675_preeclampsia-retinopathy_OCT-SRD_PMC13266386-F5.jpg": {
+   "sha256": "7018ac9150f25a1ccc918d02f3d548fdbd60735ccedfb610862000fa0b73a74c",
+   "size": 67389,
+   "etag": "bb71c5c23d4723d64639eeb7bc5c01bb"
   }
  },
- "generated_at": "2026-12-23T09:23:14Z"
+ "generated_at": "2026-12-23T11:27:31Z"
 }
