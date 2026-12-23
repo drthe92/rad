@@ -42220,7 +42220,62 @@
    "sha256": "caaae094d42629077d6214828c61f458f8c72d11c51d8140fab06005fa2a2266",
    "size": 192740,
    "etag": "07fe5de04bc18f060452a6fd9ad92bf7"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_MRI_PMC12310577-F4.jpg": {
+   "sha256": "4811a9856d99c7e66a6b0fc87e4033e6989c8d0870b0a8a195c1dc0de0b32752",
+   "size": 61080,
+   "etag": "702fed655dfe0c26d57dcb730221fcb8"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_Lieu-chung-Mat_PMC9139552-F1.jpg": {
+   "sha256": "8a07bd297dafa1394c1aff2b14c6d92225a0de9736c746e764252ea68f7c2f9f",
+   "size": 36629,
+   "etag": "2466b8df8ff966ea6f46764fe7c6c8dc"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_MRI_PMC5099286-F2.jpg": {
+   "sha256": "5c61b110dfbfbe8b3a01df03aed1620390531bbcb66a5d41ccc9454e4a37ece9",
+   "size": 57697,
+   "etag": "d2715f454336f243c2237b55b85ac75c"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_Da-hinh-thai_PMC9459532-F1.jpg": {
+   "sha256": "918c52c25446c00710b74c109c1e9c1d1699634544cf7ed63981132acb7f10c7",
+   "size": 79485,
+   "etag": "75559dbed5c2d6d4e08a017d86c86801"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_MRI_PMC12999027-F1.jpg": {
+   "sha256": "2bea880652e5e7593f76029d452a1c39f10f778425cf70ab361283950851c746",
+   "size": 45535,
+   "etag": "cf88f1c6dc3a1ec55bd89aac465e1394"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_MRI_PMC10100469-F1.jpg": {
+   "sha256": "764f20429720be2071d29a26c79c6e2f6b23e2dba5cea7fafdff92694c641a07",
+   "size": 122224,
+   "etag": "15fc8a329ed50fe1c645623dc8ffb6d8"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_BALAD-OCTA_PMC11372403-F1.jpg": {
+   "sha256": "615ac286ae6cc62cbeabcbfe23bcd8b72799d159fc52b0ddc754a04b9b1e72c6",
+   "size": 345950,
+   "etag": "7152fa0fea67b5d41ebfa5a1ea15a943"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_Fundus_PMC13778395-F1.webp": {
+   "sha256": "793770bb158665a835ebf7124012e934dcc85987ff54f0b8abdae578094c273b",
+   "size": 37208,
+   "etag": "5f1562c4141164907292cfc6c5f54cee"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_MRI_PMC9139552-F2.jpg": {
+   "sha256": "af2f2a0dc1001af46b3e773c8848a71c9278ae216f8eef33495f4c22bc338d7a",
+   "size": 60248,
+   "etag": "602ec9ed1f9864178bd6ffae60f7ec0d"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_OCT_PMC13778395-F2.webp": {
+   "sha256": "bf280fb1331b21c3f95e85bf538bdc6a909f01e6205ea7a8196be37de20c90c2",
+   "size": 156096,
+   "etag": "1044adbab979723297183758ec38ec18"
+  },
+  "3676-benh-mat-do-benh-tay-chan-mieng-ev-a71/images/3676_benh-mat-hfmd-ev71_Slitlamp_PMC7922717-F3.jpg": {
+   "sha256": "a9add22cdc13b233a86991c5c78ac800111546e60c4e8dbe8d623e6ca0f77fc8",
+   "size": 34424,
+   "etag": "dbdbc358cd822af1c1f82dce9aec9df8"
   }
  },
- "generated_at": "2026-12-23T15:22:06Z"
+ "generated_at": "2026-12-23T17:23:21Z"
 }
