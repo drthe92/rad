@@ -41945,7 +41945,37 @@
    "sha256": "ccefbbf933f44a5a7f67433937a5a834cc27c45d238b293f437f94b065e0d047",
    "size": 82548,
    "etag": "80cd3a411eace01f92aaa43de79ebcda"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_cml-cns-relapse_MRI-Fundus_PMC10076740-F1.jpg": {
+   "sha256": "19dbe4737813cb361091e0f21019aec678ca27a3d07ef93ed047c1d6bd2d9b0b",
+   "size": 81675,
+   "etag": "51efe60d116155a845e646bc50109d91"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_ped-all_Fundus-MRI-OCT_PMC13038436-F2.jpg": {
+   "sha256": "0ae30a700c8047c0ff0cd92c1a068211b3d2202df9ddaca95b1d15257f6c83e6",
+   "size": 81059,
+   "etag": "8eca8f1df678227b811d8d8448cca834"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_cml-ophthalmic-relapse_Fundus-OCT_PMC10433038-F1.jpg": {
+   "sha256": "1a7b5471ea6c996806b388a7adafeb94b389b787c4d0b60288a14d6a1019336c",
+   "size": 105729,
+   "etag": "85219c4b5f94ab9f8b83b81fa0c06469"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_ped-all_Fundus-MRI_PMC13038436-F1.jpg": {
+   "sha256": "a4bee8a82f6c114aad90ea27746df27cec76d40e408eb4cd4faa0a18fcd18708",
+   "size": 111692,
+   "etag": "be1ce8f7b23f10d57d8b77e44810b8f3"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_cml-ophthalmic-relapse_MRI_PMC10433038-F2.jpg": {
+   "sha256": "e6ad2b3560c36924ee40b7179c793c57ec940030d08249f130e2a7159f2d360a",
+   "size": 135252,
+   "etag": "816d2a97fef8dda6e1e35c85e19da60b"
+  },
+  "3596-tham-nhiem-thi-than-kinh-do-bach-cau-cml-tre/images/3596_all-relapse_Fundus_PMC11134675-F1.jpg": {
+   "sha256": "add2bfdec16e8be4e1d073f0b98f7abb9fb98ddfafc2d2ed6470539414a3768f",
+   "size": 71677,
+   "etag": "0737dbeccf2ce01eb8417240d4845abb"
   }
  },
- "generated_at": "2026-12-23T01:26:16Z"
+ "generated_at": "2026-12-23T03:20:28Z"
 }
