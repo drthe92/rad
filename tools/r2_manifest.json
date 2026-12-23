@@ -42150,7 +42150,37 @@
    "sha256": "7018ac9150f25a1ccc918d02f3d548fdbd60735ccedfb610862000fa0b73a74c",
    "size": 67389,
    "etag": "bb71c5c23d4723d64639eeb7bc5c01bb"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_ozanimod_Asymptomatic-ME-OCT_PMC12539347-F1.jpg": {
+   "sha256": "cedc010d2e1f23d6ebfb08294456cf6a8a068502c3be4aa57224db778f866668",
+   "size": 129212,
+   "etag": "4f911a56cd11884f87385393d954fc7d"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_fingolimod_AcuteOnset-Acetazolamide-Rebound_OCT_PMC5757484-F2.jpg": {
+   "sha256": "0777a5d5051727e9fac126824bd75ed96bb33c1b1475471862167b04d0d52450",
+   "size": 136946,
+   "etag": "8b0ee1d66af836808f01205f3bc55e6f"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_fingolimod_FAME-bromfenac_OCT_PMC7502642-F1.jpg": {
+   "sha256": "180b21ac5f9cd20d06630f3e5ee1d7999e153a96c48f168a7fe58eac8eb6d140",
+   "size": 137509,
+   "etag": "d2a4fc8fff971d2baf9306e28105d128"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_siponimod_CME-OCT_PMC11327528-F2.jpg": {
+   "sha256": "7fc392265ef59784dce510adab4006de4ccac0a5f2742e2ac7f4510046406723",
+   "size": 263842,
+   "etag": "d1aa352bc895eb7b661ae86ce1fe83a2"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_siponimod_Resolution-OCT_PMC11327528-F3.jpg": {
+   "sha256": "e0289183a608ddfb117b11b4e50b5cf7d9561f2b8268bcee1db8c6a2461c990a",
+   "size": 324031,
+   "etag": "4f2ac2d546735ad3cfe6138564ebd7c5"
+  },
+  "3683-phu-hoang-diem-do-fingolimod-va-thuoc-s1p/images/3683_fingolimod_Nepafenac-Fundus-FA-OCT_PMC7066779-F1.jpg": {
+   "sha256": "bc5b496f33eb2dbd7d728f832651d13de61da3e6008d02f266aeb948b7f88187",
+   "size": 198102,
+   "etag": "fe881f70370d87a8aff85b57a0191773"
   }
  },
- "generated_at": "2026-12-23T11:27:31Z"
+ "generated_at": "2026-12-23T13:23:35Z"
 }
