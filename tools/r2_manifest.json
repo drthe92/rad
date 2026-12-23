@@ -42275,7 +42275,42 @@
    "sha256": "a9add22cdc13b233a86991c5c78ac800111546e60c4e8dbe8d623e6ca0f77fc8",
    "size": 34424,
    "etag": "dbdbc358cd822af1c1f82dce9aec9df8"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_IVCM_PMC11676308-Fig3.jpg": {
+   "sha256": "5492aeb6003bb302f7b64025759c0f7f5b01cb48fd0c26915d27bd46fccd7e79",
+   "size": 89490,
+   "etag": "310d3cce27d6de168de3f7c1ce05a693"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_CV-retina-conjunctiva_PMC10561444-Fig1.jpg": {
+   "sha256": "f27d65cc7d1f85b29313006d78dbd89d4aff9ee782a9e8930a02c3b334c59b11",
+   "size": 51611,
+   "etag": "865016c2fb3e6d72ffa51e0b0f8fd8ab"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_cataract_PMC10305323-Fig2.jpg": {
+   "sha256": "c476fe5a9b2bf0538e17514c317c0e75b27cc0354cb8db9df63d5b3df35fe164",
+   "size": 39478,
+   "etag": "3b43a237ab684c2702c340af8c20b165"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_fundus-OCTA_PMC10305323-Fig3.jpg": {
+   "sha256": "e039c9edcbb7028b56b8439b10ce7ba8592ae47679ac590dd5daa7d7febf5b73",
+   "size": 84217,
+   "etag": "cc0520daeea47b3119f75140ff96cc18"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_family-slit-lamp_PMC5884153-Fig4.jpg": {
+   "sha256": "a749d3015e5806718959f1462db4046d003244d368e3c8f5c02b76b1fa551e7a",
+   "size": 41544,
+   "etag": "68059a31d646fca77ea554172c320200"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_CV-conj-retina_PMC4363518-Fig1.jpg": {
+   "sha256": "18a204d77eb5e8c3e42d49138aaf11a7e7062b45003107a1c991251aed69ff17",
+   "size": 70826,
+   "etag": "62a08f1421171e384d21b113bac17dfb"
+  },
+  "3677-benh-fabry-va-mat/images/3677_fabry_migalastat-IVCM_PMC13206647-Fig1.jpg": {
+   "sha256": "16cf46464946276b758a843a7d804322f3aedf1880c4a63a752a091441831749",
+   "size": 43728,
+   "etag": "16f6060efe51b9f1688a1f197528ce71"
   }
  },
- "generated_at": "2026-12-23T17:23:21Z"
+ "generated_at": "2026-12-23T19:25:01Z"
 }
