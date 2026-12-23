@@ -41975,7 +41975,47 @@
    "sha256": "add2bfdec16e8be4e1d073f0b98f7abb9fb98ddfafc2d2ed6470539414a3768f",
    "size": 71677,
    "etag": "0737dbeccf2ce01eb8417240d4845abb"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-choroidopathy_OCT-cavern_PMC8541653-F1.jpg": {
+   "sha256": "380751017e23cf911676f8c155cb8c236082985da96a811783e4ee060d16695e",
+   "size": 62351,
+   "etag": "32ef63b8a0fefdc6fba7295d09081841"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-amn_IR-SS-OCT_PMC11193808-F1.jpg": {
+   "sha256": "beca434f369719e69b6618b8c47c65decfe0aa550ed9ce0dc576856cdd41e206",
+   "size": 193175,
+   "etag": "09fa93e027c531aaa243263ac5603082"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-choroidopathy_ICGA-OCT-hemangioma-like_PMC8541653-F4.jpg": {
+   "sha256": "5a8955107fe2874adf5b7b8e015a64c0642426d53ed7ad15b46cdbf15f319df0",
+   "size": 49946,
+   "etag": "ddd397c0628ccfa55a6ac2df658e03e0"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-retinopathy_Fundus-OCT-PMC8999406-F1.jpg": {
+   "sha256": "a59cee07f6535ab140a3e30e64abc03b98a23ee06d4d8261af87cbdc1f7adf30",
+   "size": 120263,
+   "etag": "1c449c314ff7474610f13d4b8cf66518"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-choroidopathy_ICGA-hypofluorescent-spots_PMC8541653-F2.jpg": {
+   "sha256": "995d4305f1e7b51645512dcf5e094849f177dfb2ad556a258120ab12c7b38468",
+   "size": 105553,
+   "etag": "ce84e8e1e330f70865706adc2bbbcae1"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-choroidopathy_ICGA-intervortex-shunt_PMC8541653-F3.jpg": {
+   "sha256": "c441d81da8a296ea6811578298caca9b83ca691cc745756569d5c5f9e8c685aa",
+   "size": 134774,
+   "etag": "b484c8f21fb704ce646c7aa0edf845ef"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-pamm_Fundus-OCT_PMC11826723-F1.jpg": {
+   "sha256": "2480925f50d1a9f4e746ecb4e61da5536cc7a2bbae96ce6b6a0e8ab1adf9801a",
+   "size": 88186,
+   "etag": "733d39136e848478a01de7c7652e750b"
+  },
+  "3672-benh-mat-do-covid-19/images/3672_covid-amn_OCTA-NIR-SD-OCT_PMC10782751-F1.jpg": {
+   "sha256": "bd71039e1e6619543d0de76f06caeb402fd8712e1e4a4f3287bcca7f117bccb8",
+   "size": 228384,
+   "etag": "579a176267415f3db67ebd4166af0ed6"
   }
  },
- "generated_at": "2026-12-23T03:20:28Z"
+ "generated_at": "2026-12-23T05:24:13Z"
 }

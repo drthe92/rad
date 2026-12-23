@@ -3547,3 +3547,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-23: append gap 9822 (ID 3706, bệnh mắt do Leptospira) đã check_duplicates.
 - 2026-12-23: 3596 — Thâm nhiễm thần kinh thị do bạch cầu ở trẻ CML (6 ảnh; 4 nguồn chính PMC10433038/PMC10076740/PMC13038436/PMC11134675); verify PASS 9/9; push OK.
 - 2026-12-23: flip #9783 (3596) → xong; append gap 3707 (CAR-T CRS/ICANS mắt–thần kinh thị) đã check_duplicates.
+- 2026-12-23: viết bài 3672 (bệnh mắt do COVID-19: bệnh hắc mạc + AMN/PAMM/đốm bông/tắc mạch) — 8 ảnh CC BY 4.0, verify 8/8; flip #9785 (3672) → xong.
+- 2026-12-23: append #9824 (3708 — bệnh mắt sau vắc-xin COVID-19: MEWDS/VKH-like/APMPPE/AMN–PAMM) vào hàng chờ mắt (đã check_duplicates).
