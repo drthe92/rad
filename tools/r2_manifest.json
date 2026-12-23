@@ -42355,7 +42355,57 @@
    "sha256": "ee5e5237f33a7a83cd2d21f4b1b1d990edf99231095fe109bdb5e8494dccde28",
    "size": 92295,
    "etag": "9068e8b904dea3b813564911b3f54719"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_dich-xuat-cung-mac_OCT_PMC5084509-Fig2-CCBYNCSA.jpg": {
+   "sha256": "91d7a6d006e3ec4577ba5c42b870fe31c36fffd0ae19eda8de0fd59fa5240939",
+   "size": 36108,
+   "etag": "3d88ce5df8dadcba4d26bf0059455d4a"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_FA-thieu-tuoi-mau_PMC3325622-Fig3-CCBYNC.jpg": {
+   "sha256": "9e27c59357709488ca71106d22f0b8d42483abb4c148c59513dc6ab4d05640c6",
+   "size": 93462,
+   "etag": "dc2feceafa892268b47af5d884b3edb7"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_HD-IFN_Fundus_PMC8568323-Fig1-CCBYNCND.jpg": {
+   "sha256": "6f8fea6bc3654ccca84b13b543c05a2d88f5c3e3500cdee37605e75c45c57abd",
+   "size": 38353,
+   "etag": "226c2e379fd05ad4b7e2b60694b963b4"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_dich-xuat-cung-mac_Fundus_PMC5084509-Fig1-CCBYNCSA.jpg": {
+   "sha256": "d006874022c4cfdde0ab30c18941767988b3f08a54d0911f835722c5392c315a",
+   "size": 27863,
+   "etag": "b10495836b1e6395a06090e4d7534770"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_CWS-xuat-huyet_Fundus_PMC3429287-Fig2-CCBYNC.jpg": {
+   "sha256": "67a618ae82fe7c96d186e8c7fbb41651c80b013ae8e4a115d890866ba157e0ee",
+   "size": 77690,
+   "etag": "b3457f58000b77029fe4981a72e07484"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_5-nam_Fundus_PMC3950629-Fig1-CCBY.jpg": {
+   "sha256": "fb4db9a7786c8bfc52fcaf74672dee50db13f96afc707e17a152dce593f90302",
+   "size": 129053,
+   "etag": "0006782c3a66a33a18e4de6e84554fa8"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_CME_Fundus_PMC3429287-Fig3-CCBYNC.jpg": {
+   "sha256": "0772026c45fbbab6b58cd80af4c49fffe20693d69f670caef58f5db3c1ed865d",
+   "size": 113460,
+   "etag": "e72386ce1b744741367c251975007b81"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_CME_Fundus-OCT_PMC2854447-Fig1-CCBY.jpg": {
+   "sha256": "955e090ff7f3db9e2a3dc5f39e53fca626b680973f073388e2320e79f76b4288",
+   "size": 229187,
+   "etag": "e348a80f6a9dda14c9d1c29a623b530b"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_nang_Fundus_PMC3325622-Fig1-CCBYNC.jpg": {
+   "sha256": "0983d607f51f5e84b9577f769969745e77dea4b03108cea638abe4067824f92a",
+   "size": 102611,
+   "etag": "9c8980bc6c95595811b01536cac74c0b"
+  },
+  "3679-benh-vong-mac-do-interferon-va-ribavirin/images/3679_interferon-retinopathy_mixed-occlusion_OCT_PMC3037983-Fig2-CCBYNCND.jpg": {
+   "sha256": "83a7c83d95667f2960dcae9fe69ee6243db5374199458b434af89302ef03ef55",
+   "size": 123212,
+   "etag": "f8db2a9bce1a187285f621d4c9f2c220"
   }
  },
- "generated_at": "2026-12-23T21:19:39Z"
+ "generated_at": "2026-12-23T23:23:59Z"
 }
