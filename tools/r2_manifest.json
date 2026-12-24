@@ -42590,7 +42590,47 @@
    "sha256": "b00ccabbad591dae3f92bbd66ff9804229cc035427b5ac2086bf7776086003f3",
    "size": 141502,
    "etag": "916b34bcd8974b105a890ded8aaf1b95"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Gonioscopy_PMC9426167-F4.jpg": {
+   "sha256": "dbda2084258ab0cc21b806f511da9a5a37aabea3089f9a587a8277b414ecb7b2",
+   "size": 56247,
+   "etag": "80e2b9e1737542e2a41976d9dccd9896"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Bilateral-lagophthalmos_PMC13006927-F4.jpg": {
+   "sha256": "6203ba7e78eca998093d7c36c04febc0821c9038bd23c82ab74b43a8b425260e",
+   "size": 93558,
+   "etag": "ee3e79da5571b6c099fc5aaecf1f3d53"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Lagophthalmos_PMC13056028-F1.jpg": {
+   "sha256": "0b016739418919a9662639f0eeed79efcfa91fe338c0039962d2dbe87393a8c1",
+   "size": 128419,
+   "etag": "eb37611e38ffb40df470c6d8b794dd86"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Angle-granuloma_PMC7690481-F2.jpg": {
+   "sha256": "672ee84e521cab78119e3df8dc62a6ff3a426b90e0f3b0324b184405a84a41cf",
+   "size": 77347,
+   "etag": "7a39ff1a9954f24b82495658f8e3c674"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Staphyloma_PMC10362652-F1.jpg": {
+   "sha256": "1825dcde7b11bb0f67197ec4f9e7980995ce2a2f039608e0e1c11e8cff0ec9a9",
+   "size": 141720,
+   "etag": "faa4d06855070e016e394264a594296b"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Care-pathway_PMC13742869-F1.webp": {
+   "sha256": "21ca9ecb113a279bbf460b6102e1937bfb29e3d9b4f7b76181bb38c268c3b88e",
+   "size": 74840,
+   "etag": "8f64a9a3d5fd0ab48d05d33cb0679176"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Iris-pearls_PMC9426167-F3.jpg": {
+   "sha256": "1bd8ba3b61d394b6b75b276c5f431f688b9a3f33d7f46be2fa045a486e56a001",
+   "size": 39566,
+   "etag": "e58e2d0bb9dfd62d26c0a526f5ec30fa"
+  },
+  "3691-benh-mat-do-phong-leprosy-hansen/images/3691_benh-mat-do-phong_Corneal-perforation_PMC8800195-F1.jpg": {
+   "sha256": "d5cb979ede0a101ce42fc7edb1dbf05dc0dc9ba00396335cd8796019c47c2653",
+   "size": 130482,
+   "etag": "286e41e3107a7b50a0adbc0d454442dd"
   }
  },
- "generated_at": "2026-12-24T09:23:25Z"
+ "generated_at": "2026-12-24T11:22:26Z"
 }
