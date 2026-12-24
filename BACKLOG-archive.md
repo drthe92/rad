@@ -3581,3 +3581,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 2026-12-24: 3680 CHED (SLC4A11) — 10 ảnh CC, verify PASS 9/9, push OK; flip 9794 -> xong; append 3720 (hội chứng KID).
 2026-12-24: viết bài **3682** (bệnh võng mạc do thioridazine/phenothiazine) — 3 ảnh CC BY/CC BY-NC-ND + 1 sơ đồ CC0, verify PASS 9/9, push OK.
 2026-12-24: flip #9801 (3682) → xong; append gap #3741 (3721 — bệnh mắt do thuốc chống loạn thần không điển hình), đã check_duplicates.
+- 2026-12-24 — viết **3638** (BDUMP và AEPPVM): 6 ảnh gốc CC BY 4.0 + 1 composite + 1 sơ đồ CC0; verify PASS 9/9; push OK; flip #9803 → xong; append gap #3750 (3722 — di căn hắc mạc hai bên/thâm nhiễm bạch cầu), đã check_duplicates.
