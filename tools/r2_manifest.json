@@ -42740,7 +42740,47 @@
    "sha256": "eff21d48a6ad236316d214d1b631c7edc053abffd9d2cfd061b8e65ace8ab755",
    "size": 202294,
    "etag": "2aa95df6cf6aeb4d7a1fdfe1ad0e5d4e"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_IC3D-Fig4_PMC10906208-F4.jpg": {
+   "sha256": "a17d7bfde9c6b67fb6d93951ca029d18b6d356ad0db88ede1baf33b7044f9028",
+   "size": 68478,
+   "etag": "88927517ab18f62db1e77a962b032869"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_Slitlamp_PMC2774455-F2.jpg": {
+   "sha256": "fee511127258b4531843fec7e29877f19d7c3264e3a0f4662276545291d8ffe4",
+   "size": 92967,
+   "etag": "c2f803aee8c917a2ddbf296cb84319a1"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_PTK-LASIK_PMC11892480-F1.jpg": {
+   "sha256": "8b891b0694fb8b64238b8fb59e0e0434bb8cf11293b3c082e856612158ee9cba",
+   "size": 76895,
+   "etag": "fef51bd31d46dacc3380e5153a1461ba"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_Clinical-IVCM_PMC11818442-F2.jpg": {
+   "sha256": "4a7e1651dfaf5349c402ac4102442703d26ab754eb19ae252f1d318fdd790858",
+   "size": 113623,
+   "etag": "aa367107f220e75a62684f100aed5af4"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_Clinical-ASOCT_PMC12897792-F1.jpg": {
+   "sha256": "e9d9a0d3c29bc3b00d45866396fe737cefbb229b3a00a18950a5d49766d99e29",
+   "size": 98972,
+   "etag": "74622a7c8bec1e294dcc0e5d2d38599e"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_ASOCT-etmap_PMC11818442-F3.jpg": {
+   "sha256": "6d9ade5d056266d77d1f776009042d7c47c6670704a2b9b34a834669c82096b1",
+   "size": 242623,
+   "etag": "3e8fd6394e14d51d5b4322fc86659da8"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_Confocal_PMC3380688-F4.jpg": {
+   "sha256": "64edcd827e1322dc79c267468a224c7d75e1b4664e52985f0b8d1cf2e6c5bfee",
+   "size": 70661,
+   "etag": "81c66f01d658b8caef3e3725fbf21311"
+  },
+  "3635-loan-duong-bieu-mo-meesmann-krt3-krt12/images/3635_meesmann_Clinical-IVCM_PMC12897792-F2.jpg": {
+   "sha256": "f0fdad0df48f04e750164a889aaec28cb75335b5127d7ad35730add75ddd53a6",
+   "size": 113720,
+   "etag": "408afa836e138d8d0909833c01928217"
   }
  },
- "generated_at": "2026-12-24T17:43:38Z"
+ "generated_at": "2026-12-24T19:31:01Z"
 }
