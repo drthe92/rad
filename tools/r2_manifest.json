@@ -42500,7 +42500,27 @@
    "sha256": "065ea157e4a8fd2e4d4cccaa4037c7408073c00b83bcc60fd5c36207ab96f300",
    "size": 1333840,
    "etag": "747991647b0f07cf389a448c54a5d604"
+  },
+  "3682-benh-vong-mac-phenothiazine/images/3682_benh-vong-mac-phenothiazine_CumulativeIncidence_PMC12630663-F3.jpg": {
+   "sha256": "f84c184f415017a637b7733f23008ef2e0fac0b116c69f86cd75197e16b4ac02",
+   "size": 38333,
+   "etag": "610a93b136558baf0e80bc468cc63e9c"
+  },
+  "3682-benh-vong-mac-phenothiazine/images/3682_benh-vong-mac-phenothiazine_DoseResponse_PMC12630663-F4.jpg": {
+   "sha256": "b6e827aa33f3d58c552c072d42a818af7596bcb11fe6e21b5c8250db61ae53fe",
+   "size": 79552,
+   "etag": "51ab3c0514ac9581436803375f67336c"
+  },
+  "3682-benh-vong-mac-phenothiazine/images/3682_benh-vong-mac-phenothiazine_Widefield-FA_PMC6907121-F4.jpg": {
+   "sha256": "610e71ec76dc8efcccf524c54d2d7ce92281546f02defeb9fa7d0696e9d24264",
+   "size": 281083,
+   "etag": "56ea1475f116583947d9681025862c6a"
+  },
+  "3682-benh-vong-mac-phenothiazine/images/3682_benh-vong-mac-phenothiazine_So-do-CC0.png": {
+   "sha256": "3c90b7180a91f25709d5b88dd39fd58a7f4d257e210ae1d875881f06555e61bc",
+   "size": 171051,
+   "etag": "99786a20dd9fed11c36a2838774df222"
   }
  },
- "generated_at": "2026-12-24T03:24:27Z"
+ "generated_at": "2026-12-24T05:22:23Z"
 }
