@@ -42520,7 +42520,47 @@
    "sha256": "3c90b7180a91f25709d5b88dd39fd58a7f4d257e210ae1d875881f06555e61bc",
    "size": 171051,
    "etag": "99786a20dd9fed11c36a2838774df222"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/composite_3638_bdump-vs-aep-pvm.jpg": {
+   "sha256": "adcbbbbce21ff6d88f752c5992e0f535f016a129aa3bae8799f7ee488d48cce0",
+   "size": 120446,
+   "etag": "0e496b3fedbda60ff1f5ab75e41136a1"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_so-do-chan-doan_CC0.png": {
+   "sha256": "98cc3b3151f1a082f05f632c4fabf3d0a360a85fd2e492248154799d5e7bbc44",
+   "size": 162822,
+   "etag": "4d6b882bc36357e98a314b44af5bd8c8"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_Fundus_PMC8017785-f1.jpg": {
+   "sha256": "31876e36c13cebfe90203260304165a8add4f2c1b8045c3a14ff641a3208bdec",
+   "size": 376414,
+   "etag": "d4459bb4371e05195c83120707aa2939"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_Fundus_PMC12285924-f1.jpg": {
+   "sha256": "777c2dc5d01eb1d5b14ebe0b44b4b5e01f0b7487f62278d84a519869fc9859bc",
+   "size": 109365,
+   "etag": "686d4294c9fee0d532af413f49c3c760"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_PET-MRI_PMC12949715-f4.jpg": {
+   "sha256": "42b831b8bad3168e932b034ccab459852f3cc6f982f940a1b4afa2a61b4361fd",
+   "size": 52345,
+   "etag": "fe87835b6ff14a084ef0d1c5d715b6d3"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_FA-ICGA-FAF-OCT_PMC12949715-f2.jpg": {
+   "sha256": "8354eee8e7e4af2b35478a197e87f0d1ed736504d93359edc584e7bb05bf0ad6",
+   "size": 188370,
+   "etag": "7f8b0459bed2b5173b2b2dc8b71e26df"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_SD-OCT_PMC8017785-f4.jpg": {
+   "sha256": "d28fc02273a4bce4c5b2e8f765599bdf75f791b795a724b0e347acdb347095e6",
+   "size": 1878496,
+   "etag": "8894fa263a506dde78bffc2ea1f79d23"
+  },
+  "3638-benh-hoc-mat-can-ung-thu-bdump-va-aep-pvm/images/3638_bdump-aep-pvm_FAF-pseudohypopyon_PMC8017785-f2.jpg": {
+   "sha256": "e9c87afc19433eaf9b05ff566abc77710e7095304874fd605e8209ecc9166571",
+   "size": 451610,
+   "etag": "9e12d79764efbd3534e43a64fa396803"
   }
  },
- "generated_at": "2026-12-24T05:22:23Z"
+ "generated_at": "2026-12-24T07:25:33Z"
 }
