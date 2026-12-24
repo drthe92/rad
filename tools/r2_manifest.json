@@ -42815,7 +42815,57 @@
    "sha256": "43e8c3d5529474c3eac00e7605d09e452f0d78861f7304b2cbd827fc6e37d830",
    "size": 144537,
    "etag": "3055a7668134310dd3719a367d18c003"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_KP-hat-dau-mui-OD_Cureus-2025-PMC12669937-F1.jpg": {
+   "sha256": "143276ecfaa9284f22b08740e325577c1705f266da73ae4855eb83f03ab75045",
+   "size": 58671,
+   "etag": "40cae96f33efa5ff5117dfa24be501f7"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_MRI-hoc-mat-viem-quanh-thi_IDCases-2025-PMC12747239-F3.jpg": {
+   "sha256": "312fe8975f5bbb20477cfa14a23e30aeb08bcdf3e6b5ab7a01d723dd327483f9",
+   "size": 12792,
+   "etag": "c222fd79d636173fd2986cee28d1c3fc"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Hau-doan-OCT-FA-ICGA-FAF_SJO-2026-PMC13850879-F2.webp": {
+   "sha256": "87d20848e468ea0d27b8a1587848a0afb02522ec087e32e7ec262896f23ca924",
+   "size": 61826,
+   "etag": "a1fe01d7349f970a05b91af7cfa6619d"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Phu-gai-hai-ben_IDCases-2025-PMC12747239-F1.jpg": {
+   "sha256": "fff65876f9c3df3345da330231e67de8d3c453437cbc58655b027bd863cc3e07",
+   "size": 14542,
+   "etag": "66e312ec62b67ba0e818dd1c39aa1b54"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Viem-cung-mac-KP-Vitritis_SJO-2026-PMC13850879-F1.webp": {
+   "sha256": "ce4a400891467d2ab68779a47442830bc179808f5b9485b1a3c6f4ec256d3f79",
+   "size": 26000,
+   "etag": "3ae8bdd3f7f55e74aeaa1161eb23f680"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Phu-gai-tre-Cureus-2026-PMC12885506-F1.jpg": {
+   "sha256": "7b1a11c45545e21e0becfaf976fd1365ec09223a34c2314904dc7bb39d999911",
+   "size": 116446,
+   "etag": "359b95ea3f394b30820190375c97acb1"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Neuroretinitis_IndianJO-2017-PMC5426134-F1.jpg": {
+   "sha256": "5b57bcb0f420fe25c08c20366d0ee6e14f78f424972030c1c5638307542436c5",
+   "size": 62369,
+   "etag": "654dfa61279836ea68be0d5091ad8f0c"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Viem-mang-bao-dao-truoc_EID-2026-PMC12870142-F1.jpg": {
+   "sha256": "e7fab3cbccd4b342159738439c5d4281ca60ab133a2478f14be054b0e1b53c95",
+   "size": 98662,
+   "etag": "449ba32a3dd447412df57e582f26d9cf"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_Viem-vong-mac-hac-mac_JMedCaseRep-2021-PMC8094503-F1.jpg": {
+   "sha256": "965e6c6afe366d1659fd6d784665ef5c3fc287f11f95625ee635600c590705b0",
+   "size": 126766,
+   "etag": "e773efb4f884a522e34cfdd8af775d2c"
+  },
+  "3697-benh-mat-do-benh-lyme/images/3697_lyme_OCT-RPE-EZ_JMedCaseRep-2021-PMC8094503-F2.jpg": {
+   "sha256": "6d8337042697c28e8ca88ed1797356e0b5509a319c001acae6f371ad5d62bd94",
+   "size": 527985,
+   "etag": "fa2328297e15dc2ff339abe325e5cdc8"
   }
  },
- "generated_at": "2026-12-24T21:24:04Z"
+ "generated_at": "2026-12-24T23:23:54Z"
 }
