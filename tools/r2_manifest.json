@@ -42450,7 +42450,57 @@
    "sha256": "1b33e2d26bf19f43265b13e53bc4ff8d2c5e2d0867cb826139a5de40f54f79a9",
    "size": 113798,
    "etag": "10243736282cb66b53bc5a78bdfc4d31"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_HR-OCT_PMC13235812-F1.jpg": {
+   "sha256": "76da2cc33dab28888051c62c784ad8cdb5378fc906f7c4cf58d692f5d90d7798",
+   "size": 155129,
+   "etag": "f18be7e12fed35bcc842bb7e1c800e8c"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_DSAEK-technique_PMC9940565-F1.jpg": {
+   "sha256": "bced2ab8a5fbc072cba06b0d710fa012ea16f78a11d6f547dc4bdc7bedf28b8f",
+   "size": 95119,
+   "etag": "6b4957c53a568f6425b5838feff886d2"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Grading-Densitometry_PMC10798399-F5.jpg": {
+   "sha256": "fa42cb7dc673fa20fc2be667b1cf4d91d4ad85f96bfefb06caf690f295fa543a",
+   "size": 78499,
+   "etag": "08f27415bf0f6d0a22161e429f1d6db0"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_AS-OCT-DM_PMC12970013-F4.jpg": {
+   "sha256": "c4c5b31e379189399771bf9561ef1e851e183c65a53b5e5c533c186bbd5bd20c",
+   "size": 105911,
+   "etag": "e11f5520f3a5222624b6baac6cae2053"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Harboyan-Audiogram_PMC12668689-F4.jpg": {
+   "sha256": "f198e53aaf36d07ec961b5ffc970596b413e920d95ef44cb68c16cdd58b46358",
+   "size": 151469,
+   "etag": "1ff5f04dc962970a31fedc39eb7d9650"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_PCG-vs-CHED_PMC12970013-F3.jpg": {
+   "sha256": "cdec9abc38af8d1769c6966e4ff5ae92153c6ae511622ed76878f405327e39bd",
+   "size": 148025,
+   "etag": "5c6db01967fa410c4a2e81eb215c9a88"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Slitlamp-AS-OCT-DDx_PMC10798399-F4.jpg": {
+   "sha256": "35bde18a3de760645e02e23a52fb4de1faf4e719efff35757917786447263c48",
+   "size": 75622,
+   "etag": "a82db573faeb7701e083e882ea6d2379"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Slitlamp-DDx_PMC10798399-F3.jpg": {
+   "sha256": "6db9f7b55b332b3cabb0f1551ea67ba9af9d3d89823c3aa57728b02542542954",
+   "size": 105270,
+   "etag": "c357ceb540ffe6ab2a7c9bc19171a3be"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Slitlamp-Histopath-AS-OCT_PMC10798399-F2.jpg": {
+   "sha256": "f82f93846008920f42284fc779c8e0b50a9b79e2ce8e24c35f39353e1d060625",
+   "size": 76026,
+   "etag": "4da3731161f6c57d12e9cb8770e24e24"
+  },
+  "3680-benh-giac-mac-noi-mo-bam-sinh-di-truyen-ched/images/3680_ched_Slitlamp-AS-OCT-Indian_PMC9482203-F1.jpg": {
+   "sha256": "065ea157e4a8fd2e4d4cccaa4037c7408073c00b83bcc60fd5c36207ab96f300",
+   "size": 1333840,
+   "etag": "747991647b0f07cf389a448c54a5d604"
   }
  },
- "generated_at": "2026-12-24T01:18:11Z"
+ "generated_at": "2026-12-24T03:24:27Z"
 }
