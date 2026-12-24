@@ -42560,7 +42560,37 @@
    "sha256": "e9c87afc19433eaf9b05ff566abc77710e7095304874fd605e8209ecc9166571",
    "size": 451610,
    "etag": "9e12d79764efbd3534e43a64fa396803"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/3698_ONS-DOTATATE-PETCT_PMC13702578-F3.webp": {
+   "sha256": "8b1de6aa480731ec1cc4c2f6c8b91861ed1f3cbc105f63c8b4a9495d4cfef95e",
+   "size": 40390,
+   "etag": "ced4d85ac839506ba018ba9725fe9281"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/3698_voi-hoa-bao-day-thi-hac-mac_CT-MRI_PMC11997260-F4.jpg": {
+   "sha256": "0f7b873c37812b5f2b5f8296df20db655726389eba22c59af15caf934824edac",
+   "size": 341599,
+   "etag": "e7bad1e5dbf585859d03ca58916e0549"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/3698_voi-hoa-bao-day-thi-hac-mac_Fundus-FAF_PMC11997260-F1.jpg": {
+   "sha256": "ed2db5d268662c992ed65ed5af87e9a1e68feef4035a8c94808ca2498d39fc19",
+   "size": 489729,
+   "etag": "bfbb96f082595f3c4578b5b376d9ab03"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/3698_ONS-MRI_PMC13702578-F1.webp": {
+   "sha256": "3b44b0576a57110c3b6cd2bac58eb207cba8ecca8dc4b4c7ca3ecb9d43de16be",
+   "size": 161242,
+   "etag": "a9048b0017d17df327752adf648b5bb6"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/3698_voi-hoa-bao-day-thi-hac-mac_Bscan_PMC11997260-F2.jpg": {
+   "sha256": "3add9807e5fd2338b0bde57f3d6addcf26dfbe27bc4c572c2422a228a9b98f64",
+   "size": 378851,
+   "etag": "4869d621c0b21a33f1956eb9b34d5ece"
+  },
+  "3698-voi-hoa-bao-day-thi-giac-hac-mac-o-tre-nf2/images/composite_3698_bscan-ct-mri.jpg": {
+   "sha256": "b00ccabbad591dae3f92bbd66ff9804229cc035427b5ac2086bf7776086003f3",
+   "size": 141502,
+   "etag": "916b34bcd8974b105a890ded8aaf1b95"
   }
  },
- "generated_at": "2026-12-24T07:25:33Z"
+ "generated_at": "2026-12-24T09:23:25Z"
 }
