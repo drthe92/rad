@@ -42710,7 +42710,37 @@
    "sha256": "5611d0ff1cbfd6ac331ff6ec7d490e9883fde50e744e3706085778e846e19ff5",
    "size": 354650,
    "etag": "2615b65529b898d7295802c08f1e2f37"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_So-do_PMC12469556-F1.jpg": {
+   "sha256": "81eb4ddb442a59a39ea7ea075f30e73a290a6e592b49ae81bd9e8e7da2cfd265",
+   "size": 91978,
+   "etag": "5b101a7007f919c8a087cb1a15d7d586"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_Mi-Demodex_PMC8166728-F2.jpg": {
+   "sha256": "2debae16f9d1590e345d063ea1d2d9fa4934f0fbee605efbe76222d48ec11a87",
+   "size": 119515,
+   "etag": "34ea73d1cb415f44ae49e02590c0a5a4"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_AS-OCT_PMC10075387-F2.jpg": {
+   "sha256": "d7e2b87f8dbcbf8e6c30b23c78c2733f7d86da0a7e396865eee95aea2e727afa",
+   "size": 147224,
+   "etag": "394b61368eeb7b5d33d99bd73a5175bb"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_IVCM_PMC8117565-F1.jpg": {
+   "sha256": "6686d2140dc96385eec8232050b27240864acb8a269b23f0ed6555432c5135eb",
+   "size": 177438,
+   "etag": "82946e206a6b45983f5cf57eb84f33ef"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_Nhuom-ba-thuoc_PMC10276680-F1.jpg": {
+   "sha256": "e27b1443323cc660ca53d8bfe1411fab88cbdb4c676660f78c2ab949cec35167",
+   "size": 159008,
+   "etag": "359f5627a8a1dc0b135e5cc6d8933a3f"
+  },
+  "3686-kho-mat-do-hoi-chung-sjogren-nguyen-phat/images/3686_kho-mat-sjogren_Sieu-am-tuyen-le_PMC12215119-F1.jpg": {
+   "sha256": "eff21d48a6ad236316d214d1b631c7edc053abffd9d2cfd061b8e65ace8ab755",
+   "size": 202294,
+   "etag": "2aa95df6cf6aeb4d7a1fdfe1ad0e5d4e"
   }
  },
- "generated_at": "2026-12-24T15:23:17Z"
+ "generated_at": "2026-12-24T17:43:38Z"
 }
