@@ -42665,7 +42665,52 @@
    "sha256": "0670460f2cb438c51188a9594ce2f6e279f595362b7499c4dccf0a0a690e9d72",
    "size": 323864,
    "etag": "2c7a66c46202b35576ce8db59e9b1df9"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_CTA-CT_PMC6768621-Fig3.jpg": {
+   "sha256": "c1cc868ece09d25ec1e18dba7b9300c89ea0157bef11b217386861f1a03bfd32",
+   "size": 56830,
+   "etag": "9f214c4e315071b311f4a1ec3b76a3a9"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_DWI-MRA_PMC12416224-Fig3.jpg": {
+   "sha256": "275be94584ba6c98cb9f0f43af82c76257ec1194012c0edb61495274bc3f48ec",
+   "size": 63265,
+   "etag": "f6ad8e8ac0279d5bf54a211e4b4a5a85"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_DSA_PMC8799402-Fig1.jpg": {
+   "sha256": "d4b4785842620ba4896e8ac3c317e8a9001bf0d166aab8202c9d750f2ec5422d",
+   "size": 139012,
+   "etag": "9c8f85fe07dad62c0534e719d9204442"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_Endoscopy-DSA_PMC9479563-Fig1.jpg": {
+   "sha256": "181a354c3ee7a04a12b0a14dd5ed7bd19225193b2d4fe33598eb4131c4cbec9b",
+   "size": 142415,
+   "etag": "066180721639b82883945a9c26d44da4"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_MRI-MRA-CT_PMC12416224-Fig1.jpg": {
+   "sha256": "e836aa5155ea041bfcdeef0b29c2d36d08be021202d01002b82bd53e9f86b1cf",
+   "size": 81612,
+   "etag": "83b7a2039b1f85784bfba25d8448ea6f"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_DSA-PAO_PMC12416224-Fig4.jpg": {
+   "sha256": "808a30cba92a3ebbddb7d0382f038a3ffa86656e85787a6686dd09f82316a2b2",
+   "size": 99029,
+   "etag": "45dcf7b0fcb40bf800afcaa5e83d311e"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_T2-MRA_PMC6032481-Fig2.jpg": {
+   "sha256": "ae23a6d3e1a5bd3edcec32e6ee438ca32a79b4db3d045a97894cb8dbef700057",
+   "size": 42762,
+   "etag": "7fa7e52fc6b0ac76cbb8cc8ba7ce043f"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_CT-MRA_PMC12320731-Fig1.jpg": {
+   "sha256": "1cbd9fb07b8d3bd32312786e38ebc3d668073b9e6a65318f6c894d597ec6edf2",
+   "size": 175723,
+   "etag": "f9e7108c155a654132dc569175a19a4d"
+  },
+  "3699-phinh-mach-canh-trong-do-nam/images/3699_phinh-mach-canh-trong-do-nam_DSA_PMC12320731-Fig4.jpg": {
+   "sha256": "5611d0ff1cbfd6ac331ff6ec7d490e9883fde50e744e3706085778e846e19ff5",
+   "size": 354650,
+   "etag": "2615b65529b898d7295802c08f1e2f37"
   }
  },
- "generated_at": "2026-12-24T13:23:13Z"
+ "generated_at": "2026-12-24T15:23:17Z"
 }
