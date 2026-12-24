@@ -42630,7 +42630,42 @@
    "sha256": "d5cb979ede0a101ce42fc7edb1dbf05dc0dc9ba00396335cd8796019c47c2653",
    "size": 130482,
    "etag": "286e41e3107a7b50a0adbc0d454442dd"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/composite_3685_livedo-blue-toe.jpg": {
+   "sha256": "2d7aba747280855a9f075eb030dc689f0da74befbddaf150e52e56ac363f7b43",
+   "size": 104057,
+   "etag": "154450d53edab1f5c2550f40685308ad"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_DWI-multifocal-infarct_PMC12470907-F5.jpg": {
+   "sha256": "c12229887f6c355264fe23a7b492176ad93f49022cbd41eef63e1cc64d4af18d",
+   "size": 35408,
+   "etag": "902e26d27fb19f85a51af1b44011be44"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_Livedo_PMC12470907-F6.jpg": {
+   "sha256": "fe26a2f666fbcda7702fca9735224c4f5dd2848ea76ea05029eaa55bc8edeeb9",
+   "size": 97991,
+   "etag": "80e9c6571daaf2b706d39dc9b19fdce0"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_Blue-toe_PMC13717815-F2.webp": {
+   "sha256": "9b8bff6df5ac151c79c5927a7d459264677cee775f0584197a8ea064fe02d15c",
+   "size": 127560,
+   "etag": "950fb16647918366f17c382137e10b4a"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_Fundus_PMC12492728-F3.jpg": {
+   "sha256": "5f1a47114327705749cbae7e572891b1e884042c971e620d189b6e5e22572825",
+   "size": 114537,
+   "etag": "393df5b904361bf2e129efd03f5803ed"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_CT-shaggy-aorta_PMC12470907-F2.jpg": {
+   "sha256": "78e9e739a02fc6aa42543f325e084717eb3246075ebdb6141fec7dcf86650ab7",
+   "size": 127498,
+   "etag": "c1241bfea7431b984a787206d2872ccf"
+  },
+  "3685-hoi-chung-thuyen-tac-cholesterol-toan-than/images/3685_thuyen-tac-cholesterol_Biopsy-cholesterol-clefts_PMC13717815-F3.webp": {
+   "sha256": "0670460f2cb438c51188a9594ce2f6e279f595362b7499c4dccf0a0a690e9d72",
+   "size": 323864,
+   "etag": "2c7a66c46202b35576ce8db59e9b1df9"
   }
  },
- "generated_at": "2026-12-24T11:22:26Z"
+ "generated_at": "2026-12-24T13:23:13Z"
 }
