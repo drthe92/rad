@@ -42780,7 +42780,42 @@
    "sha256": "f0fdad0df48f04e750164a889aaec28cb75335b5127d7ad35730add75ddd53a6",
    "size": 113720,
    "etag": "408afa836e138d8d0909833c01928217"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_OCT-FAF_PMC10743067-F5.jpg": {
+   "sha256": "0dc0748335953c68318e690314ed5381d0255130e495d14ba75e31b70517c6e5",
+   "size": 82880,
+   "etag": "3377442f68c8ab73ea7eee580d76eeae"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Viem-vong-mac-hac-mac_PMC10743067-F4.jpg": {
+   "sha256": "0d28a86a950dfc21ffbff1adac77def28b73b5b74759fe3993da8902db442508",
+   "size": 81150,
+   "etag": "d17b4b31ca27b131764a3012a8e610e2"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Giun-trong-DK_PMC13584804-F1.webp": {
+   "sha256": "0356730a3b60f555db2eb5faa6f5d3f858d9cb18c9fe233ac5d2385c5322a66b",
+   "size": 123638,
+   "etag": "994406c4b95f884646feb5258dc4320a"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Tract-voi-mong_PMC10743067-F1.jpg": {
+   "sha256": "1f28d178c061cd8a1b86a11900a732bbb3411536c35790a73e2be00f2b77567d",
+   "size": 110732,
+   "etag": "649a97eba594dd3aba2eb53fcbc141ed"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Viem-mang-bao-dao_PMC7350502-F4.jpg": {
+   "sha256": "759cc31564d5ca38084a299cf8ba47e53e392936985fd3e6fcd466de4b5f0294",
+   "size": 48363,
+   "etag": "5a0661df0692832aba97e5589689040e"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Day-mat_PMC3206119-F4.jpg": {
+   "sha256": "35eeeb39eda9a8af390ba688b7eebcacf00bdc2d7139f0a2b45904d3abc77d40",
+   "size": 93488,
+   "etag": "f698bf2015442130e574271777622bc1"
+  },
+  "3687-benh-mat-do-giun-chi-onchocerca-volvulus/images/3687_onchocerciasis_Giac-mac-xo_PMC3206119-F3.jpg": {
+   "sha256": "43e8c3d5529474c3eac00e7605d09e452f0d78861f7304b2cbd827fc6e37d830",
+   "size": 144537,
+   "etag": "3055a7668134310dd3719a367d18c003"
   }
  },
- "generated_at": "2026-12-24T19:31:01Z"
+ "generated_at": "2026-12-24T21:24:04Z"
 }
