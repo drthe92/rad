@@ -42405,7 +42405,52 @@
    "sha256": "83a7c83d95667f2960dcae9fe69ee6243db5374199458b434af89302ef03ef55",
    "size": 123212,
    "etag": "f8db2a9bce1a187285f621d4c9f2c220"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Confocal_PMC5052328-Fig2.jpg": {
+   "sha256": "33f35a0b656317feb7d0d4681a4258b2b709118b5042f626de6378e72ef9684a",
+   "size": 67121,
+   "etag": "b3075b877deccec8bf6d413a1f20b2bc"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Clinical_ASOCT_PMC13191351-Fig1.jpg": {
+   "sha256": "5bf543dda18e00da29e3e64a08f8287a6a08cff57ec4c9f14b9fd1195316d9d5",
+   "size": 94956,
+   "etag": "69a65613af581ce2f1cc47e9f83abf8f"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Contrast_PMC10433047-Fig3.jpg": {
+   "sha256": "94af30c7b12dd1cb9651544c1e89ddd418f28becfcc514ebb94ce904e77d633d",
+   "size": 76360,
+   "etag": "d7ddea7036c6554930cffbc8736e59a8"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_ERG_PMC5052328-Fig8.jpg": {
+   "sha256": "81f0d8896115a43dfe930e9216e6d8a2d4ab150813e482b8cca56df021a1645d",
+   "size": 130026,
+   "etag": "48731dcdb0d97956c24d06b84fbce54a"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_ASOCT_PMC13734971-Fig2.webp": {
+   "sha256": "b47d8b1eeeba8795001c1df80371ff9eb0adbcc117fc3661b353ab3eeb4e7a5d",
+   "size": 206706,
+   "etag": "09f6f4ad0291b66448eecd626be4c784"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Clinical_PMC13734971-Fig1.webp": {
+   "sha256": "881d0ae1071df24abbae65423df9e129b04215bff54727cc850d755def5cf142",
+   "size": 56288,
+   "etag": "a3a901df171f7ec8f2f776e7ade285f5"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Histology_PMC13734971-Fig6.webp": {
+   "sha256": "f6e24ebf596f036f5bd7e4a81dfa94f2a290778aca531cfb641cff7ddb1877b1",
+   "size": 275734,
+   "etag": "215797fe48203090b941be1ae1a086a1"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Clinical_ASOCT_IVCM_PMC10433047-Fig2.jpg": {
+   "sha256": "6c94a7d8ce6eb49d37819b299a81a72bdaab199bd114d5021a208fbd4083f03e",
+   "size": 159852,
+   "etag": "b4b9dafb3ffbcec0f95caf8920875105"
+  },
+  "3612-quang-bac-mat-ocular-argyrosis/images/3612_argyrosis_Multimodal_PMC8486032-Fig1.jpg": {
+   "sha256": "1b33e2d26bf19f43265b13e53bc4ff8d2c5e2d0867cb826139a5de40f54f79a9",
+   "size": 113798,
+   "etag": "10243736282cb66b53bc5a78bdfc4d31"
   }
  },
- "generated_at": "2026-12-23T23:23:59Z"
+ "generated_at": "2026-12-24T01:18:11Z"
 }
