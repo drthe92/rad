@@ -43085,7 +43085,32 @@
    "sha256": "9b56ff9a87a24c2ec65cebe7bbf6f25b4d9ba90b780f17da69987fa9d9cef859",
    "size": 49261,
    "etag": "0ad47d4c3dee01831a8567f5cb6818ad"
+  },
+  "3701-benh-mat-trong-hoi-chung-menkes/images/3701_benh-mat-trong-hoi-chung-menkes_MRI-nao_PMC11202368-F2.jpg": {
+   "sha256": "6456e6a518293661df959ece0e9060cc44421883e952611132803264a36253f4",
+   "size": 122558,
+   "etag": "c2ca784e94a05b3d3f3b9d961464a462"
+  },
+  "3701-benh-mat-trong-hoi-chung-menkes/images/3701_benh-mat-trong-hoi-chung-menkes_Toc-pili-torti_PMC11090648-F1.jpg": {
+   "sha256": "f894fad121b035a59379193144af02b9bb7b9104bc2e6bfb5460986409043561",
+   "size": 170037,
+   "etag": "6d7422bb7ff2f55cf1ed78a3f8ecd085"
+  },
+  "3701-benh-mat-trong-hoi-chung-menkes/images/3701_benh-mat-trong-hoi-chung-menkes_Chuyen-hoa-dong_PMC8861833-F4.jpg": {
+   "sha256": "6ef8c3f22c33ba6f36e7cbf5e9aff218ffc458b5c998b0bef45f2df0b7bede1b",
+   "size": 383204,
+   "etag": "886f2dee4e8e2a67d37396eaaf105a2b"
+  },
+  "3701-benh-mat-trong-hoi-chung-menkes/images/3701_benh-mat-trong-hoi-chung-menkes_Toc-xoan_PMC11202368-F1.jpg": {
+   "sha256": "11c18e8734bdb28cdae23a9e4452896e78995875f2f12834e6763a0e63e1e1d4",
+   "size": 63845,
+   "etag": "4b1be9142277fa5a822053046da9e9c6"
+  },
+  "3701-benh-mat-trong-hoi-chung-menkes/images/3701_benh-mat-trong-hoi-chung-menkes_So-do-co-che_CC0.png": {
+   "sha256": "6671e3e2d7a4de17d1a91a0fff881605f52647b0b6ba276d31a7930a5c78c15f",
+   "size": 254015,
+   "etag": "4e34151be5a7030591986aa7396c2a93"
   }
  },
- "generated_at": "2026-12-25T07:35:03Z"
+ "generated_at": "2026-12-25T09:29:49Z"
 }

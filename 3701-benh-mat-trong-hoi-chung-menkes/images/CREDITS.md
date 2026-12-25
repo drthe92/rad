@@ -1,0 +1,23 @@
+# CREDITS — ảnh bài 3701 (Bệnh mắt trong hội chứng Menkes)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không ghép, không đổi màu, không tô lại nhãn/mũi tên**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu trên toàn văn bài gốc ngày **2026-12-25**. Ngoài ra có **1 sơ đồ tự vẽ CC0** (ghi rõ nguồn số liệu, không sao chép ảnh bệnh nhân).
+
+| File | Hình gốc / nội dung | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3701_benh-mat-trong-hoi-chung-menkes_So-do-co-che_CC0.png` | Sơ đồ cơ chế – biểu hiện mắt – chẩn đoán; tự vẽ bằng Pillow, chữ tiếng Việt, số liệu từ PMID 12153799, 9627659, 1245386, 151706, PMC8861833, PMC13236351, PMID 15902551 | **Tự vẽ (nhóm biên soạn)** — không lấy từ bài có bản quyền | **CC0 1.0 (Public Domain Dedication)** (https://creativecommons.org/publicdomain/zero/1.0/) | Sơ đồ mới; không sao chép ảnh bệnh nhân; được phép tái sử dụng tự do |
+| `3701_benh-mat-trong-hoi-chung-menkes_Chuyen-hoa-dong_PMC8861833-F4.jpg` | Fig. 4 — “Copper metabolism in the intestine (upper figure) and brain (lower figure) in patients with Menkes disease…” | *Molecular Genetics and Metabolism Reports* 2022;31:100849 — **PMC8861833** — DOI **10.1016/j.ymgmr.2022.100849** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8861833/ | **CC BY-NC-ND 4.0** (https://creativecommons.org/licenses/by-nc-nd/4.0/) | **Nguyên bản** — giữ nguyên hai sơ đồ trên/dưới và chú thích gốc; **không cắt, không ghép, không đổi màu, không chỉnh sửa**; dùng phi thương mại, ghi công tác giả gốc và giấy phép |
+| `3701_benh-mat-trong-hoi-chung-menkes_Toc-pili-torti_PMC11090648-F1.jpg` | Fig. 1 — “(A) Normal hair at 3 months of age; and (B) hair strand at 9 months of age with classic pili torti seen in Menkes disease.” | *Arquivos de Neuro-Psiquiatria* 2024;82(5):1–2 — **PMC11090648** — DOI **10.1055/s-0044-1786761** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11090648/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nguyên hai panel A/B và nhãn |
+| `3701_benh-mat-trong-hoi-chung-menkes_Toc-xoan_PMC11202368-F1.jpg` | Fig. 1 — “The infant has short, sparse, coarse and kinky hair on the back of the head.” | *BMC Pediatrics* 2024;24:411 — **PMC11202368** — DOI **10.1186/s12887-024-04885-x** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11202368/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, không chỉnh sửa |
+| `3701_benh-mat-trong-hoi-chung-menkes_MRI-nao_PMC11202368-F2.jpg` | Fig. 2 — “Cranial MRI images. (a-b) Axial T1WI shows delayed myelination… (g-i) MRA shows increased tortuosity of the internal carotid, anterior cerebral, middle cerebral, posterior cerebral, vertebral and basilar arteries.” | *BMC Pediatrics* 2024;24:411 — **PMC11202368** — DOI **10.1186/s12887-024-04885-x** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11202368/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản, giữ nguyên các panel a–i, mũi tên và nhãn |
+
+## Ghi chú
+
+- **Bốn ảnh bệnh nhân/đồ họa từ ba bài PMC open access**: **PMC8861833** (Fig. 4 — CC BY-NC-ND 4.0), **PMC11090648** (Fig. 1 — CC BY 4.0), **PMC11202368** (Fig. 1, Fig. 2 — CC BY 4.0) + **1 sơ đồ tự vẽ CC0**.
+- **Không tạo composite**; giữ nguyên từng ảnh, nhãn, mũi tên của tác giả gốc. Ảnh **CC BY-NC-ND 4.0** chỉ hiển thị nguyên bản, không cắt/ghép/chỉnh sửa, ghi công tác giả gốc và giấy phép, dùng phi thương mại.
+- **Không ghi tên tác giả** trong CREDITS/bài; chỉ dùng tạp chí + năm + PMCID/DOI theo quy tắc trung thực nguồn.
+- **Ghi chú bệnh cảnh:**
+  - **PMC8861833 Fig. 4** là **sơ đồ cơ chế chuyển hóa đồng** ở ruột (trên) và não (dưới), **không phải ảnh mắt**; dùng để giải thích vì sao thiếu đồng toàn thân/não dù đồng ứ ở niêm mạc ruột và hàng rào máu–não.
+  - **PMC11090648 Fig. 1** là ảnh **soi tóc** của trẻ Menkes: tóc bình thường lúc 3 tháng (A) và **pili torti** lúc 9 tháng (B), cho thấy tóc có thể chưa bất thường ở giai đoạn sớm.
+  - **PMC11202368 Fig. 1** là ảnh tóc ngắn, thưa, thô, xoắn ở trẻ Menkes; **Fig. 2** là **MRI–MRA sọ** với chậm myelination, tổn thương dạng u thùy thái dương, tăng T2-FLAIR/DWI hạch nền, teo tiểu não và **mạch nội sọ ngoằn ngoèo**.
+- **Sơ đồ CC0** minh họa cơ chế–biểu hiện mắt và phân biệt thể thủy tinh; **không phải ảnh bệnh nhân**. Số liệu trên sơ đồ lấy từ các nguồn ghi ở footer sơ đồ và `sources.md`; đây là **sơ đồ giáo dục**, không dùng chẩn đoán độc lập.
+- **Ghi chú số liệu:** số liệu trong bài lấy đúng từ toàn văn/abstract/bảng của các PMCID/PMID/DOI trong `sources.md`; chỗ chưa có bằng chứng ghi “chưa rõ”, chỗ suy luận thực hành gắn **[suy luận]**.
