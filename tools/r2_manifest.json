@@ -43140,7 +43140,52 @@
    "sha256": "ed07df8771768665e7b3065c09b252394d07a62c4e6114fd07aec4437778339a",
    "size": 207141,
    "etag": "d4ff57b7d58ad703a3c10bd185adf182"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_PE-tube-position_PMC8131069-Fig1.jpg": {
+   "sha256": "c7350ac1748220d49df3388ed50dd2a7f537afff4f60771d28580bcc7db008ea",
+   "size": 66099,
+   "etag": "3241c1adff4776f0a679887fdd7f660b"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_PE-after-AL-correction_PMC13189341-Fig3.jpg": {
+   "sha256": "78f283c1cfbf561a746b8c4d2d1edcf9e4ba2371d1c1c2a1da28b1cdb8752849",
+   "size": 56979,
+   "etag": "ca3f3fed2e0513c92cfb777989431552"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_Biometry-change_PMC13207907-Fig3.jpg": {
+   "sha256": "116527f275d5336d0b544db215b0026a2971d6b62bd0548cebe2504a12f77d44",
+   "size": 62619,
+   "etag": "312ed5dad769632e9f26ea2f5430c961"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_FE-formula_PMC13207907-Fig1.jpg": {
+   "sha256": "9d12345636453f73eb2dc4461b308d2606f5a03716947ce3a86dfdb2cabc72f6",
+   "size": 66898,
+   "etag": "a2c5d0052b3f0e5a8c2047be8e59c2c1"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_Hypotony-Venn_PMC13015807-Fig4.jpg": {
+   "sha256": "f42c241b0f171c880b34488e7c2f237750eb7ebfde1ad07560c36afd2f60aed2",
+   "size": 82032,
+   "etag": "e09945d892b491d279709dc1d3872756"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_Refractive-surprise_PMC8131069-Fig2.jpg": {
+   "sha256": "f981c80912cbe353093c591a12714e982087bd146126a9ce93964b8b4f83c9b7",
+   "size": 48317,
+   "etag": "0cf3741a73920830c0f7242c4c2de9c1"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_Refractive-vs-AL_PMC8770753-Fig2.jpg": {
+   "sha256": "e3586d18eb2667acef2961636c7ee9603b10543b0fd5af14e7d26a5788ebcc57",
+   "size": 104060,
+   "etag": "d88d75922e86866b384b3d04febf1265"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_AL-vs-IOP_PMC13189341-Fig1.jpg": {
+   "sha256": "c73e37b126348c3c90a06d837bebc5291868277ee6edd5a70e59fcf24dcc63ea",
+   "size": 63672,
+   "etag": "641224eaa55a825e0cc4b4e09a86c802"
+  },
+  "3703-sinh-trac-iol-sau-ong-dan-luu-thuy-dich-va-trabeculectomy/images/3703_sinh-trac-sau-gdd_ACD-PreserFlo-TLE_PMC10940033-Fig5.jpg": {
+   "sha256": "091d6bb385f93ccfba64a58809257474d9c8bb79d015d63d56772a320c5cb16d",
+   "size": 55536,
+   "etag": "8f16831c953b5bb251d0408fda52a183"
   }
  },
- "generated_at": "2026-12-25T11:26:03Z"
+ "generated_at": "2026-12-25T13:26:34Z"
 }
