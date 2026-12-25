@@ -3616,3 +3616,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-25: viết bài **3703** (sinh trắc và công suất IOL sau GDD hoặc trabeculectomy; 9 ảnh PMC CC BY/CC BY-NC/CC BY-NC-ND; verify 9/9; push fefaa97a).
 - 2026-12-25: flip 9819 (3703) → xong; append khoảng trống 3736 (nhiễm trùng/viêm nội nhãn liên quan GDD, check_duplicates OK); chạy split_backlog --auto.
 - **2026-12-25** — viết **3704** đục thủy tinh thể do xạ vùng yên/nền sọ (PSC, thời điểm phaco, sinh trắc–IOL, nguy cơ mất bù giác mạc; 8 ảnh CC BY/CC BY-NC-ND, 9/9 verify PASS); flip xong + append gap **3737** (đục thể thủy tinh do corticoid).
+- 2026-12-25: gộp 9819/3705 (trùng chủ đề) — nâng cấp bài **3202** viêm giác mạc do microsporidia (thêm mục 7, ổ dịch/đường lây qua nước, MISIK, pilot fumagillin 0,007%, 5 ảnh mới; verify 9/9); flip 3705 → gộp/xong; append khoảng trống 3738 (Gnathostoma mắt, check_duplicates OK); chạy split_backlog --auto.
