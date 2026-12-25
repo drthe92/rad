@@ -42910,7 +42910,57 @@
    "sha256": "ea00f6551726d2e1824b0909a97ca6d2366e5e6b8186d77bc6145976cc5b333d",
    "size": 135440,
    "etag": "01819b5e9618280486abe3ae5dfbfb6d"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-vong-mac-tien-trien_PMC3605073-F2.jpg": {
+   "sha256": "992d192c919321ede495f0f4e4fe655ab63dc7de2c4155a21a75136dc31fc647",
+   "size": 37791,
+   "etag": "c67895a5c6b8ca3d705ee0f1017c5777"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-vong-mac-steroid_PMC13850882-F3.webp": {
+   "sha256": "293669ea52bd2f6c46453b029c50de75029d33eca251e18602ac2c31bb01df03",
+   "size": 36616,
+   "etag": "9a43dd0ee599a864234412e4a1359885"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Liet-day-VI_PMC11568273-F1.jpg": {
+   "sha256": "99d4e894a81553b3a9e73b08b6037a3ded32c83cb82cce75f7dc11c912e011ff",
+   "size": 78691,
+   "etag": "c006be292166d42e68c15c267dd2dc3d"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Loet-giac-mac-dang-nhanh_PMC9336606-F1.jpg": {
+   "sha256": "0ae84b0655964d4cfd6066b8adaaa11ad08b6cf369d1c31a3762e6dc1a971fa7",
+   "size": 67449,
+   "etag": "edb6d9a0b82008317dab35b550af1b09"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-mo-te-bao-truoc-han-hoc-mat_PMC13286566-F1.jpg": {
+   "sha256": "9fb8e5dc82997e2dbddda7bb713079549865bd9090bbbf9955187c8304c7f95e",
+   "size": 80568,
+   "etag": "1ea64c90c7cc3c66f7161489a138d287"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-mang-bao-dau-truoc_PMC3605073-F1.jpg": {
+   "sha256": "99ef947653cee47b99f8d76b3e2ac48ac77f0f037859ed2a4c4a673dee16b1fe",
+   "size": 151237,
+   "etag": "a1c470265f63e7e580c024806006c5b5"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_OCTA-thieu-mau_PMC5778553-F3.jpg": {
+   "sha256": "3df404b139ebb6edcd9ce396e5a195140502c6d29c6564618688af2462c87bdd",
+   "size": 167256,
+   "etag": "0bb670cc9648c622b4a5689f20dcffcb"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-cung-mac-truoc_PMC9065590-F1.jpg": {
+   "sha256": "38f0cbf36224b39970875b44a9cccef6346a9bf2cd02d901a26e6a95b0eb4bde",
+   "size": 233372,
+   "etag": "3f84030323770a4fe8d40db751b32d57"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Vong-mac-mac-tinh_PMC5778553-F1.jpg": {
+   "sha256": "8e0df17543abff6da12875ac10c8ff1a6c0ff9fc2a4e87ab103eefbee67af0fe",
+   "size": 41464,
+   "etag": "6b1073259bc4a2a44f28b53e5bb231b5"
+  },
+  "3694-benh-mat-do-chikungunya/images/3694_benh-mat-do-chikungunya_Viem-vong-mac-tre-2-tuoi_PMC13499349-F2.webp": {
+   "sha256": "533b5a76a3e995bc20f6d0459b942d855e46596ef7f248c1e362ac80885f2981",
+   "size": 57236,
+   "etag": "41ac6e7622aff82c13e31b410c935995"
   }
  },
- "generated_at": "2026-12-25T01:25:06Z"
+ "generated_at": "2026-12-25T03:25:47Z"
 }
