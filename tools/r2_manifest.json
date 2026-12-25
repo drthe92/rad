@@ -42865,7 +42865,52 @@
    "sha256": "6d8337042697c28e8ca88ed1797356e0b5509a319c001acae6f371ad5d62bd94",
    "size": 527985,
    "etag": "fa2328297e15dc2ff339abe325e5cdc8"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-co-che-megalin-PMC5118406-Fig1.jpg": {
+   "sha256": "6edeeeb62cbe9fcc984799ceb9053b6fbb48d88a1173a7f377bf83cd2d7b7a79",
+   "size": 159675,
+   "etag": "1a27867bbd769ce80ec7198cfdbb1e11"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-lenticonus-sau-SlitLamp_PMC10798395-Fig3.jpg": {
+   "sha256": "ee22d1654ace1fdf00587bcd4ef1b19d4a839db43c2d24c2c674247de0d0415f",
+   "size": 68189,
+   "etag": "4a06efb53af77def7758b903dad171e4"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-duc-va-trabeculotomy-PT_PMC9283680-Fig2.jpg": {
+   "sha256": "58edfac22724e50ff2349fcf8d78b55d09bd84b1e2ce4c037c26e32a67231f68",
+   "size": 79162,
+   "etag": "b0d7c11a87b5eae5f181c392f8e36f3e"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-bien-the-OCRL-PMC5431454-Fig5.jpg": {
+   "sha256": "f07fdb6e07f63f22c085e4977a2ac4bdd695a3847c5e4ee2f264d5d01c5a2b88",
+   "size": 117221,
+   "etag": "e75df29deef341ae4a29eeff3ada55d7"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-gia-pha-va-dan-luu-GP_PMC5431454-Fig1.jpg": {
+   "sha256": "c63424b1a9271d09c313f420d92652590172d61b7bef4ed77aef7ee24efa918a",
+   "size": 181292,
+   "etag": "5acb578df97bfb55eb702e319564a625"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-hau-phau-SlitLamp_PMC9283680-Fig3.jpg": {
+   "sha256": "c65d19a23c34b0a1f88727955483aa56a81d086bda33adc6ca2c6443767831e0",
+   "size": 102080,
+   "etag": "2e2e40e83d2bbd6cea40e79388f2b088"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-OCRL-mien-dich-huynh-quang_PMC5431454-Fig3.jpg": {
+   "sha256": "ef4b9754fea73bd2a5910bc94807b3714a415c3f1e173d6448172023d6907d76",
+   "size": 769747,
+   "etag": "54f73598b4638da81080a15ad62ab20c"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/3639_lowe-giai-phau-hoc-GP_PMC5431454-Fig2.jpg": {
+   "sha256": "378474ee5b410bcfd278396a019fed2f5f8ef683cade9bf1ac61201339e80873",
+   "size": 638149,
+   "etag": "1379ad5e628c725961f13299ec2c8c2c"
+  },
+  "3639-benh-mat-trong-hoi-chung-lowe/images/composite_3639_lowe-duc-glaucoma-hau-phau.jpg": {
+   "sha256": "ea00f6551726d2e1824b0909a97ca6d2366e5e6b8186d77bc6145976cc5b333d",
+   "size": 135440,
+   "etag": "01819b5e9618280486abe3ae5dfbfb6d"
   }
  },
- "generated_at": "2026-12-24T23:23:54Z"
+ "generated_at": "2026-12-25T01:25:06Z"
 }
