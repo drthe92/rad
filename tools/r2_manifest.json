@@ -43250,7 +43250,47 @@
    "sha256": "40005122df0b48cbe001a6177090624c9e20b1d54ce1c7c232ff3a130ee461dd",
    "size": 107361,
    "etag": "1dff3cb4555d3518bae2ab709768bb00"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_VKH-OCT_Vaccines-2022-PMC9698606-F1.jpg": {
+   "sha256": "217004aec460a6829b0674f34344ca6492ca56ffad83518ceac75352fd9d815b",
+   "size": 79505,
+   "etag": "315e3334947a1ce1fa60a201c0c9ea9a"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_APMPPE-sau-corticoid_BMCOphth-2023-PMC10206362-F4.jpg": {
+   "sha256": "bace1df3d43818e3afdd761cee98465168804ac8b8cf73fef3f1e44ee09cf353",
+   "size": 119894,
+   "etag": "a3290a52c45d3f9a6613c61ee2b27fea"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_Co-che_SJ-2024-PMC11789731-F2.jpg": {
+   "sha256": "ca1d3b189b3a31ef035cd49ff6d6b15eaf2da058d8d50eb6ebc02713c492c127",
+   "size": 182482,
+   "etag": "5e519fd9f4a3fe3a30ea55c87e39ae94"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_MEWDS-OCT_Vaccines-2022-PMC9695693-F2.jpg": {
+   "sha256": "4be36219919be377227f8c8a5ae7cb98af43d94a82070fd6614bed073beb7eb8",
+   "size": 68729,
+   "etag": "f552bb429ddbda5953f9716c2e39a540"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_APMPPE-FA-ICGA_BMCOphth-2023-PMC10206362-F2.jpg": {
+   "sha256": "489d52d208016f1db264a366009dfbfe3f0c8b12ab3012580137bb0b35f26ba0",
+   "size": 142482,
+   "etag": "75a51213b2ce55e9bc3bea52f8d0faf3"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_APMPPE-day-mat_BMCOphth-2023-PMC10206362-F1.jpg": {
+   "sha256": "247a4a64436df081b7006ac62df1f08948afd35b7b4f323bdd3c914f67cdf79c",
+   "size": 161319,
+   "etag": "01588a707ce91ab86a458e1baa5e8313"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_AMN-PAMM_OCT-OCTA_TurkJO-2023-PMC10286837-F1.jpg": {
+   "sha256": "54552190148316fd2d968b83a87e2a46cd11b0ffc96cd5a32b45774f5d2428f4",
+   "size": 164479,
+   "etag": "8fbf8e5a2e2bafc6f799d04fab6038f4"
+  },
+  "3708-benh-mat-sau-vac-xin-covid-19/images/3708_mat-sau-vac-xin-covid-19_VKH-CSC-OCT_Vaccines-2022-PMC9698606-F2.jpg": {
+   "sha256": "6e42df08eccfdf43a690ab083c4c36e20cd99b4e5ccc6af38cd1797fb1d8b05a",
+   "size": 83387,
+   "etag": "2c81d4218fdc0f1d52efe2abf55740c3"
   }
  },
- "generated_at": "2026-12-25T17:22:32Z"
+ "generated_at": "2026-12-25T19:20:56Z"
 }
