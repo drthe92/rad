@@ -43225,7 +43225,32 @@
    "sha256": "50281c7946d6658dab6337dc5b93e91393c1e917fbf3b66945280cddeb548c5e",
    "size": 59853,
    "etag": "778df5c19c98aaddc0d6159e1ebc9301"
+  },
+  "3202-viem-giac-mac-do-microsporidia/images/3202_viem-giac-mac_MKC-ASOCT-IVCM_PMC10621313-Fig2-CCBY.jpg": {
+   "sha256": "5e7e53edc6b0280bc0db71d1276db764dc5e2024f37a60f85e61ea7dc886720f",
+   "size": 25854,
+   "etag": "faf59008025f744a98dbef60f45bc69d"
+  },
+  "3202-viem-giac-mac-do-microsporidia/images/3202_viem-giac-mac_ZiehlNeelsen_PMC7196102-Fig5-CCBYNC.jpg": {
+   "sha256": "e02e2a904084f52ce985ac3f39687084a0170b2d903456c5a6a33ae61532c331",
+   "size": 82494,
+   "etag": "8ead55fa39ccf8c1c0121dd9222b3a5e"
+  },
+  "3202-viem-giac-mac-do-microsporidia/images/3202_viem-giac-mac_MKC-bao-tu_PMC10621313-Fig4-CCBY.jpg": {
+   "sha256": "c9d94de6fae740bc63e7c5fcdb4eccad4e46018da61377c392ffcb588d527adf",
+   "size": 45165,
+   "etag": "9f429778024a909e617fd55e471f6b7e"
+  },
+  "3202-viem-giac-mac-do-microsporidia/images/3202_viem-giac-mac_MKC-dien-giac_PMC10621313-Fig1-CCBY.jpg": {
+   "sha256": "f91a5276de8fc655105bd24c65dd682d865c34191eb1b66aa8840f83db858cab",
+   "size": 43128,
+   "etag": "f47ddc1bb88f9416564820fa6eb1c133"
+  },
+  "3202-viem-giac-mac-do-microsporidia/images/3202_viem-giac-mac_MSK-sau-ghep_PMC10253265-Fig1-CCBY.jpg": {
+   "sha256": "40005122df0b48cbe001a6177090624c9e20b1d54ce1c7c232ff3a130ee461dd",
+   "size": 107361,
+   "etag": "1dff3cb4555d3518bae2ab709768bb00"
   }
  },
- "generated_at": "2026-12-25T15:48:38Z"
+ "generated_at": "2026-12-25T17:22:32Z"
 }
