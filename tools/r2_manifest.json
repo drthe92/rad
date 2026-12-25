@@ -43020,7 +43020,72 @@
    "sha256": "a038ffbf048c406e54512f7dcbc53f59f8986a8e28851b5caac56d3beb4abe40",
    "size": 2302692,
    "etag": "eef3b6ae95cfff1761ef9a41943169fc"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Ran-can-mat_PMC7810177-F1.jpg": {
+   "sha256": "fe0f398f9fce0dc3cff6f67b338831e837d1aca323b4187dfecfa97cb3d7738c",
+   "size": 48402,
+   "etag": "ac6a40fb24f6f3ea1355341e3f1794c9"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Bong-vong-mac_PMC5700607-F1.jpg": {
+   "sha256": "478963061fb5f0b4d0195639b8251d3390d3757731fd563fcb58065b1fbe82ca",
+   "size": 30570,
+   "etag": "18e816ac1f868c2f95882b6ca8b6a5d4"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Goc-dong_PMC12013301-F1.jpg": {
+   "sha256": "ed847b5dd3c79d4271e2401f163986c5ab6c8867816592609794636abbfa8354",
+   "size": 146938,
+   "etag": "24377af5cdeea0961201b608fb2d1a74"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Phu-gai_PMC3958637-F2.jpg": {
+   "sha256": "4d52432d61b7e8d4aace42e32e12dd914736d983376038eee345599b62937f43",
+   "size": 54448,
+   "etag": "39f67f3480a3eb1c1077b9ddb8858d50"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Tuyen-doc_PMC7551025-F2.jpg": {
+   "sha256": "20a8e8c622a93139c9426a744a46c7a1bfd30d9fae6402745bd2e7e6ee752f27",
+   "size": 64172,
+   "etag": "e92113b201baa2797e9fc35d998cb3e4"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Co-che_PMC7551025-F1.jpg": {
+   "sha256": "eb54fb01635f828e85ab2fd801aa5a4e7bea6c9f958887a0b5774bd273966eb0",
+   "size": 29398,
+   "etag": "f2343ad3f0f6cca0eaad92aa78903252"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Sup-mi-PMC4520869-F6.jpg": {
+   "sha256": "9b56ff9a87a24c2ec65cebe7bbf6f25b4d9ba90b780f17da69987fa9d9cef859",
+   "size": 49261,
+   "etag": "0ad47d4c3dee01831a8567f5cb6818ad"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Goc-dong-truoc-sau_PMC12013301-F2.jpg": {
+   "sha256": "b71f5a726935f6c04888cf0f0873c73231176905cffe0289cbefa94ecd4b5039",
+   "size": 175478,
+   "etag": "a3c454763f80543dd93beac9b99149fe"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Viem-mang-bao-dao_PMC3958637-F1.jpg": {
+   "sha256": "f8a76887550b861a6ae290aa0cadd6048c28d23e8d18cb36b119cb5952a7f173",
+   "size": 62225,
+   "etag": "62821f0fec4d7945ac4f2372cd8d05af"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Viem-giac-mac_PMC9547041-F2.jpg": {
+   "sha256": "f26aa25f5a339126ed56e20255d8ee2997c5966a4f11f5f85d3e8d5e443ea0a0",
+   "size": 45455,
+   "etag": "9e3aa67293beb46fbacc744b713f05e5"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Viem-thi_PMC9697512-F1.jpg": {
+   "sha256": "b33c567f0936416c68a4eef122fdf1d90b837e9655662552527a48c6006aeae2",
+   "size": 126579,
+   "etag": "c09ca4fdc1f550fbfc1b8a861a6c6cc9"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Viem-thi-MRI_PMC9697512-F2.jpg": {
+   "sha256": "fa8aa4d113754432ec64d577b0546b076b28a8d31c0050a204c89119ce77f5a5",
+   "size": 86049,
+   "etag": "4095a4c35ecba33ecdb30fe3c4515cd4"
+  },
+  "3700-benh-mat-do-ran-doc-can/images/3700_benh-mat-ran-doc-can_Sup-mi_PMC4520869-F6.jpg": {
+   "sha256": "9b56ff9a87a24c2ec65cebe7bbf6f25b4d9ba90b780f17da69987fa9d9cef859",
+   "size": 49261,
+   "etag": "0ad47d4c3dee01831a8567f5cb6818ad"
   }
  },
- "generated_at": "2026-12-25T05:30:23Z"
+ "generated_at": "2026-12-25T07:35:03Z"
 }

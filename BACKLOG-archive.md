@@ -3605,3 +3605,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-25: viết 3694 bệnh mắt do CHIKV (10 ảnh CC BY/BY-NC/BY-NC-SA/BY-NC-ND; mục 7 + 4 câu ôn; verify chờ chạy); flip #9814 → xong; append gap 3731 (Rift Valley fever mắt) đã check_duplicates.
 - 2026-12-25: worker rad-backlog viết bài 3696 (brittle cornea syndrome, ZNF469/PRDM5); flip #9815 → xong; append #9900 → 3732 (OI–mắt, đã check_duplicates); verify 8/8 (cổng mới).
 - 2026-12-25: bài 3696 dùng 11 ảnh + 1 composite từ PMC10503189/PMC12249002/PMC3659006/PMC12604707; R2 upload/build index/static pages theo quy trình.
+- 2026-12-25: viết 3700 (bệnh mắt do rắn độc cắn) — 12 ảnh/8 bài PMC CC; verify + push pending; append 1 gap (9901/3733 ong–ong vò vẽ, đã check_duplicates).
