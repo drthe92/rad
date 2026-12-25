@@ -42960,7 +42960,67 @@
    "sha256": "533b5a76a3e995bc20f6d0459b942d855e46596ef7f248c1e362ac80885f2981",
    "size": 57236,
    "etag": "41ac6e7622aff82c13e31b410c935995"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Lam-sang-AS-OCT_PMC12604707-Fig1.jpg": {
+   "sha256": "5e2ee4b485afaea50d2c62ed7a8f7dfd74df1eb94d4595620f8dc67850fb9db6",
+   "size": 133797,
+   "etag": "08110db881b2a92887a97389a55bd363"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_AS-OCT-da-day_PMC10503189-Fig5.jpg": {
+   "sha256": "4ad7ad70937b5134eb9f21fdad8008b7cc2dfb5be7461769145c6686e0355216",
+   "size": 21400,
+   "etag": "412d0fe24a4a1009accbbc109a63fe50"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Luu-do-chan-doan_PMC3659006-Fig3.jpg": {
+   "sha256": "279cd3d03085af19b5b8760ed4de9f0ff8def2f2142416e414a8ab21cd385704",
+   "size": 70789,
+   "etag": "06ee260ec2f5d3d00717c379453a4278"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Densitometry_PMC10503189-Fig7.jpg": {
+   "sha256": "2d86c8d9f447f3a30a3ee0ff5adf7f490546aa8acbc3b3fb1d0ac4d463b0873c",
+   "size": 105186,
+   "etag": "1c97b74dd02bcd838f92d033ee0657fd"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_OCT-AS_PMC12249002-Fig2.jpg": {
+   "sha256": "89b2a5dae1d94f99531e81a6fd05ed71c78b378a6923d740631df61bc584d3e1",
+   "size": 49428,
+   "etag": "24348031aff22040557662f458039fbe"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_AS-OCT-so-sanh_PMC3659006-Fig2.jpg": {
+   "sha256": "2dd64b5ea76b3d36bba51bc92895b1af04b97bc80cac0283637a3ad1fafe6462",
+   "size": 58735,
+   "etag": "14591b6f0b6b8e881b977811a86d1bca"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Lam-sang-den-khe_PMC10503189-Fig4.jpg": {
+   "sha256": "9b667948df3006bea595dc655cde2002c9f1c7a02a9ae638395338108a527d82",
+   "size": 75122,
+   "etag": "7ee27698e5ffb33ea4d64485806ff787"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_IVCM_PMC10503189-Fig8.jpg": {
+   "sha256": "2e1f514e61daf131616b4a37c1642b31b736c88f388133dc20c23feb62699e38",
+   "size": 97140,
+   "etag": "8a80eddbbb222b2d326eb61e6a851960"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Pentacam-Pachymetry_PMC10503189-Fig6.jpg": {
+   "sha256": "ae64f31c1b9acd53d0c52a66601803227d74c1cfc855d279cd108c5d9334b13a",
+   "size": 153476,
+   "etag": "c6ccaa934ea5e2fa424ca7cb92a79899"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/composite_3696_bcs-lam-sang-oct-pachymetry.jpg": {
+   "sha256": "25623fcd27d76c671efd0bcdb6df4bc12f591fb38c8a75ef8e86d6c63983255a",
+   "size": 190741,
+   "etag": "a686638f9863fbf97373ccf05605ecdf"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Thumb-sign_PMC10503189-Fig3.jpg": {
+   "sha256": "06cbf7af85a280f92234c9da4830ddc8adaab6c318266cdfa78f6828f93cde38",
+   "size": 57125,
+   "etag": "27715a7d8d12f3cc14b27c0306139250"
+  },
+  "3696-hoi-chung-giac-mac-gion-brittle-cornea-syndrome/images/3696_bcs_Pachymetry-Pentacam_PMC12249002-Fig3.png": {
+   "sha256": "a038ffbf048c406e54512f7dcbc53f59f8986a8e28851b5caac56d3beb4abe40",
+   "size": 2302692,
+   "etag": "eef3b6ae95cfff1761ef9a41943169fc"
   }
  },
- "generated_at": "2026-12-25T03:25:47Z"
+ "generated_at": "2026-12-25T05:30:23Z"
 }
