@@ -43110,7 +43110,37 @@
    "sha256": "6671e3e2d7a4de17d1a91a0fff881605f52647b0b6ba276d31a7930a5c78c15f",
    "size": 254015,
    "etag": "4e34151be5a7030591986aa7396c2a93"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_AE-quanh-mat_PMC11348185-Fig2.jpg": {
+   "sha256": "2461f3b368ff453c30470b6c981fbe14483df59881159eec13250a29056d108f",
+   "size": 159312,
+   "etag": "a91d771437b5e9afc59971ea4c4468e8"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_VitA-loet-thung_PMC12612929-Fig1.jpg": {
+   "sha256": "ebf0a010dbc33d671ae1451809f6ada3f368e36086a0914cc1c1532c50f65a07",
+   "size": 277855,
+   "etag": "69e166e5b8d59b7bdd2c1e21ce4de20e"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_LSCD-Slitlamp_PMC10433070-Fig2.jpg": {
+   "sha256": "46aa5bab76803d2ea07521fe9ba62499f436c144679548d8be5dc45f94c9aacb",
+   "size": 102244,
+   "etag": "db3a6567f36dec5ff0adf7680045c9d2"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_Da-chan-tay_PMC10433070-Fig1.jpg": {
+   "sha256": "a36e0923f6fc4944ce24805bb5e2b3cf0a9d9284f78f478c3e38ac46d8c4885a",
+   "size": 72870,
+   "etag": "d216045cc9a9b7203674ea408a8a981f"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_Da-TPN_PMC11270164-Fig2.jpg": {
+   "sha256": "4034a29ddc9b0c7543e2aa0ba0e9c626a5a55b2d100e8c3fa038db80b6a5d88c",
+   "size": 98595,
+   "etag": "c694c78b9d142a98696f7cd5a36cecde"
+  },
+  "3702-benh-mat-do-thieu-kem-acrodermatitis-enteropathica-va-thieu-kem-mac-phai/images/3702_thieu-kem-mat_OCT-RNFL_PMC11250685-Fig2.jpg": {
+   "sha256": "ed07df8771768665e7b3065c09b252394d07a62c4e6114fd07aec4437778339a",
+   "size": 207141,
+   "etag": "d4ff57b7d58ad703a3c10bd185adf182"
   }
  },
- "generated_at": "2026-12-25T09:29:49Z"
+ "generated_at": "2026-12-25T11:26:03Z"
 }
