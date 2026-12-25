@@ -43185,7 +43185,47 @@
    "sha256": "091d6bb385f93ccfba64a58809257474d9c8bb79d015d63d56772a320c5cb16d",
    "size": 55536,
    "etag": "8f16831c953b5bb251d0408fda52a183"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_OOI-EQD2_PMC13200076-Fig4.jpg": {
+   "sha256": "7893e57dbb549e663c5ce42b05652185ba356bf3bb0b7e7a22ef4eb5ee1f7c5d",
+   "size": 28671,
+   "etag": "151fdd455be1cb323480fb0f98e1d21e"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_LEC-migration_PMC8772889-Fig2.jpg": {
+   "sha256": "8261ff29148409847f8c601353e252717dbc2c0a01cd0f50fb78e6cf6f29fb31",
+   "size": 59392,
+   "etag": "ba381977ab67f1000d26e1265576b0a7"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_Cataract-free-survival_PMC12781293-Fig4.jpg": {
+   "sha256": "bdba05dce33c04ec6389e26abac19b8ecfb7fe0a7b3357ef92db016254fa11f5",
+   "size": 35712,
+   "etag": "fd6f6cec804f21e9c16a6bde0815c40a"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_Dry-eye-KM_PMC5477619-Fig1.jpg": {
+   "sha256": "4a1587dad98451fedc7fe2e73edf7c1f376350dfd57043f4b6201fa8c3a5e498",
+   "size": 65926,
+   "etag": "8d1a8a9e1948601f209bcea914734bc8"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_Cataract-types_PMC13315199-Fig3.jpg": {
+   "sha256": "26e3c1ef0eae4e97dac2bd2b6b19071df5ad0369aa0259dae0aea97df4686611",
+   "size": 90031,
+   "etag": "fcece9bec8c407a744eb97ee4a85c6b8"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_Parasellar-dose-plan_PMC9864507-Fig1.png": {
+   "sha256": "1c657062bdc52eea23a427655696cae4382d7773d94f764038ac6074571bbb43",
+   "size": 2432729,
+   "etag": "edfc7160509a7be4695b506b45b01c39"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_ECD-change_PMC9864507-Fig2b.png": {
+   "sha256": "312db56fc0dbef15ac75a45d2a6854ec44763664cde3d8da83447f9a3cabef7d",
+   "size": 517182,
+   "etag": "dbe5cb2fa1dbaf7830ca7e955beb8a36"
+  },
+  "3704-duc-the-thuy-tinh-do-xa-sau-xa-vung-yen/images/3704_duc-the-thuy-tinh-do-xa_Lens-CT-contour_PMC13315199-Fig5.jpg": {
+   "sha256": "50281c7946d6658dab6337dc5b93e91393c1e917fbf3b66945280cddeb548c5e",
+   "size": 59853,
+   "etag": "778df5c19c98aaddc0d6159e1ebc9301"
   }
  },
- "generated_at": "2026-12-25T13:26:34Z"
+ "generated_at": "2026-12-25T15:48:38Z"
 }
