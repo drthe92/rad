@@ -43290,7 +43290,37 @@
    "sha256": "6e42df08eccfdf43a690ab083c4c36e20cd99b4e5ccc6af38cd1797fb1d8b05a",
    "size": 83387,
    "etag": "2c81d4218fdc0f1d52efe2abf55740c3"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_TIAN-fundus-FA_FrontImmunol-2026-PMC13294182-F2.jpg": {
+   "sha256": "bafbb3776f461f072ceb5ac51d01b7cc2beac8fe51832d95a42373c3cd68748a",
+   "size": 95351,
+   "etag": "0ba843cb31453ba57670a78e1e29d92a"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_TIAN-sau-dieu-tri_FrontImmunol-2026-PMC13294182-F4.jpg": {
+   "sha256": "58c1e12915fb9c1209763628bb6d676a20e6d3bbe386f7f442d1a56390150ad1",
+   "size": 109080,
+   "etag": "4f569fd11a837a6d2912a0880e9dfa61"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_tham-nhiep-thi-thanh-kinh_FrontMed-2026-PMC13038436-F1.jpg": {
+   "sha256": "a4bee8a82f6c114aad90ea27746df27cec76d40e408eb4cd4faa0a18fcd18708",
+   "size": 111692,
+   "etag": "be1ce8f7b23f10d57d8b77e44810b8f3"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_Purtscher-like_FrontImmunol-2026-PMC12893959-F2.jpg": {
+   "sha256": "3cdbffeea002f13ef2be6607b96a6f7fb1b1477485729fef9adae027cac6d905",
+   "size": 131188,
+   "etag": "c689ca99ea7755fd0066b27fde5fff29"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_TIAN-OCT-ERG_FrontImmunol-2026-PMC13294182-F3.jpg": {
+   "sha256": "736e37b28c50bea4cfd793feb298045dbdfcc0261419662fa1cdf3ae8885679d",
+   "size": 113726,
+   "etag": "262c4e64e87cfc87e21fad0db79cb8c6"
+  },
+  "3707-mat-than-kinh-thi-sau-car-t-o-tre/images/3707_mat-than-kinh-thi-sau-car-t-o-tre_nam-noi-sinh_EyeVis-2025-PMC12516872-F1.jpg": {
+   "sha256": "07e9c19801baa33e3cc7f3f3e57b9a8143a692767bd0ffc4821d322e7c6d2ab2",
+   "size": 2398352,
+   "etag": "f3ebe6de86da3737ea0237a02c4c8559"
   }
  },
- "generated_at": "2026-12-25T19:20:56Z"
+ "generated_at": "2026-12-25T21:22:52Z"
 }
