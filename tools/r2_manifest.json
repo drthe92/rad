@@ -43320,7 +43320,17 @@
    "sha256": "07e9c19801baa33e3cc7f3f3e57b9a8143a692767bd0ffc4821d322e7c6d2ab2",
    "size": 2398352,
    "etag": "f3ebe6de86da3737ea0237a02c4c8559"
+  },
+  "3709-amyloidosis-mat-do-chuoi-nhe-al/images/3709_amyloidosis-mat-chuoi-nhe-al_purpura-quanh-ho-mat_JMAJ-2025-PMC12095761-F1.jpg": {
+   "sha256": "a373055f4ef5d117403d8750649f341b29c612e93b0e40f046c94cede995acb5",
+   "size": 124288,
+   "etag": "ee6e8878d33f1e364c6d2145227460f6"
+  },
+  "3709-amyloidosis-mat-do-chuoi-nhe-al/images/3709_amyloidosis-mat-chuoi-nhe-al_corneal-crystal-nerve_eJHaem-2024-PMC11182388-F1.jpg": {
+   "sha256": "66e304a6accc344f45d49f2295e746c0a627fcc8198a4818ccd1f672f28da2d5",
+   "size": 58392,
+   "etag": "01c1353c29d08cffde86c66b213bd881"
   }
  },
- "generated_at": "2026-12-25T21:22:52Z"
+ "generated_at": "2026-12-25T23:17:43Z"
 }
