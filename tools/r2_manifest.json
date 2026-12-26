@@ -43710,7 +43710,72 @@
    "sha256": "90f55bb65b418a11b3f9305207384ea373f2cf163f1f55a6d60f549bcdb16880",
    "size": 172551,
    "etag": "d0f30cf0356ea912310c6d94dffb4d23"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_Anh-mau-PMC5091221-Fig1.jpg": {
+   "sha256": "67d21a8d99081a416a658a2b7a697d25afc2d8a96b0cbc7d999fe6385820086f",
+   "size": 99139,
+   "etag": "87fe017ce025ca0d36432f366d46d995"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_axenfeld-rieger_UBM-type-IV_PMC7125480-Fig5.jpg": {
+   "sha256": "058e30cbec22653cc8d668b9060193cc4f59e1856a4a4b82326dcc6de27ca11b",
+   "size": 79006,
+   "etag": "3e8aed26b0ebf6636a9058e84e302d43"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_Anh-mau-phan-do-PMC10804776-Fig2.jpg": {
+   "sha256": "91a9e810f2bbf3c71576d6fcaa541998d001ff2d89dfc2f0b8d5ac6156f4bdf1",
+   "size": 82831,
+   "etag": "e6e214116ee3dd6ed857b8cacf4e9d40"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_Bscan-buphthalmos-PMC9509590-Fig1.jpg": {
+   "sha256": "3a9e658cc7045483766eed16fc29da14e0b47276a6d7c5fe8e02986d5c79a135",
+   "size": 149402,
+   "etag": "5d1983c792cb6d56befc2a27823f113b"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_Anh-mau-AS-OCT-sau-PK_PMC9178809-Fig3.jpg": {
+   "sha256": "2e68228a9259568242d169b2d8742226e1ff6f0cfe060d5b9c7fc75c6f0e3442",
+   "size": 135262,
+   "etag": "430705911d9a54d1bab2f345d023bbb5"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_AS-OCT-synechiae-sau-PK_PMC9178809-Fig1.jpg": {
+   "sha256": "385d0cf43f17e320b119dfc9179bc3bf42e7695dc908a3e7d1376cc181bb284e",
+   "size": 145428,
+   "etag": "63e8d1afaec5c6dbeee585078ad96205"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_AS-OCT-UBM-stage1-3_PMC10573105-Fig1.jpg": {
+   "sha256": "33fd2d724161e629ccc7f4f8ce24e1eaf6bb5c94176c6bd80aa3e92fc08bc169",
+   "size": 37414,
+   "etag": "cf14a3ebafe16188f5c1cd657737e47d"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_axenfeld-rieger_Anh-mau-AS-OCT_PMC13596697-Fig2.jpg": {
+   "sha256": "a256caecfab3ad329da4e925b9fd4621f5b9b263c4b258a6ab6d8fd5109a404d",
+   "size": 761637,
+   "etag": "288e7474c625cdd71b6b0639a00b0fc0"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_sclerocornea_Anh-mau-PMC10798383-Fig1.jpg": {
+   "sha256": "700d82773bb6abcb7857ebbe4c8482ffd6fe9f33cbff335d6cb1b11126d69ea3",
+   "size": 76720,
+   "etag": "a0c85055aae70cdce6133886ef7ea037"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_sclerocornea_UBM-PMC10798383-Fig6.jpg": {
+   "sha256": "e98e67791aab831f99dcb9dffa7944ebb2f02b5749b365c0066ebd5b356f3f4a",
+   "size": 53519,
+   "etag": "ee19f9e871876080cce8d413245f10fb"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_So-do-PMC7785809-Fig4.jpg": {
+   "sha256": "8ce0d0e7ff7af65b8d1182050af75176bb411ed5f7e9bc962ce0fbbd4a79c7b1",
+   "size": 108484,
+   "etag": "05ffafbe0bd83baca16e74ea09af94d9"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/3723_peters-anomaly_UBM-phan-loai-U1-U4_PMC10804776-Fig1.jpg": {
+   "sha256": "5e705f44d0da33e2abfffec03a6800a74b0892a83f32f11d3fe4800332887da3",
+   "size": 36643,
+   "etag": "a7d10777c7e913f051e167125f1276fa"
+  },
+  "3723-peters-anomaly-va-loan-san-doan-truoc/images/composite_peters-vs-rieger.jpg": {
+   "sha256": "c75cea91df299eb910a09953cce4815062dc404258f6eccf159f15ffa6629ee7",
+   "size": 97623,
+   "etag": "4878e862e781c0d60689b93e227fd397"
   }
  },
- "generated_at": "2026-12-26T21:30:17Z"
+ "generated_at": "2026-12-26T23:27:16Z"
 }
