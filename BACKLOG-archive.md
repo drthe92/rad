@@ -3648,3 +3648,6 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-26: 3720 KID (GJB2/connexin 26) viết xong; verify PASS 9/9 (1706 bài/card, parity 0); push OK; flip #9835; append #9913 (3753 photokeratitis, check_duplicates).
 ## 2026-12-26 — lượt worker 3721
 - Viết **3721** (bệnh mắt do thuốc chống loạn thần không điển hình; 6 ảnh gồm 2 CC0 + 4 CC BY/CC BY-NC-ND; 3 mục nghiên cứu, 4 câu ôn tập); verify PASS 9/9; push OK; flip 3741→xong; append 1 gap **3754** (check_duplicates exit 0).
+
+## 2026-12-26 — worker viết 3737
+- 3724 (Demodex) gộp trùng 3269; viết 3737 GIC (ngưỡng 5,6 tháng/5.888 mg; PSC do corticoid); append gap 3755 Adie; verify PASS 9/9; push OK.
