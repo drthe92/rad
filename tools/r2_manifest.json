@@ -43385,7 +43385,42 @@
    "sha256": "fdaf57b38c649cb1e3546c0d30c9430d4ebcf0edc74424a35b714c38fcb1c6cb",
    "size": 231117,
    "etag": "4245eced4a9d7401792b32fb6ec28e73"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_Sieu-am-B_BPMC13478047-f3.jpg": {
+   "sha256": "72a84552369e45cd3ef64b8321a0c1dfce857bfdc57c65b0ae84b9e516e5d598",
+   "size": 52578,
+   "etag": "00ad72a893090903c906005170309321"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_Viem-tien-phong-viem-thi_PMC5221811-f1.jpg": {
+   "sha256": "cd1acc0cd982168d28597b05ad27a64f3c9cc5cbf93a9ec77d9022c9654c64fb",
+   "size": 108101,
+   "etag": "f997b437fd22c336e97830afca6cfd47"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_APMPPE_PMC12474507-f2.jpg": {
+   "sha256": "6a5edec9d4ee975f2c19ccd81af7b29c165a5edd63502e88d97cb7a2c188f6d6",
+   "size": 124731,
+   "etag": "d3d5d95c8bced9b9352b2b312d0bc908"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_OCT-hoang-diem_PMC13478047-f4.jpg": {
+   "sha256": "ca7f69a6d5d006a90901a3f3ca38d367511869924d24385857e1cda6f0fa0241",
+   "size": 122463,
+   "etag": "d386464332a8cfa8dd69d622dfccd35a"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_Viem-ket-mac_H1N1_PMC12474507-f1.jpg": {
+   "sha256": "61fe792f75d8fad13416a355dc1a75371372d9808ffab4a6f963fbf289158912",
+   "size": 105098,
+   "etag": "83061fbfaca0b43d35fb853a2074cb05"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/composite_3714_bong-vong-mac-oct.jpg": {
+   "sha256": "ac7dedf64fa9867982f176eeff151d780f348b06e9e21ffbeab0bb1aa2c483cc",
+   "size": 68469,
+   "etag": "8481c721104862973744b49c669fc9c4"
+  },
+  "3714-benh-mat-do-virus-cum-influenza/images/3714_benh-mat-do-virus-cum-influenza_MRI-viem-thi-than-kinh_PMC7750147-f2.jpg": {
+   "sha256": "867cc89379911fd7e4e3ff330c98dd7f4d089fd9e32175ce17f548948a8950bc",
+   "size": 210598,
+   "etag": "c8c1cbd4e9d33e25178433ca379e63bd"
   }
  },
- "generated_at": "2026-12-26T03:23:35Z"
+ "generated_at": "2026-12-26T05:19:51Z"
 }
