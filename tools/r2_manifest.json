@@ -43620,7 +43620,27 @@
    "sha256": "fd3d8167db28260344f1d4fd4c3a2276c42d255af74b42d0074e816a9b683960",
    "size": 353740,
    "etag": "1e44d359e6147a877d7290f5618e67c7"
+  },
+  "3737-duc-the-thuy-tinh-do-corticoid/images/3737_duc-the-thuy-tinh-do-corticoid_den-khe-truoc-PMC13195912-F3.jpg": {
+   "sha256": "f990a20914d1fc6db98def86ef7c04cae16d57484a32270e07afcbb8e2dbabed",
+   "size": 56277,
+   "etag": "35c49e3759ce08bfeb8140dfb789b253"
+  },
+  "3737-duc-the-thuy-tinh-do-corticoid/images/3737_duc-the-thuy-tinh-do-corticoid_den-khe-PSC-PMC13195912-F7.jpg": {
+   "sha256": "e130eae53666a17e1472266ef89cf694075455103a119a777e718151eb77fbea",
+   "size": 43212,
+   "etag": "6e0e03a1b3bdb24352b1ec67496b0a3d"
+  },
+  "3737-duc-the-thuy-tinh-do-corticoid/images/3737_duc-the-thuy-tinh-do-corticoid_ROC-PMC13389614-F3.jpg": {
+   "sha256": "1c13fdf7e558f97b7f871557188ddc9318957d8200c98061fd4c2ea49aecb7cd",
+   "size": 101396,
+   "etag": "388e09f680ad383cd939ca6e81ec8b31"
+  },
+  "3737-duc-the-thuy-tinh-do-corticoid/images/3737_duc-the-thuy-tinh-do-corticoid_So-do-CC0.png": {
+   "sha256": "98eb1208b64e3797b23191388154f532429592dcac3838689d02e4f2ce92b77d",
+   "size": 173577,
+   "etag": "0ef1ac1cec31bb24b7bef0b9a4751699"
   }
  },
- "generated_at": "2026-12-26T17:26:21Z"
+ "generated_at": "2026-12-26T19:23:11Z"
 }
