@@ -3639,3 +3639,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-26: flip #9831/3715 → xong; append gap **3749** (cystinosis mắt, check_duplicates PASS); chạy split_backlog --auto.
 - 2026-12-26: viết bài 3716 UGH sau phaco/IOL và CTR (6 ảnh CC BY/CC BY-NC-ND; R2 upload 6 ảnh; verify PASS 9/9; push OK).
 - 2026-12-26: flip 3716 → xong; append gap 3750 (filler thẩm mỹ gây tắc mạch võng mạc/thiếu máu mắt; đã check_duplicates).
+- 2026-12-26: viết bài 3717 Bệnh thần kinh thị do thiếu vitamin B12 (cobalamin) — 4 ảnh CC BY 4.0, 8 nguồn chính, verify PASS 9/9, push OK; flip 3717 → xong; append gap 3751 (ngộ độc thallium mắt, check_duplicates PASS); chạy split_backlog --auto.
