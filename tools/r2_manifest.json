@@ -43545,7 +43545,52 @@
    "sha256": "e7c154992b82d53822fca418ddd22c9f8817c96533ace3886805408e8d918003",
    "size": 243594,
    "etag": "cec62feca97090b545c31f82f4d97a6b"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Slitlamp-Corneal-Opacity_PMC7001397-F2.jpg": {
+   "sha256": "d47631a71405d0751dd91ed6a4fd67a4090b1e122031706fd9bd45ac8cfd0c91",
+   "size": 36939,
+   "etag": "4e639d0f355ef1cc04cd338dd613ee98"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Connexin-Hemichannel_PMC4209889-F1.jpg": {
+   "sha256": "2a7e46bbe061e85d618b102070118c1ac4caf849776423a2a124b03d3429a597",
+   "size": 147633,
+   "etag": "088ef7ae4c90cd68eaa55c38dbc80c14"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_CT-DandyWalker_PMC12723293-F2.jpg": {
+   "sha256": "66a3e568d348612281022f5fb24c4d1e9d74fa1f2081fa1da38fc43870f9e6f7",
+   "size": 347703,
+   "etag": "e168a500b1f34b1f569cf1852372dbb0"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Slitlamp-GJB2_PMC9985354-F1.jpg": {
+   "sha256": "42f921fae4891badb3ece87bf94c631bbf4503432e89235f574a3bad2ef63e2d",
+   "size": 87518,
+   "etag": "fd16f01671ba731767f06e533a3a997e"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Audiogram-CI_PMC5642881-F2.jpg": {
+   "sha256": "4d6bf62778b1087ebd20a4803823bf9728752d854a5c7bd7131c062083c4660a",
+   "size": 65864,
+   "etag": "976a6574dc6b4b267362b0d84387bcc7"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_AS-OCT-Plaque_PMC11804770-F2.jpg": {
+   "sha256": "462adbb08768f1e6775b58d360ce9a844ed922021357658bf9543de8fe0f4a66",
+   "size": 171151,
+   "etag": "46756aa43534ba81e486ee5122a6ddd1"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Slitlamp-Eyelid-Keratinization_PMC9561302-F1.jpg": {
+   "sha256": "5381c34bb1eda5938fcc7fc24991d9c30b836aa8ee689d8b07937c54a21e6f25",
+   "size": 117082,
+   "etag": "bc6ad2161d92225a6d42d9bccfef0cac"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Slitlamp-ScleralLens_PMC11804770-F1.jpg": {
+   "sha256": "7c0ed321c0294a57ad645a6211e1b33e2f093857c1c7e178cc1d13ec2499300f",
+   "size": 374678,
+   "etag": "32c972338aa4a7baf640e87ae1fc0526"
+  },
+  "3720-hoi-chung-kid-viem-giac-mac-da-ca-diec/images/3720_kid_Slitlamp-Vascular-Keratitis_PMC9574145-F4.jpg": {
+   "sha256": "26db1570ab95ad49d47188df3dde6fdef93b7b5154984c29b87cb779dc9b820f",
+   "size": 55524,
+   "etag": "57be4df135e08a1b07423c87f257a3e2"
   }
  },
- "generated_at": "2026-12-26T13:27:47Z"
+ "generated_at": "2026-12-26T15:29:53Z"
 }
