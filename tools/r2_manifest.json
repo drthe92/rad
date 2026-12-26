@@ -43510,7 +43510,42 @@
    "sha256": "32065a47ee31b7de6e652b87d00b0e170c12b39917d0499a09f71b721530ce8f",
    "size": 473208,
    "etag": "1b37b511056755879fd2da400a262b52"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_XR-lead-lines_PMC8216578-f2.jpg": {
+   "sha256": "326f06246d662b8816c4b1f2c5084a647550a60c6761c940b59a8c8ea8b08275",
+   "size": 84034,
+   "etag": "74942b55108a480506e58b1702762172"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_day-mat_PMC6825703-f1.jpg": {
+   "sha256": "95e287fe46d011e59e30684305099fc214455e0651a1f2080dccc00c320a0e9f",
+   "size": 212023,
+   "etag": "37c11e58814a7adf8a5b0a4cf1476494"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_MRI-smear-burton_PMC13597698-f1.webp": {
+   "sha256": "78ffeb98ac3dcb6e2cfe57b70ba500ba2e739f97461186bffeed69cac7574ee0",
+   "size": 77512,
+   "etag": "2eb61232cd84d16d84b7349d383ac926"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_surma-eye-cosmetic_PMC11305410-f2.jpg": {
+   "sha256": "861b3dc8c3e7f0bc31152b5385f965c5ee3dc547e5aeedc8ce65d538a128ccaf",
+   "size": 126616,
+   "etag": "fe9aa31aa244724617666ff6e5f818d5"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_OCT-RNFL_PMC6825703-f3.jpg": {
+   "sha256": "183b73a558bb571710660134ceccdc6fd9b8a57dac04d89f6c4ef0c75940de7d",
+   "size": 437485,
+   "etag": "7c98ba0c7d4d66c4664dd87114d5507d"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_XR-lead-seal-lead-lines_PMC12023013-f1.jpg": {
+   "sha256": "d9b9e01983cc1817acd80639ce8da650b7de72a05be5dbb2d28c34235e61348c",
+   "size": 119855,
+   "etag": "35860415efa43fc656323b3c8f41161a"
+  },
+  "3718-benh-than-kinh-thi-do-chi-va-benh-mat-do-chi-o-tre/images/3718_benh-than-kinh-thi-do-chi_thi-truong_PMC6825703-f2.jpg": {
+   "sha256": "e7c154992b82d53822fca418ddd22c9f8817c96533ace3886805408e8d918003",
+   "size": 243594,
+   "etag": "cec62feca97090b545c31f82f4d97a6b"
   }
  },
- "generated_at": "2026-12-26T11:23:46Z"
+ "generated_at": "2026-12-26T13:27:47Z"
 }
