@@ -43490,7 +43490,27 @@
    "sha256": "72921ff06b2f6f3a96c73ad768d1cd42502acd9d07005593b27871fb076e1f49",
    "size": 87811,
    "etag": "8b7a8f946391712d942de792620fe319"
+  },
+  "3717-benh-than-kinh-thi-do-thieu-vitamin-b12/images/3717_benh-than-kinh-thi-do-thieu-vitamin-b12_GMF-day-mat-OCT_PMC13290689-f2.jpg": {
+   "sha256": "b7cf9fb2a76f859deb8f132ce0318139fafcf407d5954026badd9674ec1fc910",
+   "size": 153794,
+   "etag": "515f73f42cfdc8981fb030b527760537"
+  },
+  "3717-benh-than-kinh-thi-do-thieu-vitamin-b12/images/3717_benh-than-kinh-thi-do-thieu-vitamin-b12_thi-truong-bitemporal_PMC13290689-f1.jpg": {
+   "sha256": "1654bd2c4308c20c231e99f234b1c88a66e1a604af0172c0306ed6d5a1694314",
+   "size": 120332,
+   "etag": "f370f0110e8fe249182ffc0f2ad557d3"
+  },
+  "3717-benh-than-kinh-thi-do-thieu-vitamin-b12/images/3717_benh-than-kinh-thi-do-thieu-vitamin-b12_thi-truong-OCT-sau-dieu-tri_PMC13290689-f3.jpg": {
+   "sha256": "fe339ca700cf95cd1e6cd5ba5ebd567e0754ad22b70bb6c9109451fc734490f8",
+   "size": 186845,
+   "etag": "b600532b2da1e0411cae561a686f1708"
+  },
+  "3717-benh-than-kinh-thi-do-thieu-vitamin-b12/images/3717_benh-than-kinh-thi-do-thieu-vitamin-b12_day-mat-OCT-tre_PMC11719343-f1b.jpg": {
+   "sha256": "32065a47ee31b7de6e652b87d00b0e170c12b39917d0499a09f71b721530ce8f",
+   "size": 473208,
+   "etag": "1b37b511056755879fd2da400a262b52"
   }
  },
- "generated_at": "2026-12-26T09:30:14Z"
+ "generated_at": "2026-12-26T11:23:46Z"
 }
