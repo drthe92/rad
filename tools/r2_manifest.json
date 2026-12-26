@@ -43640,7 +43640,77 @@
    "sha256": "98eb1208b64e3797b23191388154f532429592dcac3838689d02e4f2ce92b77d",
    "size": 173577,
    "etag": "0ef1ac1cec31bb24b7bef0b9a4751699"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_di-can-hac-mac_Bscan-CT-PMC11791093-Fig2.jpg": {
+   "sha256": "9a2371d86f1e21a32d94fd1c30364b1028c469acbb63f0e6bb6e587c5ce07f8a",
+   "size": 103431,
+   "etag": "a2fde3bd2352874e0263cb9607a086d8"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_tham-nhieu-bach-cau-hac-mac_Bscan-PMC12609850-Fig3.jpg": {
+   "sha256": "78cf49c22918bad530d8c66aa598eab55adb3092cb60acd870e91879ec542e99",
+   "size": 53121,
+   "etag": "907e2bbc99f8f3d08e9e944673136c04"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_di-can-hac-mac_MRI-hoc-mat-PMC13056809-Fig1.jpg": {
+   "sha256": "e7e7f330d5538b5b124432e8aada9c372fb561d14186af10638ae041663632cf",
+   "size": 81177,
+   "etag": "598d2ff86bd767ce636d60a085dfb889"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_di-can-hac-mac_Anh-mau-OCT-truoc-sau-xa-PMC11940828-Fig6.jpg": {
+   "sha256": "da68c3b8341719fade908af17434d5c2eadc4ccfda05fe1397fcb2f59f96ffe9",
+   "size": 100435,
+   "etag": "6a5ddbb86cfd9eadd0471ba979345776"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_di-can-hac-mac_Anh-mau-Bscan-OCT_PMC11940828-Fig5.jpg": {
+   "sha256": "a1b0e641f0e6178171046d217c28f20c5cbda26546ba2444d37e6f376f6387d9",
+   "size": 132729,
+   "etag": "643fbbc1664ae3356c6ade1e0faff0f0"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_tham-nhieu-bach-cau-hac-mac_EDI-OCT-sau-hoa-tri-PMC4411626-Fig2.jpg": {
+   "sha256": "47e680418b90b0bb683dd25fba7220754147acea455a4729c91a77cc873516d0",
+   "size": 23447,
+   "etag": "d576b818ab8bced3de79128590877725"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_tham-nhieu-bach-cau-hac-mac_EDI-OCT-truoc-hoa-tri-PMC4411626-Fig1.jpg": {
+   "sha256": "ae2d4038359e7ff85767eca8dfe9acbc90bf542fa91be76b2f554d5293a1cb42",
+   "size": 233841,
+   "etag": "34c7f60f9a31559992c21ad9104d9914"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_u-lympho-hac-mac_Bscan-PMC13054440-Fig5.jpg": {
+   "sha256": "59fcb84c8615dcab48ffa50ed0ed45c9da725dd4a5967faa7a98c7b8d3a77b50",
+   "size": 40140,
+   "etag": "1999ab4b56a16cc9445e27225b8c9902"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_u-lympho-hac-mac_OCT-PMC13054440-Fig3.jpg": {
+   "sha256": "6c32e006a2d963ce4729f397afbcf1582adce7c71d76fe7829902e0157570769",
+   "size": 29019,
+   "etag": "a0ad4bd1cabe65b93b77164be74f28a4"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/composite_3722_vkh-vs-lymphoma.jpg": {
+   "sha256": "4b98fc207f3a6eb6568e0fb1bc44e38437d0a39e789369ce901a27a1d3d9e2c1",
+   "size": 103480,
+   "etag": "b043aa3cfeaa505ec2c34d9ecd4d5ad9"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_vkh-doi-chieu_Anh-mau-OCT-PMC12013148-Fig2.jpg": {
+   "sha256": "7d26104629570151b5ba0f7021b9f35460dff009cf4e86bda95e57c57fadc682",
+   "size": 121757,
+   "etag": "e488e2fc84df6d3deefad86fd278a938"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_u-lympho-hac-mac_ICGA-LSFG-PMC7065374-Fig2.jpg": {
+   "sha256": "81473253eb7086489f1dbe48b70738b27bbec714ea62d91a2dbaa5f42a379e6f",
+   "size": 172664,
+   "etag": "162e064cf6421475edf38efa66f750a8"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_u-lympho-hac-mac_Anh-mau-FA-EDI-OCT-PMC7065374-Fig1.jpg": {
+   "sha256": "5f97e5a34cff228cd4de53a5b51bfc9843bc890c35692ce609151cec6dc38a8c",
+   "size": 137831,
+   "etag": "bd4176cbd9457f9238c3c823e6c21ba2"
+  },
+  "3722-di-can-hac-mac-va-tham-nhieu-hac-mac/images/3722_di-can-hac-mac_Anh-mau-FA-OCT_PMC11791093-Fig1.jpg": {
+   "sha256": "90f55bb65b418a11b3f9305207384ea373f2cf163f1f55a6d60f549bcdb16880",
+   "size": 172551,
+   "etag": "d0f30cf0356ea912310c6d94dffb4d23"
   }
  },
- "generated_at": "2026-12-26T19:23:11Z"
+ "generated_at": "2026-12-26T21:30:17Z"
 }
