@@ -43460,7 +43460,37 @@
    "sha256": "8063c95440605f6a78b62d25c352760a4d9b1a2b4f43b17a658b91737ffb0223",
    "size": 325439,
    "etag": "776c44de71d06c148adfc60f463084e3"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_AS-OCT-RPB_PMC13335230-Fig3.jpg": {
+   "sha256": "0bcf939704ee07656f60fd6126783d19a410697f104c870a88d940f4fc1931b0",
+   "size": 71371,
+   "etag": "850a9dd06c4a5e612b360093cd967394"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_B-scan_PMC13126986-Fig2.jpg": {
+   "sha256": "dd380555d4761678fc80b0aec2eaf574cad99933c4f7bd35db9fc51834274a63",
+   "size": 154690,
+   "etag": "ee2ec74d75b7f3f8288ce4b3a3f24e12"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_SlitLamp_PMC13241279-Fig1.jpg": {
+   "sha256": "500a6a000219152e2ee4ee0678e5d3b565f67cd5b99faa773afe906f127975cf",
+   "size": 77266,
+   "etag": "883ef65ad27546d2a1a08eda58f51e7e"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_UBM_PMC13126986-Fig3.jpg": {
+   "sha256": "96eff1f8673413fe24b005edf9468956d2daa139b6a466889f30b84728105cbc",
+   "size": 95925,
+   "etag": "322f52051a8556909f685ced98507126"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_AS-OCT-PostOp_PMC13241279-Fig6.jpg": {
+   "sha256": "28676c6a71e5e97f652790cd99fc3a3bfaf5acd45e7621b2c0884736242e92dd",
+   "size": 93433,
+   "etag": "5c735d1153f48ee90567333b26346894"
+  },
+  "3716-ugh-sau-phaco-iol-va-ctr/images/3716_ugh-phaco-ctr_AS-OCT_PMC13241279-Fig3.jpg": {
+   "sha256": "72921ff06b2f6f3a96c73ad768d1cd42502acd9d07005593b27871fb076e1f49",
+   "size": 87811,
+   "etag": "8b7a8f946391712d942de792620fe319"
   }
  },
- "generated_at": "2026-12-26T07:27:06Z"
+ "generated_at": "2026-12-26T09:30:14Z"
 }
