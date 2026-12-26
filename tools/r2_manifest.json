@@ -43590,7 +43590,37 @@
    "sha256": "26db1570ab95ad49d47188df3dde6fdef93b7b5154984c29b87cb779dc9b820f",
    "size": 55524,
    "etag": "57be4df135e08a1b07423c87f257a3e2"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_AACG-UBM-PMC8628565-F2.jpg": {
+   "sha256": "d153f412822340f884fb82cf5c0fc2443a87b6b463dc2875688f35cfcae75f75",
+   "size": 125187,
+   "etag": "cf103da08f0480ae2ffadee65dffc3b7"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_CRVO-PMC8164284-F1.jpg": {
+   "sha256": "54cfaa58a0f6f8dc0408b4235bdbb29b57a174b1319376e32acdf286e94c4d0b",
+   "size": 125373,
+   "etag": "a12d2adea5ef3f21de7cca49bcd3f5c7"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_AACG-mat-PMC8628565-F1.jpg": {
+   "sha256": "5714a8e3a54ce69c5069b79608c60e5692bd8d8f27b2578c511a19c0f8b9920f",
+   "size": 117080,
+   "etag": "f9bc74e2d365dd134dd664ae6274c964"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_AACG-algorithm-PMC13467174-F1.jpg": {
+   "sha256": "5e14a91aaed260bdcba0dfdd24d8942134e2b44d3b256c0faf7b482589c8ded8",
+   "size": 187675,
+   "etag": "fb7aa3175ace77a10ffaf632d56dd1f2"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_FAERS-PRR-CC0.png": {
+   "sha256": "5564d7dcab8d6c3538a0af7c9881f1aac321f50e4780d249be56c92d6d48e9ac",
+   "size": 152238,
+   "etag": "2ed4719289a399fcff0653b3110c4d36"
+  },
+  "3721-benh-mat-do-thuoc-chong-loan-than-khong-dien-hinh/images/3721_benh-mat-do-thuoc-chong-loan-than_So-do-CC0.png": {
+   "sha256": "fd3d8167db28260344f1d4fd4c3a2276c42d255af74b42d0074e816a9b683960",
+   "size": 353740,
+   "etag": "1e44d359e6147a877d7290f5618e67c7"
   }
  },
- "generated_at": "2026-12-26T15:29:53Z"
+ "generated_at": "2026-12-26T17:26:21Z"
 }
