@@ -43420,7 +43420,47 @@
    "sha256": "867cc89379911fd7e4e3ff330c98dd7f4d089fd9e32175ce17f548948a8950bc",
    "size": 210598,
    "etag": "c8c1cbd4e9d33e25178433ca379e63bd"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_gaucher_cherry-red-spot_PMC12604709-Fig1.jpg": {
+   "sha256": "c8ee1290f24511332021defbb1953a54c9dc5f91303a2e2181c3e58aa0c2b59a",
+   "size": 112352,
+   "etag": "9a0f8352c4d58d1583e5f02960804548"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_Niemann-Pick-B_macular-halo_PMC11323508-Fig1.jpg": {
+   "sha256": "a0b856efbf78735b89b58a3991635be9bf7dcc0dcf007eb16f899f4f783f0401",
+   "size": 105388,
+   "etag": "8510583aaf3bfc6b70c1b88a5cefe140"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_GM2-AB_cherry-red-spot_PMC10196110-Fig1.jpg": {
+   "sha256": "80f06ea7a0bb5dea2ec0b660e8026cac74f55ecad6396eb998c3737780b17de3",
+   "size": 293632,
+   "etag": "0d2805553d0f99f3ab9f04675933ccf1"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_Pompe_ptosis_PMC10034147-Fig1.jpg": {
+   "sha256": "f68c8431de071c4e9b0fca9623f8ca694b16513ef5b8a30ba82a2f9d092e4e62",
+   "size": 95389,
+   "etag": "26821a5dd072dbbcfd6e8f7d1d8112f4"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_GM1_cherry-red-spot_PMC12925081-Fig2.jpg": {
+   "sha256": "13a123e073eb617cdf2dc7ae1dd89c9e01350ce6e67dd14e0f4096b57af7ed45",
+   "size": 94871,
+   "etag": "01242f1fcb4872761103734712f3ce21"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_sialidosis_cherry-red-spot-lens_PMC8142419-Fig1.jpg": {
+   "sha256": "b5aa1dbd6f77559897289268bdeb4da606774b0bcb9068264095c30befaedaab",
+   "size": 183017,
+   "etag": "cb735a1abaff152c0616c85bf79e457e"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_fucosidosis_corneal-haze_PMC5757485-Fig2.jpg": {
+   "sha256": "87db4b9da459e200f1652a51bb979a9d660d1e7eed0228a8e12c634d654c1f35",
+   "size": 508936,
+   "etag": "afdb45b80134191295cd4008b00a35d1"
+  },
+  "3715-benh-mat-trong-benh-du-tru-lysosome-khac-fabry/images/3715_Tay-Sachs_cherry-red-spot_PMC12955078-Fig1.jpg": {
+   "sha256": "8063c95440605f6a78b62d25c352760a4d9b1a2b4f43b17a658b91737ffb0223",
+   "size": 325439,
+   "etag": "776c44de71d06c148adfc60f463084e3"
   }
  },
- "generated_at": "2026-12-26T05:19:51Z"
+ "generated_at": "2026-12-26T07:27:06Z"
 }
