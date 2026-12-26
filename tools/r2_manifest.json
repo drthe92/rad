@@ -43355,7 +43355,37 @@
    "sha256": "d6d49c9b597e289dfe2da0cc0ec138aa65f423a87825162efbfec901e67dfe9e",
    "size": 191836,
    "etag": "1ebfe2f5061b4379e8cc464cc9baa1ce"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_Day-mat-OCT_PMC10967151-F1.jpg": {
+   "sha256": "50b6a7c912dfe85ff2ae8a3f4f736f4486fadac219077f27d4418a6f7d234f1a",
+   "size": 103746,
+   "etag": "a7735d31f613b91d6b37495a439decfc"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_Day-mat-Vi-truong_PMC5852841-F1.jpg": {
+   "sha256": "4fc9f0e9e2775b09b3b0162adf09c50e615cf14005aecafe0d5be006afe9ac28",
+   "size": 41775,
+   "etag": "627394ee75a42e26e02d90ce54126bd1"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_OCT-hoang-diem_PMC11276489-F2.jpg": {
+   "sha256": "166e751f4c324ab4437fd85156b43b23f141ef0f3607bc0fbdf7e894638f5da1",
+   "size": 163056,
+   "etag": "9489df0868bf6ef7056f7d900a407476"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_Day-mat-Pha-huynh-quang_PMC11276489-F1.jpg": {
+   "sha256": "4b01e19edbf8b7bfff90ab8402d07af50b679200b5bae48723b02558d3bbbbb4",
+   "size": 243810,
+   "etag": "1bf2498e662e1b6bc792187ef51dd9bd"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_Day-mat-OCT-10-ngay_PMC10967151-F2.jpg": {
+   "sha256": "7f541610b4de06dc8e6e70613f37d14f188d6715c6504fbe401a0aba8dca2289",
+   "size": 104545,
+   "etag": "a744dde5502823ef4988354995b92062"
+  },
+  "3711-benh-vong-mac-purtscher-va-purtscher-like/images/3711_benh-vong-mac-purtscher_OCTA_PMC5852841-F3.jpg": {
+   "sha256": "fdaf57b38c649cb1e3546c0d30c9430d4ebcf0edc74424a35b714c38fcb1c6cb",
+   "size": 231117,
+   "etag": "4245eced4a9d7401792b32fb6ec28e73"
   }
  },
- "generated_at": "2026-12-26T01:22:51Z"
+ "generated_at": "2026-12-26T03:23:35Z"
 }
