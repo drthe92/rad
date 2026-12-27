@@ -3682,3 +3682,6 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-27: worker rad-backlog — viết bài 3731 (bệnh mắt do virus Rift Valley: viêm võng mạc hoại điểm–hoàng điểm cạnh bên; 143 bệnh nhân/212 mắt, 4 ảnh CC BY 4.0; verify PASS 9/9 1718 bài/1718 card; push OK).
 - 2026-12-27: flip #9848 (3731) → xong; append #9930 (3765, bệnh mắt do virus Nipah) đã check_duplicates.
 - 2026-12-27: viết **3732** (bệnh mắt trong OI: củng mạc xanh, CCT mỏng, SSI bình thường, vỡ nhãn cầu; 8 ảnh + 1 composite); flip 3732 → xong; append **3766** (hội chứng Stickler mắt).
+
+- **2026-12-27 — worker rad-backlog:** viết bài **3733** (nọc ong/ong vò vẽ: 56 ca mắt do ong, 51 giác mạc/5 kết mạc; 11 mắt ong mật 54,5% tốt/45,5% mổ; 1/11 *Alternaria*; CCT 931→547 µm, ECD 1.815 vs 2.841; hornet 5/11 mất LP vs vò vẽ giấy 18/19 ≥ 0,8; adrenaline 0,01 mg/kg tối đa 0,5 mg; 8 ảnh CC BY/CC BY-NC/CC BY-NC-SA/CC BY-NC-ND); flip 3733 → xong, **flip bù 3729** (bài đã có từ ec508669, 5ccef400 ghi flip nhưng sót dòng); append 1 khoảng trống 3767 (nọc sứa).
+- **Lưu ý lượt sau:** kiểm lại dòng 3729 trong BACKLOG nếu còn lệch (đã sửa trong lượt này); ưu tiên mục mắt tiếp theo 9902/3738 (giun đầu gai mắt).
