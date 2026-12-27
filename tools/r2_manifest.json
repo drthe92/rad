@@ -43775,7 +43775,32 @@
    "sha256": "c75cea91df299eb910a09953cce4815062dc404258f6eccf159f15ffa6629ee7",
    "size": 97623,
    "etag": "4878e862e781c0d60689b93e227fd397"
+  },
+  "3725-rung-giat-nhan-cau-mac-phai/images/3725_rung-giat-nhan-cau-mac-phai_VOG_JNeurol-PMC10345042.jpg": {
+   "sha256": "6bf22887a95f089aeaff215a3846627a9463b1800a0b93d13deb705a0004eda3",
+   "size": 35500,
+   "etag": "c78bb46b31fa3bdd12d706a5baba69be"
+  },
+  "3725-rung-giat-nhan-cau-mac-phai/images/3725_rung-giat-nhan-cau-mac-phai_Algorithm_RadiolCaseRep-PMC13444487.jpg": {
+   "sha256": "82c523a48b6f1031875d182f98ec9e31fd297c4757f333d105e378847640b725",
+   "size": 70991,
+   "etag": "9f38bc34f56ba4d51c45fa9be1dedeaa"
+  },
+  "3725-rung-giat-nhan-cau-mac-phai/images/3725_rung-giat-nhan-cau-mac-phai_MRI_ArqNeuropsiquiatr-PMC13472712.jpg": {
+   "sha256": "da2d4ff4ea19d602e871889aa07c51fb681a615f5b7dc3e3b3f0b84b54298065",
+   "size": 115776,
+   "etag": "ed5e9c1ce43d1300cc5e7a040f3604b9"
+  },
+  "3725-rung-giat-nhan-cau-mac-phai/images/3725_rung-giat-nhan-cau-mac-phai_VNG_FrontNeurol-PMC13229818.jpg": {
+   "sha256": "987716de3e827c011a58a892af4740bbff97515c6edf1d45f7c0f750c98fb888",
+   "size": 155482,
+   "etag": "da8c77d6101da8b5911916e12e3da1f1"
+  },
+  "3725-rung-giat-nhan-cau-mac-phai/images/3725_rung-giat-nhan-cau-mac-phai_Schematic_FrontNeurol-PMC12259459.jpg": {
+   "sha256": "d836d2d342b9d5249a4dce8c2dba44fc39ecaf7ac042dd45fb57f4665b402025",
+   "size": 84329,
+   "etag": "4d4cfc254585919c202c0f2bb25abe42"
   }
  },
- "generated_at": "2026-12-26T23:27:16Z"
+ "generated_at": "2026-12-27T01:25:53Z"
 }

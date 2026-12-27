@@ -1,0 +1,50 @@
+# Nguồn — 3725 Rung giật nhãn cầu mắc phải ở người lớn (acquired nystagmus)
+
+> Toàn bộ nguồn là **truy cập mở** qua Europe PMC/PubMed Central; giấy phép từng bài đã đối chiếu trên toàn văn trước khi dùng ảnh (xem `images/CREDITS.md`). Không ghi tên tác giả — định danh bằng **tạp chí + năm + PMCID/DOI**.
+
+## Nguồn chính (số liệu, khung chẩn đoán, điều trị)
+
+| Nguồn | Định danh | Giấy phép | Dùng cho |
+|---|---|---|---|
+| *Arq Neuropsiquiatr* 2026 — Downbeat nystagmus: a practical approach based on a clinical case | [PMC13472712](https://pmc.ncbi.nlm.nih.gov/articles/PMC13472712/) · DOI 10.1055/s-0046-1827165 | CC BY 4.0 | Ca Chiari I + DBN; cơ chế SVN/flocculus/PMT/vermis; nguyên nhân, xử trí, thời điểm nặng hơn của DBN; ảnh MRI |
+| *Front Neurol* 2025 — Upbeat nystagmus: a clinical and pathophysiological review | [PMC12259459](https://pmc.ncbi.nlm.nih.gov/articles/PMC12259459/) · DOI 10.3389/fneur.2025.1601434 | CC BY 4.0 | Cơ chế UBN (CVTT, nhân Roller, PMT); đặc điểm lâm sàng; 32,6% ngoại biên trong loạt 43 ca; điều trị; sơ đồ |
+| *J Neurol* 2023 — Acetyl-DL-leucine in combination with memantine improves acquired pendular nystagmus caused by multiple sclerosis: a case report | [PMC10345042](https://pmc.ncbi.nlm.nih.gov/articles/PMC10345042/) · DOI 10.1007/s00415-023-11730-1 | CC BY 4.0 | Ca MS/APN; VOG trước–sau memantine–phối hợp; số liệu tốc độ, biên độ, tần số; ảnh VOG |
+| *Front Neurol* 2026 — Periodic alternating nystagmus as a diagnostic clue in MRI-negative Wernicke encephalopathy | [PMC13229818](https://pmc.ncbi.nlm.nih.gov/articles/PMC13229818/) · DOI 10.3389/fneur.2026.1837183 | CC BY 4.0 | Ca Wernicke MRI âm tính; VNG PAN/saccad/pursuit; thiamine < 1,0 ng/mL; điều trị và hồi phục; ảnh VNG |
+| *Radiol Case Rep* 2026 — Identifying central positional vertigo to prevent diagnostic pitfalls: a case series and review | [PMC13444487](https://pmc.ncbi.nlm.nih.gov/articles/PMC13444487/) · DOI 10.1016/j.radcr.2026.07.009 | CC BY 4.0 | Central positional nystagmus; protocol MRI hố sau (DWI/ADC + 3D T2/CISS); lưu đồ HINTS; ảnh lưu đồ |
+| *BMC Emerg Med* 2026 — Diagnostic accuracy of HINTS Plus test in the differential diagnosis of central and peripheral vertigo: a prospective, cross-sectional study | [PMC13613708](https://pmc.ncbi.nlm.nih.gov/articles/PMC13613708/) · DOI 10.1186/s12873-026-01675-9 | CC BY-NC-ND 4.0 (chỉ dùng số liệu; không dùng ảnh) | Tiến cứu n = 298: Se 80,65%, Sp 82,63%, NPV 94,2%, LR+ 4,64, LR− 0,23; độ nhạy từng thành phần |
+| *J Neurol* 2026 — An update on neuro-otology and neuro-ophthalmology | [PMC13654878](https://pmc.ncbi.nlm.nih.gov/articles/PMC13654878/) · DOI 10.1007/s00415-026-14153-w | CC BY 4.0 | FGF14/SCA27B (48% idiopathic DBN), RFC1/CANVAS (23%); đáp ứng 4-AP; gộp huấn luyện HINTS; HINTS+ ở AICA (+17,8%); tiêu chuẩn AUVP |
+| *Front Neurol* 2026 — Nystagmus phenotypes in posterior circulation stroke | [PMC13549893](https://pmc.ncbi.nlm.nih.gov/articles/PMC13549893/) · DOI 10.3389/fneur.2026.1916451 | CC BY 4.0 | Đoàn hệ 34 ca PCS: 70% có nystagmus; 73% giảm SPV khi cố định thị giác; nystagmus giả ngoại biên vùng PICA; UBN/DBN theo vùng |
+| *J Clin Neurol* 2026 — Characteristics and mechanisms of aperiodic alternating nystagmus | [PMC13553172](https://pmc.ncbi.nlm.nih.gov/articles/PMC13553172/) · DOI 10.3988/jcn.2026.0111 | CC BY-NC 4.0 (chỉ dùng số liệu; không dùng ảnh) | PAN định nghĩa 90–120 giây; loạt 51 ca AAN: 62,7% ngoại biên, 19,6% trung ương; dấu saccad/pursuit/GEN |
+| *Front Neurol* 2022 — A 6-month trial of memantine for nystagmus and associated phenomena in oculopalatal tremor | [PMC9428258](https://pmc.ncbi.nlm.nih.gov/articles/PMC9428258/) · DOI 10.3389/fneur.2022.921341 | CC BY 4.0 | Memantine 20 mg/ngày × 6 tháng ở 6 ca OPT: cải thiện BA nhưng nystagmus dọc nặng hơn 4/6; QoL không đổi; bằng chứng “không phải lúc nào cũng cải thiện” |
+| *J Neurol* 2016 — Update on the pharmacotherapy of cerebellar and central vestibular disorders | [PMC4833819](https://pmc.ncbi.nlm.nih.gov/articles/PMC4833819/) · DOI 10.1007/s00415-015-7987-x | CC BY 4.0 | 4-AP trong DBN: SPV 2,42 → 1,38°/s; thị lực gần 0,59 → 0,66; 4-AP > 3,4-DAP; khuyến cáo ECG |
+| *Curr Neuropharmacol* 2019 — Aminopyridines and acetyl-DL-leucine: new therapies in cerebellar disorders | [PMC6341500](https://pmc.ncbi.nlm.nih.gov/articles/PMC6341500/) · DOI 10.2174/1570159x16666180905093535 | CC BY-NC 4.0 (chỉ dùng số liệu; không dùng ảnh) | 4-AP giảm SPV ~50% trong RCT; không khác giả dược về độ hài lòng; tác dụng phụ |
+| *Oman J Ophthalmol* 2026 — Pharmacological management of nystagmus: an in-depth review for clinical practice | [PMC13043125](https://pmc.ncbi.nlm.nih.gov/articles/PMC13043125/) · DOI 10.4103/ojo.ojo_246_25 | CC BY-NC-SA 4.0 (chỉ dùng số liệu; không dùng ảnh) | Liều 4-AP/memantine/baclofen/clonazepam; điều trị theo từng dạng DBN, UBN, PAN, APN, see-saw, GEN; tỷ lệ tương đối các dạng |
+| *Brain Sci* 2025 — Downbeat nystagmus: case report, updated review, therapeutics, and neurorehabilitation | [PMC12384486](https://pmc.ncbi.nlm.nih.gov/articles/PMC12384486/) · DOI 10.3390/brainsci15080859 | CC BY 4.0 | 54/3.471 (1,6%) DBN; cơ chế; 4-AP/dalfampridine 10 mg × 2/ngày; chống chỉ định; 3,4-DAP/amifampridine; baclofen |
+| *Front Neurol* 2026 — Diagnostic challenges in posterior circulation ischemic stroke presenting with acute dizziness and vertigo | [PMC13647463](https://pmc.ncbi.nlm.nih.gov/articles/PMC13647463/) · DOI 10.3389/fneur.2026.1960712 | CC BY 4.0 | DWI Se 79,8%; âm giả 17,6% / ~1/5 / 53% (≤ 10 mm); 17–34,5% PCS không nystagmus; HINTS chỉ 40% ca MRI âm; vHINTS 94,2% |
+| *J Am Coll Emerg Physicians Open* 2026 — Posterior circulation stroke in patients with dizziness | [PMC13717017](https://pmc.ncbi.nlm.nih.gov/articles/PMC13717017/) · DOI 10.1016/j.acepjo.2026.100532 | CC BY 4.0 | DWI âm 6,8%, PCS 5× odds; CT 41,8% vs MRI 95% lúc 6 giờ; HINTS Se 96,7%/Sp 94,8%; tỷ lệ bác sĩ cấp cứu dùng HINTS thấp |
+| *Clin Ophthalmol* 2025 — Nystagmus in clinical practice: from diagnosis to treatment | [PMC12094828](https://pmc.ncbi.nlm.nih.gov/articles/PMC12094828/) · DOI 10.2147/opth.s523224 | CC BY-NC 4.0 (chỉ dùng số liệu; không dùng ảnh) | Dịch tễ (24/10.000; người lớn 40%); GEN sinh lý 71%/100%; rebound 21%; HINTS gộp 16 nghiên cứu/2.024 người Se 94/Sp 86,9; Bruns; phân loại |
+| *Sensors* 2026 — Comprehensive review of nystagmus and vertigo diagnostics | [PMC13306757](https://pmc.ncbi.nlm.nih.gov/articles/PMC13306757/) · DOI 10.3390/s26123949 | CC BY 4.0 | BPPV ống ngang giả nystagmus tự phát: 20,5% trong 273 ca cấp cứu ban đầu chẩn đoán viêm tiền đình; Head Pitch Test |
+| *J Clin Med* 2026 — Positional downbeat nystagmus in BPPV: a systematic review | [PMC13860888](https://pmc.ncbi.nlm.nih.gov/articles/PMC13860888/) · DOI 10.3390/jcm15239549 | CC BY 4.0 | pDBN do BPPV ống trước/apogeotropic ống sau; đặc điểm không điển hình (kéo dài, ít latency/mỏi); **40% DBN từng được gọi vô căn** |
+| *Eur J Med Res* 2025 — Eye movement features for assisting differentiation between posterior circulation infarction and vestibular neuritis | [PMC12366142](https://pmc.ncbi.nlm.nih.gov/articles/PMC12366142/) · DOI 10.1186/s40001-025-03046-9 | CC BY-NC-ND 4.0 (chỉ dùng số liệu; không dùng ảnh) | AVS 10–25% chóng mặt cấp cứu; ~20% PCI không dấu ngoài tiền đình; bỏ sót ban đầu ~35%; HINTS 100/96 vs DWI 72% |
+| *J Clin Neurol* 2021 — Update on nystagmus and other ocular oscillations | [PMC8242323](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242323/) · DOI 10.3988/jcn.2021.17.3.337 | CC BY-NC 4.0 (chỉ dùng số liệu; không dùng ảnh) | Phân biệt nystagmus vs saccadic intrusion; cơ chế bộ giữ nhìn; Wernicke UBN→DBN; DBN/FGF14 |
+| *Audiol Res* 2025 — Oculomotor abnormalities and nystagmus in brainstem disease: a mini review | [PMC12641633](https://pmc.ncbi.nlm.nih.gov/articles/PMC12641633/) · DOI 10.3390/audiolres15060150 | CC BY 4.0 | Định khu nystagmus theo tầng hành–cầu–trung não; hội chứng thân não kèm dấu thần kinh |
+| *J Neurol* 2026 — HINTS+ to diagnose AICA stroke: systematic review | [PMC13668945](https://pmc.ncbi.nlm.nih.gov/articles/PMC13668945/) · DOI 10.1007/s00415-026-13641-3 | CC BY 4.0 | Cơ chế HINTS kém nhạy ở AICA do nhồi máu mê đạo làm HIT bất thường; vai trò HINTS+ |
+| *Cureus* 2025 — Accuracy of first-line tests for posterior circulation stroke in the emergency department: a scoping review | [PMC12728094](https://pmc.ncbi.nlm.nih.gov/articles/PMC12728094/) · DOI 10.7759/cureus.97592 | CC BY 4.0 | Độ nhạy/đặc hiệu dao động rộng của cHINTS/vHINTS/HINTS+; MRI-DWI tối đa ~95%; bối cảnh cấp cứu |
+
+## Nguồn ảnh
+
+| File | Bài gốc | PMCID | Giấy phép |
+|---|---|---|---|
+| `3725_rung-giat-nhan-cau-mac-phai_Algorithm_RadiolCaseRep-PMC13444487.jpg` | *Radiol Case Rep* 2026, Fig. 6 | PMC13444487 | CC BY 4.0 |
+| `3725_rung-giat-nhan-cau-mac-phai_MRI_ArqNeuropsiquiatr-PMC13472712.jpg` | *Arq Neuropsiquiatr* 2026, Fig. 1 | PMC13472712 | CC BY 4.0 |
+| `3725_rung-giat-nhan-cau-mac-phai_Schematic_FrontNeurol-PMC12259459.jpg` | *Front Neurol* 2025, Fig. 4 | PMC12259459 | CC BY 4.0 |
+| `3725_rung-giat-nhan-cau-mac-phai_VOG_JNeurol-PMC10345042.jpg` | *J Neurol* 2023, Fig. 2 | PMC10345042 | CC BY 4.0 |
+| `3725_rung-giat-nhan-cau-mac-phai_VNG_FrontNeurol-PMC13229818.jpg` | *Front Neurol* 2026, Fig. 2 | PMC13229818 | CC BY 4.0 |
+
+## Ghi chú về mức chắc chắn
+
+- Số liệu HINTS, DWI, tần suất DBN/UBN/PAN/AAN, liều thuốc và các ca nguyên văn được đọc trực tiếp từ toàn văn các bài trên.
+- Những chỗ diễn giải thêm (cơ chế định khu, mối liên hệ lâm sàng–hình ảnh) được đánh dấu **[suy luận]** trong `lesson.md`.
+- Nghiên cứu HINTS Plus ở cấp cứu (**PMC13613708**) có thiết kế đơn trung tâm, bác sĩ nội trú cấp cứu đã được huấn luyện; kết quả thấp hơn HINTS kinh điển do khác quần thể, tiêu chuẩn tham chiếu và mức độ chuyên khoa — không dùng để phủ định HINTS mà để nhấn mạnh giới hạn thực tế.
+- Các thử nghiệm thuốc (4-AP, memantine, baclofen) phần lớn nhỏ, ngắn hạn hoặc không đối chứng; mức độ chắc chắn được ghi rõ trong từng dòng.
+- **Không ghi tên tác giả** trong `lesson.md`/`sources.md`/`CREDITS.md`; attribution dùng tạp chí + năm + PMCID/DOI.
