@@ -43800,7 +43800,32 @@
    "sha256": "d836d2d342b9d5249a4dce8c2dba44fc39ecaf7ac042dd45fb57f4665b402025",
    "size": 84329,
    "etag": "4d4cfc254585919c202c0f2bb25abe42"
+  },
+  "3728-benh-vong-mac-do-vigabatrin/images/3728_benh-vong-mac-do-vigabatrin_ERG_Neurology-PMC4277676.jpg": {
+   "sha256": "e2e5a76258b5a2ae1ec63b3db7ba12ff2575580c964455100282b83a08e8433b",
+   "size": 88678,
+   "etag": "685eff1b0128787c6e30e79b4824bf48"
+  },
+  "3728-benh-vong-mac-do-vigabatrin/images/3728_benh-vong-mac-do-vigabatrin_OCT-Envisu_TVST-PMC7347507.jpg": {
+   "sha256": "a9b3bc75e6cb3cf2ad2fb0744bb37d4cf4eb01a7c5ddfd6cd9b4b6780acf96c5",
+   "size": 38967,
+   "etag": "2fdf9891eb7d16c75a1a29f54f518c92"
+  },
+  "3728-benh-vong-mac-do-vigabatrin/images/3728_benh-vong-mac-do-vigabatrin_MRI-nao_Cureus-PMC12372853.jpg": {
+   "sha256": "d72f114073749fb92d3f60930b42083e959beb5b30c487c8fc7c79b2a26a2063",
+   "size": 116980,
+   "etag": "3cd656c281eb2ed3799fc948d1c72bbc"
+  },
+  "3728-benh-vong-mac-do-vigabatrin/images/3728_benh-vong-mac-do-vigabatrin_Survival_Neurology-PMC4277676.jpg": {
+   "sha256": "565ddffde8b2d7b132708e26594b23b6823fdc953579137874945ce19884fd33",
+   "size": 66791,
+   "etag": "98321c69a1e2900df198bba6f589aa1e"
+  },
+  "3728-benh-vong-mac-do-vigabatrin/images/3728_benh-vong-mac-do-vigabatrin_Thi-truong_BMCOphthalmol-PMC4391113.jpg": {
+   "sha256": "251baf7509984e00d66231c75a5ae4119d8bbc9491d2de819a2421cf0062371f",
+   "size": 178932,
+   "etag": "2a32d9628e7500bd200892256cf4266a"
   }
  },
- "generated_at": "2026-12-27T01:25:53Z"
+ "generated_at": "2026-12-27T03:22:47Z"
 }
