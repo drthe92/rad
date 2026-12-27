@@ -3669,3 +3669,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-27: flip #9842/3726 → xong; append gap **3760** (viêm màng bồ đào–củng mạc sau bisphosphonate tĩnh mạch; đã check_duplicates).
 - 2026-12-27: viết **3727** (khô mắt sau phẫu thuật khúc xạ LASIK/PRK/SMILE: LINE, IVCM, AS-OCT, DEWS II; 10 ảnh CC BY-NC-SA/CC BY-NC/CC BY 4.0); verify PASS 9/9; push OK.
 - 2026-12-27: flip #9843/3727 → xong; append gap **3761** (bệnh giác mạc dạng sợi; đã check_duplicates).
+- 2026-12-27: worker rad-backlog — viết bài 3729 (Loa loa mắt; 6 ảnh CC0/CC BY 4.0; verify PASS 9/9 1715 bài/1715 card; push OK).
+- 2026-12-27: flip #9845 (3729) → xong; append #9924 (3762, Dirofilaria repens mắt) đã check_duplicates.
