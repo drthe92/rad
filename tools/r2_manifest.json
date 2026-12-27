@@ -44120,7 +44120,27 @@
    "sha256": "186cf0f6116037063096a109349adb70923af98e6aad600f26ca63c50858dd6c",
    "size": 195032,
    "etag": "83344d3fd90e2d0491f7439682d2fbc9"
+  },
+  "3734-benh-mat-do-hantavirus/images/3734_hantavirus-Fundus_PMC11102749-F1.jpg": {
+   "sha256": "8296e67519ea9a198e070b5c6dfc06ca79e8bee2ac96f25d59aca588c33dde5c",
+   "size": 78244,
+   "etag": "2966b87d2a121b1c285268754927bbe2"
+  },
+  "3734-benh-mat-do-hantavirus/images/3734_hantavirus-Ket-mac_PMC13744307-F2.webp": {
+   "sha256": "ce232a14ddf3f96d37670b316d49cf1ab597ed90f1823baf7c5f498238f0d6d4",
+   "size": 94968,
+   "etag": "e27d848d3bed0e50ca501871985d44d7"
+  },
+  "3734-benh-mat-do-hantavirus/images/3734_hantavirus-OCT_PMC11102749-F2.jpg": {
+   "sha256": "319b9af3c22b9ec92880e844690f65c4b23c3abf2cb3c7b729b280cb0d6000c0",
+   "size": 106595,
+   "etag": "948b15312311b98d795bb63cc6a18abd"
+  },
+  "3734-benh-mat-do-hantavirus/images/3734_hantavirus-Bscan_PMC11102749-F3.jpg": {
+   "sha256": "8e3a2c485f5229cc976f839d97bde6a2bdcc020707f8301cc4a6ec19916c4e2e",
+   "size": 186929,
+   "etag": "3e04433f8c3469f29ed74188ad18160c"
   }
  },
- "generated_at": "2026-12-27T19:33:21Z"
+ "generated_at": "2026-12-27T21:17:03Z"
 }
