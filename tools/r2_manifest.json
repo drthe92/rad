@@ -44140,7 +44140,47 @@
    "sha256": "8e3a2c485f5229cc976f839d97bde6a2bdcc020707f8301cc4a6ec19916c4e2e",
    "size": 186929,
    "etag": "3e04433f8c3469f29ed74188ad18160c"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-MRI-T2_PMC4094710-F3.jpg": {
+   "sha256": "90a1d6a0a7fd24f72f438a2358db696a89b346b3e9b7e3014d83ae8c18e5ac97",
+   "size": 65298,
+   "etag": "fbd9ad2d6e9b45374fdd578303572ea5"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-Perimetry_PMC4039400-F1.jpg": {
+   "sha256": "38b5b3f9ba735664d4a95fc6a75b1028566042ee8f4ae983dab2e7c5bac38e71",
+   "size": 76948,
+   "etag": "47fe96de342de5b50bbc3ad1a75f65f5"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-Pupil-anisocoria_PMC13692475-F2.webp": {
+   "sha256": "13b0f39a87d167f7254e8c3c6052f41c18c4423378484b0c7f09aeece890e726",
+   "size": 94988,
+   "etag": "034e1c435f145257235af49243c67c54"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-MRI-FLAIR_PMC4094710-F2.jpg": {
+   "sha256": "ed4e489a98896e6a7c3e32463e6c75358651e2e206fbce4f2da8ba53876c5f68",
+   "size": 154204,
+   "etag": "0692545b42f478247bafc2f61d6e7421"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-Fundus_PMC4039400-F2.jpg": {
+   "sha256": "69093e7cb77094b1c2427cdd6fbd954ba2b0a234eb9d6edd6fd15877485aecb7",
+   "size": 69655,
+   "etag": "e181a46a25eb10951341049d6ea7c2d7"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-MRI-DWI_PMC11798755-F1.jpg": {
+   "sha256": "b29329b557658a9bff8b0dd55a81848e67f977cc934e0ec60b7a2dfe3a5b4d4f",
+   "size": 79414,
+   "etag": "c14421140d9fb2a2cb5da19f9edefeef"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-OCT-RNFL-acute_PMC13626722-F1.webp": {
+   "sha256": "340bc969b9f042af1aac843bde9d6e96d12d78ef3279a07c724db784a161423c",
+   "size": 192898,
+   "etag": "e2f3a91db7632c066c6fdffb56630f45"
+  },
+  "3735-thieu-thiamin-va-mat-wernicke/images/3735_thiamin-OCT-RNFL-6mo_PMC13626722-F2.webp": {
+   "sha256": "5517b1f86c163d40f0ad75b4e11fd573a6ee6743a1b29b042199f6e79b67753c",
+   "size": 155878,
+   "etag": "7bff849ebe94d1aa7180f0b1cb89a72d"
   }
  },
- "generated_at": "2026-12-27T21:17:03Z"
+ "generated_at": "2026-12-27T23:17:04Z"
 }
