@@ -44015,7 +44015,27 @@
    "sha256": "685016b6e2d7aa8fbbd4c679f8d3bfab0703b74660d1e219e17b1a0e15d9ea0e",
    "size": 20110,
    "etag": "f8a3476c8f2086e2cc71dea06e7e84e0"
+  },
+  "3731-benh-mat-do-virus-rift-valley/images/3731_rvf_Tropism-mat-chuot_PMC9599513-F3.jpg": {
+   "sha256": "37eef5e186e9f5c4e38e8a40b909fde114a4c3977df69286c587201a3688181a",
+   "size": 164015,
+   "etag": "83cc83c6debc85c32171db4d2df26c2d"
+  },
+  "3731-benh-mat-do-virus-rift-valley/images/3731_rvf_Vong-mac_PMC7844788-F2.jpg": {
+   "sha256": "dfbc15cac7859d4127a0852da2641d85900f6ac49ddd5ccec537378f2262db39",
+   "size": 64486,
+   "etag": "eaa27d42191db3828c96480294fd295c"
+  },
+  "3731-benh-mat-do-virus-rift-valley/images/3731_rvf_Lan-mat-ca-ngua_PMC11768566-F2.jpg": {
+   "sha256": "83de2545568c845d5c65ac13730d7d2aa30aba907ed3e17df09d55a152dd0ff5",
+   "size": 173889,
+   "etag": "7359e5d65a3e3e6382c7e997cce7b33b"
+  },
+  "3731-benh-mat-do-virus-rift-valley/images/3731_rvf_Viem-thi-thanh-kinh-chon_PMC13522356-F4.jpg": {
+   "sha256": "9f332f925a7d7aa46b500fd8957cc366e21319c02bc14068bea95f6f237658d3",
+   "size": 1764655,
+   "etag": "a2fb1809449707ea3cc8790688e16010"
   }
  },
- "generated_at": "2026-12-27T13:25:13Z"
+ "generated_at": "2026-12-27T15:27:52Z"
 }
