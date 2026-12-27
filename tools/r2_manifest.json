@@ -43920,7 +43920,37 @@
    "sha256": "2a130d904006b17cad3b19b3f7a6fbd48704852fbbb5388b789ee852db3da5cf",
    "size": 66475,
    "etag": "e6e9e0f648b9ff8f52befaf56588ba79"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_Giun-duoi-ket-mac_PMC13356593-F1.jpg": {
+   "sha256": "1cd48597f39514bec33df7ff6fd9d9c2255eeff8fc368f1cb907444cceab288c",
+   "size": 67837,
+   "etag": "3408ddfd0f088e8286d4d2c304e4694c"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_Vi-giun-mau_PMC11265026-F2.jpg": {
+   "sha256": "40bee173f90eab69cbeb65009f5390ddc1c03c6d7196735c0523d0d41b071702",
+   "size": 156814,
+   "etag": "7bb738ca451122b988fc5155d874fbef"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_UGE-tien-phong_PMC12589752-F1.jpg": {
+   "sha256": "ef8b83d51f1e336890ca1dd0c38938cc2a5433f2ed3f4812f60e603e703293e4",
+   "size": 68249,
+   "etag": "38b136ec517907073dc26349fa1e8306"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_Day-ket-mac_PMC11541979-F1.jpg": {
+   "sha256": "a05f7c0aaa5d4ef6fb3ca09c40b72ef43d458dc09af870fa7390f0100476478a",
+   "size": 77609,
+   "etag": "1b8bce98cd1999f81d71551892f16d81"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_Calabar_PMC13356593-F4.jpg": {
+   "sha256": "822a70f338fe48e64c14b3846f5f6f5138700aae80a235b702322d07f084cc83",
+   "size": 92637,
+   "etag": "189234ffd5656c802dbf2767c61c537d"
+  },
+  "3729-benh-mat-do-giun-chi-loa-loa/images/3729_loa-loaco_Viem-vong-mac-hac-mac_PMC12225979-F2.jpg": {
+   "sha256": "fbeb248d229bb2bc3e2cb3073687b6a57bf8cf029efb57eed51cb55dc57644cf",
+   "size": 210350,
+   "etag": "1ac4769979d828a41cdcbc4abf2427f5"
   }
  },
- "generated_at": "2026-12-27T07:23:59Z"
+ "generated_at": "2026-12-27T09:25:57Z"
 }
