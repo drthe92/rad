@@ -43825,7 +43825,52 @@
    "sha256": "251baf7509984e00d66231c75a5ae4119d8bbc9491d2de819a2421cf0062371f",
    "size": 178932,
    "etag": "2a32d9628e7500bd200892256cf4266a"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Viem-co-hoc-mat_MRI-T1-PMC12781141-F7.jpg": {
+   "sha256": "b1260bb3550594ec85a216e7d41ebce870dd72780c4d585db4ae428b660be8e6",
+   "size": 130210,
+   "etag": "d00774a47192f309f7b2690f45caa5f7"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Neuroretinitis_Fundus_PMC13583422-F1.webp": {
+   "sha256": "072d4f0935fde6c2652b33066b61cb3de7f126d7e601ec45542df10036c75181",
+   "size": 63410,
+   "etag": "7548748d47e2f8101390aebd523c4b7e"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Viem-mang-bao-dau-truoc-hat_PMC13748069-F1.webp": {
+   "sha256": "1aeee2764c9b13dffecbe24059d913426c3622769a6b7aeb00e28e14c2897408",
+   "size": 75414,
+   "etag": "963e817535b4b603909c5f4b036f5643"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Triple-M-sup-mi-han-che-van-nhan_PMC13742127-F1.webp": {
+   "sha256": "3de9b7f7d833b5c45b6f782e99b74aa938d53c879d05da35015613fd86186165",
+   "size": 61016,
+   "etag": "27e8324b11dec20a82306d802c0c0cb7"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Co-che-va-pho_So-do-CC0.png": {
+   "sha256": "e8a5495ddccd5e0d16481789deb4babb1a1134f55f118b7d57e2d3c30aef8369",
+   "size": 245951,
+   "etag": "ffdfa1c720f231e7f7dfc07aa86c48e3"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_VKH-like-sunset-glow_OCT-ICGA_PMC13748069-F2.webp": {
+   "sha256": "62ef07d8ff9c48fa0fdd9fe7f2b2e9ee858747b74803aa05344f6925d8ba0e8c",
+   "size": 179052,
+   "etag": "cdf5d5cbcfe1d4e3f04f195a42a80ba8"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_VKH-like-panuveitis_Fundus-FFA-OCT_PMC12758019-F1.jpg": {
+   "sha256": "6c4f57c84df107f1d4aa2b1c504f1cb422d3945e46c4905e6e9bbc5af2a617cf",
+   "size": 140287,
+   "etag": "5ff08e79876d732a5aa783264fdba080"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_FAERS-ROR-CC0.png": {
+   "sha256": "d756e40224542f524c07f50ae632766de30e044bcfc8fec46aa61ccb2345f349",
+   "size": 183766,
+   "etag": "abef9dc66ca7cecc99371850af2649d5"
+  },
+  "3726-benh-mat-do-thuoc-uc-che-diem-kiem-soat-mien-dich/images/3726_benh-mat-do-ici_Viem-tuyen-yen_MRI-T1-PMC12417247-F2.jpg": {
+   "sha256": "9349d89c4d4dee12afd30820c3d3198a2e3a315a4d77adbcabc4b545cac800f0",
+   "size": 52170,
+   "etag": "7786a3f4c4f0629646d939dedafe8247"
   }
  },
- "generated_at": "2026-12-27T03:22:47Z"
+ "generated_at": "2026-12-27T05:30:25Z"
 }
