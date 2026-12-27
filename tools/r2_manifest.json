@@ -44035,7 +44035,52 @@
    "sha256": "9f332f925a7d7aa46b500fd8957cc366e21319c02bc14068bea95f6f237658d3",
    "size": 1764655,
    "etag": "a2fb1809449707ea3cc8790688e16010"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_Pentacam-BAD_PMC10432331-Fig1.jpg": {
+   "sha256": "4a29ae16eb82c73488c8efbb8978733040c69aa42be2ce70400c60a2849059e1",
+   "size": 138299,
+   "etag": "8393d0e919b8430221db130f2972d9db"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_Cung-mac-xanh_PMC11056038-Fig1.jpg": {
+   "sha256": "a3e3c92e603fd3059d54524f0b9449464be6a51cce342c01d53f785272e46447",
+   "size": 77942,
+   "etag": "381d91d633d2820324b600d459f41794"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_IOPcc-GAT_PMC8055117-Fig3.jpg": {
+   "sha256": "c372a8687bee1ef5f62a8621061bf373fe9a534c73f5b7c6a7ddfaba2b0aa2a5",
+   "size": 31750,
+   "etag": "16b6884008cc66167afeb1fb261d8265"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_CCT-Bowman_PMC11687199-Fig1.jpg": {
+   "sha256": "544faa9b2c9c0f8f3583cf3dd2fcb9ab2a6e0df429d5f711c8c2a565aadeb4b8",
+   "size": 113830,
+   "etag": "9fd7a6783421ed178db18e248b4ab432"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_IOP-CCT_PMC10432331-Fig3.jpg": {
+   "sha256": "d2940b4318f14dd4de03a807d474ba9c9d64a1ec80f01bbac685597d7aa11cd5",
+   "size": 49721,
+   "etag": "04d7992b7b18410a75216b1b15d0bb32"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_Sang-loc_PMC11363591-Fig3.jpg": {
+   "sha256": "f8c4e22a16702e04afcb3c501c423514159d50d48456f9d705806bb1d849ebcf",
+   "size": 34406,
+   "etag": "7020023a2348752f290d4f496c0af70f"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/composite_3732_oi-cung-mac-tomograph-cct.jpg": {
+   "sha256": "15c93eb61d7d8b412b169bcde054aaad27e6c665410195de1d035e30a2e2c387",
+   "size": 115820,
+   "etag": "4d2360e629951a15d4dfb890bc2859fa"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_IVCM-Bowman_PMC11687199-Fig3.jpg": {
+   "sha256": "e5865814f933e2f3acdcd2edd36185ab9b85ac1bee35fdfb9e0c5b1982be0427",
+   "size": 234447,
+   "etag": "37d60e22365c17cefdd85da72ed44689"
+  },
+  "3732-benh-mat-trong-loan-duong-xuong-bat-toan-osteogenesis-imperfecta/images/3732_oi_NFD-DC_PMC11687199-Fig7.jpg": {
+   "sha256": "2e91617db2286e6ec752aa5cd0e9a27fdb59daed39d66cc5602e985aaeda8346",
+   "size": 99145,
+   "etag": "488c58a2ac15f265f05c3d2c6d401441"
   }
  },
- "generated_at": "2026-12-27T15:27:52Z"
+ "generated_at": "2026-12-27T17:21:09Z"
 }
