@@ -43995,7 +43995,27 @@
    "sha256": "b1c433379a1f084bf2f0108f026396962d75bdf7ff4a63f7c7a9d34b6a8fff0c",
    "size": 436246,
    "etag": "cb80db72af9d3d51b47c4a515533bc20"
+  },
+  "3646-duc-thuy-tinh-the-bam-sinh-do-galactosemia/images/3646_galactosemia_Bieu-do-cataract_PMC12105914-F5.jpg": {
+   "sha256": "6c26713d71cfb69d06d825ddfe82095a103ec509e8f8806098bf4fd2e3fc01b6",
+   "size": 34657,
+   "etag": "1d18ad9de8beba80d1bb0be91c66713c"
+  },
+  "3646-duc-thuy-tinh-the-bam-sinh-do-galactosemia/images/3646_galactosemia_Den-khe-giot-dau_PMC6786172-F1.jpg": {
+   "sha256": "169e144365e76dfe2427d829556dd18034caab6fa35f83443f1fba4964a00425",
+   "size": 34758,
+   "etag": "4156ccfde84e237121bd33fbfd826c7a"
+  },
+  "3646-duc-thuy-tinh-the-bam-sinh-do-galactosemia/images/3646_galactosemia_Retinoscopy-giot-dau_PMC13374952-F2.jpg": {
+   "sha256": "cce7e0f6561d172b588c2ca223de4bf1ae6b1c59b346ee7738f08121f8af6f21",
+   "size": 102489,
+   "etag": "66fac1107300020b772669d33daf13e1"
+  },
+  "3646-duc-thuy-tinh-the-bam-sinh-do-galactosemia/images/3646_galactosemia_Dien-di-galactose_PMC6786172-F2.jpg": {
+   "sha256": "685016b6e2d7aa8fbbd4c679f8d3bfab0703b74660d1e219e17b1a0e15d9ea0e",
+   "size": 20110,
+   "etag": "f8a3476c8f2086e2cc71dea06e7e84e0"
   }
  },
- "generated_at": "2026-12-27T11:18:53Z"
+ "generated_at": "2026-12-27T13:25:13Z"
 }
