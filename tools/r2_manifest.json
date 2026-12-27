@@ -43870,7 +43870,57 @@
    "sha256": "9349d89c4d4dee12afd30820c3d3198a2e3a315a4d77adbcabc4b545cac800f0",
    "size": 52170,
    "etag": "7786a3f4c4f0629646d939dedafe8247"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_LINE_IndianJOphthalmol-PMC7856989.jpg": {
+   "sha256": "d8f215ad4470f232ce90f4907c6348d8a99815a5ecba0e6607fb51eb5e5bcc67",
+   "size": 43520,
+   "etag": "62557af0258eac580fe38326ed4644f1"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_So-do-than-kinh_IndianJOphthalmol-PMC7856989.jpg": {
+   "sha256": "8e0ff5d653a8c018ed7446cbfb8f7588748adf193c0d3c45dd217bce6a3eed0a",
+   "size": 101609,
+   "etag": "c8fd5c20f05ece123c73193c0f723741"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_IVCM-SMILE_PLoSOne-PMC3857190.jpg": {
+   "sha256": "d8876ba2f2774d791e5f1ffdd2d2c2b228675487dac363abcce4bb5c939d4d82",
+   "size": 117339,
+   "etag": "9e2edaa3460d8c3eaa435489737afb3e"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_IVCM-DED_IndianJOphthalmol-PMC7856989.jpg": {
+   "sha256": "cf0941618dacd89fce34d43f68a1fe5faf3c375979c57773f0dbbe7788f2b7f6",
+   "size": 53131,
+   "etag": "ae28e407ed9839b594e943540ccc7076"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_AS-OCT-TMH_ClinOphthalmol-PMC6074781.jpg": {
+   "sha256": "c9b9819a348f20b6c27a8fbf6f3c6fcf821fa8309ec82040309d6527db0ff84d",
+   "size": 66838,
+   "etag": "f574a5f0cc24632c8b07ea57bc994918"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_Mat-do-than-kinh_PLoSOne-PMC3857190.jpg": {
+   "sha256": "5297472b94b726167e31eb23de07a505358d9a8ebd5edea06a495ce8394dc146",
+   "size": 81290,
+   "etag": "ce9772978ac8292af51ebe6d95a0cb0b"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_IVCM-FSLASIK_PLoSOne-PMC3857190.jpg": {
+   "sha256": "3bc836c37ed32b3eea32ddda27512f2fa7f63a5dc60d0ba8f8d4baf039b44c1a",
+   "size": 119572,
+   "etag": "242c250a4362b7dcced7f579b82a80ee"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_TMH-Theo-thoi-gian_ClinOphthalmol-PMC6074781.jpg": {
+   "sha256": "8dff4378beeb5d0c5dbb6d52f4a4735a2e84bb67d591dc4090194880f8550027",
+   "size": 81529,
+   "etag": "ca276416f146e79ea542a948a601d3a6"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_Thuat-toan_IndianJOphthalmol-PMC7856989.jpg": {
+   "sha256": "126055693cae9681f772bbfe478d5f912f6af3f3f99e5d75ff1aca313a11b19b",
+   "size": 127935,
+   "etag": "cec0c5f6dcc37f54493d2e16b6cf97f0"
+  },
+  "3727-kho-mat-sau-phau-thuat-khuc-xa/images/3727_kho-mat-sau-phau-thuat-khuc-xa_IVCM-1nam_IndianJOphthalmol-PMC10276666.jpg": {
+   "sha256": "2a130d904006b17cad3b19b3f7a6fbd48704852fbbb5388b789ee852db3da5cf",
+   "size": 66475,
+   "etag": "e6e9e0f648b9ff8f52befaf56588ba79"
   }
  },
- "generated_at": "2026-12-27T05:30:25Z"
+ "generated_at": "2026-12-27T07:23:59Z"
 }
