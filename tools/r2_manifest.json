@@ -43950,7 +43950,52 @@
    "sha256": "fbeb248d229bb2bc3e2cb3073687b6a57bf8cf029efb57eed51cb55dc57644cf",
    "size": 210350,
    "etag": "1ac4769979d828a41cdcbc4abf2427f5"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Phan-bo_PMC13233027-F1.jpg": {
+   "sha256": "a4df8094220bd58017afe1cfd0e24e8ad19714aa9c6f2e3900f505ddb0ed2551",
+   "size": 77445,
+   "etag": "2b436824b8523d2d950cd7be777990c4"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Hinh-thai-giun_PMC9247524-F2.jpg": {
+   "sha256": "cf974bf11a73a2f3005badbdff75fb68d9e762bfd6b0ee490eab643901b2c3f9",
+   "size": 133185,
+   "etag": "e79997ad597381e668ab9f4cfba7717f"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Giun-duoi-mi_PMC12975153-F2.jpg": {
+   "sha256": "98e718a4aa257ceac674a1ab8efa0c46ae2f0782da14cb637fe95926b4697fa8",
+   "size": 82088,
+   "etag": "9ad86c0ec31a3a16585fa582050a9da7"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Giun-hop-nhieu_PMC9107814-F1.jpg": {
+   "sha256": "7413ceb2f7f69997ee86c958a69bdc2f1b7268b8f965c23a32e31bf00dd6c70a",
+   "size": 96750,
+   "etag": "673865e2ac4df7e1dddf4f4680d81397"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_SEM-giun_PMC13233027-F2.jpg": {
+   "sha256": "f3df66defd18bebea6dbb3717eff1d89a363cbd132dd12054771ed3e33d4c457",
+   "size": 228661,
+   "etag": "fa928bdf74f952f76f1b3e4ec94a9cef"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Tien-phong-lay-giun_PMC9247524-F1.jpg": {
+   "sha256": "2097cb4ff73cf4f09a4867c86ec6873e36b6a082c49ed103bf8ab89088dbcd09",
+   "size": 131112,
+   "etag": "b205265540456930394251ab113e0e7e"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Day-ket-mac-phau-thuat_PMC8542327-F1.jpg": {
+   "sha256": "65084ca5acbd389ab10d78a0d94e19f7c973ca1a8f3eb82a51c0b4710952d212",
+   "size": 389327,
+   "etag": "dcc266031fea05512b644f8b58e1c7bc"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Trung-co_PMC6376820-F4.jpg": {
+   "sha256": "320929c65ba35e3b539bddc628376c8b834146e35a4a7172e93f7128597c65a8",
+   "size": 77661,
+   "etag": "72b30fce24cc669feaf1d2bd7c1e0bdf"
+  },
+  "3730-benh-mat-do-giun-hut-mat-thelazia/images/3730_thelazia_Den-khe_PMC7933709-F2.jpg": {
+   "sha256": "b1c433379a1f084bf2f0108f026396962d75bdf7ff4a63f7c7a9d34b6a8fff0c",
+   "size": 436246,
+   "etag": "cb80db72af9d3d51b47c4a515533bc20"
   }
  },
- "generated_at": "2026-12-27T09:25:57Z"
+ "generated_at": "2026-12-27T11:18:53Z"
 }
