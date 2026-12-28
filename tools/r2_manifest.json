@@ -44445,7 +44445,52 @@
    "sha256": "86ac249de7d073160cf44ae846330448636c5baf0ce9a213e129c13884dc0a2f",
    "size": 117383,
    "etag": "fa7cc0a35e424828efd08ac7f70ca01d"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_OCT-vong-mac_PMC11590711-f3.jpg": {
+   "sha256": "60c6340a8ca0e47d94714b3eb0d027822869605a22fa8b9fcecb2e8a74264384",
+   "size": 81764,
+   "etag": "c4c516719ab86539088225dd9ef3beee"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_AS-OCT-giac-mac_PMC12659670-f3.jpg": {
+   "sha256": "a901bc9011f8b8f6f8e2c098cea9d9d6a7f9f64d8cb85b098a0ab0ce594df005",
+   "size": 95243,
+   "etag": "c6c5df1775c9cd25f8f7ec9e4885ab8b"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_Den-khe-mat-phai_PMC12659670-f1.jpg": {
+   "sha256": "04a3d49822aaca9d2d3c47f416e8e35ccc4eae2ad048f1db2a9027459546fac7",
+   "size": 60387,
+   "etag": "f7d8d153638763a764ac587ecb60d2e9"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_Den-khe-khuech-tan_PMC11590711-f1.jpg": {
+   "sha256": "b2c6d9d6c816a26fe6f74475359ae157cf56631e287178d65d3ecd12f03694a1",
+   "size": 33544,
+   "etag": "3c83f5ae74bcb3d7ad5594d244ac3a14"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_SD-OCT-tre-2-tuoi_PMC12512288-f5.jpg": {
+   "sha256": "b518b9c21cf646fd70aa1183c279e1c5dae53320c99b01b3fc6a2d7aa9c1b0f5",
+   "size": 40755,
+   "etag": "aed702825d6df66150641cf1c4adef79"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_Fundus-va-IR_PMC11590711-f2.jpg": {
+   "sha256": "4216df1167b4718678d5c0b5b129536fe4725932148131bc88247fdab2342643",
+   "size": 133518,
+   "etag": "c6c4c65506628d7c374eda07e9c675c9"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_IVCM_PMC11590711-f5.jpg": {
+   "sha256": "eacf11ca4b92952006aca0d530e848951a5673e706a002ab0930a8ab2064e4d8",
+   "size": 126848,
+   "etag": "5eabe24288fa30cf1dde85f1f54fd708"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_SD-OCT-dia-thi_PMC12512288-f2.jpg": {
+   "sha256": "c041fcc07ea859b02c1c2abca8438ea10046d4be88192106d202d2b95df9e1e6",
+   "size": 157626,
+   "etag": "9651d8499d8e5e8c997130bae3e43f0b"
+  },
+  "3749-benh-mat-do-cystinosis/images/3749_benh-mat-do-cystinosis_UCI-CCCS_PMC12533177-f2.jpg": {
+   "sha256": "b73ecd95da1713dff7a0489912718473fb1735f24e646ccadd0818c87dd915ac",
+   "size": 76869,
+   "etag": "a0f9d0bbac244ee53de37a958d497101"
   }
  },
- "generated_at": "2026-12-28T13:29:16Z"
+ "generated_at": "2026-12-28T15:24:13Z"
 }
