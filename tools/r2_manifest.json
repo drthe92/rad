@@ -44400,7 +44400,52 @@
    "sha256": "4a465ecb76d4929055af08216c49113012d4db924b5a15ec1a564c39561340d4",
    "size": 47253,
    "etag": "b4ba38fadb44a04908f6da94c64d13dc"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_SLO_PMC13478047-f2.jpg": {
+   "sha256": "b1a2505a27718e46bafec0788781a8f885d18d2e78532b4e61bb1422dca21bfb",
+   "size": 56680,
+   "etag": "4493e3e82241e40c194838494d21e8ed"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_Den-khe-tien-phong_PMC13478047-f1.jpg": {
+   "sha256": "feced5f85c8667d305edb3b1e8af95a43ed34e31610912c76a6a5b6dddde9e47",
+   "size": 70901,
+   "etag": "6f8c87a518f05d7a2a24cd377a5ee9c9"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_MIRM-nang_PMC12397835-f2.jpg": {
+   "sha256": "8b6e1884aeddbef49637140049addc6917c63efe650c2dedbab68486e674be8a",
+   "size": 114168,
+   "etag": "827df532fbbc367ed681d487a2e32192"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_Mat-do-panuveitis_PMC9929403-f1.jpg": {
+   "sha256": "c80f0d9f6c665a752736985c1d285938cce40fd304595cfbbd6b84e4b5612339",
+   "size": 134924,
+   "etag": "d79dcdd10f01762a85303489c70bf6f5"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_Xuat-huyet-duoi-ket-mac_PMC5725478-f1.jpg": {
+   "sha256": "18c8bf5a8ab69dc590f954920b9b141c7bdc9cf7592e25bb35476e36db3d1b4b",
+   "size": 105848,
+   "etag": "26c26d066127642b85be429b7c35cb23"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_MIRM-nhe_PMC12397835-f1.jpg": {
+   "sha256": "ab4188264995934be13b02367da8ccdedc8231e03cf25cfea8075be4399f665d",
+   "size": 92497,
+   "etag": "1cd2d4d0444aad6898769e96343fd311"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_OCT-hoang-diem_PMC13478047-f4.jpg": {
+   "sha256": "ca7f69a6d5d006a90901a3f3ca38d367511869924d24385857e1cda6f0fa0241",
+   "size": 122463,
+   "etag": "d386464332a8cfa8dd69d622dfccd35a"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/3748_benh-mat-do-mycoplasma-pneumoniae_AS-OCT-tien-phong_PMC13478047-f5.jpg": {
+   "sha256": "42a5728c1d59a2bb43327e98b5ce82cc1567d2e42817f7991bca6d52e8a20d17",
+   "size": 178175,
+   "etag": "6b2d987c6d7e294a8bbfa3514d360489"
+  },
+  "3748-benh-mat-do-mycoplasma-pneumoniae/images/composite_3748_MIRM-nhe-vs-nang.jpg": {
+   "sha256": "86ac249de7d073160cf44ae846330448636c5baf0ce9a213e129c13884dc0a2f",
+   "size": 117383,
+   "etag": "fa7cc0a35e424828efd08ac7f70ca01d"
   }
  },
- "generated_at": "2026-12-28T11:26:03Z"
+ "generated_at": "2026-12-28T13:29:16Z"
 }
