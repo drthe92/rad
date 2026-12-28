@@ -44330,7 +44330,22 @@
    "sha256": "a5f1863d5b023b00bf68e1bc16046d397e7e93c9a5781239c6ebe8a4eef4012c",
    "size": 100357,
    "etag": "07aea45329d0c4ad831d48777a6fed10"
+  },
+  "3719-benh-mat-do-virus-sot-vang-va-vac-xin-17d/images/3719_sot-vang_FA-dot_IJRV-2019-PMC6778973-F2.jpg": {
+   "sha256": "dcf4d50f87745c2e7bbdf5eaafd170c1b523fbf2532ee5f834123f116faee54b",
+   "size": 96803,
+   "etag": "eabea81c80199bd87ba9b469e431b512"
+  },
+  "3719-benh-mat-do-virus-sot-vang-va-vac-xin-17d/images/3719_sot-vang_KP-slitlamp_IJRV-2019-PMC6778973-F1.jpg": {
+   "sha256": "095379af983887ccb1e85c94dfeab4e2766f3dafc1a5732d6b918155a540fe92",
+   "size": 46169,
+   "etag": "c5caa2db85cab68b3e23bb60c453591e"
+  },
+  "3719-benh-mat-do-virus-sot-vang-va-vac-xin-17d/images/3719_sot-vang_OCT-choriocapillaris_IJRV-2019-PMC6778973-F3.jpg": {
+   "sha256": "87d471cef09d8e6cfff774913405a1129e019876a18a196f9a818e865e88c784",
+   "size": 270384,
+   "etag": "97dcb39940bf8295acc2e36965ab55ea"
   }
  },
- "generated_at": "2026-12-28T07:25:38Z"
+ "generated_at": "2026-12-28T09:18:35Z"
 }
