@@ -44490,7 +44490,62 @@
    "sha256": "b73ecd95da1713dff7a0489912718473fb1735f24e646ccadd0818c87dd915ac",
    "size": 76869,
    "etag": "a0f9d0bbac244ee53de37a958d497101"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Fluoxetine-den-khe_PMC12965636-f1.jpg": {
+   "sha256": "1aeb045f6edbeb762237178d6cc2da46cdcbcdfb7b2ab4ba9681768da77ee7ca",
+   "size": 110997,
+   "etag": "6066ae0b8d7653c0ea34642585544895"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Amiodarone-39-ngay_PMC5884153-f1.jpg": {
+   "sha256": "b07d75aedef01d5d70506eb412d9bc98a4c2634343c3782f3999cc744b1a50de",
+   "size": 34861,
+   "etag": "43490dd21727ae740ee205bde1db03c9"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Fluoxetine-AS-OCT_PMC12965636-f2.jpg": {
+   "sha256": "55dc1d7d9f07df942c7d79a5b83f3382c79a4ebb56d7b23a30cf828589dcd031",
+   "size": 52016,
+   "etag": "622a9aafab5b0d18d3e63b2213e7a39b"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Chlorpromazine-den-khe_PMC8961126-f2.jpg": {
+   "sha256": "6b686a9c122631484b869dac9c9c0c7ee808fee18b4925a0279bfffa3276f265",
+   "size": 82788,
+   "etag": "af12ab42de6492ce575b199d6899748e"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Amiodarone-den-khe_PMC8961126-f1.jpg": {
+   "sha256": "5035d354603c63899787406b48deb0094a723a34662ce0371591a04c10fe7c71",
+   "size": 100765,
+   "etag": "bd11c2c4ad15a6c6e07b5022dd79eda7"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Giong-MGUS-IVCM_PMC6611974-f2.jpg": {
+   "sha256": "bd12457b1fed10367ff3d32c2eecd135f43b3ba7e5b6a34323b934014ab5dd5c",
+   "size": 234123,
+   "etag": "8d03228b70d8ef0fdca03bc6460b07ad"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Atovaquone-den-khe_PMC11720875-f1.jpg": {
+   "sha256": "5996248f920385029f95fd07c2a96668d5c6a40a8f15f1aa67ef5ec5776fd775",
+   "size": 291304,
+   "etag": "299fb789d5981d2e07cd2e124c551c18"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_IVCM-Fabry-limbus_PMC5884153-f6.jpg": {
+   "sha256": "cd67281ac485537c78e8e71276f23d44ffa12a9b06342a690359471f04660a8b",
+   "size": 58444,
+   "etag": "bc4fc206de7f8b700f48c39112a73c5e"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Giong-MGUS-den-khe_PMC6611974-f1.jpg": {
+   "sha256": "9dd9103e46c64d149f1adbaafd0f379addd1ea595d28690fa7b2660021ec8760",
+   "size": 168489,
+   "etag": "99c4eb7c1ac49b41c6501721161515ba"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_IVCM-amiodarone_PMC5884153-f2.jpg": {
+   "sha256": "47addcdb5f679b0c933a295227f441dee8c054d0d6333feb03cba13f30a63b57",
+   "size": 136636,
+   "etag": "c138b525e724b6c9e6253b384b35fe9b"
+  },
+  "3779-benh-giac-mac-dang-xoay-do-thuoc/images/3779_vortex-keratopathy_Fluoxetine-sau-3-thang_PMC12965636-f3.jpg": {
+   "sha256": "1a9ad74d4e663a13d904e0c888f09c0391396a50b66a53900a0ae4d90c877398",
+   "size": 72449,
+   "etag": "534fbbbbad1adaf85a4643c9daee3de2"
   }
  },
- "generated_at": "2026-12-28T15:24:13Z"
+ "generated_at": "2026-12-28T17:20:25Z"
 }

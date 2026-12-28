@@ -1,0 +1,32 @@
+# CREDITS — ảnh bài 3779 (Bệnh giác mạc dạng xoáy do thuốc)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không kéo giãn, không đổi màu, không tô lại nhãn/mũi tên**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu toàn văn/metadata bài gốc ngày **2026-12-28**.
+
+| File | Hình gốc / nội dung | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3779_vortex-keratopathy_Amiodarone-den-khe_PMC8961126-f1.jpg` | Figure 1 — Amiodarone-induced vortex keratopathy | *BMJ Open Ophthalmology* 2022;7(1):e000943 — **PMC8961126** — DOI **10.1136/bmjophth-2021-000943** — https://pmc.ncbi.nlm.nih.gov/articles/PMC8961126/ | **CC BY-NC 4.0** | Nguyên bản; không crop/ghép |
+| `3779_vortex-keratopathy_Chlorpromazine-den-khe_PMC8961126-f2.jpg` | Figure 2 — Stellate anterior subcapsular cataract and diffuse pigmented corneal deposits secondary to chlorpromazine (A diffuse, B focal slit lamp) | *BMJ Open Ophthalmology* 2022;7(1):e000943 — **PMC8961126** — DOI **10.1136/bmjophth-2021-000943** | **CC BY-NC 4.0** | Nguyên bản, giữ 2 panel A/B; không crop/ghép |
+| `3779_vortex-keratopathy_Amiodarone-39-ngay_PMC5884153-f1.jpg` | Figure 1 — Slit-lamp biomicroscopy amiodarone keratopathy mắt phải: (a) 39 ngày, (b) 128 ngày, (c) 194 ngày | *Journal of Ophthalmology* 2018;2018:5315137 — **PMC5884153** — DOI **10.1155/2018/5315137** — https://pmc.ncbi.nlm.nih.gov/articles/PMC5884153/ | **CC BY 4.0** | Nguyên bản, giữ 3 panel a–c; không crop/ghép |
+| `3779_vortex-keratopathy_IVCM-amiodarone_PMC5884153-f2.jpg` | Figure 2 — IVCM lớp biểu mô đáy amiodarone tại trung tâm (1), cận trung tâm (2), ngoại vi (3) ở 39 ngày (a), 128 ngày (b), 194 ngày (c) | *Journal of Ophthalmology* 2018;2018:5315137 — **PMC5884153** — DOI **10.1155/2018/5315137** | **CC BY 4.0** | Nguyên bản, giữ 3×3 panel; không crop/ghép |
+| `3779_vortex-keratopathy_IVCM-Fabry-limbus_PMC5884153-f6.jpg` | Figure 6 — IVCM tế bào biểu mô đáy Fabry tại trung tâm (a), cận trung tâm (b), limbus (c) | *Journal of Ophthalmology* 2018;2018:5315137 — **PMC5884153** — DOI **10.1155/2018/5315137** | **CC BY 4.0** | Nguyên bản, giữ 3 panel a–c; không crop/ghép |
+| `3779_vortex-keratopathy_Fluoxetine-den-khe_PMC12965636-f1.jpg` | Figure 1 — Slit-lamp diffuse illumination hai mắt: lắng đọng biểu mô vàng–nâu dạng xoáy hai bên (A mắt phải, B mắt trái) | *Cureus* 2026;18(2):e102975 — **PMC12965636** — DOI **10.7759/cureus.102975** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12965636/ | **CC BY 4.0** | Nguyên bản, giữ 2 panel A/B; không crop/ghép |
+| `3779_vortex-keratopathy_Fluoxetine-AS-OCT_PMC12965636-f2.jpg` | Figure 2 — AS-OCT hai mắt: dải tăng phản xạ trong biểu mô giác mạc (A mắt phải, B mắt trái) | *Cureus* 2026;18(2):e102975 — **PMC12965636** — DOI **10.7759/cureus.102975** | **CC BY 4.0** | Nguyên bản, giữ 2 panel A/B; không crop/ghép |
+| `3779_vortex-keratopathy_Fluoxetine-sau-3-thang_PMC12965636-f3.jpg` | Figure 3 — Slit-lamp hai mắt sau 3 tháng ngừng fluoxetine: lắng đọng hồi phục một phần | *Cureus* 2026;18(2):e102975 — **PMC12965636** — DOI **10.7759/cureus.102975** | **CC BY 4.0** | Nguyên bản, giữ 2 panel A/B; không crop/ghép |
+| `3779_vortex-keratopathy_Giong-MGUS-den-khe_PMC6611974-f1.jpg` | Fig. 1 — Corneal biomicroscopy: lắng đọng dưới biểu mô/nhu mô trước dạng xoáy vàng–nâu (A, B) | *American Journal of Ophthalmology Case Reports* 2019;15:100505 — **PMC6611974** — DOI **10.1016/j.ajoc.2019.100505** — https://pmc.ncbi.nlm.nih.gov/articles/PMC6611974/ | **CC BY-NC-ND 4.0** | Nguyên bản, giữ 2 panel A/B; **không crop/ghép/chỉnh sửa** (ND) |
+| `3779_vortex-keratopathy_Giong-MGUS-IVCM_PMC6611974-f2.jpg` | Fig. 2 — IVCM A–H: lắng đọng trong nhân tế bào cánh trên/dưới, tinh thể biểu mô đáy, chuỗi hạt dây thần kinh dưới biểu mô, tinh thể nhu mô nông–sâu, nội mô bình thường | *American Journal of Ophthalmology Case Reports* 2019;15:100505 — **PMC6611974** — DOI **10.1016/j.ajoc.2019.100505** | **CC BY-NC-ND 4.0** | Nguyên bản, giữ 8 panel A–H; **không crop/ghép/chỉnh sửa** (ND) |
+| `3779_vortex-keratopathy_Atovaquone-den-khe_PMC11720875-f1.jpg` | Fig. 1 — Slit-lamp A–F: mờ trắng hạt giác mạc lan tỏa hai bên sau atovaquone 14 tháng; G–H: còn tồn tại sau 1 năm ngừng | *American Journal of Ophthalmology Case Reports* 2025;37:102235 — **PMC11720875** — DOI **10.1016/j.ajoc.2024.102235** — https://pmc.ncbi.nlm.nih.gov/articles/PMC11720875/ | **CC BY-NC-ND 4.0** | Nguyên bản, giữ các panel; **không crop/ghép/chỉnh sửa** (ND) |
+
+## Ghi chú
+
+- **11 ảnh gốc từ 5 bài PMC open access**: **PMC8961126** (Fig. 1, 2 — CC BY-NC 4.0), **PMC5884153** (Fig. 1, 2, 6 — CC BY 4.0), **PMC12965636** (Fig. 1, 2, 3 — CC BY 4.0), **PMC6611974** (Fig. 1, 2 — CC BY-NC-ND 4.0), **PMC11720875** (Fig. 1 — CC BY-NC-ND 4.0).
+- **Không dùng ảnh** từ các bài chỉ trích số liệu: **PMC10725205** (CC BY-NC-SA 4.0), **PMC9289629** (CC BY-NC-ND 4.0), **PMC11995518** (CC BY-NC-ND 4.0); **PMC12000077** (CC BY 4.0) không tải ảnh vì bài [3509](../../3509-benh-than-kinh-thi-do-amiodarone/lesson.md) đã dùng ảnh Fig. 1–2.
+- **CC BY-NC-ND 4.0 (PMC6611974, PMC11720875):** ảnh chỉ dùng **nguyên bản**, không cắt, không ghép, không đổi màu, không xóa/thêm nhãn; dùng cho mục đích giáo dục phi thương mại, ghi nguồn đầy đủ.
+- **CC BY-NC 4.0 (PMC8961126):** dùng nguyên bản, ghi nguồn đầy đủ, mục đích giáo dục phi thương mại.
+- **Không ghi tên tác giả** trong `lesson.md`, `sources.md`, `images/CREDITS.md`; định danh bằng **tạp chí + năm + PMCID/DOI** theo quy tắc trung thực nguồn.
+- **Ghi chú bệnh cảnh:**
+  - **PMC8961126** Fig. 1 minh họa amiodarone vortex; Fig. 2 minh họa chlorpromazine (sắc tố giác mạc + đục bao trước dạng sao).
+  - **PMC5884153** Fig. 1, 2, 6 là ca amiodarone/Fabry dùng IVCM so sánh phân bố trung tâm→ngoại vi vs limbus→trung tâm.
+  - **PMC12965636** Fig. 1–3 là ca fluoxetine 40 mg × 2 năm, AS-OCT và theo dõi sau 3 tháng ngừng thuốc.
+  - **PMC6611974** Fig. 1–2 là ca MGUS chuyển smoldering myeloma với tổn thương dạng verticillata và IVCM chi tiết.
+  - **PMC11720875** Fig. 1 là ca atovaquone gây mờ nhu mô lan tỏa, không phải vortex điển hình.
+- **Luận văn pháp lý:** CC BY-NC-ND 4.0 (PMC6611974, PMC11720875) cấm tạo phái sinh; các ảnh liên quan được dùng nguyên bản. Các ảnh CC BY 4.0 (PMC5884153, PMC12965636) và CC BY-NC 4.0 (PMC8961126) được dùng kèm attribution đầy đủ và không thay đổi nội dung.
