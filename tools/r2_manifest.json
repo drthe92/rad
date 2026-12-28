@@ -44545,7 +44545,57 @@
    "sha256": "1a9ad74d4e663a13d904e0c888f09c0391396a50b66a53900a0ae4d90c877398",
    "size": 72449,
    "etag": "534fbbbbad1adaf85a4643c9daee3de2"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_AS-OCT_PMC7249992-f4.jpg": {
+   "sha256": "4ea10208d7cba9adbc488320dfcea186636bd5b1847b57dccd08f701b8fc34ef",
+   "size": 107389,
+   "etag": "28e40c9c13be842bbb38aa427ba0d5df"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_goc-tien-phong_PMC7249992-f2.jpg": {
+   "sha256": "960858b4a58c95fdedbf3528ae5bac4cd540d3f34b0953de745a6a9835317dbc",
+   "size": 149492,
+   "etag": "a7ca28a7e64acc92104e49f3ba658802"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_ngoai-vi-trung-tam_PMC8961126-f3.jpg": {
+   "sha256": "1ea27e5e717e1b84e01831f7c565588e6527a5fbabe9258502a2071b306ba5ad",
+   "size": 55900,
+   "etag": "7c3c3f2e756ae53d1db928359d6a62f0"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_lang-dong-noi-mo_DICED-den-khe_PMC10725205-f1.jpg": {
+   "sha256": "9d31732ce80424585947d911e0c647c4faacac8724f1b8ba2c003602896791ef",
+   "size": 24918,
+   "etag": "2b34442c47dcb08b66e0f54a568ca417"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_den-khe_PMC7200216-f1.jpg": {
+   "sha256": "a37505d11051775c40a99f2fa7b97908eba6a87028904a1c584eddbfee6ac671",
+   "size": 270163,
+   "etag": "02402909949cfcfd71b05ce1c60c7e0e"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_den-khe_PMC13126282-f1.jpg": {
+   "sha256": "486b4b56918ee202f5c75366436eedaabf899cf030a698540f8654e8c0dc1c78",
+   "size": 345027,
+   "etag": "e1f968e4849be7fc9c05a9f2f9c16e25"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_AS-OCT-IVCM_PMC7200216-f2.jpg": {
+   "sha256": "4e05367fc30125b79207a6da86f117b61f47535dc9e07f7f3f8686cb0d046f8e",
+   "size": 155223,
+   "etag": "954d1ebf41e05d4aef137ea121ec3269"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_mo-hoc_PMC13126282-f2.jpg": {
+   "sha256": "8d85de431f0baa891626eafacd1791d9dfbb0e98d1e330d4cb91b5d76ebde773",
+   "size": 649087,
+   "etag": "176ba120cca7f9d2471f9896d806e598"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_the-thuy-tinh_PMC7249992-f3.jpg": {
+   "sha256": "20ef672a49c33a0b7ca386d27b47a09f08bc24daa218730416a72ee7cc4277dd",
+   "size": 114996,
+   "etag": "fb9109597a609ae1cad259d670a0bfef"
+  },
+  "3780-benh-giac-mac-do-rifabutin/images/3780_rifabutin-giac-mac_noi-mo_PMC7249992-f1.jpg": {
+   "sha256": "c9aebcc77396350a44177399de0dad8e7fb35e1b7304d932ed68de850192132e",
+   "size": 106159,
+   "etag": "b60207703729a57e0fa842f8441dad2b"
   }
  },
- "generated_at": "2026-12-28T17:20:25Z"
+ "generated_at": "2026-12-28T19:22:25Z"
 }
