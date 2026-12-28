@@ -44220,7 +44220,37 @@
    "sha256": "ef8b83d51f1e336890ca1dd0c38938cc2a5433f2ed3f4812f60e603e703293e4",
    "size": 68249,
    "etag": "38b136ec517907073dc26349fa1e8306"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_VZV-RZV-uveitis-OCT-FA_JOII-2025-PMC12317926-F2.jpg": {
+   "sha256": "dd50dd7f2173bdddc78783fe50d652dedea7b7a461cd66f9909e5b0bc1241162",
+   "size": 74777,
+   "etag": "6e673defe203e4dc971a5f0469bf8e5f"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_HPV-optic-neuritis-fundus-VF_FrontImmunol-2024-PMC11611897-F2.jpg": {
+   "sha256": "d2d3e93e0fcb94d6caedff47ced922e9b37d7c134515a7408fdd6cc63e230269",
+   "size": 89257,
+   "etag": "5993f934f0b6a04eca8738035ec14bb1"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_HPV-optic-neuritis-MRI_FrontImmunol-2024-PMC11611897-F1.jpg": {
+   "sha256": "a74e5f1a8762651640c58ab19b36d781088341b514e1a390e027e5637a082de5",
+   "size": 104914,
+   "etag": "ffa83ee71b21e2f98c3f38247a4233b2"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_HZ-keratitis-slitlamp_CRO-2022-PMC8958576-F2.jpg": {
+   "sha256": "2920cbaaad1b62f1e2a4dc2733b5b52ce3d281524ead93a192ac904e34147f8f",
+   "size": 73881,
+   "etag": "4926709dfb3f383f611fd070e6e470da"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_VKH-OCT-FAF_AJO-2022-PMC9020092-F1.jpg": {
+   "sha256": "3c071f23cf24d98353c340a480d9d630d6bdbe362bedf9073ab44efc3023712e",
+   "size": 437172,
+   "etag": "4e3fa23862e36de18253f0ce4b3ee571"
+  },
+  "3742-benh-mat-sau-vac-xin-khong-covid/images/3742_vac-xin-khong-covid_PAMM-OCT_AJO-2022-PMC8851256-F2.jpg": {
+   "sha256": "752551fdeac361c41480d4953552f031b3641e5bf617ea6dc9dc5bb2d7877126",
+   "size": 407712,
+   "etag": "deb6f267eaee74cb7cddb58d52003fb2"
   }
  },
- "generated_at": "2026-12-28T01:31:17Z"
+ "generated_at": "2026-12-28T03:24:13Z"
 }
