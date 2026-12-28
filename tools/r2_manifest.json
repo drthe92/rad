@@ -44595,7 +44595,67 @@
    "sha256": "c9aebcc77396350a44177399de0dad8e7fb35e1b7304d932ed68de850192132e",
    "size": 106159,
    "etag": "b60207703729a57e0fa842f8441dad2b"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_day-mat-thien-tich_PMC11166482-f2.jpg": {
+   "sha256": "d939197408f808fcc948b5084416ef4ef5f41e4d3e04edd9eba2e60cff5b9685",
+   "size": 27169,
+   "etag": "fe690c7cbda503fdf5a2170120b925f5"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_day-mat_PMC8858863-f6.jpg": {
+   "sha256": "c1186565f81635c75666f1883a900413d8bc8bbb8d1953b4ff0edb858656367b",
+   "size": 283493,
+   "etag": "b3d6f11305f0c9dbab45e25f39dcad21"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_hoai-tu-da_PMC8020441-f1.jpg": {
+   "sha256": "2f8032bb170394d57ddd88118f9ea42d49ceeb3f8ef796303bd5c8b4bc81cdc9",
+   "size": 331872,
+   "etag": "8a22dd7175343867e56fafb9e84628c0"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_DSA-tac-mach_PMC13465585-f3.jpg": {
+   "sha256": "3a8a9689f0852089967644effaab63ebfb5a32a8dd5924a655dcbc5a2579f13b",
+   "size": 33008,
+   "etag": "99a36ae49095bb4cc9a17949ba9ca8d4"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_co-che_PMC7427155-f2.jpg": {
+   "sha256": "83fcd2e2732d478db3a6041372825ee56409753233272a2f84c553aed70a0175",
+   "size": 374225,
+   "etag": "30adf9db2d41838d4010c2adb4bc487a"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_oct-thien-tich_PMC11166482-f3.jpg": {
+   "sha256": "6d9b945001d8a5f35550fc6ced015eb15c84df6ab5fe892e67f7cbfab3ff926a",
+   "size": 65496,
+   "etag": "db8f7da87f5deec95752b57d935d56b9"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_mat-ngoai_PMC8858863-f1.jpg": {
+   "sha256": "562431789605328da3f206b0822823438aed72e66c66ba83d9f9af11b191053c",
+   "size": 439769,
+   "etag": "bee49b245a88c9a8241efa8c5d2c222d"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_doan-truoc_PMC8858863-f2.jpg": {
+   "sha256": "258cc08ffc412bd23f10fac1229fff91de7a4552f770fff0269b8923e81099ae",
+   "size": 382223,
+   "etag": "561ed837f8825697acfe38ccc0d5e7b7"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_thi-truong_PMC11578212-f2.jpg": {
+   "sha256": "5c60daefe68a5639dca81fad5a10351081100daeb67a65cafd008c61c9aa93a2",
+   "size": 154081,
+   "etag": "1aeab6391962fab47cbd31a0ec92b1a4"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_optos-oct_PMC8020441-f3.jpg": {
+   "sha256": "f77f57743f876ca3e09f4006b91e342c8c36f100a4063068606c1465395dcc8a",
+   "size": 599530,
+   "etag": "546388393293b2199e3ec29badb560ee"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_ty-le-vi-tri_PMC6554164-f3.jpg": {
+   "sha256": "03a8e73b4637c0b5e0c4c47541f20f34f25467f08060f10e81e2e69cbd28d870",
+   "size": 46639,
+   "etag": "a430669b674579a7385d58f4238608dd"
+  },
+  "3750-tac-mach-vong-mac-do-tiem-filler-tham-my/images/3750_filler-mat_vung-nguy-co_PMC11826751-f2.jpg": {
+   "sha256": "282d25b35f7902c44ede9d007a2ad5db020a40ed36d9203bf920346d308629ed",
+   "size": 101502,
+   "etag": "168f53ffadffa1fe8bd3cd25b4391443"
   }
  },
- "generated_at": "2026-12-28T19:22:25Z"
+ "generated_at": "2026-12-28T21:24:34Z"
 }
