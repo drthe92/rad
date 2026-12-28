@@ -44180,7 +44180,47 @@
    "sha256": "5517b1f86c163d40f0ad75b4e11fd573a6ee6743a1b29b042199f6e79b67753c",
    "size": 155878,
    "etag": "7bff849ebe94d1aa7180f0b1cb89a72d"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_larva-AC-iris-hole_PMC11883338-F2.jpg": {
+   "sha256": "e0e0cbb0aa09f83b85238d3a6acfd0a1dba6b9b370f9928691c97c434108b5aa",
+   "size": 72731,
+   "etag": "304f82425e13a5285ee3c2cbfff1b2c9"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_neuroretinitis_PMC11883338-F1.jpg": {
+   "sha256": "cf2f1a774c7312bc645c2086c0f183aa83866c020d38541fe15b67898e8165da",
+   "size": 96884,
+   "etag": "468bbe4452445a989bcc736c664348dc"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_larva-AC-microscopy_PMC12659846-F1.jpg": {
+   "sha256": "bd1b153f29d5254839e338304ae2c56c577a4594281a088a520492fca368967c",
+   "size": 84737,
+   "etag": "eb4eba2e8868d5144b5aac8fe630b83f"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_iris-migration_PMC12579582-F3.jpg": {
+   "sha256": "18ce7df67e3c2e767338b8d9dafd7c67860c97e5e7d2b713781734546c69eaae",
+   "size": 92618,
+   "etag": "a49104824b19c0d660eace253537bfc9"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_SD-OCT-intravitreal_PMC4653122-F4.jpg": {
+   "sha256": "a5244032a7ec320d7821bc18a329183a3d90291d258c3227927412f1b73a2cf4",
+   "size": 94164,
+   "etag": "454cb7719830fc9fc7e20fdb855b9cd9"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_subretinal-laser_PMC8861398-F4.jpg": {
+   "sha256": "f49a5fc8aa2416c8cb6af5da80b49843af06b11855229ed87ea3f09e1ce17174",
+   "size": 221303,
+   "etag": "0e351ce8a5900afc0c44119503d388c3"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_subretinal-tracks-OCT_PMC3309056-F2.jpg": {
+   "sha256": "ad544752eb9a8c13f9e0d8f29026b20bc5b7a0159586ef0cbd0f67dc01f3557e",
+   "size": 222543,
+   "etag": "f34146d13c280f1f0ed81025b503b49e"
+  },
+  "3738-benh-mat-do-giun-dau-gai-gnathostoma-spinigerum/images/3738_gnathostoma_UGE-triad_PMC12589752-F1.jpg": {
+   "sha256": "ef8b83d51f1e336890ca1dd0c38938cc2a5433f2ed3f4812f60e603e703293e4",
+   "size": 68249,
+   "etag": "38b136ec517907073dc26349fa1e8306"
   }
  },
- "generated_at": "2026-12-27T23:17:04Z"
+ "generated_at": "2026-12-28T01:31:17Z"
 }
