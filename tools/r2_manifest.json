@@ -44655,7 +44655,32 @@
    "sha256": "282d25b35f7902c44ede9d007a2ad5db020a40ed36d9203bf920346d308629ed",
    "size": 101502,
    "etag": "168f53ffadffa1fe8bd3cd25b4391443"
+  },
+  "3751-benh-mat-do-ngoc-thallium/images/3751_thallium_mat_co-che_PMC10899033-f2.jpg": {
+   "sha256": "434d0373c3a5f69a9591860e16e1a14108f6a84ec8ad70686af90c7b52f7b1b3",
+   "size": 81776,
+   "etag": "a40d86ada0655e03e505e6de086ef3f4"
+  },
+  "3751-benh-mat-do-ngoc-thallium/images/3751_thallium_mat_mees-lines_PMC13794566-f1.webp": {
+   "sha256": "92ef450991567bd5575abb4720133a3e14ce19da61e6eb8a47dc4264972a02fe",
+   "size": 96626,
+   "etag": "a21a8c7c46a8c798cb8a22d9ca45b22e"
+  },
+  "3751-benh-mat-do-ngoc-thallium/images/3751_thallium_mat_co-che-than-kinh_PMC13899160-f2.webp": {
+   "sha256": "fdd4fb3ef14e124eef9d58f0db3485ff4127f2323f30eceef33bc2fc245d5842",
+   "size": 116782,
+   "etag": "8c80d230f2c0339825df1e93569b3490"
+  },
+  "3751-benh-mat-do-ngoc-thallium/images/3751_thallium_mat_rot-thit_PMC10390273-f1.jpg": {
+   "sha256": "9e0bd63afeb583476742820cf5e97202807f5aa9803748d410600742f2ec73c6",
+   "size": 43619,
+   "etag": "ad014ae05c77340b60230d90ca0c1fc9"
+  },
+  "3751-benh-mat-do-ngoc-thallium/images/3751_thallium_mat_OCT-thi-truong_PMC10577853-f3.jpg": {
+   "sha256": "676f9e6fa65e22d254c119b90a2e02645cf6decf8878a66c23f16901d81c6ffd",
+   "size": 504654,
+   "etag": "18b1fc3f635e23da0d51f3ad42be8611"
   }
  },
- "generated_at": "2026-12-28T21:24:34Z"
+ "generated_at": "2026-12-28T23:29:51Z"
 }
