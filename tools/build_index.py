@@ -180,6 +180,7 @@ SPEC_OVERRIDE = {"6104": "nhi", "6105": "nhi", "6107": "nhi", "6108": "nhi", "61
 # hoặc thêm vào CLASSIFY_4D, hoặc gắn tag `vung:` khớp VUNG_SPEC; nếu không
 # build_index.py sẽ DỪNG và liệt kê bài chưa phân loại (không được để "Khác").
 CLASSIFY_4D = {
+    "3743": "mat",    # viêm nội nhãn nấm nội sinh ở trẻ giảm bạch cầu hạt/sinh non (mắt – dịch kính/nhiễm nhi)
     "3665": "mat",    # xạ trị lại u tuyến yên/u vùng yên tái phát sau xạ trước (mắt – thần kinh nhãn khoa/xạ trị)
     "3645": "mat",    # viêm màng bồ đào trước liên quan JIA – tầm soát theo nguy cơ, dải mờ giác mạc, dính đồng tử (mắt – nhi khoa/khớp)
     "1857": "nguc",   # tràn dưỡng trấp màng phổi sau mổ cột sống ngực–thắt lưng

@@ -44250,7 +44250,67 @@
    "sha256": "752551fdeac361c41480d4953552f031b3641e5bf617ea6dc9dc5bb2d7877126",
    "size": 407712,
    "etag": "deb6f267eaee74cb7cddb58d52003fb2"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_chorioretinitis-Candida-sinh-non_Fundus_PMC3363318-F1.jpg": {
+   "sha256": "10976f5b68f8246b9598c20288f48b1d2f55f5db655a9d9fbf137c4e641a9f8b",
+   "size": 62836,
+   "etag": "5a8428a5ac5e3c4f23fc0fd5df0fda46"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_fungal-ball-hyaloid_Fundus_PMC7200213-F2.jpg": {
+   "sha256": "e3ec5e05803fd0842503d10d964bcad550e2691bb540d5af86a37cad564da809",
+   "size": 112379,
+   "etag": "85136ad0442d65087a2739199533356a"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_Fusarium-cay-nam_Fungi_PMC13781706-F3.webp": {
+   "sha256": "bf312918a823ac28cad0559ec022a8f7f5978926052035c183ec296426a6c20e",
+   "size": 103336,
+   "etag": "b2b0b6b12c1ed51eee50326bba9a7329"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_Fusarium-ALL-tre_Fundus_PMC3220630-F6.jpg": {
+   "sha256": "80a02352079fcfc57ef7f80fa7e84eed87161e26b0d245bf4b4c9022820dcaf1",
+   "size": 30871,
+   "etag": "d7f3a8872ad86370e6d8f39b58e90f5c"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_ROP-bat-doi-xung_Fundus_PMC7200213-F4.jpg": {
+   "sha256": "d040d8da56b23b1ac0938833980d3649f152243c3c8b597bd0cd1f02e35ee8c0",
+   "size": 107238,
+   "etag": "617ed56da103a454d1c2274a062bceb8"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_dieu-tri-nam-Fundus_PMC12516872-F5.jpg": {
+   "sha256": "ccf531e42294446abe9cc496114b1ce370f9b109e82a8f1aa3a96b29663e75a8",
+   "size": 530841,
+   "etag": "c987ad6b7800ef3de391cb006e9dd735"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_dau-hieu-nam_Fundus_PMC12516872-F1.jpg": {
+   "sha256": "07e9c19801baa33e3cc7f3f3e57b9a8143a692767bd0ffc4821d322e7c6d2ab2",
+   "size": 2398352,
+   "etag": "f3ebe6de86da3737ea0237a02c4c8559"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_Fusarium-sau-ghep-ALL_Fundus-Bscan_PMC13781706-F1.webp": {
+   "sha256": "bdb7c397c97a93e1a20cc1fc2472f1889fac089cf9b1d3661d8d7c57b718888c",
+   "size": 89664,
+   "etag": "cf4ffc8d70173a1d5d19a909b69cafbb"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_string-of-pearls-AML_Fundus_PMC10733895-F5.jpg": {
+   "sha256": "0ac5177b5047cbfea58cb5a00e6b1b70298fe3d94bda0057c74589c3e806696f",
+   "size": 57736,
+   "etag": "102854e7d776e77af7fc6f54a65645a6"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_thuat-toan-chan-doan_Pathway_PMC13778585-F1.webp": {
+   "sha256": "66c006a2caac8d156d1607215505e61f12801bd74d29d753e649c801db62866b",
+   "size": 31110,
+   "etag": "d1fc7b8923df93d190c2e0b27530509b"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_thuat-toan-dieu-tri_Pathway_PMC13778585-F3.webp": {
+   "sha256": "163ac1579ed1fd5a37e8522b1c5b1baf06ecae2dc1e52d765fee9a5e680be7d4",
+   "size": 12550,
+   "etag": "b7b7f12bd214164b7a061b3891941061"
+  },
+  "3743-viem-noi-nhan-nam-noi-sinh-tre-giam-bach-cau-va-sinh-non/images/3743_viem-noi-nhan-nam-noi-sinh-tre_viem-noi-nhan-GMS_Path_PMC3363318-F3.jpg": {
+   "sha256": "8bf27416210094c48b4ddcfc0a1ac9db80cb9ab77798147bfc20a4f5fb583f31",
+   "size": 161708,
+   "etag": "bbead03d798ad397047bf0cc6625c7f9"
   }
  },
- "generated_at": "2026-12-28T03:24:13Z"
+ "generated_at": "2026-12-28T05:38:01Z"
 }
