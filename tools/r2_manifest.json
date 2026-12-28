@@ -44345,7 +44345,62 @@
    "sha256": "87d471cef09d8e6cfff774913405a1129e019876a18a196f9a818e865e88c784",
    "size": 270384,
    "etag": "97dcb39940bf8295acc2e36965ab55ea"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat-viem-mach-bang-gia_PMC8032459-F4.jpg": {
+   "sha256": "67d1d1e31cba60f50bdb49a7516b41b56941161804491d24c11dbf40f3606069",
+   "size": 40302,
+   "etag": "d708970c097e607764cece516f209691"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat-CRVO-tre_PMC4028004-F1.jpg": {
+   "sha256": "b5bef9daaee096e9e9efe5df7a5436d505e4590afc92d74079f600a684d78ab1",
+   "size": 36525,
+   "etag": "fe3f0343d340bfd05c8d093482b041b8"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat_PMC4333186-F1.jpg": {
+   "sha256": "71364c143b3ff9748f1f52fc456e34f31dd8896397a77b76f42bdc062039bd03",
+   "size": 52336,
+   "etag": "955213725d5d3ecd8134e2db92e57511"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat-FA_PMC10157585-F1.jpg": {
+   "sha256": "c2b0614f163fffc5058060eae90b9cfe3e7fe4c7736fc333409386d1c153e433",
+   "size": 166078,
+   "etag": "562b5a753cac8acb0c90104387486f61"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat-OCT-FA_PMC7727181-F1.jpg": {
+   "sha256": "7bad48a27464b5ba387f517bdba7d69447fefccca876198a3a13a12fca8780a5",
+   "size": 207865,
+   "etag": "1d5f9d05c388a0d5d085ba4d7b9cbf79"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat-cilioretinal_PMC8032459-F3.jpg": {
+   "sha256": "e2e231ab86d6a6c3e27b34990e767127d04da3f2182a43c6fda900ac27c24d8f",
+   "size": 50991,
+   "etag": "99c6b5e71ca0cdecd88ef79e5a1f1d20"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Day-mat_PMC8032459-F2.jpg": {
+   "sha256": "2194a927fb038192d6b9b3ac9a19994812610979b4c25a792468f8da43faf956",
+   "size": 52766,
+   "etag": "d2a8394b11022b9b39639e788be83767"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/composite_3747_aps-mat_CRAO-hai-ben-vs-CRVO-tre.jpg": {
+   "sha256": "aa74a7d018caaff8dce4df9f41cde06322e1b17a3c786695323fffc3741e4c85",
+   "size": 90241,
+   "etag": "9adab57aa642fa4ee12ab981a4f51dbe"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_OCT-hoang-diem_PMC4333186-F3.jpg": {
+   "sha256": "b0de62440198177bd2146a7152560185472eec08a8700f45b743521373d28613",
+   "size": 81160,
+   "etag": "9927b0012fdbd6efe030fd3bdaa974be"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_Pha-huynh-quang_PMC4333186-F2.jpg": {
+   "sha256": "25288d5b4336b9c3d75583a9b1bda44435fcda5d83351b07686206d220713bdf",
+   "size": 33230,
+   "etag": "2b42444e35a05c5c7b09c278e898fe33"
+  },
+  "3747-benh-mat-trong-hoi-chung-khang-phospholipid/images/3747_aps-mat_OCT-hoang-diem_PMC10157585-F2.jpg": {
+   "sha256": "4a465ecb76d4929055af08216c49113012d4db924b5a15ec1a564c39561340d4",
+   "size": 47253,
+   "etag": "b4ba38fadb44a04908f6da94c64d13dc"
   }
  },
- "generated_at": "2026-12-28T09:18:35Z"
+ "generated_at": "2026-12-28T11:26:03Z"
 }
