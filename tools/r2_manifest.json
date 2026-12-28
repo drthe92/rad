@@ -44310,7 +44310,27 @@
    "sha256": "8bf27416210094c48b4ddcfc0a1ac9db80cb9ab77798147bfc20a4f5fb583f31",
    "size": 161708,
    "etag": "bbead03d798ad397047bf0cc6625c7f9"
+  },
+  "3744-benh-mat-trong-hoi-chung-poems/images/3744_poems_CRAO-pha-dau_Fundus-FFA_PMC5938810-F1.jpg": {
+   "sha256": "4d9507223c367866221f15e3a4dae7233283beb6c2c1c27ea69ead787ea85cea",
+   "size": 55025,
+   "etag": "22519f67c431615a1ee05dc97b50a0d0"
+  },
+  "3744-benh-mat-trong-hoi-chung-poems/images/3744_poems_FA-rong_Vong-mac_PMC7802174-F2.jpg": {
+   "sha256": "ac666056133a8220dd4790c89d2b32dbb458e3136ea08fc9a286da70cdec7daf",
+   "size": 589394,
+   "etag": "796a22aa3e31f108775116a71beb7eb7"
+  },
+  "3744-benh-mat-trong-hoi-chung-poems/images/3744_poems_ODE-hai-mat_Fundus-Optos_PMC7802174-F1.jpg": {
+   "sha256": "99e2f1978514c008896328fce1213a404018fe5387e848d06f928a5abc687377",
+   "size": 929146,
+   "etag": "c1123cf2a54e50a35e36d68f82d8f124"
+  },
+  "3744-benh-mat-trong-hoi-chung-poems/images/3744_poems_ODE-truoc-sau_Fundus_PMC7238582-F3.jpg": {
+   "sha256": "a5f1863d5b023b00bf68e1bc16046d397e7e93c9a5781239c6ebe8a4eef4012c",
+   "size": 100357,
+   "etag": "07aea45329d0c4ad831d48777a6fed10"
   }
  },
- "generated_at": "2026-12-28T05:38:01Z"
+ "generated_at": "2026-12-28T07:25:38Z"
 }
