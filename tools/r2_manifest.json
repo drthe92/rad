@@ -44970,7 +44970,47 @@
    "sha256": "0916a965cd88a71f1e8b61bd51ae130563fd223cbdbe94846359bb931aa10a06",
    "size": 82363,
    "etag": "d1e0bfaa974baec850839c57c063f1a4"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_CT-PMC7896864-f2.jpg": {
+   "sha256": "be5f48a72e02d02b0ecd264ac412f8779fd9e1cc0efe0b2769c7297230c64072",
+   "size": 32769,
+   "etag": "5d716a81d08c264b9ccd9d0b7543f034"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_US-PMC11161269-f2.jpg": {
+   "sha256": "f985787b27b4db5b1108536dbcf329a4fb58e5ecb4d3f3d739c1c0a2664e9ed2",
+   "size": 49066,
+   "etag": "e5190089cd68b8f40a417da7856392bc"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_CT-PMC11161269-f1.jpg": {
+   "sha256": "3f01091c48ae4ce21dd6d7714be57263b3317c6251f97b00d9304c5c450d8846",
+   "size": 52512,
+   "etag": "1834a98507f54b6603a673e8df26286b"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_Clinical-CT_PMC10727787-f1.jpg": {
+   "sha256": "c1b9d0ca439fe6152ce728986b71930d2c8f8861e04698d16952971c5ab06c82",
+   "size": 105756,
+   "etag": "5d1e8116abd5683fc92961d0482607b1"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_Clinical_PMC11182180-f1.jpg": {
+   "sha256": "a2e7cb91e8a546f228018a76ae3c73cf55220eab75d7cb9df719ec3ee3c753dd",
+   "size": 238228,
+   "etag": "9e767b1ad61df7bded198978e69c93ce"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_US-PMC11182180-f2.jpg": {
+   "sha256": "bf8a29e3dc3d4d7909b80fd58b936f8dc8acdc1e368e726814816392c6a747af",
+   "size": 72051,
+   "etag": "cbfa97ecce8ac3aa9c6b725dd4120fb5"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_CT-PMC11182180-f3.jpg": {
+   "sha256": "0fb3e25cf37ef24953256339efccdcc3be57194e2baadd9eaa92c5342e000385",
+   "size": 75966,
+   "etag": "d51071c76fd4765c42970400b2387d52"
+  },
+  "3760-viem-mang-bao-dau-viem-cung-mac-cap-sau-bisphosphonate/images/3760_bisphosphonate-uveitis_OCT-PMC4751753-f1.jpg": {
+   "sha256": "ac8f0b132891735091b209269bd5d463080b7cc00fba37cd502a355ed1c1aa2e",
+   "size": 86033,
+   "etag": "cbeeb0d0c0c24d5e611ad34600eb0856"
   }
  },
- "generated_at": "2026-12-29T15:22:19Z"
+ "generated_at": "2026-12-29T17:19:52Z"
 }
