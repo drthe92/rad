@@ -45070,7 +45070,42 @@
    "sha256": "fce25086bc0655e45e73cbc5b0c3c88708702295296c2af0936013bcd9766397",
    "size": 98459,
    "etag": "83ccd3c3c2e0a35e0e6d01bab7dbb777"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_MRI-mo-benh_PMC13322429-F1.jpg": {
+   "sha256": "92f4ffc637e73f31bfb079fbccabed253b926082443873c2e015e0c2ace6f1b2",
+   "size": 27054,
+   "etag": "9a33d7cdb93d2d965add678b2415bf75"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_Sieu-am_PMC12103111-F2.jpg": {
+   "sha256": "001977aa83b49b11bb292fcda3b793810c0b64f6c3e1516de21ce5d0731e421c",
+   "size": 40993,
+   "etag": "dd186e9474b1afec235193b6fdea6139"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_MM_PMC13056031-F2.jpg": {
+   "sha256": "fbd50f90a32221319ccf7b237a154ec1e665a3b19f3ae95b909acd16debf515a",
+   "size": 87109,
+   "etag": "01bec26ed665e8461a7b473cddbb8825"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_Vi-hinh_PMC13025202-F2.jpg": {
+   "sha256": "269042f69b42637bb99cb6d34751e93188040508d165dc0bfbca9daaa0243130",
+   "size": 141799,
+   "etag": "7d9b0bfe2ca5ef848c3050f39217cf55"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_Ket-mac_PMC12872664-F1.jpg": {
+   "sha256": "c74fb86386151befde1f3d5d4125a9661b2caa2628a7df8cf42065197680992f",
+   "size": 66822,
+   "etag": "532d3d79b7d16672c84f2d7b43649f40"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_Den-khe_PMC12114617-F1.jpg": {
+   "sha256": "d34150801f17ac048b3c8d0660fecbde214fc42cb5f49670de335eca95f125e6",
+   "size": 43002,
+   "etag": "792f507018bb35b4014f996bd95b49f5"
+  },
+  "3762-benh-mat-do-dirofilaria-repens/images/3762_dirofilariasis_MRI_PMC12540220-F3.jpg": {
+   "sha256": "7514c0b818fc1aa0b9415f0a9bfab4de3e3360f9e75591954a5d7b7d6759efb4",
+   "size": 39871,
+   "etag": "d764f9c3b93b3982a04f29fbd3348a70"
   }
  },
- "generated_at": "2026-12-29T21:19:32Z"
+ "generated_at": "2026-12-29T23:20:17Z"
 }
