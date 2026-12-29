@@ -44785,7 +44785,37 @@
    "sha256": "f7a4744b6dae6d66c961224b8badad921174735bf4bf46ab162dab9cb6dd2dbc",
    "size": 94462,
    "etag": "5bb06c296d58ba59bed3f96e13ba9dee"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_Adie-hai-ben_PMC5848359-f1.jpg": {
+   "sha256": "71820656912f47cd75dbb0a26f37e8ee8b05cbdc2cd1914728780952c3c770bf",
+   "size": 66197,
+   "etag": "52e239ade005278c90f2d62928bc6d88"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_Adie-pilocarpine-theo-gio_PMC13404711-f1.jpg": {
+   "sha256": "615ccbac64d6a8f65c9597ed3160af09acb4edb70db425e6430f714d83419847",
+   "size": 115715,
+   "etag": "9cbb3dd47336cc2e18f7438086338c04"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_Argyll-Robertson_PMC13015004-f3.jpg": {
+   "sha256": "34015af278a3739b986c2e2179611c8f7f54f8aabde97cfd3b41793a33de3bd9",
+   "size": 72376,
+   "etag": "9e736ebc8d4875fe01da1c8d4bbf3b2b"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_phac-do-phan-xa-anh-sang_PMC12568719-f1.jpg": {
+   "sha256": "8abc47fb329a8908603dea29ae2bb3222e2f9d26274e5ac705a9a984432315fb",
+   "size": 51493,
+   "etag": "560f54ee9206a49c16648c0ea7777f5c"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_pilocarpine-0125-vs-00625_PMC8115311-f2.jpg": {
+   "sha256": "98c54192b29b4c169d80d74e000c4979fa1c51f87e5ae61841c09d667d32eff0",
+   "size": 118735,
+   "etag": "dacf528a3a19999c0d9d773dc3804280"
+  },
+  "3755-dong-tu-tonic-adie/images/3755_Adie-acute-chronic_PMC12568719-f6.jpg": {
+   "sha256": "781135d4d81ccc61077220697ba9906bab995172bdee7a54c1488d94037422a1",
+   "size": 43659,
+   "etag": "f8b4eee655be3e5f1b436fce77645cf4"
   }
  },
- "generated_at": "2026-12-29T05:23:27Z"
+ "generated_at": "2026-12-29T07:31:22Z"
 }
