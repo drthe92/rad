@@ -44870,7 +44870,27 @@
    "sha256": "14a250f87e64b49192c0b3dfe013183ef6ccdd68d4d00ae1bfd6e4e93e644208",
    "size": 2750508,
    "etag": "929102b383ba9753ac67d6063fefb649"
+  },
+  "3739-benh-than-kinh-thi-do-cisplatin-va-platinum/images/composite_carboplatin-RNFL_PMC10893981-Fig2-4.jpg": {
+   "sha256": "b24a77f5fcc39b070b57ba0f90fd8f81e6673af8bb47d8c7957e81ea440838d5",
+   "size": 101768,
+   "etag": "6b2bf7043216e4632178ce99b12989ff"
+  },
+  "3739-benh-than-kinh-thi-do-cisplatin-va-platinum/images/3739_cisplatin-capacitabine_day-mat-thi-truong_PMC13655143-Fig1.webp": {
+   "sha256": "c3698de9d3e4dbda54950bd684f596c0008e89ce6b558e17882728d4e97c2e63",
+   "size": 231852,
+   "etag": "dcd83edae6f9d7b1c67cfff85e89abda"
+  },
+  "3739-benh-than-kinh-thi-do-cisplatin-va-platinum/images/3739_cisplatin-toxic-optic-neuropathy_day-mat_PMC11467621-Fig1.jpg": {
+   "sha256": "3ac4e3c7518a6d10c015fb188df32b578635791b0eafbd8678604f74d96972ae",
+   "size": 50788,
+   "etag": "2bbd2d1c6b5d66744e8427063832586a"
+  },
+  "3739-benh-than-kinh-thi-do-cisplatin-va-platinum/images/3739_cisplatin-capacitabine_theo-doi_PMC13655143-Fig2.webp": {
+   "sha256": "5f592b987146bba6d267ae82bb162d73f274d354c210a910ec96218cd107369a",
+   "size": 153672,
+   "etag": "0e9f21e34f672776ca85f21a92855281"
   }
  },
- "generated_at": "2026-12-29T09:27:02Z"
+ "generated_at": "2026-12-29T11:26:05Z"
 }
