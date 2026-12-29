@@ -253,6 +253,7 @@ flowchart TD
 - [1492 – Đục bao sau & YAG sau cắt dịch kính](../1492-duc-bao-sau-iol-yag-sau-cat-dich-kinh/lesson.md)
 - [411 – Siêu âm nhãn cầu](../411-sieu-am-nhan-cau/lesson.md)
 - [449 – Chấn thương mắt & dị vật](../449-chan-thuong-mat-dich-vat/lesson.md)
+- [3756 – Bệnh võng mạc do laser con trỏ cầm tay (đào sâu riêng: SS-OCT, dịch tễ, CNV/lỗ hoàng điểm/xuất huyết/BRAO, điều trị)](../3756-benh-vong-mac-do-laser-con-tro-cam-tay/lesson.md)
 
 ## Ảnh
 - `images/1519_photic-retinopathy_Fundus_PMC12597123.jpg`, `images/1519_photic-retinopathy_OCT_PMC12597123.jpg` — Naral G et al., *Cureus* 2025 (PMC12597123), **CC BY 4.0**.

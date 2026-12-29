@@ -44815,7 +44815,62 @@
    "sha256": "781135d4d81ccc61077220697ba9906bab995172bdee7a54c1488d94037422a1",
    "size": 43659,
    "etag": "f8b4eee655be3e5f1b436fce77645cf4"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_dien-tien-OCT_PMC10313552-f3.jpg": {
+   "sha256": "a590100bb9ab145351edea435618c77ad4e685fc81ed68a7722abe76607f0966",
+   "size": 179866,
+   "etag": "073e12f7f5a1206be42302681a8a2805"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_laser-con-tro-nhan-PMC9156801-f1.jpg": {
+   "sha256": "7ad5da3fe63dc40a3fbd93d37bb67e24fa3293f555ef0365691a82314815bd08",
+   "size": 670051,
+   "etag": "b364d6249f5db868119a32509d86db14"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_laser-do-650nm-OCT_PMC12597123-f3.jpg": {
+   "sha256": "e8fa44c6f12c03d0c1421868a7eb366106f012aa61ef097e3e05bfc4f0d5b42a",
+   "size": 66060,
+   "etag": "ca8d9da94027f12e5618892b5337ab3b"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_CNV-hai-ben-tre_PMC12559818-f1.jpg": {
+   "sha256": "722bc6f4ae98582b5785313180277a214fd8a55782075eb2db5011b5510c6e47",
+   "size": 262585,
+   "etag": "fa2ac6e90a6c5be0bd0530e6521b3c8e"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_lo-hoang-diem-PPV_PMC7956069-f1.jpg": {
+   "sha256": "f57e94fab97000d2500461f898de26704f9fbbcaaa39fb9aa72930b71c562768",
+   "size": 193230,
+   "etag": "db79ec7e814d04c8b20c7880e44dfd19"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_CNV-typeII_PMC12139189-f1a.jpg": {
+   "sha256": "fa6bfde37242bd7bad29494fd649821e8471a04be50cf76b6751ed51bdb4b9f0",
+   "size": 2518256,
+   "etag": "df4f58019dcb07382f1c335752fe2d61"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/composite_3756_bon-mau-hinh-OCT.jpg": {
+   "sha256": "d5dcbb1b964c46b5e3980e24a9e99b4c9308f39d99e51c5838ede8c44507e2ff",
+   "size": 160830,
+   "etag": "d3af586df5d5e2f75193dc54766fd4bd"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_ton-thuong-an-OCT_PMC12261370-f2.jpg": {
+   "sha256": "1049e1c11dda5762b483ba341e162ebca914d732ef2911deb142a3a0517e99ea",
+   "size": 410829,
+   "etag": "f3604d91137b20cddc2a1ccb2a76c3fa"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_ASHH_PMC12139189-f3.jpg": {
+   "sha256": "f89f8b54ff168e3b4c2b10fe3b0b1c849c009013294d6c8318edcc5a88dce09f",
+   "size": 1959873,
+   "etag": "60becf7e29a2e0d2b2e8adfc37128af7"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_lo-ngoai-vong-mac_PMC12139189-f4.jpg": {
+   "sha256": "5316b316b0c4d6eb10b0405b96530a999d3cffca0a161391cb53fe0c24d1d7ec",
+   "size": 2412224,
+   "etag": "509f7827945b6d9710a8f1b7a7ec661a"
+  },
+  "3756-benh-vong-mac-do-laser-con-tro-cam-tay/images/3756_xuat-huyet-duoi-vong-mac_PMC12139189-f6.jpg": {
+   "sha256": "14a250f87e64b49192c0b3dfe013183ef6ccdd68d4d00ae1bfd6e4e93e644208",
+   "size": 2750508,
+   "etag": "929102b383ba9753ac67d6063fefb649"
   }
  },
- "generated_at": "2026-12-29T07:31:22Z"
+ "generated_at": "2026-12-29T09:27:02Z"
 }
