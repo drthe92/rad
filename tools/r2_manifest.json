@@ -44680,7 +44680,47 @@
    "sha256": "676f9e6fa65e22d254c119b90a2e02645cf6decf8878a66c23f16901d81c6ffd",
    "size": 504654,
    "etag": "18b1fc3f635e23da0d51f3ad42be8611"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_as-mekong_PMC10020536-f2.jpg": {
+   "sha256": "babc6afa835534a429c5e02b9018b1adaf2a98c241e86b27c1bdef0bc51a52d7",
+   "size": 70565,
+   "etag": "01d6e58d21f16bc77c0bf7f32e733f2e"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_mees-lines-ban-chan_PMC12916063-f2.jpg": {
+   "sha256": "fe2db138b7b3e48772b0fd0b6240db312099277fa7d598b22fb86a0632b85fb3",
+   "size": 68796,
+   "etag": "c705c8a59f172d2a7f8c84053b667ed8"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_pterygium_den-khe_PMC13313041-f1.jpg": {
+   "sha256": "88c44d0f58ec0b36673d0c0067cc85010e5676e10d9c562ab7ab14584789bc82",
+   "size": 71959,
+   "etag": "5c05e668bfee0f7a30a48b87e11b49c4"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_mees-lines-loan-ban-chan_PMC11160988-f1.jpg": {
+   "sha256": "a03a166d7e5d6602da3acdc2a5c2db06c16b81f9ff01408c12bfffc9e80d737d",
+   "size": 98670,
+   "etag": "08519c2b963cf9acc91ee2ac6e88959e"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_arsenical-keratosis_PMC11348506-f1.jpg": {
+   "sha256": "14f0bdb6c3881822fdb5f4f9e4c65987ff1df76ca83f19579b9e3daefdf3ce92",
+   "size": 59909,
+   "etag": "b747308de98f7de818299677a5f4ec91"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_ban-do-mekong_PMC10020536-f1.jpg": {
+   "sha256": "191adc51bce592279e6e8406c2c2b71e2ea0b95b191be46b092d0b3ac7e6d159",
+   "size": 96317,
+   "etag": "a03e30f2dc3310cd26fbe7e583706dbf"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_ATO-bong-vong-mac_PMC5790809-f1.jpg": {
+   "sha256": "1b7ab428093a294c16c61d9d7012b7fb1fd0b6254831c576b423dc693d1e6af7",
+   "size": 379166,
+   "etag": "a8cf39c25af662664dda205052797a84"
+  },
+  "3752-benh-mat-do-ngo-doc-asen/images/3752_ATO-phu-hoang-diem_PMC5790809-f3.jpg": {
+   "sha256": "93598681c7164345fa81c19a42800c3e2b4547df7c986115a3e6c9354618f210",
+   "size": 475955,
+   "etag": "2969248c2d72f5d35ecde5e734845af3"
   }
  },
- "generated_at": "2026-12-28T23:29:51Z"
+ "generated_at": "2026-12-29T01:44:45Z"
 }
