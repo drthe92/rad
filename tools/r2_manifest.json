@@ -45040,7 +45040,37 @@
    "sha256": "e9c80c92832624e3383a33be3313a34d4e7fdbd6a183467b3b6618153d6feab4",
    "size": 95961,
    "etag": "f7be267a057798a4efc78ef4ee193701"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_CASIA2-Bscan-PMC11854407-f2.jpg": {
+   "sha256": "9eae58e9ea1a21768df0f8b66e2ca0e1be07009778c096de5ebea1fcee57e1da",
+   "size": 153268,
+   "etag": "3bd3f92d51efc50677b3f6e0dc358b40"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_Rang-PMC11765327-f5.jpg": {
+   "sha256": "27f68d0643848bf064e24a58d94d802156253d916664ad80d6ddc8b28c2cde64",
+   "size": 72711,
+   "etag": "0a97412e926fad4b6d627f4d9028a1e6"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_Rang-hoc-PMC10204325-f2.jpg": {
+   "sha256": "1b4abed769ae0593bbbc44d6df29601c77b1017034377a3ec1b55df2dfb652b4",
+   "size": 79220,
+   "etag": "5ada4cb16fb663feab36d3865081f44a"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_Den-khe-PMC5799206-f4.jpg": {
+   "sha256": "de8f9f48f9dca03d8b39693f536f595a20d33cf2c8f1b2f2bf7552a6e3edb18e",
+   "size": 130277,
+   "etag": "b911390a9bf2b56b45fec78f92b6cc90"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_Mat-PMC11765327-f3.jpg": {
+   "sha256": "399d3a33505e55b7dbe07f749dbfcb70b6e219fe52acfe2f52fa52d6b3c62d14",
+   "size": 42676,
+   "etag": "5cf9620212183f2ddb74598a54833f8b"
+  },
+  "3764-benh-mat-trong-hoi-chung-nance-horan/images/3764_nance-horan_MRI-nao-hoc-mat-PMC8465299-f2.jpg": {
+   "sha256": "fce25086bc0655e45e73cbc5b0c3c88708702295296c2af0936013bcd9766397",
+   "size": 98459,
+   "etag": "83ccd3c3c2e0a35e0e6d01bab7dbb777"
   }
  },
- "generated_at": "2026-12-29T19:15:58Z"
+ "generated_at": "2026-12-29T21:19:32Z"
 }

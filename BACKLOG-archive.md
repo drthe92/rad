@@ -3750,3 +3750,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-29: flip #9921 (3758) → xong; append #9954 (3792 Paederus eye) đã check_duplicates; còn 130 mục chờ viết.
 - 2026-12-29: viết bài 3760 (viêm màng bồ đào – viêm củng mạc – viêm hốc mắt cấp sau bisphosphonate tĩnh mạch); flip #9922 → xong; append #9955 (ID 3794, theo dõi sau chuyển denosumab; đã check_duplicates).
 - 2026-12-29: viết **3761** (bệnh giác mạc dạng sợi/filamentary keratitis) — 6 mục + mục 7 + 5 câu ôn; 6 ảnh CC BY/CC BY-NC/CC BY-NC-SA từ PMC5008565, PMC10173551, PMC12366476, PMC5720042; flip #9923 (3761) → xong; append #9956 (3795 mucus fishing syndrome; đã check_duplicates).
+- 2026-12-29: viết **3764** (Nance–Horan) — 6 mục + mục 7 + 4 câu ôn; 6 ảnh CC BY/CC BY-NC-ND từ PMC11765327, PMC10204325, PMC5799206, PMC8465299, PMC11854407; flip #9926 (3764) → xong; append #9957 (3796 aphakic glaucoma; đã check_duplicates).
