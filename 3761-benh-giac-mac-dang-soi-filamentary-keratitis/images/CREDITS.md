@@ -1,0 +1,24 @@
+# CREDITS — ảnh bài 3761 (Bệnh giác mạc dạng sợi / filamentary keratitis)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không kéo giãn, không đổi màu, không tô lại nhãn/mũi tên, không ghép**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu toàn văn/metadata bài gốc ngày **2026-12-29**.
+
+| File | Hình gốc / nội dung | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3761_filamentary-keratitis_SlitLamp-PMC5008565-f1.jpg` | Figure 1 — sợi nhầy–biểu mô tập trung ở **vùng khe mi** ở bệnh nhân khô mắt không tự miễn | *Medicine (Baltimore)* 2016;95(35):e4623 — **PMC5008565** — DOI **10.1097/MD.0000000000004623** — PMID **27583881** — https://pmc.ncbi.nlm.nih.gov/articles/PMC5008565/ | **CC BY-NC-SA 4.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+| `3761_filamentary-keratitis_SlitLamp-PMC5008565-f2.jpg` | Figure 2 — sợi phân bố ở **rìa giác mạc (limbus)** do viêm giác mạc virus | *Medicine (Baltimore)* 2016;95(35):e4623 — **PMC5008565** — DOI **10.1097/MD.0000000000004623** — PMID **27583881** — https://pmc.ncbi.nlm.nih.gov/articles/PMC5008565/ | **CC BY-NC-SA 4.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+| `3761_filamentary-keratitis_SlitLamp-PMC5008565-f3.jpg` | Figure 3 — sợi phân bố tại **vị trí chỉ khâu** sau ghép giác mạc xuyên (PKP) | *Medicine (Baltimore)* 2016;95(35):e4623 — **PMC5008565** — DOI **10.1097/MD.0000000000004623** — PMID **27583881** — https://pmc.ncbi.nlm.nih.gov/articles/PMC5008565/ | **CC BY-NC-SA 4.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+| `3761_filamentary-keratitis_SlitLamp-PMC10173551-f2.jpg` | Fig. 2 — (a) sợi còn trên giác mạc sau điều trị thông thường; (b) **trụ sừng (collarette)** quanh chân mi; (c) viêm bờ mi + bọt nước mắt; (d) **Demodex folliculorum/brevis** trên soi lông mi (×40) | *BMC Ophthalmology* 2023;23:209 — **PMC10173551** — DOI **10.1186/s12886-023-02929-x** — PMID **37170186** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10173551/ | **CC BY 4.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+| `3761_filamentary-keratitis_SlitLamp-PMC12366476-f3.jpg` | Figure 3 — (A, B) trước viêm giác mạc; (C, D) **trợt biểu mô dưới trung tâm + sợi nhầy–biểu mô xung quanh** sau HZO; (E, F) sau điều trị: còn đục giác mạc nhưng hết trợt | *Cureus* 2025;17(8):e90569 — **PMC12366476** — DOI **10.7759/cureus.90569** — PMID **40843063** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12366476/ | **CC BY 4.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+| `3761_filamentary-keratitis_SlitLamp-PMC5720042-f1.jpg` | Figure 1 — (A) 9 hướng nhìn; (B) 1/3 trên giác mạc trái bị mi trên che do hypertropia; (C) **viêm giác mạc dạng chỉ (sợi) 1/3 trên**; (D) nhuộm fluorescein; (E) Hess chart | *International Medical Case Reports Journal* 2017;10:385–389 — **PMC5720042** — DOI **10.2147/IMCRJ.S128964** — PMID **29270032** — https://pmc.ncbi.nlm.nih.gov/articles/PMC5720042/ | **CC BY-NC 3.0** | Nguyên bản; không crop/ghép/chỉnh sửa |
+
+## Ghi chú
+
+- **6 ảnh gốc từ 4 bài PMC open access**: **PMC5008565** (Fig. 1–3 — CC BY-NC-SA 4.0), **PMC10173551** (Fig. 2 — CC BY 4.0), **PMC12366476** (Fig. 3 — CC BY 4.0), **PMC5720042** (Fig. 1 — CC BY-NC 3.0).
+- **Không tạo ảnh ghép/composite** từ các ảnh trên; tất cả giữ nguyên bản gốc.
+- **Không ghi tên tác giả** trong `lesson.md`, `sources.md`, `images/CREDITS.md`; định danh bằng **tạp chí + năm + PMCID/DOI/PMID** theo quy tắc trung thực nguồn.
+- **Không tải ảnh** từ các bài chỉ trích số liệu hoặc không có ảnh phù hợp: **PMC11085679** (nivolumab-associated FK — có PMCID, không lấy ảnh), **DOI 10.1016/j.survophthal.2021.04.002**, **DOI 10.1016/j.jtos.2024.06.001**, **DOI 10.1080/08820538.2025.2507296**, **DOI 10.1016/j.ajo.2020.05.037**, **DOI 10.1167/iovs.08-2938**, **DOI 10.1016/j.jtos.2019.03.008**, **DOI 10.1001/archophthalmol.2011.2713**, **DOI 10.1097/OPX.0000000000001701**, **DOI 10.1097/ICL.0000000000000217** / **PMC13452029**, **DOI 10.1097/OPX.0000000000001252**, **DOI 10.1016/j.jtos.2017.05.011**.
+- **Ghi chú bệnh cảnh:**
+  - **PMC5008565** Fig. 1–3 là ảnh minh họa trong loạt **147 bệnh nhân/162 mắt** FK (2012–2015), lần lượt thuộc nhóm khô mắt không tự miễn, viêm giác mạc virus và hậu ghép giác mạc xuyên.
+  - **PMC10173551** Fig. 2 là ca **nữ 63 tuổi** FK kháng trị sau mổ sụp mi 16 tháng, kèm viêm bờ mi Demodex; hết sợi sau **3 tuần** điều trị TTO 0,5% lid scrub 2 lần/ngày, không tái phát **1 năm**.
+  - **PMC12366476** Fig. 3 là ca **nữ 60 tuổi** (Case 3) HZO có viêm quanh hốc mắt/tuyến lệ, sau đó trợt giác mạc + FK; hồi phục trợt sau rebamipide + huyết thanh tự thân + nút lệ.
+  - **PMC5720042** Fig. 1 là ca **nữ 69 tuổi** double elevator palsy mắt phải, sợi 1/3 trên giác mạc trái dưới mi; sợi hết sau phẫu thuật lác mắt phải + kính băng 2 tuần + corticoid/kháng sinh tra, không tái phát **5 năm**.

@@ -45010,7 +45010,37 @@
    "sha256": "ac8f0b132891735091b209269bd5d463080b7cc00fba37cd502a355ed1c1aa2e",
    "size": 86033,
    "etag": "cbeeb0d0c0c24d5e611ad34600eb0856"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC5720042-f1.jpg": {
+   "sha256": "9b217ee708e309a629d7b08c1b7e03a666658c64596f84aeaf599f2110358942",
+   "size": 163169,
+   "etag": "2e96fabe3dc13fa71cb44d13802fa9ba"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC5008565-f2.jpg": {
+   "sha256": "e59ddc57e41a955d4205fc87bf39356f96b32dac4fdf4455c478c471dc5c6497",
+   "size": 104558,
+   "etag": "5dba9db9e69fe92cb9de40fbdc04bb23"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC5008565-f3.jpg": {
+   "sha256": "afb8ff82d72607b12156d641d96717fb7e39689739086c2ddf8837dd98589e66",
+   "size": 97190,
+   "etag": "a7210df51fae111154b1b09e770866ee"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC10173551-f2.jpg": {
+   "sha256": "697f68b2898b6681e95cfc3ca3f91bb1dd655b5ce2d3e2262e73b6f941e1083a",
+   "size": 110463,
+   "etag": "84df383db028a68ea3f9c165f512ea95"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC12366476-f3.jpg": {
+   "sha256": "e8da0025cde97a642076865eac4f61884e2c4b09394e3c905a94f2224242ed66",
+   "size": 125500,
+   "etag": "5f4c5d7b251151944b6f56d671cc926c"
+  },
+  "3761-benh-giac-mac-dang-soi-filamentary-keratitis/images/3761_filamentary-keratitis_SlitLamp-PMC5008565-f1.jpg": {
+   "sha256": "e9c80c92832624e3383a33be3313a34d4e7fdbd6a183467b3b6618153d6feab4",
+   "size": 95961,
+   "etag": "f7be267a057798a4efc78ef4ee193701"
   }
  },
- "generated_at": "2026-12-29T17:19:52Z"
+ "generated_at": "2026-12-29T19:15:58Z"
 }
