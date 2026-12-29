@@ -44760,7 +44760,32 @@
    "sha256": "b4084dc7447a5f1e2b1500210dedc73c75ed684920bee13d25d43b471230631a",
    "size": 75810,
    "etag": "cfbfe45a0f3ee2d4729b8a836f2672f2"
+  },
+  "3754-phu-gai-thi-va-tang-ap-noi-so-do-quetiapine/images/3754_MRI-IIH_PMC13282342-f1.jpg": {
+   "sha256": "48fa4dd2eed004d46dc007ffb00e671f73ff8db80e1ea23a6f714203707b5ece",
+   "size": 75332,
+   "etag": "82bce615e1022a5c0a87e281e5405c23"
+  },
+  "3754-phu-gai-thi-va-tang-ap-noi-so-do-quetiapine/images/3754_phu-gai-hai-ben_PMC13512194-f4.webp": {
+   "sha256": "0efcc5ac316ea50d79c0ac87d1b3fd67742b06a10846799645a18384f4015629",
+   "size": 95650,
+   "etag": "c9b02cf8629fd2a73099d47a61468692"
+  },
+  "3754-phu-gai-thi-va-tang-ap-noi-so-do-quetiapine/images/3754_gia-phu-gai-drusen_PMC13692888-f2.webp": {
+   "sha256": "bf4ebbd11fe5bba3e0141682e661a4325dd05274329cfe3be45abc95407ddc43",
+   "size": 84352,
+   "etag": "23a35e6cdf79036a3aac17ad63a9a4da"
+  },
+  "3754-phu-gai-thi-va-tang-ap-noi-so-do-quetiapine/images/3754_phu-gai-OCT-OctA_PMC13512194-f3.webp": {
+   "sha256": "81021939d7f84a9854c1dbbc8de75aa352500e6deec7caafb96aa5388f685d71",
+   "size": 407322,
+   "etag": "2b02715f320adaefaa01941e2be0ffdd"
+  },
+  "3754-phu-gai-thi-va-tang-ap-noi-so-do-quetiapine/images/3754_so-do-chan-doan_PMC13512194-f8.webp": {
+   "sha256": "f7a4744b6dae6d66c961224b8badad921174735bf4bf46ab162dab9cb6dd2dbc",
+   "size": 94462,
+   "etag": "5bb06c296d58ba59bed3f96e13ba9dee"
   }
  },
- "generated_at": "2026-12-29T03:24:06Z"
+ "generated_at": "2026-12-29T05:23:27Z"
 }
