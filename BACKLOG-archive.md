@@ -3734,3 +3734,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-29: flip #9913 (3753) → xong; append 1 khoảng trống **3785** (bệnh mắt do nọc độc nhện, đã check_duplicates 2026-12-29); split_backlog auto.
 - 2026-12-29: viết bài **3754** (phù gai thị/tăng áp nội sọ do quetiapine): FAERS 9.913.783 báo cáo (đĩa thị mờ n=9 PRR 147,22; phù gai n=13 PRR 2,73); ca quetiapine +9 kg/2 tháng, áp lực mở 380 mmH₂O; Friedman ≥25 cm CSF; 172 IIH ES 87%/ONSD 60%/TSS 46%; OCT RNFL 129,85 µm; 5 ảnh CC BY 4.0; verify PASS 9/9; push OK.
 - 2026-12-29: flip #9914 (3754) → xong; append 1 khoảng trống **3786** (bệnh mắt–hốc mắt do cocaine, đã check_duplicates 2026-12-29); split_backlog auto.
+- 2026-12-29: viết 3755 (Hội chứng Adie/đồng tử tonic) — 6 ảnh CC BY/CC BY-NC-ND/CC BY-NC-SA; verify PASS 9/9; push OK.
+- 2026-12-29: flip #9915 (3755) → xong; append #9950 (3787 Harlequin syndrome) đã check_duplicates; còn 130 mục chờ viết.
