@@ -44925,7 +44925,52 @@
    "sha256": "23000dd92d5ecc553d09832c7647b5ffe59423fa6ee9cd85222f27a59e041f4f",
    "size": 14338,
    "etag": "8a23fb9eee2ee773b1ba210294873df0"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-hoi-phuc-1-thang_PMC7332722-f4.jpg": {
+   "sha256": "e38ea3ad6cc1a6e5b84ee0eeea58d712901ed7a3241e78708fa538ad69b58aff",
+   "size": 25707,
+   "etag": "93a79785cb9e78dcf2913e46960cdae5"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-EZ-disruption-initial_PMC13583100-f1.webp": {
+   "sha256": "0a9e62662e018a85310efca3636f5d675ad48f438d7761486ea4d90f69765627",
+   "size": 79914,
+   "etag": "31868b803548438ab356cade34644cab"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-EZ-disruption-1nam_PMC13583100-f3.webp": {
+   "sha256": "35f147d0c7c2e1cb44c00fa9c71735f9d0412abc1e942e87843cc031fb1c21fb",
+   "size": 81512,
+   "etag": "a7d3f6984deb13a8e1234b829c2c4137"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_FAF-hypoautofluorescence_PMC12459571-f3.jpg": {
+   "sha256": "90df81c3f80cac41f5c2b0e2385af32e960a61e638a353e2b0e0c2133275528e",
+   "size": 60836,
+   "etag": "4fd284b62eabb6d7f49bc65016e3b68c"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-EZ-extinctor_PMC7332722-f1.jpg": {
+   "sha256": "e10a0adefd7861dae0d97db0d0d609ae8a8bd60882f7578c48f23212936269d5",
+   "size": 114088,
+   "etag": "33a799aaded1350b7b4b9630f4634e31"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_AOSLO-cone-loss_PMC8342772-f2.jpg": {
+   "sha256": "831954cd23ff0a665c50ece19b459d22a816cd5d447008b5184f005e2e98e135",
+   "size": 243802,
+   "etag": "0170ff05bd782ae964057f46535a7333"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-hoi-phuc-12-tuan_PMC8913571-f3.jpg": {
+   "sha256": "95f993fb4618ee651dd5fcc867b00355292076ff459d09c9a188b23c7d3ed05e",
+   "size": 197112,
+   "etag": "d787b6134d6711ce269f611e524f516e"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_fundus-yellow-spot_PMC12459571-f1.jpg": {
+   "sha256": "fdcdfd34606bcaa9d80d7201669edd592cd079a654cd5fdb0158a51b9783816b",
+   "size": 72100,
+   "etag": "cd9a1544844c7feec5284c3f6127c83e"
+  },
+  "3758-benh-hoang-diem-do-poppers/images/3758_poppers_OCT-RPE-photoreceptor-loss_PMC12459571-f2.jpg": {
+   "sha256": "0916a965cd88a71f1e8b61bd51ae130563fd223cbdbe94846359bb931aa10a06",
+   "size": 82363,
+   "etag": "d1e0bfaa974baec850839c57c063f1a4"
   }
  },
- "generated_at": "2026-12-29T13:34:22Z"
+ "generated_at": "2026-12-29T15:22:19Z"
 }
