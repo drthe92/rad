@@ -45230,7 +45230,27 @@
    "sha256": "0a1c3f9823fdefe99b2ee1bfe4c19b1e46faa8801af0c79443da1c680efaa087",
    "size": 292141,
    "etag": "46bfdf35c1cb941f88e31015e5995f91"
+  },
+  "3769-benh-mat-do-thieu-vitamin-c-scurvy/images/3769_scurvy_OCT-Retinal-thickness_PMC9290199-F1.jpg": {
+   "sha256": "ff5e9a6a67f4d081cd943b7e37140d7596f2e4a9ae1d8a5d39059f671dac60b6",
+   "size": 63440,
+   "etag": "61ff0b7d76f90af93088ae84d3018649"
+  },
+  "3769-benh-mat-do-thieu-vitamin-c-scurvy/images/3769_scurvy_Da-long-xoan_PMC12747128-F4.jpg": {
+   "sha256": "92de177d767208cd2cd75f7bc6af478c2e9fb25d2bc4fe253d8059e825cf11ee",
+   "size": 139113,
+   "etag": "456cf9325b21c3b4a5195c1583c908a6"
+  },
+  "3769-benh-mat-do-thieu-vitamin-c-scurvy/images/3769_scurvy_Hoc-ma-Hoc-mi_PMC13069788-F1.jpg": {
+   "sha256": "85caf18f3b4ee8f23e6af5e1fad691cf90ee3bb674422fa199a243553fccfa92",
+   "size": 254739,
+   "etag": "2910fb39910d8c0a99a33da8ff07afb5"
+  },
+  "3769-benh-mat-do-thieu-vitamin-c-scurvy/images/3769_scurvy_OCT-Choroidal-thickness_PMC9290199-F2.jpg": {
+   "sha256": "0fd006fce7b8e58edd8262bb15dde3c06dad5f9449a63bfc83df03ca92d29338",
+   "size": 66444,
+   "etag": "c2d6d13d47957773cfe1ca87e46d97f8"
   }
  },
- "generated_at": "2026-12-30T09:22:14Z"
+ "generated_at": "2026-12-30T11:20:04Z"
 }
