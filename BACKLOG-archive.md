@@ -3757,3 +3757,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-29: flip #9924/3762 → xong; append #9960/3797 (sparganosis mắt) đã check_duplicates.
 - 2026-12-30: viết **3763** (ophthalmomyiasis do *Oestrus ovis*/ruồi) — 312 ca/117 bài, 9 ảnh public domain/CC BY/CC BY-NC-ND; verify PASS 9/9.
 - 2026-12-30: flip #9925/3763 → xong; append #9961/3798 (*Cordylobia/Wohlfahrtia* mi–quanh mắt) đã check_duplicates.
+- 2026-12-30: viết bài **3765** (bệnh mắt do virus Nipah): Kerala 2018 23 ca/21 tử vong (91,3%), ủ bệnh trung vị 9,5 ngày; 5/13 công nhân có triệu chứng thị giác; 1 BRAO + 1 Horner muộn 9 tháng + 1 di chứng liệt dây VI; di chứng thần kinh gộp 24%/45%, khởi phát muộn 10%; 4 ảnh PMC (CC BY 4.0/CC BY-NC-SA 4.0) + 1 sơ đồ CC0; verify PASS 9/9.
+- 2026-12-30: flip #9930/3765 → xong; append #9962/3799 (bệnh mắt do virus Lassa) đã check_duplicates.

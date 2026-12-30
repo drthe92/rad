@@ -45150,7 +45150,32 @@
    "sha256": "2a9fa0e3cc9b6b5431d58ccb2a70680a261cc5e7e4745f9520193bc851727a80",
    "size": 315392,
    "etag": "e1b243e7684bc7c0cc478fef08408e9b"
+  },
+  "3765-benh-mat-do-virus-nipah/images/3765_nipah_MRI-nao_FLAIR_PMC7045760-F5.jpg": {
+   "sha256": "e7f21a6d26ef5f319eff25a7ad699938f0c2b1a1f09fe44d0dab3d12b899189f",
+   "size": 32695,
+   "etag": "7486c383f5ae7f80f6a63b2a8d5fe597"
+  },
+  "3765-benh-mat-do-virus-nipah/images/3765_nipah_So-do-than-kinh-mat_CC0.jpg": {
+   "sha256": "bf263b8cea4c52a2ed784af60bd1da912a4b618dc4f846a0726f554df449a094",
+   "size": 272765,
+   "etag": "1426252e67b60edd56b98046d26c90c7"
+  },
+  "3765-benh-mat-do-virus-nipah/images/3765_nipah_XQ-nguc-ARDS_PMC7045760-F4.jpg": {
+   "sha256": "48bb413dd036c84e49b4d6c63e368211af9b963cfdf5bc1598d6b97dbd439fc4",
+   "size": 66291,
+   "etag": "d1edc16b654c2353cc30f4f067ab0b5a"
+  },
+  "3765-benh-mat-do-virus-nipah/images/3765_nipah_Cau-truc-virus_PMC12529219-F1.jpg": {
+   "sha256": "70e16dccc10f07c8e689d84b03f6a56818a2f834782456eee7e3116acc46306e",
+   "size": 99963,
+   "etag": "bb53761f6d3369fc4d6fd778841c0ec0"
+  },
+  "3765-benh-mat-do-virus-nipah/images/3765_nipah_Sinh-be-benh_PMC12529219-F2.jpg": {
+   "sha256": "e01876eceaa37bfb47f9a2d2af7ca9f830af43da87d9f80bf038dba62f072ceb",
+   "size": 163710,
+   "etag": "f0eedebccf9162146da494e3b0ec1493"
   }
  },
- "generated_at": "2026-12-30T01:32:44Z"
+ "generated_at": "2026-12-30T03:25:23Z"
 }
