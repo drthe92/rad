@@ -45200,7 +45200,22 @@
    "sha256": "cce82428d6a8646e84e653137eebb05c3c7bdb37d8c57041a7a67dbfe1808e48",
    "size": 253436,
    "etag": "845afae655763a08a1886eabe1a85d42"
+  },
+  "3767-benh-mat-do-noc-sua/images/3767_jellyfish_Nematocyst_PMC5923299-F1.jpg": {
+   "sha256": "0e8f9e41f6fb1fa6664255515b6ddd22ff25591bb38a267e21ac40a510ddae43",
+   "size": 76793,
+   "etag": "ae680bd9ea68188c7ba25f1b174bbf9a"
+  },
+  "3767-benh-mat-do-noc-sua/images/3767_jellyfish_Mat-Sau_PMC12813222-F2.jpg": {
+   "sha256": "45dc30ce4eeeee9bdf47ccdd51ffe45ec4e19e76870af09548d590bd376aee1c",
+   "size": 207828,
+   "etag": "cbdc7a9bfdd1c7f18af6eefb998ce602"
+  },
+  "3767-benh-mat-do-noc-sua/images/3767_jellyfish_Mat-Truoc_PMC12813222-F1.jpg": {
+   "sha256": "a221aee23d6e7fa719afa2883302371f3d4b487407ca21b614d3e2c925c93bbb",
+   "size": 180639,
+   "etag": "7abdd3938bca3ccc8dcc32050e864515"
   }
  },
- "generated_at": "2026-12-30T05:20:32Z"
+ "generated_at": "2026-12-30T07:19:39Z"
 }
