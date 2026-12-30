@@ -45325,7 +45325,37 @@
    "sha256": "3a7f799a9504b4516e7899a10c41d30472d627d4c335c0f9d7d7dbe6739bc100",
    "size": 321443,
    "etag": "3871a59146a46fe991a28534c8218fdf"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Vortex-keratopathy_PMC6953164-F2.jpg": {
+   "sha256": "776c4bdda363a7c8a9d9f393af959e671cc372b01e0771266167d98908c6cf7c",
+   "size": 50128,
+   "etag": "a8c75507c92b5bc41cba2e9bd2e3f244"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Ectropion-cetuximab_PMC4287927-F1.jpg": {
+   "sha256": "7a5d6d52182851dcee8c36b3dc6273488769412440b4cf6eefaa434af666355e",
+   "size": 44531,
+   "etag": "38fdb8df2e90bb2b281ef7104b090ad1"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Ectropion-madarosis_PMC7334291-F1.jpg": {
+   "sha256": "5dc133866e5fbeb6fb050d9c14151043cdeb10bb5b8b75573f2de049ae5c334f",
+   "size": 295495,
+   "etag": "d2af72def460af752f3805c45035c74d"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Trichomegaly_Anh-mat_PMC13459952-F1.jpg": {
+   "sha256": "30374957c799705d6aad513308cb4c3472e9cf26e757462491a8c8c7b1a65fc2",
+   "size": 413441,
+   "etag": "291e57cd31e66f06745b14cac082c048"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Viem-giac-mac-afatinib_PMC11034688-F1.jpg": {
+   "sha256": "a67b7c68a6e81822193943886f44ba19f92fa7d0e1d72d51c04f9ffa828d0cea",
+   "size": 102156,
+   "etag": "e5969b7da188d7e0dce0d0cf9f19459a"
+  },
+  "3773-benh-mat-do-thuoc-uc-che-egfr/images/3773_egfr_Loet-giac-mac-erlotinib_PMC7047132-F1.jpg": {
+   "sha256": "ed03adfbb469ce534cbadfe05588efefe8aa99ee77bbb4afffd7a62d75ce91cb",
+   "size": 342598,
+   "etag": "cfa913e7a0e3622bfa928668efa15426"
   }
  },
- "generated_at": "2026-12-30T17:22:45Z"
+ "generated_at": "2026-12-30T19:20:46Z"
 }

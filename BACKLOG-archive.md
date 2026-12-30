@@ -3773,3 +3773,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-30: viết bài 3770 (ocular cysticercosis) — 7 ảnh CC BY/CC BY-NC/CC BY-NC-SA từ 6 PMCID OA; verify chờ chạy; flip #9935 và append #10001 (3805).
 - 2026-12-30: viết **3771** (viêm màng bồ đào sau BCG vắc-xin/IBCG — 4 ảnh CC BY 2.0/4.0; 147 ca IBCG, 27 nguyên phát tại mắt 18,3%; AFB ~25%/cấy-PC ~41%/u hạt >80%; ATT INH+RIF+EMB không PZA 9–12 tháng; VKH-like prednisone 1 mg/kg/ngày × 6 tháng); flip #9936→xong; append #10002/3806 (bệnh mắt trong DRESS) đã check_duplicates.
 - 2026-12-30: viết **3772** (*Candida auris* ở trẻ sơ sinh/NICU — 4 ảnh CC BY 4.0/CC BY-NC-ND 4.0; 476 ca sơ sinh: tử vong ~42%, kháng fluconazole 97,4%; Romania 33 ca lâm sàng + 21 mang trú; viêm toàn nhãn *C. auris* nam 30 tuổi HIV, NLP, tử vong; amphotericin B nội nhãn 5 µg/0,1 mL + voriconazole 100 µg/0,1 mL + PPV sớm); flip #9937→xong; append #10003/3804 (OSSN) đã check_duplicates.
+
+- 2026-12-30: viết **3773** (bệnh mắt do thuốc ức chế EGFR; 6 ảnh CC BY/CC BY-NC/CC BY-NC-SA/CC BY-NC-ND), flip #9938 → xong, append #10004 (3807, trastuzumab duocarmazine ADC HER2).
