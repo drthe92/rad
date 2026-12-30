@@ -45375,7 +45375,22 @@
    "sha256": "35897537d321e151fcce5a4cabe2e928fba163d31a44ab6e9773a8e61c6801af",
    "size": 499099,
    "etag": "2c0720ba065f92f907878f1594659fbd"
+  },
+  "3776-benh-mat-do-mycoplasma-khong-phai-pneumoniae/images/3776_benh-mat-mycoplasma_Fundus-Ureaplasma_PMC13685123-F4.webp": {
+   "sha256": "f17d36cde5c4383f656f303d945b6289d218f48e00bc08f5c9c77877ce750662",
+   "size": 38924,
+   "etag": "57185f00dd7eb2e6a43c815eca3826d1"
+  },
+  "3776-benh-mat-do-mycoplasma-khong-phai-pneumoniae/images/3776_benh-mat-mycoplasma_Culture-Mhominis_PMC12277547-F2.jpg": {
+   "sha256": "12a9b7158dd802fbd72752f5d6d8a38baffd0a286c0fb470b73bdbff1f67e597",
+   "size": 127778,
+   "etag": "33386926e2fe124592fca3d48eef33d0"
+  },
+  "3776-benh-mat-do-mycoplasma-khong-phai-pneumoniae/images/3776_benh-mat-mycoplasma_Timeline-Mhominis_PMC12277547-F1.jpg": {
+   "sha256": "26fc3f1f326e396dd78dcf381b287c6eef61acd83da3fbfb8bbe9d9c7e31a046",
+   "size": 49192,
+   "etag": "3d63b722e57180b01bd7194698fb04bb"
   }
  },
- "generated_at": "2026-12-30T21:19:07Z"
+ "generated_at": "2026-12-30T23:23:25Z"
 }
