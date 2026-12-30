@@ -45175,7 +45175,32 @@
    "sha256": "e01876eceaa37bfb47f9a2d2af7ca9f830af43da87d9f80bf038dba62f072ceb",
    "size": 163710,
    "etag": "f0eedebccf9162146da494e3b0ec1493"
+  },
+  "3766-benh-mat-trong-hoi-chung-stickler/images/3766_stickler_So-do-collagen_PMC9222743-F3.jpg": {
+   "sha256": "b2a1326133101fafab9e18b5660451606e13303b78bc67d311ac28866190168f",
+   "size": 40863,
+   "etag": "3a23aa3626678fccbb10e9882c8f570d"
+  },
+  "3766-benh-mat-trong-hoi-chung-stickler/images/3766_stickler_Rach-vong-mac-khong-trieu-chung_PMC8491173-F3.jpg": {
+   "sha256": "f5ca36d2e22a16e0e825b81694748ad4a50b6ab2dfde78d44e8c0f6d2d9988e8",
+   "size": 40194,
+   "etag": "b285456ce67478e597610a144683b348"
+  },
+  "3766-benh-mat-trong-hoi-chung-stickler/images/3766_stickler_So-do-cryo-PMC9318672-F1.jpg": {
+   "sha256": "6da00f42273e131041c22df511cc3eb52eb3e239da0000926de17172ba5cc27a",
+   "size": 132737,
+   "etag": "bb095169aa3110c04e576be66a41c8cb"
+  },
+  "3766-benh-mat-trong-hoi-chung-stickler/images/3766_stickler_Vong-mac-OCT_PMC11594037-F2.jpg": {
+   "sha256": "d64e26d56a345313b355fe0b4514d14496712e7ebf0ea4905daccdfcd69c241e",
+   "size": 168042,
+   "etag": "7e35a6bb6f0c2ebb6eb8a79a99732ae8"
+  },
+  "3766-benh-mat-trong-hoi-chung-stickler/images/3766_stickler_Bong-vong-mac-TE_PMC13854045-F1.webp": {
+   "sha256": "cce82428d6a8646e84e653137eebb05c3c7bdb37d8c57041a7a67dbfe1808e48",
+   "size": 253436,
+   "etag": "845afae655763a08a1886eabe1a85d42"
   }
  },
- "generated_at": "2026-12-30T03:25:23Z"
+ "generated_at": "2026-12-30T05:20:32Z"
 }
