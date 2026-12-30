@@ -3755,3 +3755,5 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-29: viết **3764** (Nance–Horan) — 6 mục + mục 7 + 4 câu ôn; 6 ảnh CC BY/CC BY-NC-ND từ PMC11765327, PMC10204325, PMC5799206, PMC8465299, PMC11854407; flip #9926 (3764) → xong; append #9957 (3796 aphakic glaucoma; đã check_duplicates).
 - 2026-12-29: viết **3762** (*Dirofilaria repens* mắt) — 70 BN/79 mắt, 7 ảnh CC BY/CC BY-NC-ND/CC BY-NC-SA; verify PASS 9/9.
 - 2026-12-29: flip #9924/3762 → xong; append #9960/3797 (sparganosis mắt) đã check_duplicates.
+- 2026-12-30: viết **3763** (ophthalmomyiasis do *Oestrus ovis*/ruồi) — 312 ca/117 bài, 9 ảnh public domain/CC BY/CC BY-NC-ND; verify PASS 9/9.
+- 2026-12-30: flip #9925/3763 → xong; append #9961/3798 (*Cordylobia/Wohlfahrtia* mi–quanh mắt) đã check_duplicates.

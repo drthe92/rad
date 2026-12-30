@@ -45105,7 +45105,52 @@
    "sha256": "7514c0b818fc1aa0b9415f0a9bfab4de3e3360f9e75591954a5d7b7d6759efb4",
    "size": 39871,
    "etag": "d764f9c3b93b3982a04f29fbd3348a70"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Anh-hien-vi_PMC13322440-F2.jpg": {
+   "sha256": "71b5efa17ea15ff501eaa725360171d7f66bce790b6731d64b588b35947887ec",
+   "size": 101020,
+   "etag": "cc651f6522f49cf690bb9f0fef0c6374"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Lo-mi_PMC13651314-F4.webp": {
+   "sha256": "075b05ae568b048af212e11682c79714dfe729b109c9d8b833afa7836b4c7acb",
+   "size": 80862,
+   "etag": "dd649322bbd4a2ac5e175defdcde20ff"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Mat-Mi_PMC13322440-F1.jpg": {
+   "sha256": "d0290fdb6832f58f25da273d09f1a7796bb3742ef44b27f88375eb4509bcef78",
+   "size": 73849,
+   "etag": "522c2c20219a685f059ac8ee08838cec"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_CT-mi_PMC13651314-F2.webp": {
+   "sha256": "3db3b1b8bce8e6ee2b339128e92bc5cc8b95858ad20c47860da8e7b7c6385660",
+   "size": 30590,
+   "etag": "6915b06c01ea86d8f691a7d2ffcfc62a"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Hoc-mat_PMC7004749-F2.jpg": {
+   "sha256": "10cf6351fe0e861ca5db25b969957475def083cacbc5c7317c968cb939aaef88",
+   "size": 85215,
+   "etag": "b027148ab3d248511b6eeea6df6ff4d1"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Day-mat_PMC2600172-F1.jpg": {
+   "sha256": "5232095fb031ec274703323098175b999de0e74a7e12c87be8f9d5c269f3ac95",
+   "size": 188948,
+   "etag": "ad50c96bdb5a07f062e997bcbc09abe7"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Di-chuyen_PMC6584607-F3.jpg": {
+   "sha256": "5b94ffe519feaa9236f8c580f24adefc188b68e04ad06c2b538d1aa17f12ab69",
+   "size": 330601,
+   "etag": "93fe584b17888d851ec23045e2f677e1"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Vi-hinh_PMC12685665-F2.jpg": {
+   "sha256": "977aa06ad492d9ab4b175c13845ebce48709a12340d7488c97309ac68eaa0637",
+   "size": 74481,
+   "etag": "05c8acd7553ae562eb9933a62c6f92cf"
+  },
+  "3763-benh-mat-do-au-trung-ruoi-ophthalmomyiasis/images/3763_ophthalmomyiasis_Noi-nhan_PMC9474313-F2.jpg": {
+   "sha256": "2a9fa0e3cc9b6b5431d58ccb2a70680a261cc5e7e4745f9520193bc851727a80",
+   "size": 315392,
+   "etag": "e1b243e7684bc7c0cc478fef08408e9b"
   }
  },
- "generated_at": "2026-12-29T23:20:17Z"
+ "generated_at": "2026-12-30T01:32:44Z"
 }
