@@ -45305,7 +45305,27 @@
    "sha256": "5b73206da68607f7db84ae3f41b5a58e95597b753ce491ab5995af9dd6ce98d6",
    "size": 70716,
    "etag": "2ba52d0c0475349fc035cf91116c65c1"
+  },
+  "3772-candida-auris-o-tre-sinh-non-nicu/images/3772_nam-noi-sinh_Viem-noi-nhan_Anh-mat_PMC12516872-F5.jpg": {
+   "sha256": "ccf531e42294446abe9cc496114b1ce370f9b109e82a8f1aa3a96b29663e75a8",
+   "size": 530841,
+   "etag": "c987ad6b7800ef3de391cb006e9dd735"
+  },
+  "3772-candida-auris-o-tre-sinh-non-nicu/images/3772_candida-auris-nicu_Timeline_PMC13806503-F1.jpg": {
+   "sha256": "4e0eece335b7f272297eff2d9e1387f497dcef61815638f0ae4a6ce0274f81b5",
+   "size": 317433,
+   "etag": "83249741f6f8cf2db04af04f5a2d1d4b"
+  },
+  "3772-candida-auris-o-tre-sinh-non-nicu/images/3772_candida-auris_Viem-toan-nhan_Anh-mat_PMC7240712-F1.jpg": {
+   "sha256": "a002a24de6ca7fc8d90e31c670f0abbece32c411bcf4d39b0fdc0996f93f9488",
+   "size": 294439,
+   "etag": "a45191d93befb0c2d0520c5e70b7b8f1"
+  },
+  "3772-candida-auris-o-tre-sinh-non-nicu/images/3772_candida-auris_Viem-toan-nhan_Mo-hoc_PMC7240712-F2.jpg": {
+   "sha256": "3a7f799a9504b4516e7899a10c41d30472d627d4c335c0f9d7d7dbe6739bc100",
+   "size": 321443,
+   "etag": "3871a59146a46fe991a28534c8218fdf"
   }
  },
- "generated_at": "2026-12-30T15:21:39Z"
+ "generated_at": "2026-12-30T17:22:45Z"
 }
