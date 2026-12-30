@@ -45250,7 +45250,42 @@
    "sha256": "0fd006fce7b8e58edd8262bb15dde3c06dad5f9449a63bfc83df03ca92d29338",
    "size": 66444,
    "etag": "c2d6d13d47957773cfe1ca87e46d97f8"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_AC-giun-song_PMC8497165-F2.jpg": {
+   "sha256": "8aef4193e0bf80692862c95f94a1f5402f9b187f7c0dacf6b4cbcd24e0fa78f0",
+   "size": 114785,
+   "etag": "5e7411000b82efd0646e7b0250ab3f12"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_CT-hoc-mat_PMC8095313-F1.jpg": {
+   "sha256": "3992d60b7a545bb08ee1dd3b1a8b74e3de1f92a5cc613c69b0f5314a0c197b16",
+   "size": 46335,
+   "etag": "925b4f0b661d68a81d6af2f723b7c91a"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_Tien-phong_UBM_PMC11606337-F6.jpg": {
+   "sha256": "10d862b61dad89d094c07a6f7ee1413bb7ca64befb3925c11b69e4b66f765ad0",
+   "size": 49888,
+   "etag": "caefcfe67d0177a2bae72b4a708a299f"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_CT-co-thang-trong_PMC11117026-F3.jpg": {
+   "sha256": "065e4ae3a458eef373c55583ce8a7b8c16330260cca268e1542b2f63d6c765d6",
+   "size": 75143,
+   "etag": "de486ac1b643ade716e3615b5f00067e"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_Vong-mac-fundus_PMC9107824-F1.jpg": {
+   "sha256": "c8a8c690b8ee7e9737f24ad8dc92ef0eacc36d5875860ff4fa8ab95f7b6c8efb",
+   "size": 49991,
+   "etag": "5174f8cee1f94821cde0900aa1d29605"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_Vong-mac-Bscan_PMC9107824-F2.jpg": {
+   "sha256": "89f6ed962d29e3f7c72185c1a96a3cb87f94c009f2d141f143afd2340e27a762",
+   "size": 95284,
+   "etag": "2638db298e46fc92369399d8d4d22ed5"
+  },
+  "3770-benh-mat-do-san-day-lon-ocular-cysticercosis/images/3770_cysticercosis_Co-tren_MRI_PMC8544804-F2.jpg": {
+   "sha256": "04de44c42937a805c38dccbfebd252d2b7bb177b02fcae543129dd45c89d2938",
+   "size": 92003,
+   "etag": "8a6ef46656118f68f653717df49111cb"
   }
  },
- "generated_at": "2026-12-30T11:20:04Z"
+ "generated_at": "2026-12-30T13:16:54Z"
 }
