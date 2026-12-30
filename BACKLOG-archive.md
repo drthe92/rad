@@ -3771,3 +3771,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-30: viết **3768** (bệnh mắt do thuốc ức chế JAK: 4 ca HSV-1 giác mạc địa lý, CMV retinitis/ARN, HZO; verify PASS 9/9; push OK); flip #9933→xong, append #9972/3802 (deucravacitinib–mắt) đã check_duplicates.
 - 2026-12-30: **3769** (scurvy/mắt) — 4 ảnh CC BY 4.0 (PMC13069788, PMC9290199, PMC12747128), verify PASS 9/9, push OK; flip #9934; append #9973/3803 (vitamin E/AVED).
 - 2026-12-30: viết bài 3770 (ocular cysticercosis) — 7 ảnh CC BY/CC BY-NC/CC BY-NC-SA từ 6 PMCID OA; verify chờ chạy; flip #9935 và append #10001 (3805).
+- 2026-12-30: viết **3771** (viêm màng bồ đào sau BCG vắc-xin/IBCG — 4 ảnh CC BY 2.0/4.0; 147 ca IBCG, 27 nguyên phát tại mắt 18,3%; AFB ~25%/cấy-PC ~41%/u hạt >80%; ATT INH+RIF+EMB không PZA 9–12 tháng; VKH-like prednisone 1 mg/kg/ngày × 6 tháng); flip #9936→xong; append #10002/3806 (bệnh mắt trong DRESS) đã check_duplicates.

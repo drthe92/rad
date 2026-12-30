@@ -45285,7 +45285,27 @@
    "sha256": "04de44c42937a805c38dccbfebd252d2b7bb177b02fcae543129dd45c89d2938",
    "size": 92003,
    "etag": "8a6ef46656118f68f653717df49111cb"
+  },
+  "3771-viem-mang-bao-dau-sau-bcg/images/3771_BCG-viem-ket-mac_Tien-phong_PMC13440952-F2.jpg": {
+   "sha256": "d05c3f6f48c0b3b567b2b2c26356c05de3da71eae3db449a0a60abfe0d142687",
+   "size": 82380,
+   "etag": "a91d769f44d423771436c1315b47aa75"
+  },
+  "3771-viem-mang-bao-dau-sau-bcg/images/3771_BCG-viem-ket-mac_Sau-dieu-tri_PMC13440952-F3.jpg": {
+   "sha256": "b9519a57d8606f6b87e76ce22920bb96fb6ed28dd5ee685dafdcd70140cc40da",
+   "size": 80692,
+   "etag": "5c14441d237065024031aad7e2e607cf"
+  },
+  "3771-viem-mang-bao-dau-sau-bcg/images/3771_BCG-viem-mang-bao-dau_Vong-mac_PMC3193172-F4.jpg": {
+   "sha256": "cd184b712c9d89d83ff0d70d1c353907c7abf03d4e31c9d520be4fcf48104d34",
+   "size": 29078,
+   "etag": "2adcdb0c6614a4dd405ab19a58452abe"
+  },
+  "3771-viem-mang-bao-dau-sau-bcg/images/3771_VKH-sau-BCG_Vong-mac-FA-OCT_PMC4864801-F1.jpg": {
+   "sha256": "5b73206da68607f7db84ae3f41b5a58e95597b753ce491ab5995af9dd6ce98d6",
+   "size": 70716,
+   "etag": "2ba52d0c0475349fc035cf91116c65c1"
   }
  },
- "generated_at": "2026-12-30T13:16:54Z"
+ "generated_at": "2026-12-30T15:21:39Z"
 }
