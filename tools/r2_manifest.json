@@ -45215,7 +45215,22 @@
    "sha256": "a221aee23d6e7fa719afa2883302371f3d4b487407ca21b614d3e2c925c93bbb",
    "size": 180639,
    "etag": "7abdd3938bca3ccc8dcc32050e864515"
+  },
+  "3768-benh-mat-do-thuoc-uc-che-jak/images/3768_jak_Vong-Mac-ARN_PMC12679767-F1.jpg": {
+   "sha256": "18657f4f32a77c9c50e08d4e6f1f69d32bf78262a4b4262d9a54daa8636d26b5",
+   "size": 78488,
+   "etag": "24eed41af2c8d3f6bfdcad42e96e5b32"
+  },
+  "3768-benh-mat-do-thuoc-uc-che-jak/images/3768_jak_Vong-Mac-CMV_PMC12797684-F1.jpg": {
+   "sha256": "3cf1f1567ecacc82711a8968833943ec9938cb3c007f752324e846d6b022c84d",
+   "size": 77466,
+   "etag": "88aca92538a5812cba0273b406593fdb"
+  },
+  "3768-benh-mat-do-thuoc-uc-che-jak/images/3768_jak_Mat-Truoc_PMC13376322-F1.jpg": {
+   "sha256": "0a1c3f9823fdefe99b2ee1bfe4c19b1e46faa8801af0c79443da1c680efaa087",
+   "size": 292141,
+   "etag": "46bfdf35c1cb941f88e31015e5995f91"
   }
  },
- "generated_at": "2026-12-30T07:19:39Z"
+ "generated_at": "2026-12-30T09:22:14Z"
 }
