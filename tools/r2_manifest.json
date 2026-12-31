@@ -45630,7 +45630,42 @@
    "sha256": "6f71159ab000ad5bb46bea403b8351ade67e46133a31a3868be8456c2d523cf1",
    "size": 358064,
    "etag": "14d33f9cea0cb18a4ea6120c952a194f"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Iatrogenic-Bupivacaine_PMC9470084-F1.jpg": {
+   "sha256": "f8a826aed716d9f81e1785b32edbb1298b03c3435f292d5e9d451940faf44d07",
+   "size": 184070,
+   "etag": "9964f9ce568bcab2e375b4cc8bd565bb"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_MRI_CoTuyenGiap_PMC11950709-F2.jpg": {
+   "sha256": "188714106299a70779a21c56c7b74208118284a2c1407c276be6cc291507fae9",
+   "size": 92050,
+   "etag": "e0065b51ae0e9b006a1619cd05cef427"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Pupillometry-Apraclonidine_PMC11253322-F2.jpg": {
+   "sha256": "81788c4ef59c84c525c7e5cfa53eea713608590baf5ee274ccb420b61ebe9c4e",
+   "size": 76550,
+   "etag": "49ff7e9e00d870addb8caecfa369fa4a"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Mat-do_SauVanDong_PMC11950709-F1.jpg": {
+   "sha256": "4a2d4371229e6f7a2515305f476fd0ee8ae7deea94e8ac952713333c8bc06f9b",
+   "size": 164827,
+   "etag": "484bfe34b7f267713995637b96e7167d"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Mat-do_SauChayBo_PMC11253322-F1.jpg": {
+   "sha256": "4b5d5480bf0504f95212a1e341347a85cfceef1a7d29ad47bfa5ebb312aa6b3a",
+   "size": 116434,
+   "etag": "f8a3b543a75fe02ee201d2eb5ddb26bd"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Tre17Tuoi_ToanThan_PMC12996703-F1.jpg": {
+   "sha256": "3d2a8d47799a26502ec19c15760284d3cec8da8a5016df3c8386284ba464e78a",
+   "size": 379304,
+   "etag": "9468e0800f0020314e16ff18b0333bf7"
+  },
+  "3787-hoi-chung-harlequin/images/3787_harlequin_Tre17Tuoi_Canh_PMC12996703-F2.jpg": {
+   "sha256": "9f33b00ab1b506008b253d734c4b9a24182a3686228d842851f6fd1d425655a0",
+   "size": 534006,
+   "etag": "7c7819836422bf7bf7a60650fd00dee5"
   }
  },
- "generated_at": "2026-12-31T11:26:30Z"
+ "generated_at": "2026-12-31T13:40:37Z"
 }
