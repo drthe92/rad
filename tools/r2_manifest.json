@@ -45825,7 +45825,32 @@
    "sha256": "c62c705cc398f585013470c42a84c79b4ddc1680f55f4e1a26dea28650320df4",
    "size": 122221,
    "etag": "547f6dd7a1f0764d45ad149301e68964"
+  },
+  "3794-theo-doi-mat-sau-doi-bisphosphonate-sang-denosumab/images/3794_theo-doi-bisphosphonate-denosumab_Monitoring-Timeline_CC0.png": {
+   "sha256": "681c6209648fa5cd82eb3d55094ede140395491d9dd27e45478154357a78ee7e",
+   "size": 187692,
+   "etag": "206ffa572ff973f50e5ae1905ef6860f"
+  },
+  "3794-theo-doi-mat-sau-doi-bisphosphonate-sang-denosumab/images/3794_theo-doi-bisphosphonate-denosumab_FAERS-heatmap-PMC12700134-f1.jpg": {
+   "sha256": "d6eae93a9f22b115c92738ec2a7de9580c0db7432d69a4ac96cd42f9d802090b",
+   "size": 143155,
+   "etag": "c64e73af2a05cad8d96cdcd554b74f61"
+  },
+  "3794-theo-doi-mat-sau-doi-bisphosphonate-sang-denosumab/images/3794_theo-doi-bisphosphonate-denosumab_Clinical-PMC7896864-f1.jpg": {
+   "sha256": "46081c6ce7a2868125ac19297561fc62f3ae571d828e380f4dc3455fa0d2bf7a",
+   "size": 117721,
+   "etag": "1d891ec8a924ab07dc8db25c41d88b77"
+  },
+  "3794-theo-doi-mat-sau-doi-bisphosphonate-sang-denosumab/images/3794_theo-doi-bisphosphonate-denosumab_OHT-POAG-PMC13249052-f2.jpg": {
+   "sha256": "c05c3996b45a7fa3059b5ddfe3e3e0980e0dc6d8d88c5c7552c65dfbafd8b161",
+   "size": 23697,
+   "etag": "67f561965389121e815f9e2370f50698"
+  },
+  "3794-theo-doi-mat-sau-doi-bisphosphonate-sang-denosumab/images/3794_theo-doi-bisphosphonate-denosumab_Palbociclib-uveitis_PMC13835207-f1.webp": {
+   "sha256": "789f8d52de7cd6c260cb8a077896bdd94f47e37b4bcad70b59c5b667b4a57420",
+   "size": 512940,
+   "etag": "da4e3b95e7c0e50795260c18b8d396c3"
   }
  },
- "generated_at": "2026-12-31T21:22:15Z"
+ "generated_at": "2026-12-31T23:20:51Z"
 }
