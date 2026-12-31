@@ -45790,7 +45790,42 @@
    "sha256": "7d20192c5ef58d4472c88b27a2e6244d2bf2d8acf5e4a4d8b4b25990c9f10952",
    "size": 214330,
    "etag": "e7089c005577b67ed31f25a5ebbb2396"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_Beetle-PMC9905890-f2.jpg": {
+   "sha256": "e845a0073ff18f3d77ed97509ad89c898b8fac5e3e57dc9e1433495102f4b387",
+   "size": 47058,
+   "etag": "ac06fe5d40db60f82ffbeb2a9648670e"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_Clinical-PMC10373835-f3.jpg": {
+   "sha256": "e17bf52f8a8ff4fa0e14782f63ea0741e28ac33e9454646c8bb9b50058643c2f",
+   "size": 81857,
+   "etag": "a85b560cf64c744a390a23ef25e2a1bb"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_Clinical-PMC9905890-f1.jpg": {
+   "sha256": "ae961f35a867bd838700eb2a5fdc3d3fcf6325304b094743dd489a03be5ba56c",
+   "size": 68159,
+   "etag": "ffab7cf1d26f41f079463c86f3ebed7c"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_SlitLamp-PMC10601870-f2.jpg": {
+   "sha256": "bb12633e6b4de3b9a280b3c054082e3ea5b57a8a36d2d9a44b362d44649a165f",
+   "size": 182616,
+   "etag": "e2fa292c056e9a4ae0a3dc8f2c9d9a9a"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_Clinical-PMC12522057-f6.jpg": {
+   "sha256": "3bbc2be30c81edbe2c00fdd974cecf801e106cd573889d079a7b780362fdac7f",
+   "size": 106478,
+   "etag": "fe0920aabdc87d70a9fa860cee1bccb6"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_SlitLamp-PMC10601870-f1.jpg": {
+   "sha256": "9cdec2b4ac362c43a063c7068522bf300b9bfc3c287a09a436ac670c37d4dc7a",
+   "size": 150043,
+   "etag": "a0d3c15de234f4b7571db873449134c3"
+  },
+  "3792-benh-mat-do-doc-to-kien-ba-khoang/images/3792_benh-mat-kien-ba-khoang_Clinical-PMC12522057-f5.jpg": {
+   "sha256": "c62c705cc398f585013470c42a84c79b4ddc1680f55f4e1a26dea28650320df4",
+   "size": 122221,
+   "etag": "547f6dd7a1f0764d45ad149301e68964"
   }
  },
- "generated_at": "2026-12-31T19:23:08Z"
+ "generated_at": "2026-12-31T21:22:15Z"
 }

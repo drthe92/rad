@@ -1,0 +1,26 @@
+# CREDITS — ảnh bài 3792 (Bệnh mắt do độc tố kiến ba khoang / Paederus – pederin)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải **nguyên bản** — **không cắt, không kéo giãn, không đổi màu, không tô lại nhãn/mũi tên, không ghép**. Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/PMID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu toàn văn/metadata bài gốc ngày **2026-12-31**.
+
+| File | Hình gốc / nội dung | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3792_benh-mat-kien-ba-khoang_Clinical-PMC12522057-f5.jpg` | Figure 5 — **viêm da quanh mắt do Paederus**: phù mi, loét mi, bọng nước và tiết dịch (trong loạt 100 ca tiếp xúc mắt ở Sudan 2025) | *Cureus* 2025;17(9):e92348 — **PMC12522057** — PMID **41103846** — DOI **10.7759/cureus.92348** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12522057/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_Clinical-PMC12522057-f6.jpg` | Figure 6 — **tăng sắc tố quanh mắt** sau khi lành viêm da do Paederus | *Cureus* 2025;17(9):e92348 — **PMC12522057** — PMID **41103846** — DOI **10.7759/cureus.92348** — https://pmc.ncbi.nlm.nih.gov/articles/PMC12522057/ | **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_SlitLamp-PMC10601870-f1.jpg` | Fig. 1 — (a) đèn khe: phù giác mạc, cương tụ, chemosis, tiết dịch; (b) mặt: viêm bờ mi + phù mi; (c) nhuộm fluorescein: trợt biểu mô gần toàn bộ; (d) nhuộm Gram cạo giác mạc: nhiều neutrophil, không vi khuẩn | *Case Rep Ophthalmol* 2023;14(1):555–561 — **PMC10601870** — PMID **37901643** — DOI **10.1159/000533711** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10601870/ | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_SlitLamp-PMC10601870-f2.jpg` | Fig. 2 — (a) đèn khe 2 tháng sau: giác mạc trong; (b) fluorescein: biểu mô lành; (c, d) bản đồ giác mạc 2 tháng sau so với 4 năm trước | *Case Rep Ophthalmol* 2023;14(1):555–561 — **PMC10601870** — PMID **37901643** — DOI **10.1159/000533711** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10601870/ | **CC BY-NC 4.0** (https://creativecommons.org/licenses/by-nc/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_Clinical-PMC9905890-f1.jpg` | Figure 1 — diễn tiến viêm da quanh mắt do Paederus hai bên: (a) ngày 1, (b) ngày 2 phù–hồng ban–mụn mủ, (c) ngày 5 đóng vảy, (d) ngày 10 lành với tăng sắc tố sau viêm | *Oman J Ophthalmol* 2022;15(3):417–418 — **PMC9905890** — PMID **36760943** — DOI **10.4103/ojo.ojo_145_21** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9905890/ | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_Beetle-PMC9905890-f2.jpg` | Figure 2 — côn trùng *Paederus* (kiến ba khoang): hình dạng/màu sắc nhận diện | *Oman J Ophthalmol* 2022;15(3):417–418 — **PMC9905890** — PMID **36760943** — DOI **10.4103/ojo.ojo_145_21** — https://pmc.ncbi.nlm.nih.gov/articles/PMC9905890/ | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+| `3792_benh-mat-kien-ba-khoang_Clinical-PMC10373835-f3.jpg` | Figure 3 — (a) tổn thương dạng bỏng đã lành; (b) **viêm da quanh mắt do Paederus** | *Indian Dermatol Online J* 2023;14(4):558–560 — **PMC10373835** — PMID **37521211** — DOI **10.4103/idoj.idoj_451_22** — https://pmc.ncbi.nlm.nih.gov/articles/PMC10373835/ | **CC BY-NC-SA 4.0** (https://creativecommons.org/licenses/by-nc-sa/4.0/) | Nguyên bản; không crop/ghép/đổi màu |
+
+## Ghi chú
+
+- **7 ảnh gốc từ 4 bài PMC open access**: **PMC12522057** Figure 5–6 (**CC BY 4.0**), **PMC10601870** Fig. 1–2 (**CC BY-NC 4.0**), **PMC9905890** Figure 1–2 (**CC BY-NC-SA 4.0**), **PMC10373835** Figure 3 (**CC BY-NC-SA 4.0**).
+- **Không tạo ảnh ghép/composite** từ các ảnh trên; tất cả giữ nguyên bản gốc.
+- **Không ghi tên tác giả** trong `lesson.md`, `sources.md`, `images/CREDITS.md`; định danh bằng **tạp chí + năm + PMCID/PMID/DOI** theo quy tắc trung thực nguồn.
+- **Không tải ảnh** từ các bài chỉ trích số liệu hoặc không rõ giấy phép mở: **PMID 27628585**, **PMID 20657212**, **PMC3862557** (chỉ trích số liệu/abstract), **PMC8299421** (bọ hung bombardier — chỉ dùng phân biệt), **PMC9862579** (nội cộng sinh — chỉ tham khảo).
+- **Ghi chú bệnh cảnh:**
+  - **PMC12522057** Figure 5–6 thuộc loạt **100 ca** tiếp xúc mắt trong đợt dịch Paederus ở Sudan 2025; Figure 5 minh họa phù–loét mi–bọng nước–tiết dịch, Figure 6 minh họa tăng sắc tố sau lành.
+  - **PMC10601870** Fig. 1–2 là ca **nữ 47 tuổi** sau LASIK 10 năm/khô mắt, bị *Paederus fuscipes* đập mắt trái; trợt biểu mô gần toàn bộ, BCVA 20/200, lành sau 2 tuần (chuyển betamethasone không bảo quản), BCVA 20/16 sau 2 tháng.
+  - **PMC9905890** Figure 1–2 là ca **nữ 36 tuổi** viêm da quanh mắt hai bên sau ở nông trại; Figure 1 minh họa diễn tiến ngày 1–10; Figure 2 là ảnh côn trùng *Paederus*.
+  - **PMC10373835** Figure 3 thuộc loạt **320 ca** viêm da Paederus ở Puducherry; panel (b) minh họa viêm da quanh mắt.
+- Đã đối chiếu PMCID/giấy phép/caption ngày **2026-12-31**.

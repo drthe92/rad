@@ -3806,3 +3806,4 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-31: flip #9953/3791 → xong; append #10013/3817 (H₂S mắt) đã check_duplicates.
 - 2026-12-31: Viết bài **3788 MEKAR** (9 ảnh từ 7 bài CC BY/CC BY-NC/CC BY-NC-ND; verify PASS 9/9; push OK); cập nhật bảng DDx 400 và README; nâng cấp 453/487 để lượt sau.
 - 2026-12-31: Append 1 khoảng trống mắt mới #10014 ID 3818 (độc tính mắt CDK4/6), đã check_duplicates; flip #9951 → xong.
+- 2026-12-31 — viết **3792** (bệnh mắt do độc tố kiến ba khoang Paederus/pederin): 100 ca tiếp xúc mắt, 320 ca da liễu, 117 ca; 7 ảnh CC BY/CC BY-NC/CC BY-NC-SA; flip #9954 → xong, append #10015 (ID 3819, cantharidin mắt).
