@@ -45745,7 +45745,52 @@
    "sha256": "5617d0a0b15620494fb91f8ad5f8ee6dc16f9340e2807c3e2e1eec950ac6450a",
    "size": 50045,
    "etag": "0ac3bd54728942151a265d9f33b33406"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_ket-hop-fgfr_PMC10621699-f1.jpg": {
+   "sha256": "561ffbb47fa87b2ba7d2e8d62b29f02b962cb7a4cc79b3069e5842d7e79c2b63",
+   "size": 144462,
+   "etag": "fae438b6ef4cee30178accb00ac8272a"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_beacon-oct_PMC12574812-f1.jpg": {
+   "sha256": "46958d7f81192ea73399f425c8b2218457393ebe12b718a68751681b272a9a0e",
+   "size": 46002,
+   "etag": "b08862ab6a353d0ce243122f25d44f34"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_oct-dong-thai_PMC5483259-f1.jpg": {
+   "sha256": "bac1f0339958e4b5a8541cc5bd8b8dd241d11ab3d8812a4ec8fbb166cda1cbe5",
+   "size": 131494,
+   "etag": "7e967d199e7829b07860acfa7d7e113f"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_oct-cme_PMC9386407-f1.jpg": {
+   "sha256": "975a6a24fcf54a2737d6ceb9fcadfd08ab790aba9c94e61b0a747f43ef691ac3",
+   "size": 166218,
+   "etag": "66ef76ded7a0b6f7997a7980b785abe7"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_da-dinh-dang_PMC9918243-f1.jpg": {
+   "sha256": "90aaeaa8c32ac6736b02030130a61a4556a6f298e64df515f97a87507180fa7d",
+   "size": 211675,
+   "etag": "e0297aa99c3049d1bc2e4a036f6af559"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_khong-hoi-phuc_PMC6873042-f2.jpg": {
+   "sha256": "a89cfcfc6430de5aabbff6895ad65c5e597bb928cc027c228ba6ab91f0b16a42",
+   "size": 74432,
+   "etag": "ecd3734a4ebe545ff0405c9c1085feef"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_oct-psd-splitting_PMC8078124-f1.jpg": {
+   "sha256": "d48ca69ef5a0cf381cc1f828d77bb522fd6f9fcd9bf0327e524ff6ee4936e1ba",
+   "size": 225526,
+   "etag": "63ea0ed2f375428655f17e0deb956991"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_fa-icga-faf_PMC9386407-f2.jpg": {
+   "sha256": "68d9d55b80002d9d2b25fb4bde87050b70b0bf47ed23f9bd2a8b961d2a042080",
+   "size": 170459,
+   "etag": "f867c1f79be090a9e3f37660728aa615"
+  },
+  "3788-benh-vong-mac-do-thuoc-uc-che-mek-mekar/images/3788_mekar_oct-bien-thien_PMC6043881-f2.jpg": {
+   "sha256": "7d20192c5ef58d4472c88b27a2e6244d2bf2d8acf5e4a4d8b4b25990c9f10952",
+   "size": 214330,
+   "etag": "e7089c005577b67ed31f25a5ebbb2396"
   }
  },
- "generated_at": "2026-12-31T17:27:55Z"
+ "generated_at": "2026-12-31T19:23:08Z"
 }
