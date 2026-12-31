@@ -45560,7 +45560,37 @@
    "sha256": "18fb88acaef3fe162d1d3b50744cdcfd8f07c3d64710d03c8ad9c757f4624193",
    "size": 240867,
    "etag": "834d97a5dd81062d72c727a93db78a31"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_GiacMac-long-nhen_PMC2796227-F1.jpg": {
+   "sha256": "a6ad71fe967c345c1c5de056d07873811fe2e9ec24637ecd9f478ec0c3695c05",
+   "size": 80826,
+   "etag": "456cef899c08ecb81cacc5b7087c187e"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_GiacMac-long-nhen_PMC3220910-F1.jpg": {
+   "sha256": "2fcb6a1c249b578143ea2d9603746992b10f2f1d73345f090158a0a6a068a75e",
+   "size": 134057,
+   "etag": "18d161486ab8209249009ea9a87cdb72"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_VongMac-long-nhen_PMC2796227-F2.jpg": {
+   "sha256": "b4572aa68f05087bd76f3dd4890ddf8bf9f60efe2c71050cf9bb24acb30a8b7d",
+   "size": 50405,
+   "etag": "5af623968c44f9ed7bc4c9c70efdd0a5"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_Mi-mat-hoai-tu_PMC5334498-F2.jpg": {
+   "sha256": "cc5576586a468f221a771fd0946b6bd627aa2968416bb398bb16fe8f1f1c8958",
+   "size": 110852,
+   "etag": "e453b91dd7fcfb505050d714a11c7f4e"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_Mi-mat-khuyet_PMC5334498-F3.jpg": {
+   "sha256": "3ddd12fc44a62d49c2c88470da9dd54bfa23b7ce21353dc9debcbf62e7447ccf",
+   "size": 68590,
+   "etag": "39be7a220d6a721eb1a531b96dbfc7f2"
+  },
+  "3785-benh-mat-do-noc-doc-nhen/images/3785_nhen-noc_Nhen-Loxosceles_PMC11193545-F1.jpg": {
+   "sha256": "4cfdf5971b3f7975280131a57d9f8c0b3d5b7e144beb244cde49f119e54ad6f8",
+   "size": 140398,
+   "etag": "f351138c2f0211fee95d6fe8f0a06007"
   }
  },
- "generated_at": "2026-12-31T07:30:50Z"
+ "generated_at": "2026-12-31T09:23:03Z"
 }
