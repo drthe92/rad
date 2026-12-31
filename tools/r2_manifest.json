@@ -45505,7 +45505,32 @@
    "sha256": "f8cad83c30479e594f3b74823129dd1442596cf7b683d31af8610160145e180b",
    "size": 83994,
    "etag": "a10a37c365287304419dabd7c9833ca1"
+  },
+  "3783-benh-mat-do-ngo-doc-thuy-ngan/images/3783_benh-mat-ngo-doc-thuy-ngan_So-do-Mercurialentis_CC0.png": {
+   "sha256": "b9a9b45459586cfeb6b7d6dfbde77f523aaf9341438a924e39432dec437b287b",
+   "size": 114128,
+   "etag": "444b8029aca714907af5361bc389733b"
+  },
+  "3783-benh-mat-do-ngo-doc-thuy-ngan/images/3783_benh-mat-ngo-doc-thuy-ngan_IVCM-PMC8391177-F1.jpg": {
+   "sha256": "92799db7fe11296858dc1c49d7608300a3c0105ce5b824d7ab94bd294113c4c2",
+   "size": 94602,
+   "etag": "466f558fc5b33cdaa32cc991786b01b8"
+  },
+  "3783-benh-mat-do-ngo-doc-thuy-ngan/images/3783_benh-mat-ngo-doc-thuy-ngan_Field-Concentric_PMC10049103-F1.jpg": {
+   "sha256": "4e63fa60d1b70c0bcbc5a9919848f47fee82033abbbac2e34ea5a9463d9a6bf2",
+   "size": 162151,
+   "etag": "acf3ef34df7801b31ae9ec79ef59d440"
+  },
+  "3783-benh-mat-do-ngo-doc-thuy-ngan/images/3783_benh-mat-ngo-doc-thuy-ngan_Field-Clusters_PMC11457346-F3.jpg": {
+   "sha256": "90c7a429b52db825a299682f15eec478ef6424f2757f707c7bd9ad67fb9fd6cb",
+   "size": 126708,
+   "etag": "4a9f8c5914c606f32b86e2c87be50e9f"
+  },
+  "3783-benh-mat-do-ngo-doc-thuy-ngan/images/3783_benh-mat-ngo-doc-thuy-ngan_OCT-RNFL_PMC12841010-F2.jpg": {
+   "sha256": "1aaf1137dafab8ec2b54a95beef57433a9d32b73415d5ea9b795467caed83c20",
+   "size": 261062,
+   "etag": "401cb41b7d12e5418bbb5572ce596a75"
   }
  },
- "generated_at": "2026-12-31T03:25:58Z"
+ "generated_at": "2026-12-31T05:23:26Z"
 }
