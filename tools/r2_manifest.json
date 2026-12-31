@@ -45665,7 +45665,57 @@
    "sha256": "9f33b00ab1b506008b253d734c4b9a24182a3686228d842851f6fd1d425655a0",
    "size": 534006,
    "etag": "7c7819836422bf7bf7a60650fd00dee5"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_MECs-4-panel_PMC7708586-f3.jpg": {
+   "sha256": "7b11e90b68e4a9230b81cc0e78b43bc472ac49318cef25908568ba13417e4fb1",
+   "size": 156999,
+   "etag": "303d631821da24378eca835aef7b3a92"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_AS-OCT_PMC9147189-f2.jpg": {
+   "sha256": "b097d8bb4becc6b24d4ce98c91606560206b8bf4f7e52f9f6bb79de87dfce825",
+   "size": 26412,
+   "etag": "570d0d755c3c03e08f943f11e132f4fd"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_MECs-den-khe_PMC9147189-f1.jpg": {
+   "sha256": "ab941c33f022fb9118d988d9d1777ea7d672cc357224fe860ed17a3019b26008",
+   "size": 49496,
+   "etag": "6532da4e8288adc1f4f71142ba2c9dec"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_IVCM-thoi-gian_PMC8489063-f1.jpg": {
+   "sha256": "9c338a7b682d97bfa304023abcaeaaa670a375bf447034263394791c4418182c",
+   "size": 144620,
+   "etag": "27b8fe0d5a6cea2e27b9c38e2decea96"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_IVCM_PMC9147189-f5.jpg": {
+   "sha256": "9552e35d4ee12cebf85fa38d745be9d82de1ff00c9917575883e5dbee0703f62",
+   "size": 56311,
+   "etag": "36890e4a4ff8759ca7c20e0a38e2b824"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_co-che-sBCMA_PMC11532697-f5.jpg": {
+   "sha256": "70fd030554783fdded983fe8fd5e3645cdcf3637e0f5449b342a414451464183",
+   "size": 77066,
+   "etag": "d0bab5311f3c1290688dc63fa49b94bb"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_den-khe-tuan-6_PMC8489063-f2.jpg": {
+   "sha256": "eb59f6af68a9b4e0325de952dbf162c044a2bc0439dbdae9aa840c006627b4e0",
+   "size": 224512,
+   "etag": "2ddff72ff11c7e2e7041ae35d29526f8"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_co-che-MMAF_PMC7708586-f7.jpg": {
+   "sha256": "7fa0fd632151b991e20e0809b4e29adb1276f142d1dc39392c754d397eacf2a3",
+   "size": 180648,
+   "etag": "13baa17f7075f906f696434043c289bc"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_fluorescein-whorl_PMC7708586-f5.jpg": {
+   "sha256": "579c329357ee200b551222e6e8972ba9d76e4e33aab22b6a9b763940c77038f2",
+   "size": 88696,
+   "etag": "32ebfdded64f684b8a169b55e95167e6"
+  },
+  "3790-benh-mat-do-belantamab-mafodotin/images/3790_belantamab-mafodotin_mo-hoc-chen_PMC12062993-f1.jpg": {
+   "sha256": "db30f9b80f542cdaada7a3c037e8906ded3ec42a15844f1a384e684438e64f04",
+   "size": 166220,
+   "etag": "2b1ff956b564dae8a9b83b4206f53d81"
   }
  },
- "generated_at": "2026-12-31T13:40:37Z"
+ "generated_at": "2026-12-31T15:22:28Z"
 }
