@@ -45590,7 +45590,47 @@
    "sha256": "4cfdf5971b3f7975280131a57d9f8c0b3d5b7e144beb244cde49f119e54ad6f8",
    "size": 140398,
    "etag": "f351138c2f0211fee95d6fe8f0a06007"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_Talc_vongmac_PMC5088443-F1.jpg": {
+   "sha256": "0272dc1cc64605ffd7255a3f89726fb59f5e93366cc70f31acac70440ce4b1f6",
+   "size": 76907,
+   "etag": "54faeb56efef7f5d93ce5e063e244054"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_HocMat_ECIO_PMC12595018-F1.jpg": {
+   "sha256": "6927a295714244d31c3ec82413b6a69cfc7462ff96b7369c719b6c1d39ca334c",
+   "size": 322528,
+   "etag": "7d4bbb817182436eb7840793ff173235"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_NoiSoi_khau_PMC12131111-F3.jpg": {
+   "sha256": "6c3b1077de078f287d797ec063fc198f955939aece9929ee327ce0af748b84c0",
+   "size": 86597,
+   "etag": "7b9543642060c1956bd62f819b201632"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_NoiSoi_MRI_PMC5584099-F1.jpg": {
+   "sha256": "3dd147a8ee101913e27b3ff2ce4df4adce81ba14640f104ebdf1679f20403b2e",
+   "size": 104293,
+   "etag": "de0783ec6590a9304e97f02da966957c"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_GiacMac_loet_PMC11678052-F3.jpg": {
+   "sha256": "67666d4755b9cf1acbc9f794d9cf0424bbf16e32540cb15e92ca4888323b5512",
+   "size": 112024,
+   "etag": "36a72fa7c80d052f7d62afab3e3f1445"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_VongMac_FBA_PMC11678052-F1.jpg": {
+   "sha256": "6beb7b59030c477c10e0aa98e63e6cad44e768c30579d0f60701d657c8350b00",
+   "size": 81240,
+   "etag": "181af23c94a9c6a49d4b780af5c607bc"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_CT_phantich-PMC9130192-F2.jpg": {
+   "sha256": "11599aac0d0619648d35db829dcb06197d8ea1a727622b4c51f05ac604597f00",
+   "size": 437181,
+   "etag": "64af71eb89163cea1cc691c8c7fc1b22"
+  },
+  "3786-benh-mat-hoc-mat-do-cocaine/images/3786_cocaine_ThiTh_phu_PMC13884593-F1.webp": {
+   "sha256": "6f71159ab000ad5bb46bea403b8351ade67e46133a31a3868be8456c2d523cf1",
+   "size": 358064,
+   "etag": "14d33f9cea0cb18a4ea6120c952a194f"
   }
  },
- "generated_at": "2026-12-31T09:23:03Z"
+ "generated_at": "2026-12-31T11:26:30Z"
 }
