@@ -3800,3 +3800,6 @@ Viết 754: ngưỡng TMT 6,3/5,2 mm, AUC 0,779, HR 0,399, κ 0,01–0,11 (4 ả
 - 2026-12-31: r2_upload 7 ảnh (1.5 MB, 0 lỗi); build_index 1765 thẻ; build_lesson_pages 3787 + 400; verify 9/9 (selfcheck 15 cảnh báo legacy, parity +0, ảnh thiếu credit 0); split_backlog --auto: chờ viết 128.
 - 2026-12-31: viết **3790** (bệnh mắt do belantamab mafodotin — MECs/giả vi nang; 10 ảnh CC BY/CC BY-NC/CC BY-NC-ND từ PMC9147189/PMC8489063/PMC7708586/PMC12062993/PMC11532697; DREAMM-2 MECs 72% (68/95), khởi phát trung vị 37 ngày, 77% (46/60) khỏi đợt ≥ độ 2; DREAMM-7/8 OEF ≥ độ 2 86–87%, 83% (995/1192) khỏi; KVA độ 1–4; mục 7 + 4 câu ôn).
 - 2026-12-31: flip #9952/3790 → xong; append #10012/3816 (bệnh mắt do BCMA bispecific/CAR-T) đã check_duplicates.
+
+- 2026-12-31: viết **3791** (bệnh mắt do ngộ độc cyanide) — 5 ảnh CC BY 4.0/3.0 (PMC12712447 Fig.1/2/7; PMC7270887 Fig.2/4) + 1 sơ đồ CC0; VEP P100 ↓ + ám điểm trung tâm + OCT/RNFL/ERG bình thường + MRI putamen hai bên; lactate ≥8/>10 mmol/L, CN >40 µmol/L (sens 87%/spec 94%); pRNFL thái dương 65/67 µm; hydroxocobalamin 5 g IV/15 phút ± lặp lại 5 g + thiosulfate 12,5 g; 66,0% sống/512 BN; AKI OR 1,60–1,77; mục 7 + 4 câu ôn.
+- 2026-12-31: flip #9953/3791 → xong; append #10013/3817 (H₂S mắt) đã check_duplicates.

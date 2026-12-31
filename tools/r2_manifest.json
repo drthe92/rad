@@ -45715,7 +45715,37 @@
    "sha256": "db30f9b80f542cdaada7a3c037e8906ded3ec42a15844f1a384e684438e64f04",
    "size": 166220,
    "etag": "2b1ff956b564dae8a9b83b4206f53d81"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_MRI-3-thang_PMC7270887-f4.jpg": {
+   "sha256": "a49af0ce024c35ac53444b6a3c6981f4eb07ace01742156b6205a565c01cba83",
+   "size": 90841,
+   "etag": "b23d65ff278ae5a37089f5f805e6b35b"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_MRI-vao-vien_PMC7270887-f2.jpg": {
+   "sha256": "bf06fff111c2004b3f3a3193e1d3632615cbe05694f1628fba81a6de5e904318",
+   "size": 93024,
+   "etag": "b873fbd66e354a8a06209f6ecf0ca3a5"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_OCT-RNFL_PMC12712447-f7.jpg": {
+   "sha256": "0ee211ae1392abed24c52d46a150972145828a5d70af8cfe82776b19427e6a25",
+   "size": 121741,
+   "etag": "3df052eead8f5d239b73405d3dcac2e9"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_Thi-truong_PMC12712447-f1.jpg": {
+   "sha256": "b751918d456aec3ffbf649d38d961996c055eab7539ffe2ae3ce901d0147e765",
+   "size": 40945,
+   "etag": "4b0b66a5289fa3c6b971f538d01d947e"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_So-do-co-che_CC0.png": {
+   "sha256": "56d024f46e686f8f4f6e0071349f2ada40b711117092154ee0b5df69a8381f15",
+   "size": 255840,
+   "etag": "d0c3b62b8a54dc292d278e7be01039c4"
+  },
+  "3791-benh-mat-do-ngo-doc-cyanide/images/3791_benh-mat-do-ngo-doc-cyanide_Day-mat_PMC12712447-f2.jpg": {
+   "sha256": "5617d0a0b15620494fb91f8ad5f8ee6dc16f9340e2807c3e2e1eec950ac6450a",
+   "size": 50045,
+   "etag": "0ac3bd54728942151a265d9f33b33406"
   }
  },
- "generated_at": "2026-12-31T15:22:28Z"
+ "generated_at": "2026-12-31T17:27:55Z"
 }
