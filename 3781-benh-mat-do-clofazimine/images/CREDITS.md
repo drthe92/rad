@@ -1,0 +1,22 @@
+# CREDITS — ảnh bài 3781 (Bệnh mắt do clofazimine)
+
+Ảnh lấy từ **PubMed Central bản open access**, tải từ **bài gốc**; **không crop, không đổi màu, không tô lại nhãn/mũi tên**. Ảnh ghép tạo bằng `tools/make_composite.py` (letterbox nền đen, giữ nguyên tỷ lệ, dải attribution). Nhóm **không tự chụp** ca nào. Định danh bằng **tạp chí + năm + PMCID/DOI** (không ghi tên tác giả); giấy phép đã đối chiếu trên toàn văn bài gốc ngày **2026-12-31**.
+
+| File | Hình gốc / nội dung | Bài gốc | Giấy phép | Phái sinh |
+|---|---|---|---|---|
+| `3781_clofazimine-mat_Sac-to-ket-mac-giac-mac_PMC3129769-F1.jpg` | Fig. 1 — sắc tố nâu đỏ ở kết mạc và giác mạc ngoại vi vùng khe mi (mắt trái/phải, ảnh mặt trước) | Indian J Ophthalmol 2011;59(4):328–329 — **PMC3129769** — DOI 10.4103/0301-4738.82012 — https://pmc.ncbi.nlm.nih.gov/articles/PMC3129769/ | **CC BY-NC-SA 3.0** (https://creativecommons.org/licenses/by-nc-sa/3.0/) | Nguyên bản, giữ nguyên khung ảnh của tác giả |
+| `3781_clofazimine-mat_Tinh-the-ket-mac_PMC3129769-F2.jpg` | Fig. 2 — nhiều tinh thể đa sắc rải rác trên kết mạc vùng khe mi (mũi tên đỏ của tác giả) | Indian J Ophthalmol 2011;59(4):328–329 — **PMC3129769** — DOI 10.4103/0301-4738.82012 — https://pmc.ncbi.nlm.nih.gov/articles/PMC3129769/ | **CC BY-NC-SA 3.0** | Nguyên bản, giữ nguyên mũi tên và panel của tác giả |
+| `3781_clofazimine-mat_Tinh-the-giac-mac_PMC3129769-F3.jpg` | Fig. 3 — tinh thể đa sắc trên giác mạc ngoại vi (mũi tên đỏ của tác giả) | Indian J Ophthalmol 2011;59(4):328–329 — **PMC3129769** — DOI 10.4103/0301-4738.82012 — https://pmc.ncbi.nlm.nih.gov/articles/PMC3129769/ | **CC BY-NC-SA 3.0** | Nguyên bản |
+| `3781_clofazimine-mat_Theo-doi-6-thang_PMC3129769-F4.jpg` | Fig. 4 — theo dõi sau 6 tháng ngừng clofazimine: tinh thể và sắc tố kết mạc–giác mạc giảm | Indian J Ophthalmol 2011;59(4):328–329 — **PMC3129769** — DOI 10.4103/0301-4738.82012 — https://pmc.ncbi.nlm.nih.gov/articles/PMC3129769/ | **CC BY-NC-SA 3.0** | Nguyên bản |
+| `3781_clofazimine_Vong-mac-FA_PMC5020777-F1.jpg` | Fig. 1 — (a, b) ảnh đáy mắt hai mắt bình thường, (c, d) FA bình thường ở ca clofazimine liều thấp + methoxsalen | J Pharmacol Pharmacother 2016;7(3):149–151 — **PMC5020777** — DOI 10.4103/0976-500X.189685 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5020777/ | **CC BY-NC-SA 3.0** | Nguyên bản, giữ nguyên panel a–d |
+| `3781_clofazimine_Thi-truong-cai-thien_PMC5020777-F3.jpg` | Fig. 3 — thị trường 10-2 sau ngừng thuốc 3 tháng: ám điểm trung tâm mắt trái thu nhỏ và nhạt hơn | J Pharmacol Pharmacother 2016;7(3):149–151 — **PMC5020777** — DOI 10.4103/0976-500X.189685 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5020777/ | **CC BY-NC-SA 3.0** | Nguyên bản |
+| `composite_3781_clofazimine_day-mat-binh-thuong-vs-am-diem.jpg` | Ảnh ghép đối chiếu letterbox: trái là Fig. 1 của **PMC5020777** (đáy mắt/FA bình thường); phải là Fig. 2 của **PMC5020777** (thị trường 10-2 có ám điểm trung tâm mắt trái) — cùng một ca | J Pharmacol Pharmacother 2016;7(3):149–151 — **PMC5020777** — DOI 10.4103/0976-500X.189685 | **CC BY-NC-SA 3.0** | Ghép bằng `tools/make_composite.py`, nền đen letterbox, giữ nguyên aspect, có dải attribution; ảnh phái sinh theo **CC BY-NC-SA 3.0** |
+
+## Ghi chú
+
+- **Sáu ảnh đơn + một ảnh ghép**, từ **hai bài PMC open access**: **PMC3129769** (Fig. 1–4, CC BY-NC-SA 3.0) và **PMC5020777** (Fig. 1, 2, 3, CC BY-NC-SA 3.0). Không crop ảnh đơn; ảnh ghép chỉ letterbox theo quy ước. Vì cả hai bài dùng **CC BY-NC-SA 3.0**, ảnh ghép phái sinh được phát hành cùng giấy phép **CC BY-NC-SA 3.0**.
+- **Không ghi tên tác giả** trong CREDITS/bài; chỉ dùng tạp chí + năm + PMCID/DOI theo quy tắc trung thực nguồn.
+- **Ảnh không tải (chỉ dùng số liệu):** PMC8961126, PMC9932205, PMC10984932, PMC12511488, PMC12241785, PMC13819109, PMC11620849, PMC6862369.
+- **Ghi chú bệnh cảnh:** PMC3129769 Fig. 1–4 là **cùng một bệnh nhân** nữ 30 tuổi phong thể lepromatous dùng clofazimine 100 mg/ngày; PMC5020777 Fig. 1–3 là **một bệnh nhân khác** nam 26 tuổi bạch biến dùng clofazimine 100 mg/tuần + methoxsalen. **Không gộp các ca này thành một bệnh nhân.**
+- **Ghi chú tổng hợp:** hai ca được chọn để minh họa hai kiểu hình khác nhau (lắng đọng kết mạc–giác mạc do tích lũy kéo dài vs ngộ độc hoàng điểm nghi ngờ do thuốc + cảm quang) — không đại diện tần suất quần thể.
+- **Ghi chú số liệu:** số liệu lấy đúng từ toàn văn/bảng các PMCID/DOI trong `sources.md`; chỗ chưa có bằng chứng ghi “chưa rõ”, chỗ suy luận thực hành gắn **[suy luận]**.

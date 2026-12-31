@@ -45390,7 +45390,42 @@
    "sha256": "26fc3f1f326e396dd78dcf381b287c6eef61acd83da3fbfb8bbe9d9c7e31a046",
    "size": 49192,
    "etag": "3d63b722e57180b01bd7194698fb04bb"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine_Vong-mac-FA_PMC5020777-F1.jpg": {
+   "sha256": "40536f24b9c01007c3f6e55760c4bca60f3c1812424225b54cfde66816ea6fd3",
+   "size": 92749,
+   "etag": "804aca36e157887982c681bc1e491ffe"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine-mat_Theo-doi-6-thang_PMC3129769-F4.jpg": {
+   "sha256": "90fb4d575579019cf979823f6eb02f890daf4b68a3e4b5eb4d63a06dd904293f",
+   "size": 156853,
+   "etag": "61004709137f611cb8250daa32258bd7"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine_Thi-truong-cai-thien_PMC5020777-F3.jpg": {
+   "sha256": "304109b3d552670cfa761d8ee8ded614f08f9702367f4d9588368502a823bb14",
+   "size": 52525,
+   "etag": "35636b7f41f634cebe4b41629d3edc0e"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine-mat_Tinh-the-ket-mac_PMC3129769-F2.jpg": {
+   "sha256": "cc11c3f84de9f77822b8d8a71f07492bd24f6a2cb2e21adcc71c22b2fba25b47",
+   "size": 124285,
+   "etag": "597e160e693e3eb640f5726c8fca0831"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine-mat_Sac-to-ket-mac-giac-mac_PMC3129769-F1.jpg": {
+   "sha256": "4f515b4ac580713ddc8442c2713a31d9669b5a9197823b020edee11fe715313f",
+   "size": 155326,
+   "etag": "f187c9b5f6b6b1c34de7452f206e9924"
+  },
+  "3781-benh-mat-do-clofazimine/images/3781_clofazimine-mat_Tinh-the-giac-mac_PMC3129769-F3.jpg": {
+   "sha256": "cff965a72d8dceb2da86a1634be0634bbdede54982a786cb0c607e0d02adc7e6",
+   "size": 92702,
+   "etag": "a4f7629d9cc8266d65389c65c4c1348c"
+  },
+  "3781-benh-mat-do-clofazimine/images/composite_3781_clofazimine_day-mat-binh-thuong-vs-am-diem.jpg": {
+   "sha256": "9c3db2ddd2d82e6ecadb3e20e6d0ddded2498f62460107d4ae97da630b2e212d",
+   "size": 112970,
+   "etag": "677d790da5a7c71e2dabe2daaeb7259a"
   }
  },
- "generated_at": "2026-12-30T23:23:25Z"
+ "generated_at": "2026-12-31T01:21:32Z"
 }
