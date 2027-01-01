@@ -46145,7 +46145,47 @@
    "sha256": "8ac177b855704553bc1eba90c1713e5d4aaa6889ab5e5f289db435f054ff93ec",
    "size": 187248,
    "etag": "d7612ea336025911600455c2aa1ea57c"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Purtscher_PMC11442731-F1.jpg": {
+   "sha256": "021fdce51a7ea48e60838c43dfd319e8e84e57cac8e2952d9c839b545c6ce363",
+   "size": 132826,
+   "etag": "07d3262a86c53c6dac97aebadd8a1f03"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Quanh-ho-mat_PMC13036473-F5.jpg": {
+   "sha256": "d8c5e2b3a63d3d7167331872d199281cd825d17a439d3048696f81d886e7449e",
+   "size": 186599,
+   "etag": "dd98d76726432fceca2b27c160d8c4e1"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Day-mat-lanh_PMC6815337-F4.jpg": {
+   "sha256": "559ebde42c391cc88c98932df782c115ba4463be62bb2f53cc3b5f120be1774d",
+   "size": 217420,
+   "etag": "ee61d284f14dc8981de5368212696938"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Tien-phong_PMC6815337-F2.jpg": {
+   "sha256": "57df166ce27a2f054ba773c4e906d15a6e1930bea9dc8260fb717ab9cab4de0f",
+   "size": 358287,
+   "etag": "ce8c5c3e687308ee7c2c672fd8f663a2"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Day-mat_PMC6815337-F3.jpg": {
+   "sha256": "c74ea5ff92c3f0cf678b9ac90bef4864b2bccd6434f21bf98f7395e2fa75f055",
+   "size": 390868,
+   "etag": "e3cc5c53380c90b7b618fe1fc3a7a9f5"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Mat-mi_PMC6815337-F1.jpg": {
+   "sha256": "c0ef771d8cb456a9cad8d2455260f27564ec5a492b858236e5ad2fc987522316",
+   "size": 387470,
+   "etag": "8c8c82da71f1f0e081ea18e7eda84ac7"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Hoc-mat_PMC12910928-F1.jpg": {
+   "sha256": "2cf0e5df8a2cfc2e08569cbaeef9b33f15f6bd996741accd24c77e5a3f3d4ac1",
+   "size": 1105847,
+   "etag": "bc590314f580e91eb8766f818b334788"
+  },
+  "3806-benh-mat-trong-hoi-chung-dress/images/3806_dress_Ket-mac_PMC10792591-F3.jpg": {
+   "sha256": "9e40a9780d7efc77e3992aa53e3f5d5a04934abad34085b640a3c779cd7bc133",
+   "size": 177779,
+   "etag": "cece2af18e8d5b1b91357e11a1665e0e"
   }
  },
- "generated_at": "2027-01-01T17:29:55Z"
+ "generated_at": "2027-01-01T19:26:30Z"
 }
