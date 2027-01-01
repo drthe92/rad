@@ -46085,7 +46085,27 @@
    "sha256": "c0e5001717655dd8641fde19f9c76f93149ee7041fbe5d83a84cef72e1bab010",
    "size": 193818,
    "etag": "6d2454e6aa4ea6db67834c0d0b99cbcb"
+  },
+  "3803-benh-mat-do-thieu-vitamin-e-aved-va-thieu-mac-phai/images/3803_thieu-vitamin-e_Co-che_PMC9448968-F1.jpg": {
+   "sha256": "079c5daad30c35ae6c61cf67e4da28f3638cf83fe4c6aaadf0d377c41e47eca3",
+   "size": 70801,
+   "etag": "9771af085fe0adfd76d3a7da6d6a25b5"
+  },
+  "3803-benh-mat-do-thieu-vitamin-e-aved-va-thieu-mac-phai/images/3803_thieu-vitamin-e_Fundus-ABL_PMC12258843-F2.jpg": {
+   "sha256": "dd3ecba13a55fe243424a3fef2e136bc13746a4be823016f6912f2ed490c6569",
+   "size": 135151,
+   "etag": "30de3d83012fca7b06b7ca8cdaad176c"
+  },
+  "3803-benh-mat-do-thieu-vitamin-e-aved-va-thieu-mac-phai/images/3803_thieu-vitamin-e_Chan-doan_PMC9448968-F2.jpg": {
+   "sha256": "897cda4fe2d70e02834e67829c7096044a0fac94143702485d6bcba2c604fd87",
+   "size": 615949,
+   "etag": "e67264d28e120488a9b641bddda78ee0"
+  },
+  "3803-benh-mat-do-thieu-vitamin-e-aved-va-thieu-mac-phai/images/3803_thieu-vitamin-e_Bieu-do_PMC13666619-F2.webp": {
+   "sha256": "906b663d135532e53b6566ab23eb599d93087ea6422582c57e1119f8dc00bb52",
+   "size": 28176,
+   "etag": "1d52bba91acfc6463e74d205facf0e48"
   }
  },
- "generated_at": "2027-01-01T13:32:08Z"
+ "generated_at": "2027-01-01T15:25:05Z"
 }
