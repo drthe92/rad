@@ -46020,7 +46020,37 @@
    "sha256": "29a82ec6012a2880f16f448637382758d5479a0f3b7fdd39c217496b4859af4e",
    "size": 799661,
    "etag": "76f053168051775ae17592f87b728f2e"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_noc-ca-da_Bieu-do_PMC12261567-F1.jpg": {
+   "sha256": "96fb83c6c38dc42c87048d117185719f634446d8b70b969dee3411d4049293b0",
+   "size": 49371,
+   "etag": "d6fe79ae9eb11b18025cbfb04cc7007f"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_di-vat-moc-ca_CT-so-nao_PMC10724609-F2.jpg": {
+   "sha256": "a69736624452ab42c2ba1c65d9ac099515dd4d054008693df0a6330a1db54706",
+   "size": 41423,
+   "etag": "d6ffe074f284b6c7582a9728eaa46ac8"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_noc-ca-da_Tuyen-noc-gai_PMC8225006-F3.jpg": {
+   "sha256": "70b22daa91c187e13bd7f1385419975c52775bf33251db209dd71a706cfbe834",
+   "size": 119480,
+   "etag": "ac46b7197170517ae1a8483b90ceb121"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_noc-ca-da_Mat-sau-ghep_PMC7811479-F1.jpg": {
+   "sha256": "5779dffa8e88d65a768dd3ff436dd3568de617b3575818de24eabebf53fc4f27",
+   "size": 123877,
+   "etag": "7ac3bfc0dcc1ad4441f2fc347d32bbe9"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_di-vat-moc-ca_Mat_PMC10724609-F1.jpg": {
+   "sha256": "6967404f268bc86f6c7e8b5aa21720244dbe398c1cbb1e93f05a09d2a13a9756",
+   "size": 223549,
+   "etag": "6493b41e1241a099749c48e3c18feed9"
+  },
+  "3801-benh-mat-do-noc-ca-da/images/3801_noc-ca-da_Loai-ca_PMC8225006-F2.jpg": {
+   "sha256": "193f63af07a24258a6e80cb7c8db66756a5b91a2183783a9d04d20b7caf1e28d",
+   "size": 159621,
+   "etag": "8ca5413548bd9a79b627166fcb6c7fd9"
   }
  },
- "generated_at": "2027-01-01T09:28:44Z"
+ "generated_at": "2027-01-01T11:23:27Z"
 }
