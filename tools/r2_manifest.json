@@ -45965,7 +45965,32 @@
    "sha256": "8541d72c4561b8a8700dd6863383428b8b97d60e617c1ef3936ebed3722a7dff",
    "size": 67112,
    "etag": "6ca8009c06e758946452c24ad2878501"
+  },
+  "3799-benh-mat-do-virus-lassa/images/3799_benh-mat-lassa_Thi-luc_PMC7728206-F2.jpg": {
+   "sha256": "2e366af8d0a892bde976e83508f06431d1cfb43c3917470133486a231806a120",
+   "size": 74083,
+   "etag": "e96047382f4f1699394c8927026690a0"
+  },
+  "3799-benh-mat-do-virus-lassa/images/3799_benh-mat-lassa_Viem-tien-phong_PMC6478213-F3.jpg": {
+   "sha256": "7fa2f8b4b9949529b761676d06da1eb9a18eccd909de7200b6a02b0a05a2f45b",
+   "size": 336177,
+   "etag": "c1767580cccdfaf2de6f6f88f887c22c"
+  },
+  "3799-benh-mat-do-virus-lassa/images/3799_benh-mat-lassa_Phan-bo-LASV_PMC6478213-F1.jpg": {
+   "sha256": "1b315ab3f3b7b92859468d2785fd358ba0b4c256158c2f5447f6a4ace1af4c4a",
+   "size": 129029,
+   "etag": "25d98f09e3c7ddd2d65f2d2c18250091"
+  },
+  "3799-benh-mat-do-virus-lassa/images/3799_benh-mat-lassa_Anh-mat_PMC7728206-F1.jpg": {
+   "sha256": "99b2cf457bf69367988751f69fb6229c070d6a7eb5d6805eed8b230b444e8370",
+   "size": 65163,
+   "etag": "7c97083e60eab0039cf3cf320bfd312e"
+  },
+  "3799-benh-mat-do-virus-lassa/images/3799_benh-mat-lassa_Mo-hoc-IHC_PMC6478213-F2.jpg": {
+   "sha256": "fb3f639f2d43f8ce92f118506da506305db350115253e9b802e3784c57116ccf",
+   "size": 576159,
+   "etag": "cdeeb5e129c405a2219b3ed8618b76b9"
   }
  },
- "generated_at": "2027-01-01T05:24:56Z"
+ "generated_at": "2027-01-01T07:19:14Z"
 }
