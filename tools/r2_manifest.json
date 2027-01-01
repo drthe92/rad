@@ -46225,7 +46225,42 @@
    "sha256": "bf16063fb02191e459a6c0b9aa12e853fe257df1e29f7a1a4fad979d1d93f701",
    "size": 120929,
    "etag": "306ecb353988db04f5bc9e0d91c84aa6"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis-melt_Anh-mat_PMC12885519-F1.jpg": {
+   "sha256": "f3aee466e94b5fc54ba7fc1362dfdb8c4733b1442b858028da8d98c10c5133b5",
+   "size": 155725,
+   "etag": "d424815bdca82796ea285a6dec01f564"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis_Anh-mat_PMC13265607-F1.jpg": {
+   "sha256": "e849d43ef11b3f502e600fee50c41d909a25158f393d0462f4638c88851d177d",
+   "size": 62106,
+   "etag": "43652c00930e670fa8df8a5c4cf17e31"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis_PUK_PMC13265607-F2.jpg": {
+   "sha256": "56f3964316aac42ea62d292e5a4c59d5c7334124375a91af2f1f388ba14f2182",
+   "size": 66798,
+   "etag": "93a8af51b30d4332fb3a8f9ddc130c82"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis_Anh-mat_PMC12143893-F1.jpg": {
+   "sha256": "5d31a3bff23dec22cfcdefc4d7d70341f71815878b2bbe240dda62f7808083b8",
+   "size": 38621,
+   "etag": "ca1b208883bc5beafd18533c658fe4aa"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-neonatal_Anh-mat_PMC12483108-F1.jpg": {
+   "sha256": "887c7e79c32f365434b7ca6210dbdb6761f8d5344aa81d219c602bbdf58b75fb",
+   "size": 44239,
+   "etag": "5b9bd58773cc4f2e5fc883db07675d53"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis_Anh-den-khe_PMC12143893-F2.jpg": {
+   "sha256": "a47ea41a83d7020ea2d50889bb4fa8388697d5b05bc7b225725efa43c71931f2",
+   "size": 68457,
+   "etag": "20999223c1ffc3165d16a5ef0369e173"
+  },
+  "3808-viem-ket-mac-do-neisseria-gonorrhoeae/images/3808_gonococcal-conjunctivitis-tre_Anh-mat_PMC12495102-F1.jpg": {
+   "sha256": "8d674202896013e5794acd4b762f9c96c8c0728718f44604f68cc0ba9e1d823c",
+   "size": 114400,
+   "etag": "fcba63d0163047019f324af09b30b629"
   }
  },
- "generated_at": "2027-01-01T21:31:27Z"
+ "generated_at": "2027-01-01T23:20:15Z"
 }
