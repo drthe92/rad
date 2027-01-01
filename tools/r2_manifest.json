@@ -45850,7 +45850,27 @@
    "sha256": "789f8d52de7cd6c260cb8a077896bdd94f47e37b4bcad70b59c5b667b4a57420",
    "size": 512940,
    "etag": "da4e3b95e7c0e50795260c18b8d396c3"
+  },
+  "3795-hoi-chung-cau-chat-nhay-mucus-fishing-syndrome/images/3795_hoi-chung-cau-chat-nhay_Pathogenesis-PMC13176409-f1.jpg": {
+   "sha256": "0e079f393a05e2522b73ec347dfe284de563424a134b83cb4fec2d7afb317227",
+   "size": 80354,
+   "etag": "2358c04b68472082985b7054eb468dd1"
+  },
+  "3795-hoi-chung-cau-chat-nhay-mucus-fishing-syndrome/images/3795_hoi-chung-cau-chat-nhay_Clinical-PMC12757194-f1.jpg": {
+   "sha256": "1dcd5fee51e501fdf92e4217a268b572ba13830300b46c8bd4e9d2ce52c034ad",
+   "size": 98280,
+   "etag": "000c4199e63e129267698b657ead151a"
+  },
+  "3795-hoi-chung-cau-chat-nhay-mucus-fishing-syndrome/images/3795_hoi-chung-cau-chat-nhay_Flowchart-PMC13176409-f2.jpg": {
+   "sha256": "69065bfb650610116bdd9d7dde35946050e537b47223172de815d07c44651804",
+   "size": 57050,
+   "etag": "1429d32d6aa64ed5532a29292b4fbaa6"
+  },
+  "3795-hoi-chung-cau-chat-nhay-mucus-fishing-syndrome/images/3795_hoi-chung-cau-chat-nhay_Clinical-PMC12757194-f2.jpg": {
+   "sha256": "84cb636d96df3c492b01b099ed6c631d847db213a0ac04756a5935f257a771c4",
+   "size": 75927,
+   "etag": "f6e878cfe03b819901e83cc5c1bcae79"
   }
  },
- "generated_at": "2026-12-31T23:20:51Z"
+ "generated_at": "2027-01-01T01:17:32Z"
 }
