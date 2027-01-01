@@ -46185,7 +46185,47 @@
    "sha256": "9e40a9780d7efc77e3992aa53e3f5d5a04934abad34085b640a3c779cd7bc133",
    "size": 177779,
    "etag": "cece2af18e8d5b1b91357e11a1665e0e"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_adc-as-oct_AS-OCT_PMC13626593-F7.webp": {
+   "sha256": "1162fc94db0714d17ee1341d1543d0efe0ff3499fc006eb29beb5dae8af4deb3",
+   "size": 21624,
+   "etag": "d697861b7f7b95f85bb77f0abf243471"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_her2-adc-ty-le-tac-dung_Chart_PMC7957750-F2.jpg": {
+   "sha256": "a7ae864b10025e2d3b408a7deab3324e5a6d180db4ee7f949d402478c0f35224",
+   "size": 68350,
+   "etag": "abd265408573d6315d1f5d622ba8bc33"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_tduo-co-che-doc-mat_So-do_PMC13875963-F3.webp": {
+   "sha256": "fffab15f3bdd026bed2e728e474bbffadb5bd6faa75e362be9f694bcc80c8e4c",
+   "size": 157632,
+   "etag": "01f980e8fe6e40377f1a638d04de2f1e"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_adc-ivcm_IVCM_PMC13626593-F8.webp": {
+   "sha256": "ef5a59ca3c1296c516225629c7b3bcc08ab88557360947afee595acd744b589b",
+   "size": 81682,
+   "etag": "d4c18134c097102bd871d0d145484236"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_adc-gia-vi-nang_Den-khe_PMC13626593-F3.webp": {
+   "sha256": "f86cfc8f4fcc2493d4b9b7364238227a971077ac284502d7ac3173106da21218",
+   "size": 23788,
+   "etag": "f457b800494cc7dd2fe3f6e4048e841a"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_adc-viem-ket-mac_Den-khe_PMC13626593-F5.webp": {
+   "sha256": "fa46512fea905621c23defc280b774830b7da0cf567ad449253028842f722fff",
+   "size": 17348,
+   "etag": "313f584baf1548f3dc528faa5f0d2931"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_tduo-her2-giac-mac_IHC_PMC13358114-F3.jpg": {
+   "sha256": "f91c24d5f6ec98ff645248b4020ea888f0b77cdf44637d75dc39b54c9fa641cb",
+   "size": 226749,
+   "etag": "e5a9a7bf1678cadf7672c27491eef672"
+  },
+  "3807-benh-mat-do-trastuzumab-duocarmazine-adc-khang-her2/images/3807_tduo-her2-noi-bao_TB_PMC13358114-F6.jpg": {
+   "sha256": "bf16063fb02191e459a6c0b9aa12e853fe257df1e29f7a1a4fad979d1d93f701",
+   "size": 120929,
+   "etag": "306ecb353988db04f5bc9e0d91c84aa6"
   }
  },
- "generated_at": "2027-01-01T19:26:30Z"
+ "generated_at": "2027-01-01T21:31:27Z"
 }
