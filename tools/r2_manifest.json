@@ -45870,7 +45870,42 @@
    "sha256": "84cb636d96df3c492b01b099ed6c631d847db213a0ac04756a5935f257a771c4",
    "size": 75927,
    "etag": "f6e878cfe03b819901e83cc5c1bcae79"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_Giun-dai_PMC13423333-F2.jpg": {
+   "sha256": "b938b42d5de31e3d31b249fdb772ed0703b53e304406fc3f42ef87908e71dfbe",
+   "size": 194939,
+   "etag": "f51da2356c47403584d3440a97b75f01"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_Vong-doi_PMC13037078-F1.jpg": {
+   "sha256": "a6daedd62f9d8a1cbca53806cea16fa314214b45acc3c2f575324673bb833384",
+   "size": 71498,
+   "etag": "a80b7ff4029c4acbebe225649015075a"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_Phan-bo_PMC13037078-F6.jpg": {
+   "sha256": "692acc9d5c59a482a50aaac323459d60786db744eae786a735b149214a41549b",
+   "size": 76674,
+   "etag": "22d07a35dab57a7d9e35b6d1ddcedd1f"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_CT-Mo-hoc_PMC5778690-F1.jpg": {
+   "sha256": "a467dd3a86cee66c069798c62312dc6cce14a3d2d93644e938732abbaf6302d7",
+   "size": 71545,
+   "etag": "433e9e5af435c2f29f2b6988ecba69af"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_Mi-Mo-hoc_PMC7672231-F1.jpg": {
+   "sha256": "a13c143d36d5b23509854839bd6566e64e047cdca23a3257146638fa63d04446",
+   "size": 113024,
+   "etag": "c80c03fee1e353b70e40a15471feb7e3"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_Ket-mac-CT_PMC13423333-F1.jpg": {
+   "sha256": "5f7d215f069360aa8d5d6b5d8929ed909feb911ebc41df925097a533605de09f",
+   "size": 117807,
+   "etag": "6f26fe7b8853e03af0832de4be135e03"
+  },
+  "3797-benh-mat-do-sparganosis-ocular-spirometra/images/3797_sparganosis_MRI-Sieu-am-Giun_PMC9806500-F1.jpg": {
+   "sha256": "e0de9e1280b7b02e40eb1ab4319af8f90997ac98182224ad3edf7c359f3d8c50",
+   "size": 205684,
+   "etag": "1145b8ccaecab3dbf5d4c1efd2b9b6a0"
   }
  },
- "generated_at": "2027-01-01T01:17:32Z"
+ "generated_at": "2027-01-01T03:18:27Z"
 }
