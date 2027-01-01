@@ -46105,7 +46105,47 @@
    "sha256": "906b663d135532e53b6566ab23eb599d93087ea6422582c57e1119f8dc00bb52",
    "size": 28176,
    "etag": "1d52bba91acfc6463e74d205facf0e48"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_MRI-MAT_PMC11991541-F2.jpg": {
+   "sha256": "b50180bde6e893ff6c5ac0c689330a9c3bd2964c7dd20ff477fcd8a648aa2534",
+   "size": 116134,
+   "etag": "227a2544046a866f8a22aac884b2b943"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_Vong-mac_PMC5629765-F1.jpg": {
+   "sha256": "29fa2b1c4eaaa64b28c8615497b57d736cb2c440a09bb66066e42913cdb896d2",
+   "size": 51212,
+   "etag": "f014b384e4f75a56e572fecc4e6f4924"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_Sieng-PT-PMC5629765-F3.jpg": {
+   "sha256": "4f89dcb835fe45b6db5b537ec9db2ca8d877218a770fcd8e448f4c3cba06556a",
+   "size": 43909,
+   "etag": "ef1cceb540d893b3cd48f23826e060a2"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_CT-hoc-mat_PMC8166760-F3.jpg": {
+   "sha256": "18b24d3d75a2fe30d680e6f025e2503e767bececcecb9903c65465c136f8b75f",
+   "size": 203527,
+   "etag": "269855dcfdc287ae12dd4ac8541e530d"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_Mo-hoc_PMC10854397-F2.jpg": {
+   "sha256": "1660236ddfec6e8b7e036be61cc385adda6cc3ed5c7b7b170e1dd09ab1b214f8",
+   "size": 192924,
+   "etag": "30cebf8b5e931b53dcb8026fcc653141"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_Mi-loi_PMC11367472-F1.jpg": {
+   "sha256": "2cfa860ad248bc80dee70cbd6deee83c06aea7d98977642d259065c328f53db0",
+   "size": 198952,
+   "etag": "91f01b7ae7b57bad0bd1f9fb14ed0aeb"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_Bscan-double-wall_PMC9425879-F5.jpg": {
+   "sha256": "3acc2fe424b984ddb0aa6df4a7ec80caa733bb5c8b4fe3cdee6c1c8946c140f8",
+   "size": 115244,
+   "etag": "130610727884758ed9f57ae730652f07"
+  },
+  "3805-nang-san-cho-echinococcus-o-mat-va-hoc-mat/images/3805_hydatid_CT-xoan_PMC11367472-F2.jpg": {
+   "sha256": "8ac177b855704553bc1eba90c1713e5d4aaa6889ab5e5f289db435f054ff93ec",
+   "size": 187248,
+   "etag": "d7612ea336025911600455c2aa1ea57c"
   }
  },
- "generated_at": "2027-01-01T15:25:05Z"
+ "generated_at": "2027-01-01T17:29:55Z"
 }
