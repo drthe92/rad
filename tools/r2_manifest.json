@@ -46050,7 +46050,42 @@
    "sha256": "193f63af07a24258a6e80cb7c8db66756a5b91a2183783a9d04d20b7caf1e28d",
    "size": 159621,
    "etag": "8ca5413548bd9a79b627166fcb6c7fd9"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_hzo_Bien-chung_PMC13824940-F2.webp": {
+   "sha256": "9addba1fa0dcfe8093af52a5dc6cd287f80e5500059f1582c3f015d23426eae2",
+   "size": 43146,
+   "etag": "ce70bd0a43221fc1fdd7d25930bbbb79"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_hzo_Anh-mat_PMC13824940-F1.webp": {
+   "sha256": "9aca587e1f63a1b8a14b1060ff6652bbbf9ed87663ac6ab5894a7db4d1646e8d",
+   "size": 126250,
+   "etag": "d8992dcf3226661236d9a3bbf565f42a"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_hsk_Loet-giac-mac_PMC12372037-F2.jpg": {
+   "sha256": "0fafbf4cde15a9d0734570a591d00d2ac7566435758fe32232c9b530cfbb8fd8",
+   "size": 103613,
+   "etag": "990b01909b100a561fd3755c1e5d8a54"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_duoc-ly_Forest-SMQ_PMC12529101-F3.jpg": {
+   "sha256": "72c6cf2770dec60ba6de961d649a343748d73911a5cb0a684e2aceeba4a8a716",
+   "size": 129038,
+   "etag": "d1d9ad26c06cd65810983f8f29263b61"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_hsk_Thuong-giac-mac_PMC12907195-F1.jpg": {
+   "sha256": "7e2746c62271cf69f54e98d369617dca313c401febf14ef23c1a704390d2f2b2",
+   "size": 130774,
+   "etag": "a7e063fb32745f0652ac954e768500b4"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_tyk2-chon-loc_Thi-nghiem-IFN_PMC11472182-F4.jpg": {
+   "sha256": "f45e4c484d89e8eb59ea2377cfac85c46d443b8ee5aab1d861d782fdf5f19637",
+   "size": 212297,
+   "etag": "9e83e18d4378f7e742c284d251259b90"
+  },
+  "3802-benh-mat-do-thuoc-uc-che-tyk2-deucravacitinib/images/3802_tyk2-chon-loc_Thi-nghiem-JAK2_PMC11472182-F1.jpg": {
+   "sha256": "c0e5001717655dd8641fde19f9c76f93149ee7041fbe5d83a84cef72e1bab010",
+   "size": 193818,
+   "etag": "6d2454e6aa4ea6db67834c0d0b99cbcb"
   }
  },
- "generated_at": "2027-01-01T11:23:27Z"
+ "generated_at": "2027-01-01T13:32:08Z"
 }
