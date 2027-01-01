@@ -45990,7 +45990,37 @@
    "sha256": "fb3f639f2d43f8ce92f118506da506305db350115253e9b802e3784c57116ccf",
    "size": 576159,
    "etag": "cdeeb5e129c405a2219b3ed8618b76b9"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-khuc-xa_Chart_PMC13318639-F4.jpg": {
+   "sha256": "654fe53150f12abe424eb06c4d8fa902d95ca4efe4627502b66fe4c1d8349718",
+   "size": 85309,
+   "etag": "330c8720b3349a159af74e3ff4f4b9ba"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-ty-le-benh_Chart_PMC13318639-F2.jpg": {
+   "sha256": "ec266680497ae82f770e17a033cdb6e85c969f1b8ec4d2628176619bb621f562",
+   "size": 66116,
+   "etag": "b7186f2e376c7928a8d07e8131537f4d"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-ty-so-OR_Forest_PMC12209458-F1.jpg": {
+   "sha256": "7b2b5fec554cf826db1bcf409c1fab88835f873b8fa965a0e4428e66806aee13",
+   "size": 86716,
+   "etag": "6c190984baf479b08f3a7ab30eaa0859"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-cung-mac-xanh_Anh-mat_PMC11925382-F1.jpg": {
+   "sha256": "aab8461564da83d429af4c7fb20c74d39eb996f93e18ca4fcad331d61267e833",
+   "size": 147414,
+   "etag": "ef77574ed7d5cb5e7d503281f7a1b238"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-vo-giac-mac_AS-OCT_PMC11925382-F2.jpg": {
+   "sha256": "5042f1a029e43c34e1f0297358753984a4dbd7fd8420903d410416da1630fb40",
+   "size": 75169,
+   "etag": "9b0cf652d64308ce9434ad060fee1e1d"
+  },
+  "3800-benh-mat-trong-hoi-chung-ehlers-danlos/images/3800_eds-keratoglobus_Den-khe_PMC11320472-F1.jpg": {
+   "sha256": "29a82ec6012a2880f16f448637382758d5479a0f3b7fdd39c217496b4859af4e",
+   "size": 799661,
+   "etag": "76f053168051775ae17592f87b728f2e"
   }
  },
- "generated_at": "2027-01-01T07:19:14Z"
+ "generated_at": "2027-01-01T09:28:44Z"
 }
