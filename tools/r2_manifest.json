@@ -46310,7 +46310,52 @@
    "sha256": "facf8c76539bcb04c1a59a9ae867a17cd83d63a072f48573cab7a1274d50303c",
    "size": 43027,
    "etag": "ef7e47d8367d891d5b003e7c832136d9"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_FAF_PMC5015604-F3.jpg": {
+   "sha256": "68b72e90b0b404d88c573dd64b86bd273be7d0fa06eafae88dc652d005ba516b",
+   "size": 58580,
+   "etag": "9948f74e8eb05e3d368e2e1a75b46dc0"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_FA_PMC5015604-F2.jpg": {
+   "sha256": "5e9212c8f5341e1cf8c9eedea80af4b3157a489c2cfdc5675f5b906eaa822881",
+   "size": 33905,
+   "etag": "5bc1555152769101cc740fe1127220dd"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_ABCA4_PMC12813201-F1.jpg": {
+   "sha256": "1376ccde3eecf95572358b74419d89e156a129ce4745d1fbe675337751a0f299",
+   "size": 582194,
+   "etag": "12b19157afa27674b4e6e4d1d88aa614"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_Didanosine-UWF_PMC9230959-F1.jpg": {
+   "sha256": "7b51543a569df99fa9612c2266b277a3f4237fdda846f9164f6f9c38a33b5c72",
+   "size": 170039,
+   "etag": "3dcd3cfe23cbe8c433b0c163837c37c6"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_Didanosine_PMC8249001-F2.jpg": {
+   "sha256": "e36f0d728d84d083b2a2b542f3df72cd6137bcd917fb8e3e6f457e77c15baa83",
+   "size": 415591,
+   "etag": "8a7d02e82c742615d69a5d27c1ea6042"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_Anh-mat_PMC5015604-F1.jpg": {
+   "sha256": "3eb6da7f753ad63b04954ae841aaff5c189e3b2ec7230eb9d6d2626ac6473fac",
+   "size": 37219,
+   "etag": "2609d5fdd2582b5b5a0e46f7129095d8"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_Multimodal_PMC7417746-F2.jpg": {
+   "sha256": "9a64235a50fdca667fb97b5be8fc08be87a150a36ef523c50ac97732ea5de631",
+   "size": 512658,
+   "etag": "0ec418996b869e6a97312a153b885156"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_Anh-mat_PMC8249001-F1.jpg": {
+   "sha256": "e3307fa2b66d83d36c7ccf7121ad47c6d8ebbd9533d03f2549e0bdc22c9bdcac",
+   "size": 382733,
+   "etag": "c5138b1f112a7f0c665fb8da4d0ab566"
+  },
+  "3810-benh-mat-do-thuoc-khang-hiv-ritonavir-didanosine/images/3810_khang-HIV_OCT_PMC7417746-F3.jpg": {
+   "sha256": "f62ee5a6a1d6989a62c585cb03db4eb855269c7951dec694cc2fa09f85be2323",
+   "size": 175887,
+   "etag": "f38610584f71772668f3e4f2e080ee2c"
   }
  },
- "generated_at": "2027-01-02T01:18:38Z"
+ "generated_at": "2027-01-02T03:20:30Z"
 }
