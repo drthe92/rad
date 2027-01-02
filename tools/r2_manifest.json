@@ -46440,7 +46440,42 @@
    "sha256": "0940ae687c6b37506742d7cba2d6c132fc26516b109f4f18bfc4fb7eb00d8659",
    "size": 35357,
    "etag": "fe1f38c28474bffcb680714352040ed3"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_GiacMac-melt_PMC7434255-F1.jpg": {
+   "sha256": "0f4324c5b6b6ef87b0859e7d352e15144c0d98893b67d642dc70dba765455135",
+   "size": 58839,
+   "etag": "cb79ef2f3be9a0b67c83e8cbb5b3e770"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_GiacMac-hypopyon_PMC12204662-F1.jpg": {
+   "sha256": "cc2bd217ac35f3cdfcdb4f37799eb988c70de82dcc035d67d58acf8a9ae3077b",
+   "size": 79140,
+   "etag": "8b7a37907004ca7a2faf9767e0d2348d"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_VongMac-talc_PMC5088443-F1.jpg": {
+   "sha256": "0272dc1cc64605ffd7255a3f89726fb59f5e93366cc70f31acac70440ce4b1f6",
+   "size": 76907,
+   "etag": "54faeb56efef7f5d93ce5e063e244054"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_VongMac-RNFL_PMC9967004-F2.jpg": {
+   "sha256": "9f474e6be658c452c46b9ac5d6870833987c9f7b7834d6f80c938fd86e8f57c4",
+   "size": 119004,
+   "etag": "fd7aac52b4886de8743316d4d212ae5a"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_GiacMac-loetLon_PMC12371917-F1.jpg": {
+   "sha256": "591d2fd30c0fa06ac6f4e58e027985dd95694537f68176aa869da3967850c993",
+   "size": 63540,
+   "etag": "c6dad5340a20faef1fe125e3d9979038"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_GiacMac-tonThuong_PMC10031494-F1.jpg": {
+   "sha256": "3b5340689b588bb24c3996e6ac40fa87487966267a2099f3d2484e33d2a05376",
+   "size": 173899,
+   "etag": "e002f4c3cdb66795e05d069fdad02071"
+  },
+  "3814-benh-mat-do-methamphetamine/images/3814_meth_VongMac-thieuMau_PMC6551529-F1.jpg": {
+   "sha256": "52892f1433d20e94023954dabac6aceddd5b9bdda021ee0f70e00058d0e8a56e",
+   "size": 250862,
+   "etag": "5cd47c2ad3077b178f8890f2423d1e36"
   }
  },
- "generated_at": "2027-01-02T09:29:22Z"
+ "generated_at": "2027-01-02T11:28:24Z"
 }
