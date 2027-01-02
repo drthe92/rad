@@ -46385,7 +46385,37 @@
    "sha256": "34a5a87ee8e8518b2bd8b5184eecf7d17a9c4657fd5e9d897401065c283e682d",
    "size": 272951,
    "etag": "90d5bfa0fb5ae88ef2bed1930ea0df00"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_Bieu-hien-he-thong_PMC10386637-F8.jpg": {
+   "sha256": "6af6967dd3ee13425d42e76be5bf963538696934273a2a5baf22ad2e65db4fd9",
+   "size": 108627,
+   "etag": "a687fa8b37c8e1dc68b03c59c0f5fa99"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_Dieu-tri-dong-gop_PMC12788696-F1.jpg": {
+   "sha256": "29a5c285e7aacc256f45a95b4b26059fd82f5a55998d9416c6ad4e44c66b7fd8",
+   "size": 109494,
+   "etag": "97da9c3d843563049e8e8c06b46f8016"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_MRI-nao_FLAIR-T1_PMC10248196-F2.jpg": {
+   "sha256": "a072f824a5ba277f01cdc7918a96402c2a0284c56ab4a0a518f5f294cd1df7d0",
+   "size": 51003,
+   "etag": "7758f892b6c70af4a1bcfc2971d84e2e"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_Co-che-va-dinh-vi_thi-giac_CC0.png": {
+   "sha256": "858f0246780ad6ae1379accc9b8ffdb10acf4189d5df17ba34a093dba4a08152",
+   "size": 293841,
+   "etag": "2cc202a014b979d138f5553936deb98c"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_CT-nao_hypodensity_PMC9524356-F1.jpg": {
+   "sha256": "76762d96f32ca061402d15a211367578d2f6626520dd70a29700a144a07c23a8",
+   "size": 86855,
+   "etag": "e54d57d3b9c460d09127f7fdc1f554cd"
+  },
+  "3812-benh-mat-do-ngo-doc-phosphine/images/3812_phosphine_Phac-do-kem-phosphide_PMC10386637-F10.jpg": {
+   "sha256": "7e02f6f2db3c5a0f7bcf9b28395c5cca38e63d2d2ae7a2f3c272d7afc310ef1e",
+   "size": 129361,
+   "etag": "a9fc94ac00129a8fe1b82ba2a6dccd2f"
   }
  },
- "generated_at": "2027-01-02T05:25:34Z"
+ "generated_at": "2027-01-02T07:27:03Z"
 }
