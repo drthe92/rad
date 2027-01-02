@@ -46415,7 +46415,32 @@
    "sha256": "7e02f6f2db3c5a0f7bcf9b28395c5cca38e63d2d2ae7a2f3c272d7afc310ef1e",
    "size": 129361,
    "etag": "a9fc94ac00129a8fe1b82ba2a6dccd2f"
+  },
+  "3813-benh-mat-do-noc-bo-cap/images/3813_bo-cap_GiacMac-tien-trien_PMC11199440-F2.jpg": {
+   "sha256": "2fc34d0eac34a6f0059aaebd4854505ece4099b0524de319309a1f0edb6d032e",
+   "size": 33747,
+   "etag": "035f7a0e548f001e46db88509e625b70"
+  },
+  "3813-benh-mat-do-noc-bo-cap/images/3813_bo-cap_Dong-tu-gian_PMC5369300-F6.jpg": {
+   "sha256": "d20be4dedd1ad310b4ac4166728f96cf2c0fa7aacb749ef2f18a03ddb51203f4",
+   "size": 37803,
+   "etag": "151e8c9e4bf7ca9f9204554cc24dd7f2"
+  },
+  "3813-benh-mat-do-noc-bo-cap/images/3813_bo-cap_GiacMac-seo-PMC11721326-F1.jpg": {
+   "sha256": "b5de1fa89d3bae2d0e50e57eb5fc676001dea646c214c61d7abf786077ca6935",
+   "size": 60469,
+   "etag": "a24647aa61869a68149e65ce50f3a021"
+  },
+  "3813-benh-mat-do-noc-bo-cap/images/3813_bo-cap_GiacMac-loet-tien-phong_PMC11199440-F1.jpg": {
+   "sha256": "d82ae10fd820bb4b9981a58e6ee5d2101f8d675b2a8616788073e352b34907ae",
+   "size": 51513,
+   "etag": "882c8e36334f24c7532f03d8869d2199"
+  },
+  "3813-benh-mat-do-noc-bo-cap/images/3813_bo-cap_BoCap-Mesobuthus-tamulus_PMC5369300-F5.jpg": {
+   "sha256": "0940ae687c6b37506742d7cba2d6c132fc26516b109f4f18bfc4fb7eb00d8659",
+   "size": 35357,
+   "etag": "fe1f38c28474bffcb680714352040ed3"
   }
  },
- "generated_at": "2027-01-02T07:27:03Z"
+ "generated_at": "2027-01-02T09:29:22Z"
 }
