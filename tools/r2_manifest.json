@@ -46260,7 +46260,57 @@
    "sha256": "8d674202896013e5794acd4b762f9c96c8c0728718f44604f68cc0ba9e1d823c",
    "size": 114400,
    "etag": "fcba63d0163047019f324af09b30b629"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_OCT_PMC11392299-F3.jpg": {
+   "sha256": "0b430f928ab741560c51096ef05c9a7eaf11ee9da542310e5ae4c7dab779ca0c",
+   "size": 58555,
+   "etag": "743b1780ee49d1218116edd40617288a"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat_PMC3180497-F2.jpg": {
+   "sha256": "20ca2ebb30c990476419e3c93a75eb77cad0192bba75a5ab94b2d9bd39f1bc2a",
+   "size": 103360,
+   "etag": "2bf3c16ef50de70ce1a4fc45dbbde01f"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat-FA_PMC11392299-F2.jpg": {
+   "sha256": "703d0b948f18a7ee85f7418e93de8f61b6755a9dc52c1fcfde6cc2c6f250969b",
+   "size": 88483,
+   "etag": "0128dd69e0a9300fd443b7f778d88bf1"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat_PMC9209575-F1.jpg": {
+   "sha256": "353d924a0930f7dc9470b2caaef0a2dc0c1178d139df9f453f0669c31cfb564d",
+   "size": 50714,
+   "etag": "4220c65f4e4f7d4ce174d46f802e450b"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-den-khe_PMC3180497-F1.jpg": {
+   "sha256": "e02891fd1ed432fcd16102af1f8e5dc6bc07b710b0e8d60d1abfabf8a0666aee",
+   "size": 99061,
+   "etag": "cb1f8a8848c0ffa07d6241395bfebd57"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat_PMC3180497-F3.jpg": {
+   "sha256": "67e0b5389ae427e5c4a2cfd23d0a9f5cf543cc80b12b9995a31bbffb54c0d53e",
+   "size": 165870,
+   "etag": "ba3617d0da2120ef479fd6912db29ab3"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat_PMC11392299-F4.jpg": {
+   "sha256": "39b1b6591946c22a868797c7178e212b326cf23a25431ef351e9d9ec5fa23417",
+   "size": 85254,
+   "etag": "90be7f5fd95353713ed6b6d3428542f0"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Anh-mat_PMC9209575-F4.jpg": {
+   "sha256": "5d9bfc9e9e3cb14ed2038992386e613e9fbf1f45c0e609a5a4ef110fa13c2df9",
+   "size": 58353,
+   "etag": "ae105d3291ad4d087f98c13a681c719b"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_OCT_PMC9209575-F2.jpg": {
+   "sha256": "03a1ffee26881586e16822655dd644aa2efdd24c69cfbd24791e61ac70e1afa4",
+   "size": 38665,
+   "etag": "c5be258e3f09c5d5ca2b8c6c9f6d6024"
+  },
+  "3809-benh-mat-do-coxiella-burnetii-sot-q/images/3809_sot-q_Sieu-am-tim_PMC9209575-F3.jpg": {
+   "sha256": "facf8c76539bcb04c1a59a9ae867a17cd83d63a072f48573cab7a1274d50303c",
+   "size": 43027,
+   "etag": "ef7e47d8367d891d5b003e7c832136d9"
   }
  },
- "generated_at": "2027-01-01T23:20:15Z"
+ "generated_at": "2027-01-02T01:18:38Z"
 }
