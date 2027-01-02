@@ -46355,7 +46355,37 @@
    "sha256": "f62ee5a6a1d6989a62c585cb03db4eb855269c7951dec694cc2fa09f85be2323",
    "size": 175887,
    "etag": "f38610584f71772668f3e4f2e080ee2c"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/3811_khi-cay_Cau-truc-CS-CN-CR_PMC5096012-F1.jpg": {
+   "sha256": "1c5b155ab746d301dc6e5deea781889621675c9645330e5e63e4772f6995193f",
+   "size": 13908,
+   "etag": "052762612e3ec1c029d74f419edc1031"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/3811_khi-cay_Phan-do-ton-thuong_PMC5649076-F5.jpg": {
+   "sha256": "c6a0bb7103e290ab1d2f6b54fb2fb0bbf36f40f9d778ef3f6653bee4eb7cd2ed",
+   "size": 22790,
+   "etag": "f19b93c2f8b5182b1ec2a8feed8549d1"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/3811_khi-cay_Rua-mat-OC-CS_PMC5851502-F1.jpg": {
+   "sha256": "f6f6b269e6d5ca1573843c690386b87b8ca72cb504df4d0126f45d215874aad5",
+   "size": 64066,
+   "etag": "4db9dc008a8fc01eab5e0c20e6a23b0e"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/3811_khi-cay_Phan-bo-trieu-chung-ngay_PMC12022201-F2.jpg": {
+   "sha256": "e01e52e9890bb4d88295a1078f7c7e2322f39f17eef739224ea8cfc000fdd21e",
+   "size": 98524,
+   "etag": "e049c5cec47d3f7bd587751871b76802"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/composite_3811_dau-mat-OC-vs-CS.jpg": {
+   "sha256": "e14c6617068a8fd86b9fb97e968cfc28f6a5e464d458b66256a331280bf55950",
+   "size": 92536,
+   "etag": "fb88e960aca84198b02db012f42ef320"
+  },
+  "3811-benh-mat-do-khi-cay-va-hat-tieu/images/3811_khi-cay_Co-che_TRPV1-TRPA1_CC0.png": {
+   "sha256": "34a5a87ee8e8518b2bd8b5184eecf7d17a9c4657fd5e9d897401065c283e682d",
+   "size": 272951,
+   "etag": "90d5bfa0fb5ae88ef2bed1930ea0df00"
   }
  },
- "generated_at": "2027-01-02T03:20:30Z"
+ "generated_at": "2027-01-02T05:25:34Z"
 }
